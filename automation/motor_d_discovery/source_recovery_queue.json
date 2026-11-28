@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-11-28T10:11:29.317206-03:00",
+  "source_scan_date": "2026-11-28T14:30:41.101385-03:00",
   "registered_total": 202,
-  "total_pending": 86,
+  "total_pending": 84,
   "group_counts": {
-    "failed_public_source": 14,
+    "failed_public_source": 12,
     "partial_index": 2,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -23,43 +23,43 @@
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 15,
+      "pending": 16,
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 16,
-      "high_priority": 5
-    },
-    "Los Sauces": {
-      "pending": 17,
-      "high_priority": 5
-    },
-    "Purén": {
-      "pending": 17,
-      "high_priority": 5
-    },
-    "Renaico": {
-      "pending": 16,
-      "high_priority": 5
-    },
-    "Traiguén": {
       "pending": 15,
       "high_priority": 5
     },
+    "Los Sauces": {
+      "pending": 16,
+      "high_priority": 5
+    },
+    "Purén": {
+      "pending": 16,
+      "high_priority": 5
+    },
+    "Renaico": {
+      "pending": 17,
+      "high_priority": 5
+    },
+    "Traiguén": {
+      "pending": 16,
+      "high_priority": 5
+    },
     "Victoria": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     },
     "Mulchén": {
-      "pending": 16,
+      "pending": 15,
       "high_priority": 6
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     }
   },
@@ -218,11 +218,11 @@
       "recovered": false
     },
     {
-      "id": "178f8b8a9c2565ee9c9a",
-      "name": "Portal LinkedIn · Purén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "id": "0f4e53d2dc697db34210",
+      "name": "Portal LinkedIn · Traiguén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Purén"
+        "Traiguén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -271,11 +271,11 @@
       "recovered": false
     },
     {
-      "id": "2d62de66c62bb79d6e4c",
-      "name": "Portal LinkedIn · Nacimiento",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "id": "33d40f93bf9432db64cd",
+      "name": "Inventario M08",
+      "url": "https://noticias.angol.cl/index.php/noticias",
       "communes": [
-        "Nacimiento"
+        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -285,11 +285,11 @@
       "recovered": false
     },
     {
-      "id": "33d40f93bf9432db64cd",
-      "name": "Inventario M08",
-      "url": "https://noticias.angol.cl/index.php/noticias",
+      "id": "361f692c40d13907f684",
+      "name": "Portal LinkedIn · Ercilla",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Angol"
+        "Ercilla"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -315,20 +315,6 @@
         "Victoria",
         "Mulchén",
         "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "5bc54af1a733786aeb73",
-      "name": "Portal LinkedIn · Los Sauces",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Los Sauces"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -377,11 +363,11 @@
       "recovered": false
     },
     {
-      "id": "ac864a211d99933b8ef1",
-      "name": "Portal LinkedIn · Lumaco",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Lumaco"
+        "Negrete"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -391,11 +377,11 @@
       "recovered": false
     },
     {
-      "id": "b6fdcc3d375d283f4f7b",
-      "name": "Portal LinkedIn · Mulchén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "id": "b66fcc53a9a46d116825",
+      "name": "Portal LinkedIn · Renaico",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Mulchén"
+        "Renaico"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -435,20 +421,6 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "d0dff4fb4776a3a53f1e",
-      "name": "Portal LinkedIn · Victoria",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Victoria"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

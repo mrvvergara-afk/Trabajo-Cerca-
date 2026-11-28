@@ -767,17 +767,47 @@ function AlertsPanel({ defaultPlace, onClose, onSaved }: { defaultPlace:string; 
       setErrorMessage(network ? 'No se pudo conectar durante el ' + stage + '. Revisa tu conexión y vuelve a intentar.' : 'No se pudo completar: ' + stage + '. Revisa los permisos de notificaciones e inténtalo nuevamente.');
     } finally { setSaving(false); }
   };
-  const testNotification = async () => {
-    const id = crypto.randomUUID();
-    setSaving(true); setErrorMessage(''); setTestMessage(''); setPushTest({ id, status: 'sending' });
+  const connectTestDevice = async (refresh = false) => {
+    const guidance = await notifications.getEnableGuidance();
+    if (guidance.kind !== 'ready' && guidance.kind !== 'permission_prompt') {
+      return { problem: [guidance.message, ...guidance.steps].filter(Boolean).join(' · ') };
+    }
+    if (refresh) await notifications.unsubscribe({ showUi:false });
+    const registered = await notifications.subscribe({ showUi:false });
+    if (registered.ok !== true) throw Error('No se confirmó el registro de este dispositivo.');
+    setDeviceReady(true);
+    return { problem: '' };
+  };
+  const reconnectDevice = async () => {
+    setSaving(true); setDeviceReady(false); setErrorMessage(''); setTestMessage('');
     try {
+      const { problem } = await connectTestDevice(true);
+      if (problem) { setErrorMessage(problem); return; }
+      setPushTest(null);
+      setTestMessage('Este dispositivo volvió a registrarse. Pulsa Probar envío para comprobar la recepción.');
+    } catch {
+      setErrorMessage('No se pudo reconectar este dispositivo. Tus comunas y cargos siguen guardados. Puedes volver a intentarlo.');
+    } finally { setSaving(false); }
+  };
+  const testNotification = async () => {
+    setSaving(true); setDeviceReady(false); setErrorMessage(''); setTestMessage(''); setPushTest(null);
+    let id: string | undefined;
+    try {
+      const { problem } = await connectTestDevice();
+      if (problem) { setErrorMessage(problem); return; }
+      id = crypto.randomUUID();
+      setPushTest({ id, status: 'sending' });
       const response = await api.post('/api/notifications/test', { testId: id });
       if (!(Number(response.data?.sent)>0)) throw Error('El servicio no aceptó el envío. Revisa la suscripción y los permisos antes de volver a probar.');
       track('tc_notifications_test', { commune:selected.join(' · '), surface:'alerts_panel' });
-      setTestMessage('Proveedor aceptó ' + Number(response.data.sent) + ' envío(s). Fallidos: ' + Number(response.data.failed || 0) + '.');
-      setPushTest(current => current?.id === id && current.status === 'sending' ? { ...current, status: 'waiting' } : current);
+      setTestMessage('El proveedor aceptó el envío de prueba para tu cuenta.');
+      setPushTest(current => current && current.id === id && current.status === 'sending' ? { ...current, status: 'waiting' } : current);
     } catch (error) {
-      setPushTest(current => current?.id === id && current.status !== 'received' ? null : current);
+      if (!id) {
+        setErrorMessage('No se pudo registrar este dispositivo. El aviso de prueba quedó sin enviar. Revisa tu conexión o vuelve a iniciar sesión si la app te lo pide.');
+        return;
+      }
+      setPushTest(current => current && current.id === id && current.status !== 'received' ? null : current);
       const message = error instanceof Error ? error.message : '';
       const status = (error as { response?: { status?: number } } | null)?.response?.status;
       setErrorMessage(status === 429 ? 'Has alcanzado el límite de pruebas. Inténtalo más tarde.' : /failed to fetch|network/i.test(message) ? 'No se pudo conectar para enviar la prueba. Revisa tu conexión.' : message.includes('servicio no aceptó') ? message : 'No se pudo enviar la prueba. Actualiza los avisos y verifica tus permisos.');
@@ -831,10 +861,11 @@ function AlertsPanel({ defaultPlace, onClose, onSaved }: { defaultPlace:string; 
         {errorMessage&&<div className='formError' role='alert'><AlertCircle/>{errorMessage}</div>}
         {testMessage&&<p className='tcNotifyActive' role='status'>{testMessage}</p>}
         {pushTest?.status === 'waiting' && <p className='tcNotifyNote' role='status'>Esperando confirmación de este dispositivo…</p>}
-        {pushTest?.status === 'timed_out' && <p className='tcNotifyNote' role='status'>Este dispositivo no confirmó la recepción en 30 segundos. Usa «Comprobar aviso local» para revisar el permiso del teléfono.</p>}
+        {pushTest?.status === 'timed_out' && <p className='tcNotifyNote' role='status'>Este dispositivo no confirmó la recepción en 30 segundos. Si el aviso local apareció, puedes reconectar este dispositivo y volver a probar.</p>}
         {pushTest?.status === 'received' && <p className='tcNotifyActive' role='status'>Prueba push recibida por esta aplicación. Revisa también el aviso del sistema.</p>}
         {localResult&&<p className='tcNotifyNote' role='status'>{localResult}</p>}
         {enabled&&<button type='button' className='neoAlertTest' onClick={()=>void testLocalNotification()}>Comprobar aviso local</button>}
+        {enabled&&pushTest?.status === 'timed_out'&&<button type='button' className='neoAlertTest' disabled={saving} onClick={()=>void reconnectDevice()}>Reconectar este dispositivo</button>}
         <div className='neoAlertActions tcNotifyActions'>
           <button type='button' className='neoAlertPrimary' disabled={saving||loading} onClick={()=>void activate()}><Bell aria-hidden='true'/>{saving?'Guardando…':enabled?'Actualizar avisos':signedIn?'Activar notificaciones':'Confirmar correo y activar'}</button>
           {enabled&&<button type='button' className='neoAlertTest' disabled={saving||loading} onClick={()=>void testNotification()}>Probar envío</button>}

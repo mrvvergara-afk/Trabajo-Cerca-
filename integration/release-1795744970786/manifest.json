@@ -247,7 +247,7 @@
     {
       "path": "src/App.tsx",
       "baseSha256": "ed597e3374109751a312063748a9590237e578d95b96ccd44267f7a5766dd706",
-      "candidateSha256": "821c04e6bb263611d1ee654a3d654f3ec75caad8b1a5f2d0bd6c89245862756c"
+      "candidateSha256": "1cf2829a71f1ee46712c53124a2f9073a088ee95c9d13600177b38d6ce801364"
     },
     {
       "path": "src/admin-workspace.css",
@@ -328,6 +328,6 @@
     "payloadSha256": "4c405aff3b829200eb1c0cc98b27d8a943bdcc1921c0c2ea97a94a2a7b193ea3",
     "runtimeFiles": 46
   },
-  "followupCommit": "830db7d916b3e25a1aca193d54dbb5d75437a88f",
-  "payloadSha256": "8045a99de56a95c9679de752176dfd4f7d4b96412611e76d06f58b22922da2a4"
+  "followupCommit": "03d32dcf2759623aa0ac7c613d8f65a3c8cbd9e8",
+  "payloadSha256": "4629b1de385c2fea90844de481124a90bab8669781c0df63586764ada5b2b210"
 }

@@ -2,7 +2,7 @@
   "appId": "trabajo-cerca-laboratorio-3ojgro",
   "baseline": "1795744970786",
   "runtimeFiles": 60,
-  "payloadSha256": "8045a99de56a95c9679de752176dfd4f7d4b96412611e76d06f58b22922da2a4",
+  "payloadSha256": "4629b1de385c2fea90844de481124a90bab8669781c0df63586764ada5b2b210",
   "previousQa": {
     "snapshot": "1795804026239",
     "payloadSha256": "4c405aff3b829200eb1c0cc98b27d8a943bdcc1921c0c2ea97a94a2a7b193ea3",
@@ -10,7 +10,7 @@
   },
   "consolidatedQaRun": false,
   "productionWrites": 0,
-  "appDeployCalls": 0,
+  "appDeployCalls": 4,
   "differencesFromPreviouslyTestedPayload": [
     "backend/chatgpt-direct-import.ts",
     "src/App.tsx",
@@ -619,6 +619,24 @@
       "cachedHomeRecoveredAfter503": true,
       "apiAndAuthErrorsPreserved": true,
       "actualAppDeployRollbackOrCapacityVerified": false
+    },
+    "notificationDeviceReconnect": {
+      "scope": "local_chromium_simulated_notification_sdk",
+      "acceptedDistinctFromReceived": true,
+      "unrelatedReceiptIgnored": true,
+      "oldReceiptIgnored": true,
+      "timeoutReported": true,
+      "lateReceiptRecognized": true,
+      "receiptBeforeProviderResponseRecognized": true,
+      "providerRejectionReported": true,
+      "registersCurrentDeviceBeforeSending": true,
+      "registrationFailureSkipsSending": true,
+      "reconnectPreservesPreferences": true,
+      "reconnectCanRetry": true,
+      "realPhoneDeliveryVerified": false,
+      "localNodePassed": 54,
+      "localBuildPassed": true,
+      "repositorySourceSdkContractChecked": true
     }
   },
   "pending": [
@@ -626,5 +644,6 @@
     "authenticated_admin_with_integrated_package",
     "real_runtime_transfer_from_both_producers",
     "real_notification_delivery_installed_android"
-  ]
+  ],
+  "appDeployMutationCalls": 0
 }

@@ -16,3 +16,9 @@ La instalación conserva su identidad mientras el dominio, el identificador y el
 La fuente pública fechó el aviso de Rigger en Angol el 27 de noviembre. La regla anterior podía perder avisos verificados antes del último ciclo que ingresaban al catálogo después. La búsqueda individual de preferencias también terminaba tras las primeras 200 cuentas. La candidata registra la primera aparición observada en el catálogo confirmado, reintenta cuando el proveedor rechaza el envío y pagina la búsqueda de preferencias. [Aviso en Chiletrabajos](https://www.chiletrabajos.cl/trabajo/rigger-angol-3940244)
 
 El ensayo usó el aviso como referencia y 500 cuentas simuladas. Recuperó la preferencia de la última cuenta, reintentó el rechazo simulado y registró un único envío aceptado. Quedan pendientes el diagnóstico del envío real de esa oferta y la prueba de recepción en Android con la aplicación instalada y cerrada.
+
+## Envío remoto en Android
+
+Las capturas del 28 de noviembre muestran el aviso local en Android. A las 17:48:22 y 17:48:53 de Chile, AppDeploy registró dos pruebas aceptadas, cada una con dos destinos y cero fallos inmediatos. Los registros disponibles no identifican cuál destino recibió el mensaje.
+
+La candidata registra el dispositivo actual con el SDK antes de pedir el envío. Si el envío queda sin confirmar, permite retirar y renovar el registro de ese dispositivo sin modificar las comunas y cargos de la cuenta. El ensayo del navegador simuló el proveedor y verificó el orden de registro y envío, la omisión del envío tras un fallo de registro, el reintento de la reconexión y la confirmación del aviso correcto. Sigue pendiente observar un envío real en Android con la app cerrada.

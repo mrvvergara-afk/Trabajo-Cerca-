@@ -24,7 +24,7 @@ try {
   await page.getByRole('button', { name: 'Notificaciones automáticas (opcional)' }).click();
   const panel = page.getByRole('dialog', { name: 'Notificaciones automáticas' });
   const start = panel.getByRole('button', { name: 'Probar envío' });
-  const accepted = panel.getByText(/Proveedor aceptó/);
+  const accepted = panel.getByText(/proveedor aceptó el envío/);
   const received = panel.getByText(/Prueba push recibida/);
   const unconfirmed = panel.getByText(/Este dispositivo no confirmó la recepción/);
   const waiting = panel.getByText(/Esperando confirmación de este dispositivo/);
@@ -67,10 +67,47 @@ try {
   await panel.getByRole('alert').getByText(/El servicio no aceptó el envío/).waitFor();
   assert.equal(await received.count(), 0);
   assert.equal(await waiting.count(), 0);
+
+  const prepare = mode => page.evaluate(value => { window.tcTestMode = value; window.tcPushActions = []; }, mode);
+  const actions = () => page.evaluate(() => window.tcPushActions);
+  await prepare('permission-denied');
+  await start.click();
+  await panel.getByRole('alert').getByText(/Android tiene bloqueados/).waitFor();
+  assert.deepEqual(await actions(), []);
+
+  await prepare('register-failed');
+  await start.click();
+  await panel.getByRole('alert').getByText(/El aviso de prueba quedó sin enviar/).waitFor();
+  assert.deepEqual(await actions(), ['subscribe']);
+
+  await prepare('silent');
+  await start.click();
+  await accepted.waitFor();
+  assert.deepEqual(await actions(), ['subscribe', 'send']);
+  await waiting.waitFor();
+  await page.clock.fastForward('00:00:31');
+  await unconfirmed.waitFor();
+  await prepare('register-failed');
+  const reconnect = panel.getByRole('button', { name: 'Reconectar este dispositivo' });
+  await reconnect.click();
+  await panel.getByRole('alert').getByText(/Tus comunas y cargos siguen guardados/).waitFor();
+  assert.deepEqual(await actions(), ['unsubscribe', 'subscribe']);
+  await prepare('silent');
+  await reconnect.click();
+  await panel.getByText(/Este dispositivo volvió a registrarse/).waitFor();
+  assert.deepEqual(await actions(), ['unsubscribe', 'subscribe']);
+  assert.equal(await panel.getByLabel('Comuna principal').inputValue(), 'Angol');
+  assert.equal(await reconnect.count(), 0);
+  await prepare('early');
+  await start.click();
+  await received.waitFor();
+  assert.deepEqual(await actions(), ['subscribe', 'send']);
   console.log(JSON.stringify({
     scope: 'local_chromium_simulated_notification_sdk', acceptedDistinctFromReceived: true,
     unrelatedReceiptIgnored: true, oldReceiptIgnored: true, timeoutReported: true, lateReceiptRecognized: true,
-    receiptBeforeProviderResponseRecognized: true, providerRejectionReported: true, realPhoneDeliveryVerified: false,
+    receiptBeforeProviderResponseRecognized: true, providerRejectionReported: true,
+    registersCurrentDeviceBeforeSending: true, registrationFailureSkipsSending: true,
+    reconnectPreservesPreferences: true, reconnectCanRetry: true, realPhoneDeliveryVerified: false,
   }));
 } finally {
   await browser?.close();

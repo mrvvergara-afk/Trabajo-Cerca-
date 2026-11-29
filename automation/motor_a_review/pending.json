@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:37:16.603951+00:00",
+  "updated_at": "2026-11-29T19:24:32.163488+00:00",
   "items_total": 10,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-11-29T10:37:16.603951+00:00",
+      "last_checked_at": "2026-11-29T19:24:32.163488+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,42 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_1843a3809a023ee68321",
+      "url": "https://www.chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Traiguén",
+      "title_hint": "Cajero/a Bancario/a ANGOL - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-06 14:20:34",
+      "deadline_hint": "2027-01-20T14:20:34",
+      "first_discovered_at": "2026-11-18T14:12:17.556316+00:00",
+      "last_checked_at": "2026-11-29T19:24:32.163488+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description",
+      "catalog_territory_mismatch": true,
+      "catalog_work_communes": [
+        "Angol"
+      ]
+    },
+    {
+      "id": "a_402b80fa0d19da47c1a8",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Supervisor Obra Civil - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-22 22:55:57",
+      "deadline_hint": "2027-02-05T22:55:57",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-11-29T19:24:32.163488+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_dfa1f8d173984ff01036",
@@ -117,26 +153,6 @@
       ]
     },
     {
-      "id": "a_1843a3809a023ee68321",
-      "url": "https://www.chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Traiguén",
-      "title_hint": "Cajero/a Bancario/a ANGOL - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-06 14:20:34",
-      "deadline_hint": "2027-01-20T14:20:34",
-      "first_discovered_at": "2026-11-18T14:12:17.556316+00:00",
-      "last_checked_at": "2026-11-28T13:11:16.454860+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description",
-      "catalog_territory_mismatch": true,
-      "catalog_work_communes": [
-        "Angol"
-      ]
-    },
-    {
       "id": "a_6d438f92b60768acf3ef",
       "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
       "source": "Motor A Chiletrabajos",
@@ -151,22 +167,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_402b80fa0d19da47c1a8",
-      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Supervisor Obra Civil - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-22 22:55:57",
-      "deadline_hint": "2027-02-05T22:55:57",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-11-27T22:09:26.736987+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_855ec401c9cfb3c760e4",
@@ -187,7 +187,7 @@
   ],
   "metrics": {
     "added": 14,
-    "updated": 2,
+    "updated": 3,
     "closed": 0,
     "invalid": 0,
     "expired": 0,

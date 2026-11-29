@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-11-29T17:59:21.428624+00:00",
+  "updated_at": "2026-11-29T18:18:03.812396+00:00",
   "items_total": 19,
   "pending_total": 19,
   "publication_enabled": false,
@@ -611,5 +611,6 @@
       "last_seen": "2026-11-29",
       "review_signature": null
     }
-  ]
+  ],
+  "added_this_run": 0
 }

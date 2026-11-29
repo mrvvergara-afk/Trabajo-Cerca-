@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-11-29T18:18:03.812396+00:00",
+  "updated_at": "2026-11-29T22:12:05.802924+00:00",
   "items_total": 19,
   "pending_total": 19,
   "publication_enabled": false,
@@ -15,7 +15,6 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -23,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "426b9881a49fbc69b0251cd2b0a138f7111be012ae9a2a4979e72c9ccc650ad7",
+      "document_sha256": "ac6324566017f14bba1deae77e79f8d7c2d4137bda568229ce1b18e4d936973f",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-11-28",
+      "date_discovered": "2026-11-29",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -35,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "review_signature": null
     },
     {
@@ -611,6 +610,5 @@
       "last_seen": "2026-11-29",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

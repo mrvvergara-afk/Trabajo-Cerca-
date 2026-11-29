@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T21:02:22.893207+00:00",
+  "updated_at": "2026-11-29T02:14:27.998093+00:00",
   "items_total": 10,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-11-28T21:02:22.893207+00:00",
+      "last_checked_at": "2026-11-29T02:14:27.998093+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -186,12 +186,12 @@
     }
   ],
   "metrics": {
-    "added": 13,
-    "updated": 6,
+    "added": 16,
+    "updated": 1,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 13,
+    "published_reconciled": 16,
     "territory_mismatch": 5
   }
 }

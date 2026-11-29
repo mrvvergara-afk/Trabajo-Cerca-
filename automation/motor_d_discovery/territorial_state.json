@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-29T07:37:29.483657-03:00",
+  "last_run": "2026-11-29T14:46:33.660906-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -12587,6 +12587,126 @@
     "293365159d695752d02a": {
       "first_seen": "2026-11-29T07:37:29.483657-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/tecnico-a-juridico-providencia-santiago-3084974.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "57f74c51701cf0d4783d": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operarios-embalado-planta-de-embotellado-turnos-rotativos-850000-liquidos-aprox-planta-vespucio-pudahuel-3085016.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a71e761254616ebe2d96": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/crew-part-time-mcdonald-x27-s-independencia-3085015.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f1dac2d82ecac5b6bb13": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operario-etiquetado-planta-de-embotellado-turnos-rotativos-860000-liquidos-aprox-planta-vespucio-pudahuel-3085014.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0ef40b0df534026b7b49": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operarios-senior-linea-planta-de-embotellado-turnos-rotativos-1200000-liquidos-aprox-planta-vespucio-pudahuel-3085013.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "fcff1c91a7dbd00be728": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operarios-llenado-planta-de-embotellado-turnos-rotativos-900000-liquidos-aprox-planta-vespucio-pudahuel-3085012.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2e1eda86b96a321d11bc": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ordenador-de-carros-de-supermercado-en-padre-hurtado-fin-de-semana-fin-de-semana-3085011.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6990ff63695fb1f4ae4a": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operadores-de-tienda-con-experiencia-en-caja-lider-o-acuenta-en-mulchen-ingreso-inmediato-3085010.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "aef17ebb397060a23c9a": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/anfitrion-a-sucursal-ararauco-maipu-rubro-telecomunicaciones-3085009.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0762ef7ee7fed1c616ed": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-las-condes-rubro-telecomunicaciones-3085008.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "73e5f1012b53c85a550b": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-de-ventas-sucursal-teatinos-lunes-a-sabado-telecomunicaciones-3085007.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7d36c812068d04982ad5": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-en-maipu-rubro-telecomunicaciones-3085006.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "673a56aa75c49b6f83d2": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-de-ventas-para-sucursal-en-maipu-rubro-telecomunicaciones-3085005.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "75a41c718de336194b1e": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/anfitrion-a-sucursal-san-miguel-rubro-telecomunicaciones-3085004.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2ff7166f38ef4c1b4871": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-florida-center-rubro-telecomunicaciones-3085003.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d655b8e28f029a37c738": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedor-a-en-terreno-para-nunoa-sin-experiencias-altas-comisiones-3085002.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1d5ba7b04fc045ef5e4e": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-aseo-part-time-lunes-y-jueves-2-horas-yungay-3085001.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "11c8d4e603e5fcde2d18": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-coquimbo/vendedor-integral-full-time-42-horas-experiencia-en-retail-3085000.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "937b18a8c093fbcc78be": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/reponedor-a-nocturno-para-supermercado-en-maipu-rm-horario-rotativos-3084999.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9ad22f635e276e5dc6ec": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-atacama/control-de-acceso-para-supermercado-en-copiapo-turnos-continuos-horario-rotativo-am-pm-3084998.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "276d992a6c84978b2dd8": {
+      "first_seen": "2026-11-29T14:46:33.660906-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/reponedor-nocturno-estacion-central-turnos-continuos-turnos-continuos-3084997.html",
       "source": "Inventario D04",
       "commune": null
     }

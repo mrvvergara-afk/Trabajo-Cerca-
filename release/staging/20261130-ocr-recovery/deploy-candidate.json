@@ -1,0 +1,40 @@
+{
+  "base": "1796053537902",
+  "scope": "Candidate: bounded local OCR lane connected to active B/C. Evidence only, never publishes. Requires real SDK/worker timeout tests before deployment.",
+  "files": [
+    {
+      "filename": "backend/fast-bc-image.ts",
+      "content": "import { db } from '@appdeploy/sdk';\nimport { createHash } from 'node:crypto';\nimport { freePublicSourceStatus } from './free-public-sources';\nimport { openPublicResponse } from './public-source-http';\nimport { publicPublisher, safePublicUrl } from './public-source-adapters';\nimport { extractBDocument } from './motor-b-document';\n\nconst TABLE = 'fast_bc_image_evidence_v1';\nconst DAY = 86400000;\nconst MAX_BYTES = 3500000;\ntype Work = { url: string; source: string; publisher_page: string; kind: string };\ntype Evidence = { id: string; url: string; status: string; checkedAt: string; attempts: number };\n\nexport function isImageWork(item: Work): boolean {\n  const url = safePublicUrl(item.url);\n  const page = safePublicUrl(item.publisher_page);\n  return item.kind === 'document' && Boolean(url && page &&\n    new URL(url).protocol === 'https:' &&\n    /\\.(?:png|jpe?g|webp)$/i.test(new URL(url).pathname) &&\n    publicPublisher(url) && publicPublisher(url)?.group === publicPublisher(page)?.group);\n}\n\nexport function imageAttemptDue(prior: Evidence | null | undefined, now: number): boolean {\n  if (!prior) return true;\n  if (prior.status === 'evidence_ready') return false;\n  const checked = Date.parse(prior.checkedAt);\n  return (prior.attempts || 0) < 3 && Number.isFinite(checked) && now - checked >= DAY;\n}\n\n/** Evidence lane only: OCR text is not publication authority. */\nexport async function runFastBCImages() {\n  const source = await freePublicSourceStatus();\n  const unique = new Map<string, Work>();\n  for (const item of source.documentWork.items) {\n    if (isImageWork(item)) unique.set(safePublicUrl(item.url)!, item);\n  }\n  const now = Date.now();\n  let awaitingEvidence = 0, retryDeferred = 0, exhausted = 0, evidenceReady = 0;\n  const candidates: Array<{ id: string; item: Work; prior?: Evidence | null }> = [];\n  // Never process more than one image per invocation. Keep all unfinished references.\n  for (const [url,item] of unique) {\n    const id = 'img-' + createHash('sha256').update(url).digest('hex').slice(0,40);\n    const [prior] = await db.get<Evidence>(TABLE,[id],{consistent:true});\n    if (prior?.status === 'evidence_ready') { evidenceReady++; continue; }\n    awaitingEvidence++;\n    if ((prior?.attempts || 0) >= 3) { exhausted++; continue; }\n    if (!imageAttemptDue(prior, now)) { retryDeferred++; continue; }\n    candidates.push({id,item,prior});\n  }\n  candidates.sort((a,b) => Number(Boolean(a.prior)) - Number(Boolean(b.prior)));\n  const selected = candidates[0];\n  let processed = 0, outcome: string | null = null;\n  if (selected) {\n    const {id,item,prior} = selected;\n    const url = safePublicUrl(item.url)!;\n    let record: Record<string, unknown> = {\n      id,url,source:item.source,publisherPage:item.publisher_page,\n      checkedAt:new Date(now).toISOString(),attempts:(prior?.attempts || 0)+1,\n      status:'needs_source_evidence',publicationAllowed:false\n    };\n    try {\n      const opened = await openPublicResponse(url,AbortSignal.timeout(12000),'image/png,image/jpeg,image/webp');\n      if ('error' in opened) throw Error(opened.error);\n      const response = opened.response;\n      if (!response.ok) { await response.body?.cancel(); throw Error('HTTP '+response.status); }\n      const mime = (response.headers.get('content-type') || '').split(';')[0].toLowerCase();\n      if (!['image/png','image/jpeg','image/webp'].includes(mime)) {\n        await response.body?.cancel(); throw Error('unsupported_image_mime');\n      }\n      if (Number(response.headers.get('content-length') || 0) > MAX_BYTES) {\n        await response.body?.cancel(); throw Error('image_byte_limit');\n      }\n      const reader = response.body?.getReader();\n      if (!reader) throw Error('image_body_missing');\n      const chunks: Uint8Array[] = [];\n      let size = 0;\n      try {\n        for (;;) {\n          const part = await reader.read();\n          if (part.done) break;\n          size += part.value.byteLength;\n          if (size > MAX_BYTES) throw Error('image_byte_limit');\n          chunks.push(part.value);\n        }\n      } finally { await reader.cancel().catch(()=>{}); reader.releaseLock(); }\n      const bytes = new Uint8Array(size);\n      let offset = 0;\n      for (const chunk of chunks) { bytes.set(chunk,offset); offset += chunk.length; }\n      const png = mime==='image/png' && bytes.length>=8 && bytes[0]===137 && bytes[1]===80 && bytes[2]===78 && bytes[3]===71;\n      const jpeg = mime==='image/jpeg' && bytes.length>=3 && bytes[0]===255 && bytes[1]===216 && bytes[2]===255;\n      const webp = mime==='image/webp' && bytes.length>=12 && Buffer.from(bytes.subarray(0,4)).toString()==='RIFF' && Buffer.from(bytes.subarray(8,12)).toString()==='WEBP';\n      if (!png && !jpeg && !webp) throw Error('invalid_image_signature');\n      const extracted = await extractBDocument(url,bytes,mime);\n      record = {...record,sha256:extracted.sha256,method:extracted.method,text:extracted.text.slice(0,20000),\n        status:extracted.status==='extracted'?'evidence_ready':'needs_source_evidence',\n        reason:extracted.reason || 'ocr_text_requires_job_validation'};\n    } catch (cause) {\n      record.reason = String(cause).slice(0,160);\n    }\n    const saved = prior ? await db.tx.update(TABLE,[{id,record}]) : await db.tx.add(TABLE,[record]);\n    if (!saved[0]) throw Error('image_evidence_write_unconfirmed');\n    processed = 1; outcome = String(record.status);\n    if (outcome === 'evidence_ready') { evidenceReady++; awaitingEvidence--; }\n  }\n  const result = { imageInputs:unique.size, processed, evidenceReady, awaitingEvidence, retryDeferred, exhausted, outcome, published:0 };\n  console.warn('FAST_B_C_IMAGE '+JSON.stringify(result));\n  return result;\n}\n"
+    },
+    {
+      "filename": "backend/fast-bc-pipeline.ts",
+      "diffs": [
+        {
+          "from": "import { runFastBCHtml } from './fast-bc-html';",
+          "to": "import { runFastBCHtml } from './fast-bc-html';\nimport { runFastBCImages } from './fast-bc-image';"
+        },
+        {
+          "from": "const [pdfOutcome,htmlOutcome]=await Promise.allSettled([shadowPdfBatch(),runFastBCHtml()]);",
+          "to": "const [pdfOutcome,htmlOutcome,imageOutcome]=await Promise.allSettled([shadowPdfBatch(),runFastBCHtml(),runFastBCImages()]);\n  const imageSummary=imageOutcome.status==='fulfilled'?imageOutcome.value:{imageInputs:null,processed:null,evidenceReady:null,awaitingEvidence:null,error:String(imageOutcome.reason).slice(0,160)};"
+        },
+        {
+          "from": "const partial=pdfOutcome.status==='rejected'||htmlOutcome.status==='rejected';",
+          "to": "const partial=pdfOutcome.status==='rejected'||htmlOutcome.status==='rejected'||imageOutcome.status==='rejected';"
+        },
+        {
+          "from": "idle:true};",
+          "to": "images:imageSummary,idle:true};"
+        },
+        {
+          "from": "decisions:counted,partial,completedTotal:Object.keys(pruned).length,html:",
+          "to": "decisions:counted,partial,images:imageSummary,completedTotal:Object.keys(pruned).length,html:"
+        }
+      ]
+    }
+  ],
+  "acceptance": [
+    "Fixture image extraction, blocked URL, non-image MIME, oversized body, absent OCR language data, one image per cycle, durable retry checkpoint, no publication without full independent validation",
+    "Verify worker startup and termination fit cron execution budget before deployment",
+    "Connect verified image evidence to existing official publication contract; do not close end-to-end until confirmed public"
+  ]
+}

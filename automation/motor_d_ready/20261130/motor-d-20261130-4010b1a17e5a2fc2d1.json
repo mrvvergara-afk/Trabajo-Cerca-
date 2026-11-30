@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261130-4010b1a17e5a2fc2d1",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_e98b7b6f8f92dd4d7059",
+      "cargo": "Jefe/a de Ventas PT 18 horas – Collipulli",
+      "empresa": "ABC S.A.",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.trabajando.cl/trabajo/6140552-jefe-de-ventas-pt-18hrs-collipulli",
+      "fecha_publicacion": "2026-10-23",
+      "fecha_descubrimiento": "2026-11-30",
+      "tipo_lote": "recuperacion_vigente",
+      "fecha_cierre": "2026-12-18",
+      "justificacion": "ABC S.A. busca Jefe/a de Ventas para su tienda de Collipulli, jornada parcial de 18 horas. Postulación en Trabajando.com. Se registra el 18 de diciembre como plazo conservador, fecha más temprana de las dos publicaciones revisadas."
+    }
+  ]
+}

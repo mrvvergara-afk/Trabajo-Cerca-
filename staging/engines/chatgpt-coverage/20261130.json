@@ -9,7 +9,7 @@
       "url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -43,18 +43,18 @@
       "source_id": "opcionempleo-Renaico",
       "scan_wave": 1,
       "url": "https://www.opcionempleo.cl/empleo-en-renaico.html",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Lector web no pudo recuperar el endpoint.",
       "coverage_complete": false
     },
     {
       "source_id": "laborum-Mininco",
       "scan_wave": 1,
       "url": "https://www.laborum.cl/empleos-busqueda-mininco.html",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Endpoint no accesible; alternativa ChileTrabajos ficha CMPC 3934867 encontrada.",
       "coverage_complete": false
     },
     {
@@ -63,7 +63,7 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://cl.computrabajo.com/empleos-en-biobio-en-negrete",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=45",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -106,18 +106,18 @@
       "source_id": "opcionempleo-Purén",
       "scan_wave": 1,
       "url": "https://www.opcionempleo.cl/empleo-en-puren.html",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Lector web no pudo recuperar endpoint.",
       "coverage_complete": false
     },
     {
       "source_id": "laborum-Traiguén",
       "scan_wave": 1,
       "url": "https://www.laborum.cl/empleos-busqueda-traiguen.html",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Lector web no pudo recuperar endpoint.",
       "coverage_complete": false
     },
     {
@@ -126,7 +126,7 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -135,7 +135,7 @@
       "url": "https://cl.computrabajo.com/empleos-en-araucania-en-victoria",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
@@ -144,25 +144,25 @@
       "url": "https://cl.indeed.com/jobs?q=&l=Los%20%C3%81ngeles&fromage=45",
       "checked_at": null,
       "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "evidence": "Acceso directo omitido por restricción estructural previamente registrada; búsqueda pública alternativa por territorios y fuente original, sin evasión.",
       "coverage_complete": false
     },
     {
       "source_id": "trabajando-secondary-Los Ángeles",
       "scan_wave": 1,
       "url": "https://www.trabajando.cl/trabajo-empleo/los-angeles",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Lector web no pudo recuperar endpoint; fichas SERFONAC en ChileTrabajos localizadas por búsqueda alternativa.",
       "coverage_complete": false
     },
     {
       "source_id": "chiletrabajos-secondary-Temuco",
       "scan_wave": 1,
       "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Temuco",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "Endpoint no accesible; búsqueda indexada separada.",
       "coverage_complete": false
     },
     {
@@ -190,36 +190,36 @@
       "source_id": "malleco7-ediciones",
       "scan_wave": 1,
       "url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "checked_empty",
+      "evidence": "Índice y edición del 26/11 legibles; PDF completo no analizado, no implica ausencia de ofertas.",
       "coverage_complete": false
     },
     {
       "source_id": "bne",
       "scan_wave": 1,
       "url": "https://www.bne.gob.cl/ofertas",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "failed",
+      "evidence": "HTTP 404 en endpoint inventariado.",
       "coverage_complete": false
     },
     {
       "source_id": "empleos-publicos",
       "scan_wave": 1,
       "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "blocked",
+      "evidence": "HTTP 403 en endpoint inventariado; no se eludió restricción.",
       "coverage_complete": false
     },
     {
       "source_id": "registry-omil-concepcion",
       "scan_wave": 1,
       "url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
-      "checked_at": null,
-      "status": "not_attempted",
-      "evidence": "No consultado en este grupo",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "checked_empty",
+      "evidence": "Página de inscripción OMIL legible, sin fichas de vacantes individuales; cobertura parcial.",
       "coverage_complete": false
     }
   ],
@@ -237,11 +237,21 @@
       "source_id": "chiletrabajos",
       "scan_wave": 1,
       "url": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=SERFONAC",
-      "checked_at": "2026-11-30T18:45:27.688Z",
+      "checked_at": "2026-11-30T18:47:52.528Z",
       "status": "checked_found",
-      "evidence": "Índice SERFONAC con pistas Nacimiento y Lumaco; ficha y vigencia pendientes",
+      "evidence": "Leídas fichas individuales 3934867, 3933810, 3923358, 3923364, 3923758, 3924928; fechas de expiración visibles en fichas, deduplicación del feed completo aún no disponible.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "aggregators",
+      "scan_wave": 1,
+      "url": "https://cl.jooble.org/trabajo-oficina-t%C3%A9cnica/Angol",
+      "checked_at": "2026-11-30T18:47:52.528Z",
+      "status": "checked_found",
+      "evidence": "Resultados indexados con pistas Renaico, Angol, Victoria, Collipulli, no se clasificaron como ofertas originales verificadas.",
       "coverage_complete": false
     }
   ],
-  "coverage_complete": false
+  "coverage_complete": false,
+  "finished_at": "2026-11-30T18:47:52.528Z"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "scan_date": "2026-11-29T23:00:35.527834-03:00",
-  "checked_at": "2026-11-29T23:01:17.188387-03:00",
+  "scan_date": "2026-11-29T23:42:27.564917-03:00",
+  "checked_at": "2026-11-29T23:43:06.145071-03:00",
   "run_local_date": "2026-11-29",
   "state": "historical_publication_reconciliation_required",
   "eligible_before_catalog": 39,

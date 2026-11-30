@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-30T08:48:30.865157-03:00",
+  "last_run": "2026-11-30T17:48:52.021403-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13122,6 +13122,156 @@
       "first_seen": "2026-11-30T08:48:30.865157-03:00",
       "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0d5ea5054e1e071f4a02a2",
       "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "774f9ea3a3db2fcda46b": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/cajero-para-casino-institucional-en-modalidad-6x1-am-renta-liquida-610000-huechuraba-3085538.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e971e65a88d8f10c275b": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/auxiliar-de-casino-renta-liquida-534000-residenciado-mejillones-3085537.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2cfd70aff0677634fd3e": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operario-segregador-depackager-macul-3085536.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c98b7247e3eb474ac2dc": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedor-de-optica-3085535.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2076249c226e3751b397": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/ayudante-de-cocina-renta-liquida-540000-residenciado-mejillones-3085534.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7cf253f1438eed5e7233": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-barrio-el-golf-pautas-rotativas-3085533.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "97f543291c06401754b4": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-sector-metro-golf-pauta-rotativas-con-bono-os10-excluyente-3085532.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "669f18b19538c5d44e2d": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-atacama/auxiliar-de-casino-con-licencia-clase-b-570000-liquido-copiapo-7x7-no-mineria-trabajo-en-ciudad-3085531.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b5de3d6c8c06b23a2fc0": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ayudante-de-tienda-de-pinturas-de-grandes-superficies-san-bernardo-reemplazo-full-time-san-bernardo-3085530.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0516796cab0ceb640b02": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/consultor-de-ventas-para-providencia-full-time-linea-blanca-3085529.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f809034ee4dad27769c2": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/mecanico-automotriz-la-florida-3085528.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b330dafa84de28c844b3": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/auxiliar-de-operaciones-peoneta-providencia-3085527.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9b309f36b22016d77f11": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/auxiliar-de-aseo-para-casino-de-hospital-dipreca-en-las-condes-turno-6x1-rotativo-650000-liquidos-3085526.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "8e045b284e3f810c2f85": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-los-lagos/auxiliar-de-aseo-part-time-puerto-montt-10-hrs-230000-liquidos-3085525.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d4a4d118a9ff552eeb19": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/desarrollador-full-stack-3085524.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "03306f7d0682d649a0fd": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-arica-y-parinacota/reponedor-a-en-ruta-pt-20-hrs-arica-disponibilidad-inmediata-3085523.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "10d31a7783b1ef8b1b6d": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/reponedor-a-en-ruta-pt-20-hrs-villarrica-disponibilidad-inmediata-3085522.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "74f2276063694319804c": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/auxiliar-de-casino-licencia-b-renta-liquida-576000-horario-7x7-antofagasta-3085521.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "dbce0a3157df71a8e209": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-atacama/guardia-de-seguridad-maritimo-portuario-temporada-de-verano-3085520.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3ea1bd930761f8a6421a": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-coquimbo/operador-part-time-30-horas-multifuncional-la-serena-turnos-lunes-a-viernes-part-time-la-serena-3085519.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "8c4014b287f25c978b08": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Chill%C3%A1n-Ayudante-Obras-de-Arte-%28Motosierrista%29-Caminos-Chill%C3%A1n-BI-3780000/1454295800/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "ef9477705659893c806e": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Arauco-Brigadista-Incendios-Forestales-Unidad-terrestre-Zona-Arauco-BI-4360000/1454309900/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "92b400e4cce7259228e0": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0dda0879a89853dad221f9",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "a84a2bcdb73ee4647d5d": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0d8e2cf331165010c2a945",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "7382820ec2a58c359c4f": {
+      "first_seen": "2026-11-30T17:48:52.021403-03:00",
+      "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/operadora-oirs-direccion-ssan/",
+      "source": "Salud Araucanía Norte",
       "commune": null
     }
   }

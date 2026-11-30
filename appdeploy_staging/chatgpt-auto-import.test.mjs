@@ -13,8 +13,10 @@ const index = {schema_version: 1, producer: 'chatgpt_territorial', batches: [{ba
 const batch = {schema_version: 1, producer: 'chatgpt_territorial', approval: 'approved_for_publication',
   batch_id: batchId, offers: [{id_fuente: offerId}]};
 
-function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = batchSha} = {}) {
+function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = batchSha,
+  credential = 'fixture', authenticatedStatus} = {}) {
   let receipt = old, imports = 0, fetches = 0;
+  const authorizations = [];
   const db = {
     get: async () => [receipt],
     tx: {add: async (_table, [row]) => {
@@ -23,22 +25,47 @@ function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = bat
       return [row.id];
     }},
   };
-  const fetch = async (url) => {
+  const fetch = async (url, {headers, redirect}) => {
     fetches++;
+    assert.equal(redirect, 'error');
+    authorizations.push(headers.authorization);
+    if (headers.authorization && authenticatedStatus) return new Response('', {status: authenticatedStatus});
     const isIndex = url.includes('/index.json?');
     const buffer = Buffer.from(JSON.stringify(isIndex ? index : batch));
     return Response.json({encoding: 'base64', content: buffer.toString('base64'), size: buffer.length,
       sha: isIndex ? indexSha : offeredBatchSha});
   };
-  const secrets = {listSecretNames: async () => ['MOTOR_C_GITHUB_READ_TOKEN'], readSecret: async () => 'fixture'};
+  const secrets = {listSecretNames: async () => credential ? ['MOTOR_C_GITHUB_READ_TOKEN'] : [], readSecret: async () => credential};
   const directChatGPTImport = async () => {
     imports++;
     return {statusCode: 200, body: JSON.stringify({results: [{id: offerId, status: 'already_imported_id'}]})};
   };
   const run = new Function('db','secrets','fetch','directChatGPTImport','console', code + '\nreturn chatgptAutoImportHandler;')
     (db, secrets, fetch, directChatGPTImport, {warn() {}});
-  return {run: async () => JSON.parse((await run()).body), stats: () => ({receipt, imports, fetches})};
+  return {run: async () => JSON.parse((await run()).body), stats: () => ({receipt, imports, fetches}), authorizations};
 }
+
+test('uses public reads for the rest of the run after GitHub rejects the shared credential', async () => {
+  const f = fixture({authenticatedStatus: 401});
+  assert.equal((await f.run()).state, 'chatgpt_imported_waiting_for_feed');
+  assert.deepEqual(f.authorizations, ['Bearer fixture', undefined, undefined]);
+  assert.equal(f.stats().imports, 1);
+});
+
+test('starts with public reads when no credential is configured', async () => {
+  const f = fixture({credential: ''});
+  assert.equal((await f.run()).state, 'chatgpt_imported_waiting_for_feed');
+  assert.deepEqual(f.authorizations, [undefined, undefined]);
+});
+
+test('retains GitHub rate-limit and access errors without retrying anonymously', async () => {
+  for (const status of [403, 429]) {
+    const f = fixture({authenticatedStatus: status});
+    assert.equal((await f.run()).error, 'Error: chatgpt_github_http_' + status);
+    assert.deepEqual(f.authorizations, ['Bearer fixture']);
+    assert.equal(f.stats().imports, 0);
+  }
+});
 
 test('new receipts and bridge logs record both blob SHAs, including readback after a lost acknowledgement', async () => {
   const f = fixture({lostResponse: true});

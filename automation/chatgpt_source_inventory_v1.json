@@ -1424,7 +1424,7 @@
       "scan_wave": 4
     }
   ],
-  "version_note": "Cobertura complementada con SOURCE_DEFS del catálogo de fuentes en backend/index.ts. Fuentes de descubrimiento sin URL pública requieren búsqueda externa verificable; no clasificarlas como consultadas cuando solo estén registradas. 2026-11-26: Temuco y Los Ángeles son complementarias y fuentes de descubrimiento principal; no mezclar catálogos.",
+  "version_note": "Cobertura complementada con SOURCE_DEFS del catálogo de fuentes en backend/index.ts. Fuentes de descubrimiento sin URL pública requieren búsqueda externa verificable; no clasificarlas como consultadas cuando solo estén registradas. 2026-11-26: Temuco y Los Ángeles son complementarias y fuentes de descubrimiento principal; no mezclar catálogos.; 2026-11-30: Opción Empleo e Indeed tienen objetivos separados; conservar endpoints y distinguir bloqueo de ausencia de vacantes. No usar API de editor como extracción masiva ni fuentes sin permiso.",
   "discovery_targets": [
     {
       "key": "motor-tavily",
@@ -1600,7 +1600,7 @@
     },
     {
       "key": "aggregators",
-      "name": "Indeed · Jooble · Jobsora · KitEmpleo",
+      "name": "Jooble · Jobsora · KitEmpleo",
       "mode": "discovery",
       "status": "active",
       "territories": [
@@ -1891,6 +1891,48 @@
       "name": "Radio local · páginas comunitarias · WhatsApp · carteles · otra IA",
       "mode": "community",
       "status": "active",
+      "territories": [
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
+      ],
+      "access": "public_search_or_external_evidence_required"
+    },
+    {
+      "key": "indeed",
+      "name": "Indeed · búsqueda de evidencia y ATS original",
+      "mode": "discovery",
+      "status": "limited",
+      "territories": [
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
+      ],
+      "access": "public_search_or_external_evidence_required"
+    },
+    {
+      "key": "opcionempleo",
+      "name": "Opción Empleo · descubrimiento y fuente original",
+      "mode": "discovery",
+      "status": "limited",
       "territories": [
         "Angol",
         "Collipulli",

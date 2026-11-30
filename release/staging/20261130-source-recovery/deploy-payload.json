@@ -1,0 +1,81 @@
+{
+  "base": "1796044109041",
+  "files": [
+    {
+      "filename": "backend/chatgpt-auto-import.ts",
+      "content": "import {db, secrets} from '@appdeploy/sdk';\nimport {Buffer} from 'node:buffer';\nimport {directChatGPTImport} from './chatgpt-direct-import';\nimport {readPublicFeedPage} from './public-feed';\n\n// Independent GitHub intake. Never reads Motor D's index or receipts.\nconst REPO='mrvvergara-afk/Trabajo-Cerca-';\nconst ROOT='automation/chatgpt_ready/';\nconst INDEX=ROOT+'index.json';\ntype Result={id:string;status:string;internalId?:string;existingId?:string;expectedWorkCommunes?:string[]};\ntype Receipt={id:string;batchId:string;status:string;results:Result[];newCount:number;published:number;at:string;checkedAt?:string;indexSha?:string;batchSha?:string};\n\nfunction createBatchLoader(token?:string){\n  let authorization=token?'Bearer '+token:undefined;\n  return async function load(path:string){\n  if(path!==INDEX&&!/^automation\\/chatgpt_ready\\/\\d{8}\\/chatgpt-\\d{8}-[a-f0-9]{18}\\.json$/.test(path))\n    throw Error('unsafe_chatgpt_path');\n  const read=()=>fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+'?ref=main',{\n    headers:{accept:'application/vnd.github+json',\n      'x-github-api-version':'2022-11-28','user-agent':'TrabajoCerca-ChatGPT-Publisher',\n      ...(authorization?{authorization}:{})},\n    redirect:'error',signal:AbortSignal.timeout(9000)\n  });\n  let response=await read();\n  if(response.status===401&&authorization){\n    await response.body?.cancel();\n    // The reviewed inputs in this repository are public. Match Motor D's existing fallback.\n    authorization=undefined;\n    response=await read();\n  }\n  if(response.status===404)return null;\n  if(!response.ok)throw Error('chatgpt_github_http_'+response.status);\n  const raw=await response.json() as {encoding?:string;content?:string;size?:number;sha?:string};\n  if(raw.encoding!=='base64'||!raw.content||!raw.size||raw.size>180000||\n     typeof raw.sha!=='string'||!/^[a-f0-9]{40}$/.test(raw.sha))\n    throw Error('chatgpt_invalid_content');\n  const bytes=Buffer.from(raw.content.replace(/\\s/g,''),'base64');\n  if(bytes.length!==raw.size)throw Error('chatgpt_size_mismatch');\n  return {data:JSON.parse(bytes.toString('utf8')) as Record<string,unknown>,sha:raw.sha};\n  };\n}\nfunction result(state:string,extra:Record<string,unknown>={}){\n  const row={at:new Date().toISOString(),state,...extra};\n  console.warn('CHATGPT_BRIDGE '+JSON.stringify(row).slice(0,5000));\n  return {statusCode:200,body:JSON.stringify(row)};\n}\nexport async function chatgptAutoImportHandler(){\n  try{\n    const names=await secrets.listSecretNames();\n    const token=names.includes('MOTOR_C_GITHUB_READ_TOKEN')?await secrets.readSecret('MOTOR_C_GITHUB_READ_TOKEN'):undefined;\n    const load=createBatchLoader(token);\n    const head=await load(INDEX);\n    if(!head)return result('awaiting_chatgpt_index');\n    const idx=head.data;\n    if(idx.schema_version!==1||idx.producer!=='chatgpt_territorial'||\n       !Array.isArray(idx.batches)||idx.batches.length>256)return result('invalid_chatgpt_index');\n    let processed=0, legacyReceiptsWithoutSha=0;\n    for(const entry of idx.batches as Array<Record<string,unknown>>){\n      const batchId=String(entry.batch_id||'');\n      const rel=String(entry.file||'');\n      if(!/^chatgpt-\\d{8}-[a-f0-9]{18}$/.test(batchId)||\n         !/^\\d{8}\\/chatgpt-\\d{8}-[a-f0-9]{18}\\.json$/.test(rel)||\n         !rel.endsWith('/'+batchId+'.json'))return result('invalid_chatgpt_reference',{batchId});\n      const [old]=await db.get<Receipt>('chatgpt_import_receipts',[batchId],{consistent:true});\n      if(old?.results?.length){\n        processed++;\n        if(!old.batchSha)legacyReceiptsWithoutSha++;\n        continue;\n      }\n      const file=await load(ROOT+rel);\n      if(!file)return result('missing_chatgpt_batch',{batchId});\n      const batch=file.data;\n      if(batch.schema_version!==1||batch.producer!=='chatgpt_territorial'||\n         batch.approval!=='approved_for_publication'||batch.batch_id!==batchId||\n         !Array.isArray(batch.offers)||!batch.offers.length||batch.offers.length>15)\n        return result('unapproved_chatgpt_batch',{batchId});\n      const offers=batch.offers as Array<Record<string,unknown>>;\n      if(offers.some(x=>typeof x.id_fuente!=='string'||!/^cg_[a-f0-9]{20}$/.test(x.id_fuente)))\n        return result('invalid_chatgpt_offer_ids',{batchId});\n      const output=await directChatGPTImport({offers,commit:true,producer:'chatgpt_territorial'});\n      if(output.statusCode!==200)return result('chatgpt_import_error',{batchId,http:output.statusCode});\n      const parsed=JSON.parse(String(output.body||'{}')) as {results?:Result[]};\n      const results=parsed.results||[];\n      const expected=new Set(offers.map(x=>String(x.id_fuente)));\n      if(results.length!==offers.length||expected.size!==offers.length||\n         new Set(results.map(x=>x.id)).size!==offers.length||results.some(x=>!expected.has(x.id)))\n        return result('chatgpt_receipt_mismatch',{batchId});\n      const allowed=new Set(['direct_record_queued_for_public_projection','already_published',\n        'already_imported_id','expired','review_expired','territory_reconciled']);\n      if(results.some(x=>!allowed.has(x.status)))return result('chatgpt_unexpected_import_result',{batchId});\n      const newCount=results.filter(x=>x.status==='direct_record_queued_for_public_projection'||x.status==='territory_reconciled').length;\n      const receipt:Receipt={id:batchId,batchId,status:newCount?'awaiting_public_feed':'processed_without_new_publications',\n        results,newCount,published:0,at:new Date().toISOString(),indexSha:head.sha,batchSha:file.sha};\n      try{\n        const [saved]=await db.tx.add('chatgpt_import_receipts',[receipt]);\n        if(!saved)throw Error('chatgpt_receipt_write_unconfirmed');\n      }catch(cause){\n        const [again]=await db.get<Receipt>('chatgpt_import_receipts',[batchId],{consistent:true});\n        if(!again?.results?.length||again.batchSha!==file.sha)throw cause;\n      }\n      return result('chatgpt_imported_waiting_for_feed',{batchId,indexSha:head.sha,batchSha:file.sha,newCount,duplicates:results.length-newCount});\n    }\n    const latestBatch = (idx.batches as Array<Record<string,unknown>>)\n      .map(entry => String(entry.batch_id || ''))\n      .sort()\n      .at(-1) || '';\n    const latestBatchDate = /^chatgpt-\\d{8}-[a-f0-9]{18}$/.test(latestBatch)\n      ? latestBatch.slice(8,12) + '-' + latestBatch.slice(12,14) + '-' + latestBatch.slice(14,16)\n      : null;\n    const lastBatchAgeHours = latestBatchDate\n      ? Math.max(0, Math.floor((Date.now() - Date.parse(latestBatchDate + 'T23:59:59-03:00')) / 3600000))\n      : null;\n    const producerStale = lastBatchAgeHours === null || lastBatchAgeHours >= 24;\n    return result(producerStale ? 'producer_stale_no_new_batches' : 'no_unprocessed_chatgpt_batches', {\n      indexSha:head.sha,\n      indexedBatches:idx.batches.length,\n      legacyReceiptsWithoutSha,\n      processed,\n      latestBatchDate,\n      lastBatchAgeHours,\n      producerStale,\n      actionRequired:producerStale ? 'check_scheduled_chatgpt_producer' : null,\n    });\n  }catch(cause){\n    return result('chatgpt_bridge_error',{error:String(cause).slice(0,180)});\n  }\n}\nexport async function confirmChatGPTPublications(){\n  try{\n    const pending:Receipt[]=[];\n    let token:string|undefined;\n    const receiptCursors=new Set<string>();\n    let receiptsComplete=false;\n    for(let n=0;n<100;n++){\n      const page=await db.list<Receipt>('chatgpt_import_receipts',{limit:100,...(token?{nextToken:token}:{})});\n      pending.push(...page.items.filter(x=>x.status==='awaiting_public_feed'&&x.newCount>0));\n      if(!page.nextToken){receiptsComplete=true;break;}\n      if(receiptCursors.has(page.nextToken))break;\n      receiptCursors.add(page.nextToken);token=page.nextToken;\n    }\n    if(!receiptsComplete)return {status:'receipts_incomplete',checked:0,published:0};\n    if(!pending.length)return {status:'idle',checked:0,published:0};\n    const ids=new Set<string>();\n    const workById=new Map<string,string[]>();\n    let cursor:string|undefined,complete=false,total=0;\n    const seen=new Set<string>();\n    for(let n=0;n<100;n++){\n      const page=await readPublicFeedPage(cursor);\n      if(!page||('feedRebuilding' in page && page.feedRebuilding===true)||('degraded' in page && page.degraded===true))return {status:'feed_unavailable',checked:0,published:0};\n      if(!Array.isArray(page.items))return {status:'feed_invalid_items',checked:0,published:0};\n      total+=page.items.length;\n      for(const item of page.items){\n        const id=String(item.id);ids.add(id);\n        workById.set(id,Array.isArray(item.workCommunes)?item.workCommunes as string[]:[]);\n      }\n      if(!page.nextCursor){complete=total>=Number(page.totalJobOffers||0);break;}\n      if(seen.has(page.nextCursor))break;\n      seen.add(page.nextCursor);cursor=page.nextCursor;\n    }\n    if(!complete)return {status:'feed_incomplete',checked:0,published:0};\n    let published=0;\n    for(const receipt of pending.slice(0,12)){\n      const newer=receipt.results.filter(x=>x.status==='direct_record_queued_for_public_projection'||x.status==='territory_reconciled');\n      const count=newer.filter(x=>{\n        const key=x.internalId||('chatgpt_'+x.id);\n        if(!ids.has(key))return false;\n        if(!x.expectedWorkCommunes?.length)return true;\n        const sites=workById.get(key)||[];\n        return x.expectedWorkCommunes.every(site=>sites.includes(site));\n      }).length;\n      await db.tx.update('chatgpt_import_receipts',[{id:receipt.id,record:{\n        ...receipt,published:count,status:count===newer.length?'published':'awaiting_public_feed',\n        checkedAt:new Date().toISOString()\n      }}]);\n      published+=count;\n    }\n    return {status:'checked',checked:Math.min(12,pending.length),published};\n  }catch(cause){return {status:'confirmation_error',error:String(cause).slice(0,180),checked:0,published:0};}\n}\n"
+    },
+    {
+      "filename": "backend/public-source-adapters.ts",
+      "diffs": [
+        {
+          "from": "    'jobs.arauco.com':['Arauco · portal de empleo','arauco_jobs'],",
+          "to": "    'jobs.arauco.com':['Arauco · portal de empleo','arauco_jobs'],\n    'fashionspark.hiringroom.com':['Fashion’s Park · portal de empleo','fashionspark_jobs'],"
+        },
+        {
+          "from": "  } else if (host==='jobs.arauco.com' &&",
+          "to": "  } else if (host==='fashionspark.hiringroom.com' && (match=url.pathname.match(/^\\/jobs\\/get_vacancy\\/([a-f0-9]{24})\\/?$/i))) {\n    name='Fashion’s Park · portal de empleo';identityUrl='https://fashionspark.hiringroom.com/jobs/get_vacancy/'+match[1].toLowerCase();\n  } else if (host==='jobs.arauco.com' &&"
+        }
+      ]
+    },
+    {
+      "filename": "backend/free-public-sources.ts",
+      "diffs": [
+        {
+          "from": "  const useLocal=local.length>0 && (!portals.length || slot%4===0);",
+          "to": "  const useLocal=local.length>0 && (!portals.length || slot%2===0);"
+        },
+        {
+          "from": "  // One of four discovery roots is municipal/OMIL, three are portals.\n  // With four roots per 30-minute run this preserves 48 local checks/day\n  // while allowing 144 portal checks/day, covering all provider/commune pairs\n  // without increasing requests or bypassing failures/robots.",
+          "to": "  // Two of four discovery roots are municipal/OMIL or local employers.\n  // Rotate the remaining portal slots independently; do not increase HTTP budget\n  // or bypass provider restrictions. Coverage is measured, never assumed."
+        },
+        {
+          "from": "    let priorityQueue=state.priorityCandidates.length>0 &&\n      (priorityProcessed<Math.max(2,recheckCapacity) || state.pending.length===0);",
+          "to": "    let priorityQueue=state.priorityCandidates.length>0 &&\n      (priorityProcessed<Math.min(4,Math.max(2,recheckCapacity)) || state.pending.length===0);"
+        },
+        {
+          "from": "    // Reserve at least six of the eight review positions for new leads\n    // when available. Revisits must not starve fresh municipal/portal jobs.",
+          "to": "    // Cap consecutive priority reverifications when fresh leads are queued.\n    // Keep the existing hard HTTP/time budgets and durable pending queues."
+        }
+      ]
+    },
+    {
+      "filename": "backend/index.ts",
+      "diffs": [
+        {
+          "from": "  { key:'fashions-park-empleo-angol', name:'Fashion\\'s Park · contratación oficial', url:'https://fashionspark.hiringroom.com/jobs', territory:'Angol y Victoria', discoveryGroup:'portal' },",
+          "to": "  { key:'fashions-park-empleo-angol', name:'Fashion\\'s Park · contratación oficial', url:'https://fashionspark.hiringroom.com/jobs', territory:'Angol y Victoria', discoveryGroup:'local' },"
+        },
+        {
+          "from": "  { key:'omil-mulchen', name:'Municipalidad / OMIL Mulchén', url:'https://www.munimulchen.cl/?s=oferta+laboral', territory:'Mulchén' },",
+          "to": "  { key:'omil-mulchen', name:'Municipalidad / OMIL Mulchén', url:'https://www.munimulchen.cl/pagina-central-ofertas-laborales/', territory:'Mulchén' },"
+        }
+      ]
+    }
+  ],
+  "rollback": "1796044109041",
+  "scope": "internal collection, bounded rechecks, official source discovery; no DB migration; no changes to UI or existing publisher rules",
+  "checks": [
+    {
+      "path": "backend/chatgpt-auto-import.ts",
+      "changed": true,
+      "fallback": true,
+      "schema": true
+    },
+    {
+      "path": "backend/public-source-adapters.ts",
+      "anchors": 2,
+      "allUnique": true
+    },
+    {
+      "path": "backend/free-public-sources.ts",
+      "anchors": 4,
+      "allUnique": true
+    },
+    {
+      "path": "backend/index.ts",
+      "anchors": 2,
+      "allUnique": true
+    }
+  ]
+}

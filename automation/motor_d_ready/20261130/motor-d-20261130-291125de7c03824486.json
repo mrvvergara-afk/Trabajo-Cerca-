@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261130-291125de7c03824486",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_620cf34a98c6cd18c984",
+      "cargo": "Coordinador/a de Visual Merchandising – Collipulli",
+      "empresa": "ABC S.A.",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.trabajando.cl/trabajo/6140563-visual-merchandising-collipulli",
+      "fecha_publicacion": "2026-10-23",
+      "fecha_descubrimiento": "2026-11-30",
+      "tipo_lote": "recuperacion_vigente",
+      "fecha_cierre": "2026-12-18",
+      "justificacion": "ABC S.A. busca Coordinador/a de Visual Merchandising para su tienda de Collipulli. El cargo diseña e implementa propuestas de exhibición. Postulación en Trabajando.com. Se registra el 18 de diciembre como plazo conservador."
+    }
+  ]
+}

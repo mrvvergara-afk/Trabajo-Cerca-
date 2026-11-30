@@ -222,6 +222,12 @@
       "file": "20261130/motor-d-20261130-4010b1a17e5a2fc2d1.json",
       "count": 1,
       "batch_type": "recovery"
+    },
+    {
+      "batch_id": "motor-d-20261130-291125de7c03824486",
+      "file": "20261130/motor-d-20261130-291125de7c03824486.json",
+      "count": 1,
+      "batch_type": "recovery"
     }
   ],
   "seen_offer_ids": [
@@ -255,6 +261,7 @@
     "d_5c980138c7556d6f7de9",
     "d_5ca6fdce4da0aaa7911b",
     "d_5cc1e31b3ff3d83ea28b",
+    "d_620cf34a98c6cd18c984",
     "d_62e23c5d9bc15004ccf2",
     "d_65e87d47bbed462ca924",
     "d_688f28c809dc3463f046",

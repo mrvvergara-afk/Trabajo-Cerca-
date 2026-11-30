@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "date": "20261130",
+  "inventory_sha": "8d5ba1e100b15d679913e2ab2d1dbc03f6cf18ea",
+  "sources": [
+    {
+      "source_id": "computrabajo-Angol",
+      "scan_wave": 1,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "indeed-Collipulli",
+      "scan_wave": 1,
+      "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "trabajando-Collipulli",
+      "scan_wave": 1,
+      "url": "https://www.trabajando.cl/trabajo-empleo/collipulli",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "failed",
+      "evidence": "URL de inventario no accesible por lector web; no se infiere bloqueo del proveedor.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "chiletrabajos-Ercilla",
+      "scan_wave": 1,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Ercilla",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "failed",
+      "evidence": "URL de inventario no accesible por lector web; se encontró índice alternativo de Angol con pistas en Ercilla, sin prueba de vigencia.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "opcionempleo-Renaico",
+      "scan_wave": 1,
+      "url": "https://www.opcionempleo.cl/empleo-en-renaico.html",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "laborum-Mininco",
+      "scan_wave": 1,
+      "url": "https://www.laborum.cl/empleos-busqueda-mininco.html",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "linkedin-Nacimiento",
+      "scan_wave": 1,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "computrabajo-Negrete",
+      "scan_wave": 1,
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-negrete",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "indeed-Mulchén",
+      "scan_wave": 1,
+      "url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=45",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "trabajando-Mulchén",
+      "scan_wave": 1,
+      "url": "https://www.trabajando.cl/trabajo-empleo/mulchen",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "failed",
+      "evidence": "URL de inventario no accesible por lector web.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "chiletrabajos-Los Sauces",
+      "scan_wave": 1,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Los%20Sauces",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "failed",
+      "evidence": "URL de inventario no accesible por lector web.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "opcionempleo-Purén",
+      "scan_wave": 1,
+      "url": "https://www.opcionempleo.cl/empleo-en-puren.html",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "laborum-Traiguén",
+      "scan_wave": 1,
+      "url": "https://www.laborum.cl/empleos-busqueda-traiguen.html",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "linkedin-Lumaco",
+      "scan_wave": 1,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "computrabajo-Victoria",
+      "scan_wave": 1,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-victoria",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "indeed-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "url": "https://cl.indeed.com/jobs?q=&l=Los%20%C3%81ngeles&fromage=45",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "trabajando-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "url": "https://www.trabajando.cl/trabajo-empleo/los-angeles",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "chiletrabajos-secondary-Temuco",
+      "scan_wave": 1,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Temuco",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "omil-lumaco",
+      "scan_wave": 1,
+      "url": "https://www.munilumaco.cl/",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "checked_empty",
+      "evidence": "Portada municipal legible con noticias y enlace de afiches; sin aviso individual en esta página. Cobertura parcial.",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "omil-mulchen",
+      "scan_wave": 1,
+      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "failed",
+      "evidence": "La búsqueda del inventario no cargó; página oficial alternativa central legible con cosecha de arándanos marcada abierta y ficha original.",
+      "coverage_complete": false,
+      "alternate_url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+      "alternate_status": "checked_found",
+      "alternate_evidence": "La ficha oficial de operarios agrícolas en sector Campamento indica 100 vacantes; listado central indica postulación abierta."
+    },
+    {
+      "source_id": "malleco7-ediciones",
+      "scan_wave": 1,
+      "url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "url": "https://www.bne.gob.cl/ofertas",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "empleos-publicos",
+      "scan_wave": 1,
+      "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "registry-omil-concepcion",
+      "scan_wave": 1,
+      "url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
+      "checked_at": null,
+      "status": "not_attempted",
+      "evidence": "No consultado en este grupo",
+      "coverage_complete": false
+    }
+  ],
+  "discovery": [
+    {
+      "source_id": "motor-territorial-controlled",
+      "scan_wave": 1,
+      "url": null,
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "checked_found",
+      "evidence": "Búsqueda agrupada de las 12 comunas: hallazgos en Mulchén, Ercilla y Nacimiento; sin afirmar vigencia ni unicidad por índice",
+      "coverage_complete": false
+    },
+    {
+      "source_id": "chiletrabajos",
+      "scan_wave": 1,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=SERFONAC",
+      "checked_at": "2026-11-30T18:45:27.688Z",
+      "status": "checked_found",
+      "evidence": "Índice SERFONAC con pistas Nacimiento y Lumaco; ficha y vigencia pendientes",
+      "coverage_complete": false
+    }
+  ],
+  "coverage_complete": false
+}

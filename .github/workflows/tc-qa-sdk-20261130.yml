@@ -1,0 +1,28 @@
+name: QA SDK Trabajo Cerca 20261130
+on:
+  push:
+    branches: [stage/integracion-colas-20261125]
+    paths: ['.github/workflows/tc-qa-sdk-20261130.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa-sdk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Invoke fixed synthetic QA SDK probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail-with-body --max-time 50 --silent --show-error 'https://trabajo-cerca-qa-sdk-aislado-lykn7b.v2.appdeploy.ai/api/lab/consolidated-proof' > proof.json
+          python - <<'PY'
+          import json
+          with open('proof.json') as f:
+              proof=json.load(f)
+          print(json.dumps(proof,indent=2))
+          assert proof.get('synthetic') is True
+          assert proof.get('state') == 'passed'
+          assert len(proof.get('checks',{})) >= 12
+          assert all(proof['checks'].values())
+          PY

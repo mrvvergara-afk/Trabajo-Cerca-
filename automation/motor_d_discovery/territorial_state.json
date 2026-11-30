@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-30T17:48:52.021403-03:00",
+  "last_run": "2026-11-30T19:29:26.041863-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13272,6 +13272,126 @@
       "first_seen": "2026-11-30T17:48:52.021403-03:00",
       "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/operadora-oirs-direccion-ssan/",
       "source": "Salud Araucanía Norte",
+      "commune": null
+    },
+    "7dd6f7ea0117b423b785": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-teatinos-rubro-telecomunicaciones-3085577.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2eefc1bc1dcc47114f7b": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ingeniero-a-de-datos-proyecto-4-meses-3085576.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b70149fdc5140dc82050": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedor-a-s-full-time-sucursal-providencia-3085575.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f25b44c590866e9bbb7a": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/analista-de-procesos-y-datos-presencial-3085574.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "927118dde79eb607f466": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-inmobiliario-b2c-rm-3085573.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1f1fdb31035612e2baf5": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/funcionario-multifuncional-volante-part-time-20-hrs-pm-proyecto-piloto-las-3085572.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "fa7d7c55e46197596651": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/supervisor-a-comercial-inmobiliario-3085571.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "79b9a5393f8e35fccdac": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-mall-las-condes-pudahuel-3085570.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c394ff181ea9fee7317d": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/clinica-belenus-especialista-laser-maipu-jornada-30-hrs-3085569.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e15a29f6aa40e60ee858": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/prevencionista-de-riesgos-1400000-pemuco-yungay-chillan-3085568.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7d6186dd030ff88d8868": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-de-financiamiento-y-seguros-automotrices-rubro-automotriz-nunoa-3085567.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c865e502385d97a8a2a7": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/closer-comercial-rubro-gastronomico-3085566.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9cdc52144e2e226fe57c": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ayudante-de-casino-noche-part-time-quilicura-40000-por-dia-trabajado-3085565.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "16452cfe2e04f768aacc": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-de-ventas-antofagasta-plazo-fijo-3085564.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "75a7cae243d340b6e0ab": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/tecnico-senior-en-ordenamiento-de-redes-proyectos-cto-y-chao-cables-3085563.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e131fa7a90ba492546c3": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedor-a-punto-de-venta-part-time-cementerio-pudahuel-3085562.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b4cb34845da4cd3055a8": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/dermoconsultora-pt-20hrs-sabado-domingo-y-un-dia-a-la-semana-rotativo-la-florida-3085561.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9263484eed9861fd6218": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-de-ventas-chillan-3085560.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e7ba70d16a0651e61392": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/dermoconsultora-pt-20hrs-sabado-domingo-y-un-dia-a-la-semana-rotativo-las-condes-3085559.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "05700ced33517e10b191": {
+      "first_seen": "2026-11-30T19:29:26.041863-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operario-segregador-full-time-lunes-a-viernes-renca-y-pudahuel-3085558.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

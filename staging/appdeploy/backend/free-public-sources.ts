@@ -190,6 +190,18 @@ export function pendingCandidateIndex(items:PublicCandidate[], lane=0,providerPo
   return -1;
 }
 
+export function usePriorityReviewLane(
+  firstPriority:PublicCandidate | undefined,
+  hasNewCandidates:boolean,
+  newReviews:number,
+  priorityReviews:number,
+  recheckCapacity:number,
+) {
+  if (!firstPriority) return false;
+  if (firstPriority.priority || !hasNewCandidates) return true;
+  return priorityReviews < newReviews && priorityReviews < Math.max(2,recheckCapacity);
+}
+
 function localDiscoverySource(source:FreeSource) {
   return source.discoveryGroup==='local' || source.discoveryGroup!=='portal' && publicSourceAdapter(source.url)?.family==='local';
 }
@@ -478,10 +490,11 @@ export async function runFreePublicSources(sources:FreeSource[], requestId:strin
   const shadowReviewed:Stored[] = [];
   let priorityProcessed=0,normalProcessed=0;
   while (reads<16 && (state.pending.length || state.priorityCandidates.length) && reviewed.length<10 && Date.now()-started<50000) {
-    // Reserve at least six of the eight review positions for new leads
-    // when available. Revisits must not starve fresh municipal/portal jobs.
-    let priorityQueue=state.priorityCandidates.length>0 &&
-      (priorityProcessed<Math.max(2,recheckCapacity) || state.pending.length===0);
+    // Start with new leads and interleave revisits so a time or network
+    // limit cannot spend the entire run on previously seen offers.
+    let priorityQueue=usePriorityReviewLane(
+      state.priorityCandidates[0],state.pending.length>0,normalProcessed,priorityProcessed,recheckCapacity,
+    );
     let selected=priorityQueue ? 0 : pendingCandidateIndex(state.pending,state.reviewLane || 0,state.reviewProviderPosition || 0);
     if(selected<0 && state.priorityCandidates.length>0){priorityQueue=true;selected=0;}
     if (selected<0) break;

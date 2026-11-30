@@ -1,0 +1,29 @@
+{
+  "appId": "trabajo-cerca-qa-sdk-aislado-lykn7b",
+  "liveBaseline": "1795554937385",
+  "lastStoredVersionObserved": "1795804026239",
+  "candidatePayloadSha256": "fbbf748528f5a11cafba45785af7e30ebc3a9c3449604d266ad5e472e9591099",
+  "liveBaselineFiles": {
+    "backend/index.ts": "6f39f1da651b181c4c69913db990e3f34a267c622440be095f77fddc4f968164",
+    "src/main.tsx": "c5d2e0863aedac223455eaad5a8fcb3bda8130e39a390bc60e4c162f95f4effd",
+    "cron.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "index.html": "9aa16c0f8e85b25cb8cbb4941a8a206b5d5cd828cc58b2f2110d7769e023faea",
+    "package.json": "c28df7690fbc153610bef84f3026a5396460b57b4b6c9eeae3192c6114241ff6",
+    "public/robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+    "appdeploy.auth-login.json": "cfc42835d6f65c17d4f5c8be1c0e47a5a98494ee070b7efbbc7bff1afaa4b503"
+  },
+  "payloadSha256": "8d15cccaac6e9959b4292f72967e0d867d7e0034ee9198481abe6cd57981f02e",
+  "files": 95,
+  "sourceBaseline": "1795554937385",
+  "retiredQaModules": [
+    "backend/chatgpt-handoff-config.ts",
+    "backend/feed-reconciliation-config.ts",
+    "backend/lab-evidence.ts",
+    "backend/lab-targeted-discovery.ts",
+    "backend/operational-metrics.ts",
+    "backend/public-employment-feed.ts",
+    "backend/rescue-work-policy.ts",
+    "backend/trabajando-queue-policy.ts",
+    "backend/verification-work.ts"
+  ]
+}

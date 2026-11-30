@@ -686,5 +686,66 @@
   "currentVersions": {
     "official": "1795744970786",
     "qa": "1795554937385"
+  },
+  "preparedQa": {
+    "appId": "trabajo-cerca-qa-sdk-aislado-lykn7b",
+    "activeAndUpdateSource": "1795554937385",
+    "newestHistoricalVersion": "1795804026239",
+    "payloadSha256": "8d15cccaac6e9959b4292f72967e0d867d7e0034ee9198481abe6cd57981f02e",
+    "files": 95,
+    "removedUnreferencedQaModules": 9,
+    "productionPayloadSha256": "fbbf748528f5a11cafba45785af7e30ebc3a9c3449604d266ad5e472e9591099",
+    "baseHashesChecked": true,
+    "wrongBaseRejected": true,
+    "scheduledJobsEnabled": false,
+    "metricoolTarget": "lab",
+    "backupOriginLabel": "trabajo-cerca-qa-sdk-aislado-lykn7b",
+    "deployed": false,
+    "appDeployMutationCalls": 0,
+    "local": {
+      "nodeTestsPassed": 55,
+      "viteBuild": "passed_with_test_sdk",
+      "backup": {
+        "tables": 10,
+        "records": 11,
+        "files": 1,
+        "mismatches": 0,
+        "resumeFromCursor": true,
+        "partialRejected": true,
+        "wrongPasswordRejected": true,
+        "independentBrowserContext": true,
+        "usedIndexedDB": true,
+        "temporaryStoreDeleted": true,
+        "restoreNetworkRequests": 0,
+        "productionWrites": 0,
+        "platformRestoreTested": false
+      },
+      "notifications": {
+        "scope": "local_chromium_simulated_notification_sdk",
+        "acceptedDistinctFromReceived": true,
+        "unrelatedReceiptIgnored": true,
+        "oldReceiptIgnored": true,
+        "timeoutReported": true,
+        "lateReceiptRecognized": true,
+        "receiptBeforeProviderResponseRecognized": true,
+        "providerRejectionReported": true,
+        "registersCurrentDeviceBeforeSending": true,
+        "registrationFailureSkipsSending": true,
+        "reconnectPreservesPreferences": true,
+        "reconnectCanRetry": true,
+        "realPhoneDeliveryVerified": false
+      },
+      "administrator": {
+        "scope": "local_chromium_simulated_auth_provider",
+        "normalAdminRoute": true,
+        "unauthorizedAccountDenied": true,
+        "expiredSessionClosesWorkspace": true,
+        "protectedReportDenialClosesWorkspace": true,
+        "delayedGrantCannotRestoreAccess": true,
+        "manualReverificationRestoresAccess": true,
+        "temporaryReadErrorPreservesBackupWork": true,
+        "liveAppDeploySessionVerified": false
+      }
+    }
   }
 }

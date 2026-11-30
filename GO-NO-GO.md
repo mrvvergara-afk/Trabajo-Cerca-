@@ -19,6 +19,7 @@ Se consolidó un paquete de 60 archivos sobre la versión oficial `1795744970786
 
 ## Condiciones pendientes para producción
 
+- La carga de ensayo en [QA SDK aislado](integration/release-1795744970786/manifest-qa.json) quedó preparada y pasó compilación y pruebas locales con SDK simulado. El ensayo en AppDeploy y la entrega remota en Android siguen pendientes. La carga de ensayo requiere créditos.
 - AppDeploy conserva un respaldo consistente de producción del 26 de noviembre (`1795664276412`) y el respaldo del procedimiento híbrido del 21 de noviembre (`1795209664148`). La copia consistente del laboratorio (`1795701319580`) pertenece a ese entorno.
 - El procedimiento nativo documentado por soporte restaura datos en la aplicación de origen. El ZIP es de custodia. Sigue pendiente una alternativa que permita probar recuperación en una instancia independiente y confirme costo total cero.
 - El proveedor confirmó el 28 de noviembre que el respaldo del 26 solo se restaura sobre la aplicación original. Crear, restaurar, mantener respaldos, generar el enlace ZIP y desplegar consumen créditos. AppDeploy indicó que una copia externa de los datos y archivos permite hacer un ensayo local, con un alcance distinto al respaldo nativo. El lanzamiento sigue en NO-GO bajo los criterios de recuperación independiente y costo cero.

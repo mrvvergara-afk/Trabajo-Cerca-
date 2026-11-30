@@ -36,6 +36,14 @@ Para repetir los recorridos y la comprobación de ancho del panel, ejecuta `TC_C
 
 El ensayo de alertas usa el catálogo confirmado, una falla simulada del proveedor y 500 preferencias ficticias. La prueba de la PWA comprueba que un error 5xx recupere la portada en caché. [Actualización y continuidad](actualizacion-y-continuidad.md).
 
+## Carga de ensayo en QA SDK aislado
+
+`preparar-qa.mjs` toma el código exportado de la base oficial `1795744970786` y el de la base activa y usada como fuente por QA `1795554937385`. Verifica sus huellas y genera un único archivo con destino `trabajo-cerca-qa-sdk-aislado-lykn7b`. La versión histórica guardada más reciente observada es `1795804026239`. El laboratorio aislado `trabajo-cerca-lab-aislado-xirg9w` conserva su respaldo `1795701319580` por separado.
+
+Ejecuta `node preparar-qa.mjs <directorio-base-oficial> <directorio-base-qa> > payload-qa.json` para obtener los bytes fijados en `manifest-qa.json`. La base de QA conserva sus tareas programadas desactivadas y su configuración de acceso. El paquete usa el destino de pruebas de Metricool, marca las copias de datos con el identificador de QA y retira nueve módulos de ensayo sin referencias en la candidata. La compilación local usa un SDK simulado. Antes de cargar el paquete, confirma que AppDeploy sigue usando la base de QA fijada como versión activa y fuente, y verifica el costo.
+
+En el navegador de QA, comprobar la portada y el catálogo, el acceso administrativo y la recuperación de una copia del propio QA. Para cerrar el caso de avisos, comprobar en Android que llegue una notificación con la app instalada y cerrada. La prueba de recuperación de producción sigue siendo un requisito independiente.
+
 ## Despliegue y recuperación
 
 1. Confirmar en AppDeploy que la versión activa es `1795744970786`. Exportar su código y ejecutar `node preparar.mjs <directorio-base> > payload.json`. El script coteja las huellas de las rutas afectadas y protegidas y verifica el SHA-256 del archivo completo antes de emitirlo. No contacta AppDeploy. No ejecutar ninguna actualización si la versión cambió.

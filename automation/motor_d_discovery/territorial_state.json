@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-29T23:42:27.564917-03:00",
+  "last_run": "2026-11-30T08:48:30.865157-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -12996,6 +12996,132 @@
       "first_seen": "2026-11-29T23:42:27.564917-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operarios-despaletizado-automatico-planta-de-embotellado-turnos-rotativos-760000-liquidos-aprox-planta-vespucio-pudahuel-3085073.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "3dc9c76fe1c70a53632e": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedora-jefa-de-tienda-la-fet-nueva-tienda-chicureo-3085137.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6a2205f3d4b5d0f25e62": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/auxiliar-de-aseo-3085136.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "420362998703e3a89692": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/vendedores-full-time-y-part-time-quillota-3085135.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2496101ed28e906fa8fe": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-part-time-de-semana-vitacura-3085134.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0541ee2bea20afe92495": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-part-time-de-semana-vitacura-3085133.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "5cfc0f890a7fad6c72aa": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/auxiliar-de-casino-para-clinica-6x1-550000-las-condes-3085132.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "85b719a6324c8d9bc8fd": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-cerrillos-3085131.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a3de0949b368ec5b03af": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-penalolen-3085130.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b3dee449722edb4c45a9": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-penalolen-3085129.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "477812db6b848f070e4e": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-piedra-roja-colina-3085128.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6d9fb0c242ff16274499": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-cerrillos-3085127.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3d6b014e3d57d419e77b": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-puente-alto-3085126.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "54aa065d94ec2e2b7561": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-puente-alto-3085125.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d4e543c7d319c49aa629": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-part-time-de-semana-san-joaquin-3085124.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "17bcd77b6970a2241cae": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-santiago-centro-3085123.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4a6d72d3e295804a7660": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-santiago-centro-3085122.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "aa80639cf0a795ce4cb7": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-providencia-3085121.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "09283583cdbe06e08ce5": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-full-time-y-part-time-providencia-3085120.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2b60411657bffc55a6b7": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-part-time-de-semana-las-condes-3085119.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "fbb5691f9ad64a8530cf": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/vendedores-part-time-de-semana-las-condes-3085118.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "dc563385f8328eceb9fd": {
+      "first_seen": "2026-11-30T08:48:30.865157-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0d5ea5054e1e071f4a02a2",
+      "source": "Fashion's Park · portal oficial de contratación",
       "commune": null
     }
   }

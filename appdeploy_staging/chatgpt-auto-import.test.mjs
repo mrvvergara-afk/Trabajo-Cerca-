@@ -13,7 +13,7 @@ const index = {schema_version: 1, producer: 'chatgpt_territorial', batches: [{ba
 const batch = {schema_version: 1, producer: 'chatgpt_territorial', approval: 'approved_for_publication',
   batch_id: batchId, offers: [{id_fuente: offerId}]};
 
-function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = batchSha} = {}) {
+function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = batchSha, authStatus = 200, hasToken = true} = {}) {
   let receipt = old, imports = 0, fetches = 0;
   const db = {
     get: async () => [receipt],
@@ -23,21 +23,24 @@ function fixture({old, lostResponse = false, recoveredSha, offeredBatchSha = bat
       return [row.id];
     }},
   };
-  const fetch = async (url) => {
+  const requests = [];
+  const fetch = async (url, options) => {
     fetches++;
+    requests.push({url, authorization: options.headers.authorization});
+    if (options.headers.authorization && authStatus !== 200) return new Response('fixture', {status: authStatus});
     const isIndex = url.includes('/index.json?');
     const buffer = Buffer.from(JSON.stringify(isIndex ? index : batch));
     return Response.json({encoding: 'base64', content: buffer.toString('base64'), size: buffer.length,
       sha: isIndex ? indexSha : offeredBatchSha});
   };
-  const secrets = {listSecretNames: async () => ['MOTOR_C_GITHUB_READ_TOKEN'], readSecret: async () => 'fixture'};
+  const secrets = {listSecretNames: async () => hasToken ? ['MOTOR_C_GITHUB_READ_TOKEN'] : [], readSecret: async () => 'fixture'};
   const directChatGPTImport = async () => {
     imports++;
     return {statusCode: 200, body: JSON.stringify({results: [{id: offerId, status: 'already_imported_id'}]})};
   };
   const run = new Function('db','secrets','fetch','directChatGPTImport','console', code + '\nreturn chatgptAutoImportHandler;')
     (db, secrets, fetch, directChatGPTImport, {warn() {}});
-  return {run: async () => JSON.parse((await run()).body), stats: () => ({receipt, imports, fetches})};
+  return {run: async () => JSON.parse((await run()).body), stats: () => ({receipt, imports, fetches}), requests};
 }
 
 test('new receipts and bridge logs record both blob SHAs, including readback after a lost acknowledgement', async () => {
@@ -69,4 +72,23 @@ test('rejects an invalid GitHub SHA before importing candidates', async () => {
   const f = fixture({offeredBatchSha: 'invalid'});
   assert.equal((await f.run()).state, 'chatgpt_bridge_error');
   assert.equal(f.stats().imports, 0);
+});
+
+
+test('HTTP 401 switches to anonymous public reads for this run only', async () => {
+  const f = fixture({authStatus: 401});
+  assert.equal((await f.run()).state, 'chatgpt_imported_waiting_for_feed');
+  assert.equal(f.stats().imports, 1);
+  assert.deepEqual(f.requests.map(x => x.authorization), ['Bearer fixture', undefined, undefined]);
+});
+test('missing optional token uses public reads without modifying secrets', async () => {
+  const f = fixture({hasToken: false});
+  assert.equal((await f.run()).state, 'chatgpt_imported_waiting_for_feed');
+  assert.deepEqual(f.requests.map(x => x.authorization), [undefined, undefined]);
+});
+for (const status of [403, 429, 500]) test('HTTP '+status+' does not retry anonymously or import', async () => {
+  const f = fixture({authStatus: status});
+  assert.equal((await f.run()).state, 'chatgpt_bridge_error');
+  assert.equal(f.stats().imports, 0);
+  assert.equal(f.stats().fetches, 1);
 });

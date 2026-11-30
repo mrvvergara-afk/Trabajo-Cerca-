@@ -22,7 +22,25 @@ export function classifyBCDocument(stage:string,reason:string,url:string,titles:
  if(stage==='recoverable'||stage==='needs_review'||reason==='no_job_text_evidence'||titles.length>0||jobDocumentName.test(url))return 'needs_source_evidence';
  return stage==='not_job'&&nonJob.test(url)?'not_job':'needs_source_evidence';
 }
+const LEASE_TABLE='fast_bc_execution_lease_v1';
+type Lease={id:string;token:string|null;until:number};
+export function bcLeaseAvailable(lease:Lease|null,now:number){return !lease||!lease.token||lease.until<=now;}
 export async function runFastBCPipeline(){
+  const now=Date.now(),token=randomUUID();
+  const [old]=await db.get<Lease>(LEASE_TABLE,['current'],{consistent:true});
+  if(!bcLeaseAvailable(old,now))return {state:'skipped_active_lease',scanned:null,remainingPdf:null};
+  const lease={id:'current',token,until:now+5*60*1000};
+  const [claimed]=old?await db.tx.update(LEASE_TABLE,[{id:'current',record:lease,if:{token:old.token,until:old.until}}]):await db.tx.add(LEASE_TABLE,[lease]);
+  if(!claimed)return {state:'skipped_lease_conflict',scanned:null,remainingPdf:null};
+  try{return await runFastBCPipelineUnlocked();}
+  finally{
+    try{
+      const [released]=await db.tx.update(LEASE_TABLE,[{id:'current',record:{id:'current',token:null,until:0},if:{token}}]);
+      if(!released)console.warn('FAST_B_C_LEASE_RELEASE_UNCONFIRMED');
+    }catch(error){console.warn('FAST_B_C_LEASE_RELEASE_ERROR '+String(error).slice(0,100));}
+  }
+}
+async function runFastBCPipelineUnlocked(){
   // PDF extraction and short HTML second-chance review run independently.
   const runId=randomUUID(),startedAt=new Date().toISOString();
   const [pdfOutcome,htmlOutcome]=await Promise.allSettled([shadowPdfBatch(),runFastBCHtml()]);
@@ -36,7 +54,7 @@ export async function runFastBCPipeline(){
     const processed=success?(kind==='pdf'?Number((data as {processed?:number}).processed||0):Number((data as {checked?:number}).checked||0)):null;
     const output=success?JSON.stringify(data):'';
     return {id:runId+'-'+engine,runId,attempt:1,engine,stage:kind,
-      startedAt,finishedAt,status:success?'completed':'failed',processed,
+      startedAt,finishedAt,status:success?(kind==='html'&&Number((data as {storageFailures?:number}).storageFailures||0)>0?'partial':'completed'):'failed',processed,
       outputHash:success?createHash('sha256').update(output).digest('hex'):null,
       error:success?null:String(outcome.reason).slice(0,160),
       // Count only known terminal stage decisions; never infer published.
@@ -65,11 +83,11 @@ export async function runFastBCPipeline(){
   if(written.length!==2||written.some(x=>!x))throw Error('bc_stage_receipts_write_failed');
   if(pdfOutcome.status==='rejected'&&htmlOutcome.status==='rejected')throw Error('bc_stage_failed_receipts_saved');
   const result=pdfOutcome.status==='fulfilled'?pdfOutcome.value:{processed:0,totalDocuments:null,outcomes:[]};
-  const html=htmlOutcome.status==='fulfilled'?htmlOutcome.value:{found:null,checked:null,verified:null,archived:null,blocked:null,storageFailures:null};
+  const html=htmlOutcome.status==='fulfilled'?htmlOutcome.value:{found:null,checked:null,verified:null,archived:null,blocked:null,storageFailures:null,visibleConfirmed:null,budgetDeferred:null,handoffAcknowledged:null};
   const partial=pdfOutcome.status==='rejected'||htmlOutcome.status==='rejected'||Number(html.storageFailures||0)>0;
   // No new PDF decisions or HTML work: reuse the checkpoint instead of
   // migrating old rows and writing the same status on every cron invocation.
-  if(!partial && result.processed===0 && !result.outcomes.length && html.checked===0 && html.storageFailures===0){
+  if(!partial && result.processed===0 && !result.outcomes.length && html.checked===0 && html.storageFailures===0 && html.visibleConfirmed===0 && html.budgetDeferred===0 && html.handoffAcknowledged===0){
     const [previous]=await db.get<Progress>(STATE,['current'],{consistent:true});
     if(previous?.lastBatch){
       console.warn('MOTOR_B_C_FAST_IDLE '+JSON.stringify({remainingPdf:result.totalDocuments}));
@@ -105,7 +123,7 @@ export async function runFastBCPipeline(){
   const pruned=pruneResolved(resolved,1000);
   const record={id:'current',resolved:pruned,lastRunAt:now,runId,
     lastBatch:{scanned:result.processed,remainingPdf:result.totalDocuments===null?null:Math.max(0,result.totalDocuments-result.processed),
-      decisions:counted,partial,completedTotal:Object.keys(pruned).length,html:{found:html.found,checked:html.checked,verified:html.verified,archived:html.archived,blocked:html.blocked}}};
+      decisions:counted,partial,completedTotal:Object.keys(pruned).length,html:{found:html.found,checked:html.checked,verified:html.verified,archived:html.archived,blocked:html.blocked,visibleConfirmed:html.visibleConfirmed,storageFailures:html.storageFailures,budgetDeferred:html.budgetDeferred,handoffAcknowledged:html.handoffAcknowledged}}};
   if(existing){const [ok]=await db.tx.update(STATE,[{id:'current',record,...(existing.runId?{if:{runId:existing.runId}}:{})}]);if(!ok)throw Error('fast_bc_checkpoint_update_failed');}
   else{const [id]=await db.tx.add(STATE,[record]);if(!id)throw Error('fast_bc_checkpoint_create_failed');}
   console.warn('MOTOR_B_C_FAST '+JSON.stringify(record.lastBatch));

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-11-30T12:09:56+00:00",
+  "generated_at": "2026-11-30T22:30:29+00:00",
   "complete": true,
-  "totalItemsReported": 296,
-  "jobIdentityCount": 292,
+  "totalItemsReported": 303,
+  "jobIdentityCount": 299,
   "nonJobItemsExcluded": 4,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 114,
-  "outside12CommuneScopeCount": 178,
+  "visibleIn12CommunesCount": 116,
+  "outside12CommuneScopeCount": 183,
   "pagesChecked": 12,
-  "fingerprint": "ff0915b7eb655e0388578e2cff92f0271c1a5ba922f6fd23a9a3061a9cec3018",
+  "fingerprint": "65cc3786542fdc7f5516995a65ee0ffbeb2f04a6387f87c8c1ba84f0e23aca98",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -322,6 +322,18 @@
       "urlHashSha256": "59f89cfcb0067637f4c9f26568b22557297630a75b410789b3ea75bca3731edc"
     },
     {
+      "id": "50a280a4-8992-4957-9906-251ea7a4546c",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
+      "company": "portal.chiletrabajos.cl",
+      "workCommunes": [
+        "Lumaco",
+        "Temuco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
+    },
+    {
       "id": "5261274a-80e4-436b-b228-500120c49827",
       "title": "Asistente de Recursos Humanos y Adm (Reemplazo Pre y Post Natal)",
       "company": "SOCIEDAD DE TRANSPORTES LLICO LTDA",
@@ -452,6 +464,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
+    },
+    {
+      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -650,18 +673,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
       "urlHashSha256": "173964b29fca14e45f5d3cf351e17b0662708eb90c4ceb1527bf83566e5660b7"
-    },
-    {
-      "id": "bf77e561-ccca-48a7-9ecf-f8de424f8104",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
-      "company": "portal.chiletrabajos.cl",
-      "workCommunes": [
-        "Lumaco",
-        "Temuco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
     },
     {
       "id": "c510a4de-9dcf-4530-bb86-f859eb1b73a5",
@@ -875,17 +886,6 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
-      "id": "chatgpt_d_000ee049f91cba301df5",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
-      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
-    },
-    {
       "id": "chatgpt_d_06be2b623b31c335001a",
       "title": "Cajero/a Bancario/a ANGOL",
       "company": "SERVICIOS HELPBANK S.A",
@@ -996,6 +996,17 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -1005,17 +1016,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-asistente-integral-temporada-navidad-angol-3915270",
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
-    },
-    {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
       "id": "chatgpt_d_5241af5f68d396e67450",
@@ -1029,17 +1029,6 @@
       "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
-      "id": "chatgpt_d_561f393870110fb67e2a",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
-    },
-    {
       "id": "chatgpt_d_56d079ed0f37b488c6d6",
       "title": "Ejecutivo/a Atención a Usuarios, 42hrs, Call Center  Presencial",
       "company": "Empresa de tecnología e",
@@ -1051,17 +1040,6 @@
       "urlHashSha256": "56d079ed0f37b488c6d6a3d44d0419ac5d8b96848244efa95fadf9dc54104acb"
     },
     {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
-    },
-    {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
       "title": "PREVENCIONISTA",
       "company": "MAESTRANZA",
@@ -1071,6 +1049,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-3935615",
       "urlHashSha256": "5cc1e31b3ff3d83ea28bd48c5ba1cab6ebda828931d2dbec5f2728f0b68957e1"
+    },
+    {
+      "id": "chatgpt_d_620cf34a98c6cd18c984",
+      "title": "Visual Merchandising - Collipulli",
+      "company": "abc",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://trabajando.cl/trabajo/6140563-visual-merchandising-collipulli",
+      "urlHashSha256": "620cf34a98c6cd18c9846c605f07a7b23e2538e3a8c0558bc1e9935da98a8b60"
     },
     {
       "id": "chatgpt_d_719dc82e84eb93a138d9",
@@ -1291,6 +1280,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/ejecutivo-a-de-atencion-al-usuario-jornada-nocturna-call-center-42hrs-3907745",
       "urlHashSha256": "e0f58afad664f8f2609d5094f3e14b972dc0d98e6493920bd4cd3bddaeab644c"
+    },
+    {
+      "id": "chatgpt_d_e98b7b6f8f92dd4d7059",
+      "title": "Jefe de Ventas Pt 18hrs - Collipulli",
+      "company": "abc",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://trabajando.cl/trabajo/6140552-jefe-de-ventas-pt-18hrs-collipulli",
+      "urlHashSha256": "e98b7b6f8f92dd4d7059373844c819679ed2747d4e120763d905347a10e96b6e"
     },
     {
       "id": "d119233d-199d-47c1-a189-b546bd1f5f14",
@@ -1545,6 +1545,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
+    },
+    {
+      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -1965,6 +1976,17 @@
       "urlHashSha256": "e31caf6da07a16c32a52e57d04db1f8626b1916257c190de75e2d8e1fd9d6971"
     },
     {
+      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
+      "title": "Técnico Telecomunicaciones - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
       "id": "free-4ce3e39af3dfe15996b0a91c160c8d2dc9f61516",
       "title": "Cajero/a Bancario/a TEMUCO",
       "company": "SERVICIOS HELPBANK S.A",
@@ -2238,17 +2260,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/administrativo-de-compras-3927193",
       "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
-    },
-    {
-      "id": "free-77ef39ec8bc7406b6a96a5a8f32b75036e2ee1c9",
-      "title": "PROMOTORES(AS) PT CAMPAÑA NAVIDAD BICICLETAS - TEMUCO CENTRO",
-      "company": "BACKUP EST",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/promotores-as-pt-campana-navidad-bicicletas-temuco-centro-3927973",
-      "urlHashSha256": "ff91ace8fa1436f2f4f45fcf49044cd234b2b5a13d5fd26b795e6db69ac2f5d1"
     },
     {
       "id": "free-785a3730db5fa95e7e0725857969d6bde132fd04",
@@ -2603,6 +2614,17 @@
       "urlHashSha256": "5ba17866f0d970e3241b156ff7e6cf381f2e87ade67c47baec40a5c83a46efc4"
     },
     {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2678,17 +2700,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/relator-prevencionista-de-riesgos-temuco-3215730",
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
-    },
-    {
-      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",
@@ -2812,15 +2823,15 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
@@ -3142,6 +3153,17 @@
       "urlHashSha256": "c608665d95efdc7f352375205edc905c82915eb3db64660f4e8699ded50bf32e"
     },
     {
+      "id": "free-f852b8ae8a782bcf9f2225998ee470f367c5b26e",
+      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
+      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+    },
+    {
       "id": "free-f96f4616e1fe159deb092d5ccbf04cd0ffd35e2e",
       "title": "Práctica Profesional – Contador",
       "company": "Empresas Agrotop",
@@ -3208,15 +3230,70 @@
       "urlHashSha256": "d1e4baee4379f228b815b7fe391fae66f15f94386880346bf9c1463892c36b4f"
     },
     {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
+      "id": "omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
+      "title": "Operarios de Frigorífico · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
       "workCommunes": [
-        "Angol"
+        "Los Ángeles"
       ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "omil-role-15c851e634a639328c412553aa09bdeda11e2059",
+      "title": "Analistas de Calidad · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "omil-role-4c1beeb4da922fdc4cbaf1af007e79aa0003b14b",
+      "title": "Administrativos/as · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "omil-role-56e22cb8526ccec5f274daae12d3df1668b0bb29",
+      "title": "Operadores de Grúa · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "omil-role-7a31c6a8621903a68286640b737d50b6a2ab3fe3",
+      "title": "Operarios de Bodega · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "omil-role-c30b3aeabfaf965feddf67bbdb7fdae22334cecf",
+      "title": "Contraparte Técnica · embalaje de arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
+      "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
     },
     {
       "id": "tcq_e2265a52410f086a0dcb71",

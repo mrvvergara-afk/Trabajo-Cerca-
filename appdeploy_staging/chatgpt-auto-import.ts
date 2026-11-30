@@ -10,14 +10,24 @@ const INDEX=ROOT+'index.json';
 type Result={id:string;status:string;internalId?:string;existingId?:string;expectedWorkCommunes?:string[]};
 type Receipt={id:string;batchId:string;status:string;results:Result[];newCount:number;published:number;at:string;checkedAt?:string;indexSha?:string;batchSha?:string};
 
-async function load(path:string,token:string){
+function createBatchLoader(token?:string){
+  let authorization=token?'Bearer '+token:undefined;
+  return async function load(path:string){
   if(path!==INDEX&&!/^automation\/chatgpt_ready\/\d{8}\/chatgpt-\d{8}-[a-f0-9]{18}\.json$/.test(path))
     throw Error('unsafe_chatgpt_path');
-  const response=await fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+'?ref=main',{
-    headers:{authorization:'Bearer '+token,accept:'application/vnd.github+json',
-      'x-github-api-version':'2022-11-28','user-agent':'TrabajoCerca-ChatGPT-Publisher'},
-    signal:AbortSignal.timeout(9000)
+  const read=()=>fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+'?ref=main',{
+    headers:{accept:'application/vnd.github+json',
+      'x-github-api-version':'2022-11-28','user-agent':'TrabajoCerca-ChatGPT-Publisher',
+      ...(authorization?{authorization}:{})},
+    redirect:'error',signal:AbortSignal.timeout(9000)
   });
+  let response=await read();
+  if(response.status===401&&authorization){
+    await response.body?.cancel();
+    // The reviewed inputs in this repository are public. Match Motor D's existing fallback.
+    authorization=undefined;
+    response=await read();
+  }
   if(response.status===404)return null;
   if(!response.ok)throw Error('chatgpt_github_http_'+response.status);
   const raw=await response.json() as {encoding?:string;content?:string;size?:number;sha?:string};
@@ -27,6 +37,7 @@ async function load(path:string,token:string){
   const bytes=Buffer.from(raw.content.replace(/\s/g,''),'base64');
   if(bytes.length!==raw.size)throw Error('chatgpt_size_mismatch');
   return {data:JSON.parse(bytes.toString('utf8')) as Record<string,unknown>,sha:raw.sha};
+  };
 }
 function result(state:string,extra:Record<string,unknown>={}){
   const row={at:new Date().toISOString(),state,...extra};
@@ -35,10 +46,10 @@ function result(state:string,extra:Record<string,unknown>={}){
 }
 export async function chatgptAutoImportHandler(){
   try{
-    if(!(await secrets.listSecretNames()).includes('MOTOR_C_GITHUB_READ_TOKEN'))
-      return result('awaiting_github_read_token');
-    const token=await secrets.readSecret('MOTOR_C_GITHUB_READ_TOKEN');
-    const head=await load(INDEX,token);
+    const names=await secrets.listSecretNames();
+    const token=names.includes('MOTOR_C_GITHUB_READ_TOKEN')?await secrets.readSecret('MOTOR_C_GITHUB_READ_TOKEN'):undefined;
+    const load=createBatchLoader(token);
+    const head=await load(INDEX);
     if(!head)return result('awaiting_chatgpt_index');
     const idx=head.data;
     if(idx.schema_version!==1||idx.producer!=='chatgpt_territorial'||
@@ -56,7 +67,7 @@ export async function chatgptAutoImportHandler(){
         if(!old.batchSha)legacyReceiptsWithoutSha++;
         continue;
       }
-      const file=await load(ROOT+rel,token);
+      const file=await load(ROOT+rel);
       if(!file)return result('missing_chatgpt_batch',{batchId});
       const batch=file.data;
       if(batch.schema_version!==1||batch.producer!=='chatgpt_territorial'||

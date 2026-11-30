@@ -6,7 +6,7 @@ export type CipherPart = { iv: string; content: string };
 export type BackupEnvelope = { format: string; id: string; salt: string; iterations: number; parts: CipherPart[] };
 
 export function backupUsesPhysicalIdentity(revision: string | undefined) {
-  return revision === 'application-backup-v3' || revision === 'application-backup-v4';
+  return revision === 'application-backup-v3' || revision === 'application-backup-v4' || revision === 'application-backup-v5';
 }
 
 function base64(bytes: Uint8Array): string {

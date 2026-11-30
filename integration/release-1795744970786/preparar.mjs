@@ -35,4 +35,7 @@ for (const { path, baseSha256, candidateSha256 } of manifest.runtimeFiles) {
 const payload = { app_id: official, app_name: 'Trabajo Cerca', app_type: 'frontend+backend',
   intent: 'Integrar procesamiento, telemetría y respaldo de Trabajo Cerca', model: 'chat', initiator: 'agent',
   type: 'fix', files, mcp_version: '2.13' };
-process.stdout.write(JSON.stringify(payload) + '\n');
+const serialized = JSON.stringify(payload);
+if (digest(serialized) !== manifest.payloadSha256)
+  throw Error('El paquete generado difiere de la candidata verificada.');
+process.stdout.write(serialized);

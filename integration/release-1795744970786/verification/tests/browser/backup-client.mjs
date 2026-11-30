@@ -1,7 +1,8 @@
-const revision = 'application-backup-v4';
+const revision = 'application-backup-v5';
 export const tables = [
   'growth_house_autonomy', 'growth_house_versions', 'growth_house_organic_metrics',
   'growth_house_organic_effects', 'municipal_open_recheck_state', 'territory_repair_audit',
+  'growth_commercial_expansion_requests', 'motor_b_aux_queue', 'motor_c_local_candidates', 'radar_photo_contributions',
 ];
 export const auth = {};
 export const api = {

@@ -2,7 +2,7 @@
   "appId": "trabajo-cerca-laboratorio-3ojgro",
   "baseline": "1795744970786",
   "runtimeFiles": 60,
-  "payloadSha256": "4629b1de385c2fea90844de481124a90bab8669781c0df63586764ada5b2b210",
+  "payloadSha256": "fbbf748528f5a11cafba45785af7e30ebc3a9c3449604d266ad5e472e9591099",
   "previousQa": {
     "snapshot": "1795804026239",
     "payloadSha256": "4c405aff3b829200eb1c0cc98b27d8a943bdcc1921c0c2ea97a94a2a7b193ea3",
@@ -10,7 +10,7 @@
   },
   "consolidatedQaRun": false,
   "productionWrites": 0,
-  "appDeployCalls": 4,
+  "appDeployCalls": 2,
   "differencesFromPreviouslyTestedPayload": [
     "backend/chatgpt-direct-import.ts",
     "src/App.tsx",
@@ -38,7 +38,7 @@
   "local": {
     "viteBuild": "passed",
     "vite": "8.3.8",
-    "nodeTestsPassed": 54,
+    "nodeTestsPassed": 55,
     "replay": {
       "testedAt": "2026-11-28T02:30:00Z",
       "scope": "offline_replay_real_github_blobs_memory_database",
@@ -99,7 +99,8 @@
       "sameGithubIndexAndQueueAsPriorCheck": true,
       "allChatGPTBatchBlobsVerifiedAtCurrentHead": true,
       "newProductionPublicationVerified": false,
-      "script": "verification/verify-real-batches.mjs"
+      "script": "verification/verify-real-batches.mjs",
+      "revalidatedOnExactBuild": true
     },
     "publicExperience": {
       "scope": "local_chromium_simulated_api",
@@ -429,12 +430,13 @@
             ]
           }
         }
-      ]
+      ],
+      "revalidatedOnExactBuild": true
     },
     "pwaBrandContract": "passed",
     "backup": {
-      "tables": 6,
-      "records": 7,
+      "tables": 10,
+      "records": 11,
       "files": 1,
       "mismatches": 0,
       "resumeFromCursor": true,
@@ -447,21 +449,47 @@
       "productionWrites": 0,
       "platformRestoreTested": false,
       "scope": "synthetic_data_in_simulated_reader_real_browser_indexeddb",
-      "revision": "application-backup-v4",
+      "revision": "application-backup-v5",
       "script": "verification/tests/browser/backup.mjs",
       "backwardCompatibilityVerified": [
         "application-backup-v2",
-        "application-backup-v3"
+        "application-backup-v3",
+        "application-backup-v4"
       ],
       "addedTables": [
-        "growth_house_autonomy",
-        "growth_house_versions",
-        "growth_house_organic_metrics",
-        "growth_house_organic_effects",
-        "municipal_open_recheck_state",
-        "territory_repair_audit"
+        "chatgpt_bridge_latest",
+        "fast_bc_state_v1",
+        "free_public_overflow_v3",
+        "free_public_seed_state_v3",
+        "growth_commercial_expansion_requests",
+        "motor_b_aux_queue",
+        "motor_b_aux_state",
+        "motor_b_documents",
+        "motor_b_latest",
+        "motor_b_offers",
+        "motor_b_runs",
+        "motor_b_state",
+        "motor_c_github_pull_latest",
+        "motor_c_local_candidates",
+        "motor_c_local_cursor",
+        "motor_c_local_latest",
+        "motor_c_local_runs",
+        "radar_archive_status_last",
+        "radar_gap_recovery_last",
+        "radar_launch_smoke",
+        "radar_photo_contributions",
+        "radar_priority_rescue_history",
+        "radar_priority_rescue_telemetry",
+        "radar_shadow_b",
+        "radar_shadow_pdf",
+        "radar_verified_archive_cursor",
+        "territory_repair_runs",
+        "trabajando_targeted_runs"
       ],
-      "credentialTableExcluded": "growth_house_metricool"
+      "credentialTableExcluded": "growth_house_metricool",
+      "fixedTableInventory": 103,
+      "staticSdkInventoryTestPassed": true,
+      "priorMotorInventoryCovered": true
     },
     "notifications": {
       "scope": "local_chromium_simulated_notification_sdk",
@@ -600,7 +628,8 @@
       "moderationClicksFromOverview": {
         "before": 2,
         "after": 1
-      }
+      },
+      "revalidatedOnExactBuild": true
     },
     "notificationSweep": {
       "scope": "simulated_database_public_feed_and_push_provider",
@@ -634,9 +663,17 @@
       "reconnectPreservesPreferences": true,
       "reconnectCanRetry": true,
       "realPhoneDeliveryVerified": false,
-      "localNodePassed": 54,
+      "localNodePassed": 55,
       "localBuildPassed": true,
       "repositorySourceSdkContractChecked": true
+    },
+    "releaseRunnerTestsPassed": 17,
+    "packageIdentity": {
+      "assembledFromOriginalExport": true,
+      "hashVerified": true,
+      "alteredHashRejected": true,
+      "incompatibleBaselineRejected": true,
+      "exactPayloadBytesVerified": true
     }
   },
   "pending": [
@@ -645,5 +682,9 @@
     "real_runtime_transfer_from_both_producers",
     "real_notification_delivery_installed_android"
   ],
-  "appDeployMutationCalls": 0
+  "appDeployMutationCalls": 0,
+  "currentVersions": {
+    "official": "1795744970786",
+    "qa": "1795554937385"
+  }
 }

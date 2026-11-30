@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { createServer } from 'vite';
+import { tables } from './backup-client.mjs';
 
 const server = await createServer({
   resolve: { alias: { '@appdeploy/client': fileURLToPath(new URL('./admin-session-client.mjs', import.meta.url)) } },
@@ -81,7 +82,7 @@ try {
   assert.equal(await pass.inputValue(), 'clave-de-prueba-local');
   assert.equal(await authorized(temporary).count(), 1);
   await resume.click();
-  await temporary.getByText(/Copia cifrada comprobada: 6 tablas, 7 registros y 1 archivos/).waitFor();
+  await temporary.getByText(`Copia cifrada comprobada: ${tables.length} tablas, ${tables.length + 1} registros y 1 archivos`).waitFor();
 
   const denied = await openPage('forbidden');
   await denied.getByText('Esta cuenta no tiene acceso administrativo.').waitFor({ timeout: 4000 });

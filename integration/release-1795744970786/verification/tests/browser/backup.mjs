@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { createServer } from 'vite';
+import { tables as fixtureTables } from './backup-client.mjs';
 
 const server = await createServer({
   resolve: { alias: { '@appdeploy/client': fileURLToPath(new URL('./backup-client.mjs', import.meta.url)) } },
@@ -63,11 +64,11 @@ try {
   assert.equal(await tempStoreCount(destination), 0);
   await destination.getByLabel('Contraseña del respaldo').fill(passphrase);
   await destination.getByRole('button', { name: 'Probar recuperación local' }).click();
-  await destination.getByText(/Prueba local aprobada: 6 tablas lógicas, 7 registros, 1 archivos y 0 diferencias/).waitFor();
+  await destination.getByText(`Prueba local aprobada: ${fixtureTables.length} tablas lógicas, ${fixtureTables.length + 1} registros, 1 archivos y 0 diferencias`).waitFor();
   assert.equal(await tempStoreCount(destination), 0);
   assert.deepEqual(await destination.evaluate(() => window.tcBackupReads ?? []), []);
   const report = JSON.parse(await readFile(await (await download(destination, 'Descargar informe de prueba')).path(), 'utf8'));
-  assert.equal(report.comparedElements, 8);
+  assert.equal(report.comparedElements, fixtureTables.length + 2);
   assert.equal(report.temporaryStoreDeleted, true);
   assert.equal(report.platformRestoreTested, false);
   console.log(JSON.stringify({

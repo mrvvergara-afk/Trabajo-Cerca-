@@ -1,6 +1,6 @@
 import { db, storage, json, error, isAppDatabaseError, type RouterContext } from '@appdeploy/sdk';
 
-const BACKUP_REVISION = 'application-backup-v4';
+const BACKUP_REVISION = 'application-backup-v5';
 
 export const BACKUP_TABLES = [
   'radar_admin_verification_queue',
@@ -28,7 +28,14 @@ export const BACKUP_TABLES = [
   'radar_meta', 'radar_social_recovery_cursor', 'radar_sources', 'radar_verification_cursor',
   'security_request_limits', 'chatgpt_import_receipts', 'motor_d_import_receipts',
   'municipal_open_recheck_state', 'territory_repair_audit',
-  'social_capture_runs', 'social_notice_evidence', 'source_audits', 'source_meta', 'source_scan_state'
+  'social_capture_runs', 'social_notice_evidence', 'source_audits', 'source_meta', 'source_scan_state',
+  'chatgpt_bridge_latest', 'fast_bc_state_v1', 'free_public_overflow_v3', 'free_public_seed_state_v3',
+  'growth_commercial_expansion_requests',
+  'motor_b_aux_queue', 'motor_b_aux_state', 'motor_b_documents', 'motor_b_latest', 'motor_b_offers', 'motor_b_runs', 'motor_b_state',
+  'motor_c_github_pull_latest', 'motor_c_local_candidates', 'motor_c_local_cursor', 'motor_c_local_latest', 'motor_c_local_runs',
+  'radar_archive_status_last', 'radar_gap_recovery_last', 'radar_launch_smoke', 'radar_photo_contributions',
+  'radar_priority_rescue_history', 'radar_priority_rescue_telemetry', 'radar_shadow_b', 'radar_shadow_pdf',
+  'radar_verified_archive_cursor', 'territory_repair_runs', 'trabajando_targeted_runs'
 ];
 
 export function backupTableAllowed(table: unknown): table is string {

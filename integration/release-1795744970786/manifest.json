@@ -12,7 +12,7 @@
     {
       "path": "backend/admin-backup.ts",
       "baseSha256": "db5367cb113711aa6e092b69350a5e406c8372cfdd8784e7c2f502ae72fd9d96",
-      "candidateSha256": "1eb2155430a23a70886c11530378175e540e97a0239516cdb120f77f597ba4d2"
+      "candidateSha256": "6cc56063e83f1221fdac19697291a8638d15aa44562f61ba7750c76f6c904fcf"
     },
     {
       "path": "backend/chatgpt-auto-import.ts",
@@ -267,7 +267,7 @@
     {
       "path": "src/backup-crypto.ts",
       "baseSha256": "21f771cf1a2a3910f20f421c479392b98573257f0f550a51ae6c545c5b852206",
-      "candidateSha256": "0315a06422ec2574c5cf335fbdc855aa8680b764e8eabd6c239b8a909a8ab3c2"
+      "candidateSha256": "20f182dc3b0d0101c5c36eba3caefd51788155ce743649275438d02d8e353ba0"
     },
     {
       "path": "src/backup-runner.ts",
@@ -328,6 +328,6 @@
     "payloadSha256": "4c405aff3b829200eb1c0cc98b27d8a943bdcc1921c0c2ea97a94a2a7b193ea3",
     "runtimeFiles": 46
   },
-  "followupCommit": "03d32dcf2759623aa0ac7c613d8f65a3c8cbd9e8",
-  "payloadSha256": "4629b1de385c2fea90844de481124a90bab8669781c0df63586764ada5b2b210"
+  "followupCommit": "e75afdd2e04c9910d12667fd3269a830c88f4410",
+  "payloadSha256": "fbbf748528f5a11cafba45785af7e30ebc3a9c3449604d266ad5e472e9591099"
 }

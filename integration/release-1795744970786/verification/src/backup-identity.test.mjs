@@ -22,9 +22,11 @@ async function backup(revision, rows) {
   return checkBackupRun(run,passphrase);
 }
 
-test('v3 accepts repeated logical IDs at distinct physical keys', async () => {
+test('v3, v4 and v5 accept repeated logical IDs at distinct physical keys', async () => {
   const rows = [{id:'logical',__appdeploy_ddb_id:'physical-1'}, {id:'logical',__appdeploy_ddb_id:'physical-2'}];
-  assert.equal((await backup('application-backup-v3', rows)).records,2);
+  for (const revision of ['application-backup-v3', 'application-backup-v4', 'application-backup-v5']) {
+    assert.equal((await backup(revision, rows)).records, 2);
+  }
 });
 
 test('v3 fails on duplicate or missing physical keys', async () => {

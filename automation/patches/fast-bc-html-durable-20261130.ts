@@ -11,6 +11,8 @@ type JobResult={id:string;url:string;checkedAt:string;firstReason:string;decisio
 const TABLE='fast_bc_html_decisions_v1';
 const STATUS='fast_bc_html_status_v1';
 const CURSOR='fast_bc_html_recovery_cursor_v1';
+const OUTBOX='fast_bc_a_outbox_v1';
+type Handoff={id:string;items:Array<{url:string;status:string;reason:string}>};
 const closedReasons=new Set(['source_removed','closed_notice','expired_deadline']);
 // The retry budget throttles each URL; exhaustion must never become a false terminal rejection.
 export function bcRetryDue(row:{decision:string;reason:string;attempts?:number;checkedAt:string}, now:number){
@@ -49,9 +51,11 @@ export async function runFastBCHtml(){
  const seenUrls=new Set<string>();
  const recheckRows=Array.isArray(source.recheckWork)?source.recheckWork as Array<{url?:string}>:[];
  // Explicitly due rechecks receive the first slots in the bounded queue.
- const reviewedWithRechecks=[...recheckRows.map(row=>({...row,status:'pending',reason:'revalidation_due'})),...reviewed];
+ const handoffPage=await db.list<Handoff>(OUTBOX,{limit:4});
+ if(handoffPage.items.some(row=>!row.id||!Array.isArray(row.items)||row.items.length>10||row.items.some(item=>typeof item.url!=='string')))throw Error('bc_invalid_handoff');
+ const reviewedWithRechecks=[...recheckRows.map(row=>({...row,status:'pending',reason:'revalidation_due'})),...handoffPage.items.flatMap(row=>row.items),...reviewed];
  const fresh=reviewedWithRechecks.filter(row=>{
-  if(row.status!=='pending' || typeof row.url!=='string' || publicDocumentUrl(row.url))return false;
+  if(!['pending','review_ready'].includes(String(row.status)) || typeof row.url!=='string' || publicDocumentUrl(row.url))return false;
   const url=safePublicUrl(row.url);
   if(!url || seenUrls.has(url))return false;
   seenUrls.add(url);
@@ -64,7 +68,21 @@ export async function runFastBCHtml(){
  });
  const known=valid.length?await db.get<JobResult>(TABLE,valid.map(row=>row.id),{consistent:true}):[];
  const seeds=valid.filter((_,i)=>!known[i]).map(row=>({id:row.id,url:row.url,firstReason:row.reason,checkedAt:'',decision:'queued',reason:row.reason,published:false,attempts:0}));
- if(seeds.length)await db.tx.add(TABLE,seeds);
+ if(seeds.length){
+   const created=await db.tx.add(TABLE,seeds);
+   // A chosen-ID collision is acceptable only after a consistent read proves
+   // the row exists. Never acknowledge a handoff if its durable seed is unknown.
+   const unresolved=seeds.filter((_,index)=>!created[index]);
+   if(unresolved.length){
+     const saved=await db.get<JobResult>(TABLE,unresolved.map(row=>row.id),{consistent:true});
+     if(saved.some((row,index)=>!row||row.url!==unresolved[index].url))throw Error('bc_seed_unconfirmed');
+   }
+ }
+ if(known.some((row,index)=>row&&row.url!==valid[index].url))throw Error('bc_seed_identity_conflict');
+ if(handoffPage.items.length){
+   const acknowledged=await db.delete(OUTBOX,handoffPage.items.map(row=>row.id));
+   if(acknowledged.length!==handoffPage.items.length||acknowledged.some(ok=>!ok))throw Error('bc_handoff_ack_incomplete');
+ }
  // Recovery is bounded and resumes its physical page on the next cron.
  const [cursor]=await db.get<{id:string;nextToken?:string}>(CURSOR,['current'],{consistent:true});
  const page=await db.list<JobResult>(TABLE,{limit:60,...(cursor?.nextToken?{nextToken:cursor.nextToken}:{})});
@@ -127,17 +145,17 @@ export async function runFastBCHtml(){
   outcomes.push({url,decision,reason});
  }
  const cursorRecord={id:'current',nextToken:page.nextToken||null};
- if(cursor)await db.tx.update(CURSOR,[{id:'current',record:cursorRecord,if:{nextToken:cursor.nextToken}}]);
- else await db.tx.add(CURSOR,[cursorRecord]);
- const summary={checkedAt:new Date().toISOString(),aCheckedAt:source.checkedAt,found:todo.length,checked,verified,archived,blocked,already,legacyRecovered,deferredOutside,deferredIndex,storedForFeed,storageFailures,visibleConfirmed,budgetDeferred,outcomes};
+ const [cursorSaved]=cursor?await db.tx.update(CURSOR,[{id:'current',record:cursorRecord,if:{nextToken:cursor.nextToken}}]):await db.tx.add(CURSOR,[cursorRecord]);
+ if(!cursorSaved)throw Error('bc_recovery_cursor_write_unconfirmed');
+ const summary={checkedAt:new Date().toISOString(),aCheckedAt:source.checkedAt,found:todo.length,checked,verified,archived,blocked,already,legacyRecovered,deferredOutside,deferredIndex,storedForFeed,storageFailures,visibleConfirmed,budgetDeferred,handoffAcknowledged:handoffPage.items.length,handoffHasMore:Boolean(handoffPage.nextToken),outcomes};
  // Avoid a status write on idle five-minute cron cycles; keep last meaningful result.
  if(checked===0 && storageFailures===0 && visibleConfirmed===0 && budgetDeferred===0){
   console.warn('FAST_B_C_HTML_IDLE '+JSON.stringify({found:todo.length,already,deferredOutside,deferredIndex}));
   return summary;
  }
  const [old]=await db.get<{id:string}>(STATUS,['current'],{consistent:true});
- if(old)await db.tx.update(STATUS,[{id:'current',record:{id:'current',...summary}}]);
- else await db.tx.add(STATUS,[{id:'current',...summary}]);
+ const [statusSaved]=old?await db.tx.update(STATUS,[{id:'current',record:{id:'current',...summary}}]):await db.tx.add(STATUS,[{id:'current',...summary}]);
+ if(!statusSaved)throw Error('bc_status_write_unconfirmed');
  console.warn('FAST_B_C_HTML '+JSON.stringify(summary).slice(0,3600));
  return summary;
 }

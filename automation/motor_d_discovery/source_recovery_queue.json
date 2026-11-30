@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-11-29T16:24:45.218375-03:00",
+  "source_scan_date": "2026-11-29T23:00:35.527834-03:00",
   "registered_total": 202,
-  "total_pending": 90,
+  "total_pending": 92,
   "group_counts": {
-    "failed_public_source": 18,
+    "failed_public_source": 20,
     "partial_index": 2,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -15,15 +15,15 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 28,
+      "pending": 27,
       "high_priority": 5
     },
     "Collipulli": {
-      "pending": 20,
+      "pending": 18,
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     },
     "Lumaco": {
@@ -31,7 +31,7 @@
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 5
     },
     "Purén": {
@@ -39,11 +39,11 @@
       "high_priority": 5
     },
     "Renaico": {
-      "pending": 19,
+      "pending": 17,
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     },
     "Victoria": {
@@ -55,7 +55,7 @@
       "high_priority": 6
     },
     "Negrete": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 5
     },
     "Nacimiento": {
@@ -218,56 +218,6 @@
       "recovered": false
     },
     {
-      "id": "12c6492363d98c60befd",
-      "name": "SERFONAC · ofertas del empleador",
-      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/ofertas",
-      "communes": [
-        "Angol",
-        "Collipulli",
-        "Ercilla",
-        "Lumaco",
-        "Los Sauces",
-        "Purén",
-        "Renaico",
-        "Traiguén",
-        "Victoria",
-        "Mulchén",
-        "Negrete",
-        "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 4,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "0e6e60449c91453344aa",
-      "name": "Brayben · ofertas de empresa de servicios transitorios",
-      "url": "https://portal.chiletrabajos.cl/empresa/brayben/ofertas",
-      "communes": [
-        "Angol",
-        "Collipulli",
-        "Ercilla",
-        "Lumaco",
-        "Los Sauces",
-        "Purén",
-        "Renaico",
-        "Traiguén",
-        "Victoria",
-        "Mulchén",
-        "Negrete",
-        "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "0f4e53d2dc697db34210",
       "name": "Portal LinkedIn · Traiguén",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
@@ -282,11 +232,11 @@
       "recovered": false
     },
     {
-      "id": "1b576fbc459bbda31b91",
-      "name": "Inventario M05",
-      "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "id": "178f8b8a9c2565ee9c9a",
+      "name": "Portal LinkedIn · Purén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Collipulli"
+        "Purén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -325,6 +275,20 @@
         "Victoria",
         "Mulchén",
         "Negrete",
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "2d62de66c62bb79d6e4c",
+      "name": "Portal LinkedIn · Nacimiento",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "communes": [
         "Nacimiento"
       ],
       "status": "blocked_or_failed",
@@ -483,11 +447,25 @@
       "recovered": false
     },
     {
-      "id": "b66fcc53a9a46d116825",
-      "name": "Portal LinkedIn · Renaico",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+      "id": "ac864a211d99933b8ef1",
+      "name": "Portal LinkedIn · Lumaco",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Renaico"
+        "Lumaco"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "b6fdcc3d375d283f4f7b",
+      "name": "Portal LinkedIn · Mulchén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Mulchén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -514,6 +492,45 @@
       "id": "c05b2d111aa2c3f8c36f",
       "name": "Inventario D03",
       "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "communes": [
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "d0dff4fb4776a3a53f1e",
+      "name": "Portal LinkedIn · Victoria",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Victoria"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "e1ac49d0990a460d16fc",
+      "name": "Inventario D01",
+      "url": "https://sence.gob.cl/personas/omil",
       "communes": [
         "Angol",
         "Collipulli",

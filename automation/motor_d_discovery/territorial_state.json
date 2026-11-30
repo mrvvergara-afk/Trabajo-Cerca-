@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-29T16:24:45.218375-03:00",
+  "last_run": "2026-11-29T23:00:35.527834-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -12755,6 +12755,126 @@
     "8ea65b67fa1478c27894": {
       "first_seen": "2026-11-29T16:24:45.218375-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-comercial-segmento-mediana-empresa-telecomunicaciones-huechuraba-3085017.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "8c5c1e2ed5c0c8f588a1": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-en-cerrillos-4x4-dia-3085063.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "97720d28ba25bd55ff9f": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-aisen-del-gral-c-ibanez-del-campo/qa-kq-excluded-aechromium-02463775-3085062.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6a90ee6b27735ffad1b9": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-5x2-dia-7-a-17pm-625000-con-os10-vigente-bodega-pc-factory-pudahuel-pudahuel-3085061.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4b0330d8393c588dfbd5": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-4x4-dia-super-bodega-acuenta-curacavi-con-curso-os10-627000-curacavi-3085060.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "55b83f3d98cc0a413b2e": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-plaza-alameda-rubro-3085059.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1cdc9938a1d8a69ffd8a": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/anfitrion-a-para-sucursal-san-miguel-rubro-telecomunicaciones-3085058.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "00da0ddcf92b03442745": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-arauco-maipu-rubro-3085057.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0e0c124bc3aa79a4419e": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-plaza-maipu-rubro-3085056.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "cf73d188dfa0964b8c73": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-a-atencion-comercial-para-sucursal-florida-center-rubro-3085055.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4d280b272f47e4b6ab5e": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/aux-de-aseo-con-experiencia-lunes-a-sabado-comuna-de-recoleta-3085054.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "22f9f4aa1ea03c12b200": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-santa-amalia-675000-4x4-retail-3085053.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4c10bd1db1dea7922bc6": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/auxiliar-de-aseo-pudahuel-ingreso-inmediato-3085052.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1e207194676979294a30": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/encargado-de-calidad-3085051.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "83a82fc125c945cfe080": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/experto-a-en-prevencion-de-riesgos-3085050.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f44a8a4322638ea135a6": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ingreso-inmediato-ayudantes-de-construccion-jornal-san-bernardo-3085049.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1d9fb5e9ca2c6324fd56": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/jefe-a-de-proyecto-de-construccion-3085048.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1de3f4a7cb015bbeb814": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-magallanes-y-antartica-chilena/supervisora-or-obras-civiles-punta-arenas-3085047.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "45677f27e9d369623a50": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/proyecto-electrico-en-san-fernando-y-pudahuel-3085046.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d78ce09eb797b29bc66f": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/maestro-a-de-obra-3085045.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "869aa14b3d098a81efa3": {
+      "first_seen": "2026-11-29T23:00:35.527834-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-libertador-b-o-higgins/tecnico-laboratorio-construccion-3085044.html",
       "source": "Inventario D04",
       "commune": null
     }

@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-11-30T10:00:00.077073+00:00",
+  "checked_at": "2026-11-30T23:29:12.070853+00:00",
   "feed_complete": true,
-  "feed_rows": 296,
-  "indexed_batches": 37,
+  "feed_rows": 298,
+  "indexed_batches": 39,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 70,
+  "distinct_nonquarantined_offers": 72,
   "source_confirmed": 64,
   "semantic_only": 0,
-  "not_found": 5,
+  "not_found": 7,
   "expired_not_expected": 1,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
@@ -52,7 +52,7 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261127-2b72bad7146268ca0b",
+    "batch_id": "motor-d-20261130-291125de7c03824486",
     "historically_quarantined": false,
     "offer_count": 1,
     "source_confirmed": 1,
@@ -191,9 +191,9 @@
       "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
       "historically_quarantined": false,
       "offer_count": 2,
-      "source_confirmed": 2,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 2,
       "expired_not_expected": 0
     },
     {
@@ -393,9 +393,39 @@
       "semantic_only": 0,
       "not_found": 0,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261130-4010b1a17e5a2fc2d1",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261130-291125de7c03824486",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
+    {
+      "id_fuente": "d_e0f58afad664f8f2609d",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-de-atencion-al-usuario-jornada-nocturna-call-center-42hrs-3907745",
+      "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_56d079ed0f37b488c6d6",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-atencion-a-usuarios-42hrs-call-center-presencial-3907748",
+      "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
+      "status": "not_found_in_complete_feed"
+    },
     {
       "id_fuente": "d_4de1ef999c10ba4947aa",
       "url_original": "https://www.chiletrabajos.cl/trabajo/lider-prevencion-de-riesgo-y-sistema-integrado-de-gestion-3935812",

@@ -1,0 +1,28 @@
+{
+  "snapshot": "1796064431215",
+  "app_id": "trabajo-cerca-qa-sdk-aislado-lykn7b",
+  "state": "passed",
+  "synthetic": true,
+  "at": "2026-11-30T18:48:22.572Z",
+  "checks": {
+    "retry_storage": true,
+    "retry_closed": true,
+    "retry_ocr": true,
+    "ocr_not_terminal": true,
+    "atomic_outbox": true,
+    "consistent_seed": true,
+    "exclusive_lease": true,
+    "active_lock": true,
+    "stored_not_visible": true,
+    "confirmation": true,
+    "handoff_ack": true,
+    "ack_absent": true
+  },
+  "scope": "Real SDK synthetic QA; not production publication evidence",
+  "sources": {
+    "backend/free-public-sources.ts": "bac2f819d78b015b38cefe4c0c77119da8b4677a",
+    "backend/fast-bc-html.ts": "3fe4bb20fef9cafd0cf207ca4190fa8802dea651",
+    "backend/shadow-pdf.ts": "c891d92907881e3ad7a3ba471b90c3a16cec94af",
+    "backend/fast-bc-pipeline.ts": "c8bae5658cf8a052922d338ca061a1e4a2822e48"
+  }
+}

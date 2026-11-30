@@ -1,0 +1,27 @@
+{
+  "app_id": "trabajo-cerca-laboratorio-3ojgro",
+  "baseline": "1796053537902",
+  "deployed_snapshot": "1796064621837",
+  "status": "ready",
+  "validated": true,
+  "validation_errors": 0,
+  "frontend_qa_errors": 0,
+  "network_qa_errors": 0,
+  "source_commit": "4524b3d12ace61df9722e92ab115e305b8d8308d",
+  "synthetic_sdk_qa_snapshot": "1796064431215",
+  "synthetic_checks_passed": 12,
+  "official_publication_during_deploy": {
+    "at": "2026-11-30T18:50:35.313Z",
+    "processed": 7,
+    "verified": 1,
+    "visible_verified": 1,
+    "public_verified_jobs": 300,
+    "publicationConfirmed": true,
+    "attribution": "During deployment; not evidence that new A/B/C code caused this publication"
+  },
+  "remaining": [
+    "Gemini private-repository credential returns HTTP 401",
+    "Next scheduled ChatGPT and A/B/C runs on updated official deployment not yet observed"
+  ],
+  "scope": "Four backend modules only; production cron configuration preserved. No full production database backup claimed."
+}

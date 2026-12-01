@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-01T02:59:49+00:00",
+  "generated_at": "2026-12-01T11:37:39+00:00",
   "complete": true,
-  "totalItemsReported": 281,
-  "jobIdentityCount": 277,
-  "nonJobItemsExcluded": 4,
+  "totalItemsReported": 266,
+  "jobIdentityCount": 264,
+  "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 113,
-  "outside12CommuneScopeCount": 164,
+  "visibleIn12CommunesCount": 108,
+  "outside12CommuneScopeCount": 156,
   "pagesChecked": 12,
-  "fingerprint": "25188a9ae190a4a160b16f57a1a121892a150831618f2d86d45d806c1b91f610",
+  "fingerprint": "2b73e44d1976c39e719e2c0ee034e115aecde3cf10b2532bbcc1c53df7ac7124",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -179,17 +179,6 @@
       "urlHashSha256": "01d76b0d3eabfed48d2f64883d905ae4df13bf0505116fdc104bf3f32a708875"
     },
     {
-      "id": "2ca4362e-d4fb-4d6c-a12e-dfa42849b019",
-      "title": "Tens/ Enfermera Administrativa Angol",
-      "company": "Inmunomedica",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
-      "urlHashSha256": "930e3ffa3ba2344bd64328c6fab1e4c239d3cad6d853d3109694500fcaad7992"
-    },
-    {
       "id": "2d589ccb-0ff5-468a-b3a0-bb93ab70b640",
       "title": "Peoneta Recaudador Lautaro",
       "company": "Privada",
@@ -267,17 +256,6 @@
       "urlHashSha256": "5ee370606175bfc7a5923cd7df8abacb7f21d8e3e47944a916afc055549e94c9"
     },
     {
-      "id": "4723432e-3a65-450b-9631-2b76f305aff1",
-      "title": "Ayudante Chofer Granel - CD Temuco",
-      "company": "GASCO S.A",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ayudante-chofer-granel-cd-temuco-3909010",
-      "urlHashSha256": "b1b8fbf74c9f346b3ac4c9f726ac067e82c43160bec3cc6f60ed508a2928c654"
-    },
-    {
       "id": "4b9b5f12-4398-4b97-99ed-e9adc7350cab",
       "title": "SUPERVISOR CLIMATIZACIÓN TEMUCO",
       "company": "CLIMA BIOBIO SPA",
@@ -322,18 +300,6 @@
       "urlHashSha256": "59f89cfcb0067637f4c9f26568b22557297630a75b410789b3ea75bca3731edc"
     },
     {
-      "id": "50a280a4-8992-4957-9906-251ea7a4546c",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
-      "company": "portal.chiletrabajos.cl",
-      "workCommunes": [
-        "Lumaco",
-        "Temuco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
-    },
-    {
       "id": "5261274a-80e4-436b-b228-500120c49827",
       "title": "Asistente de Recursos Humanos y Adm (Reemplazo Pre y Post Natal)",
       "company": "SOCIEDAD DE TRANSPORTES LLICO LTDA",
@@ -343,17 +309,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-y-adm-reemplazo-pre-y-post-natal-3901379",
       "urlHashSha256": "e13dfc7db7e6472e9b2554fc0f78f969a543cbc04913e8fc47075c726e6fcab2"
-    },
-    {
-      "id": "53fbd109-745b-44eb-90a8-d2346bed3522",
-      "title": "Operador/a de apilador eléctrico - CD Lautaro",
-      "company": "Max Service",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-a-de-apilador-electrico-cd-lautaro-3905597",
-      "urlHashSha256": "63a50a664507c9cc5d377465f2636284f2c355246ec58a76efebd7e9f4f0328e"
     },
     {
       "id": "571a8eed-a8b3-41af-b300-aa9a3dbc0d19",
@@ -554,37 +509,27 @@
       "urlHashSha256": "f7ac616ee38e5e08c8c11cce055740d99339032dc07e1cf5d6081c05c15df72c"
     },
     {
-      "id": "a3ac3db2-78d6-40ed-998e-0f27897a5bf4",
-      "title": "Ayudante de panadería",
-      "company": "ChileTrabajos · Victoria",
+      "id": "a08a77a7-c79b-4344-8fe4-b46020ec3477",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
+      "company": "portal.chiletrabajos.cl",
       "workCommunes": [
-        "Victoria"
+        "Lumaco",
+        "Temuco"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/ayudante-de-panaderia-3903963",
-      "urlHashSha256": "2110ceee596b1b0af6df7aeeff443e8ba370e10c60aa41ecd86db1778f7cdac9"
+      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
     },
     {
-      "id": "a4478588-785e-4545-824e-e94de6d8916a",
-      "title": "Laboratorista de Aridos - Santiago -&#8230;",
-      "company": "ChileTrabajos · Ercilla",
+      "id": "a2b3938a-bca6-410d-b222-e64afe7592a9",
+      "title": "Supervisor Técnico de Obra - Mulchén",
+      "company": "Aguas Andinas",
       "workCommunes": [
-        "Ercilla"
+        "Mulchén"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/laboratorista-de-aridos-santiago-idiem-3895266",
-      "urlHashSha256": "cdfa74622002ca0116f0879c7e109ec19e1b722cb699545d22d220613882c8e5"
-    },
-    {
-      "id": "a5c60fff-7986-4aa9-929f-e265c58b9313",
-      "title": "SUPERVISOR DE SEGURIDAD",
-      "company": "Empresa de seguridad",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-de-seguridad-3907984",
-      "urlHashSha256": "7a9e3782b66efc769de2a8941ea2dae008eeceb1753a250775668d53b86da1a2"
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
+      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "a622a4cb-91b4-4810-adc0-e5e19b1e2f6e",
@@ -629,17 +574,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
       "urlHashSha256": "fa8500cb8828effe2ca61b66bcac93f82a893992a602ec3b0e388e656c2636b3"
-    },
-    {
-      "id": "b1c296df-56d4-48a8-9638-186ae3166e45",
-      "title": "Ayudante de Operador Freire / Temuco",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ayudante-de-operador-freire-temuco-3908285",
-      "urlHashSha256": "a1bcac069c5ae513e03f3936ddda45258313daebe7d46c6af9e0a532576afc63"
     },
     {
       "id": "b92528e5-61b5-4498-88ca-808c2443a044",
@@ -708,17 +642,6 @@
       "urlHashSha256": "ab60a2217b77101367d3b4ada9f33277041aa0b77e1565dde8cd42850a5d650b"
     },
     {
-      "id": "c9a31c5f-adb7-4b2a-9211-a311a1dfbebd",
-      "title": "Operador de Harvester (Cabezal Waratah 616C) - Licencia Clase D - Concepción | Chiletrabajos",
-      "company": "chiletrabajos.cl",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/operador-de-harvester-cabezal-waratah-616c-licencia-clase-d-3860557",
-      "urlHashSha256": "f713eec18113e9f4db08083c2eaf9d0bf7bee22970695ca21db949f2b1b51771"
-    },
-    {
       "id": "cb47b13c-00cf-4d12-9043-c6906da31736",
       "title": "Técnico en Administración para AIF - Angol",
       "company": "Consultores 2000",
@@ -763,17 +686,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/3915323",
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
-    },
-    {
-      "id": "chatgpt_3923364",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "chatgpt_3923758",
@@ -853,6 +765,17 @@
       "urlHashSha256": "b1991b80dde5d8efe1c9032afc95f2a99b585803321d6760fa0f595d2440e172"
     },
     {
+      "id": "chatgpt_cg_c1480c499212dd939011",
+      "title": "Jefe de Mantención, Nacimiento - Biobío (Serv. Plantas Forestales)",
+      "company": "Protea Ltda",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales",
+      "urlHashSha256": "c1480c499212dd939011956c84c22cf5adb11d3e0218212e7c092baddbd77e72"
+    },
+    {
       "id": "chatgpt_cg_cf56d288bde056a1d0fe",
       "title": "Jefe Asesoría Aeródromo Victoria",
       "company": "Ingenieros Consultores Asociados S.A.",
@@ -886,6 +809,17 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
+      "id": "chatgpt_d_000ee049f91cba301df5",
+      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
+      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+    },
+    {
       "id": "chatgpt_d_06be2b623b31c335001a",
       "title": "Cajero/a Bancario/a ANGOL",
       "company": "SERVICIOS HELPBANK S.A",
@@ -895,17 +829,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
       "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
-      "id": "chatgpt_d_09fc627c3f134314a6b1",
-      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
-      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
     },
     {
       "id": "chatgpt_d_2795b5d75320388ba141",
@@ -1073,17 +996,6 @@
       "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
     },
     {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
-    },
-    {
       "id": "chatgpt_d_910ceee091936904696e",
       "title": "Analista de Vibraciones - Mininco, Planta Plywood",
       "company": "CMPC",
@@ -1093,17 +1005,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "urlHashSha256": "067853b43b95b63f22f40a1ca0a97d1f5e62eea9649b71f2267657c3b2931869"
-    },
-    {
-      "id": "chatgpt_d_9e173e643c73999fa7f6",
-      "title": "Se buscan enfierradores Nacimiento",
-      "company": "Constructora aljo",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
-      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
     },
     {
       "id": "chatgpt_d_ac99dfccf73d73c896ac",
@@ -1181,17 +1082,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-rubro-celulosa-collipulli-3933145",
       "urlHashSha256": "b82587f333519896e835a1b4fbac447b7f727b2ce8ac259e20ff1aaf29bc5f67"
-    },
-    {
-      "id": "chatgpt_d_c3271f36e2e4551bc026",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
@@ -1282,17 +1172,6 @@
       "urlHashSha256": "3bea920297c6f2acc273afd3b41021baafb5ee6622cc2a217094baccae18ece5"
     },
     {
-      "id": "d2aa1cfb-84a2-4b34-9226-05c0ab98ace0",
-      "title": "Prevencionista de Riesgos (Reemplazo Pre y Postnatal) - Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-reemplazo-pre-y-postnatal-los-angeles-3905150",
-      "urlHashSha256": "fc33b4e991c7117494707c7c28e9f2c9d2e4991a82225157ad3dd28c12f871d2"
-    },
-    {
       "id": "d73ebbc0-c815-455d-b6ed-015e620cedf6",
       "title": "Ingeniero/a Procesos y Excelencia Sr",
       "company": "CMPC",
@@ -1313,29 +1192,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/encargado-a-de-sala-nacimiento-formato-superbodega-acuenta-walmart-chile-s.a.-1118349826.html",
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
-    },
-    {
-      "id": "dbfdfcf9-de97-4d03-a92e-7c596c23c5fa",
-      "title": "Practicante en logística - Lautaro",
-      "company": "Maxservice",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practicante-en-logistica-lautaro-3905388",
-      "urlHashSha256": "bc08cbef2efee87f1b5144c57c1aa8bb6befeff2bd5fcdd67cd183abf4e45bdf"
-    },
-    {
-      "id": "de2a9153-6f5c-41e0-abda-5831fec49024",
-      "title": "REEMPLAZO SECRETARIA/O CONTABLE AFT-PF ERCILLA - Temuco | Chiletrabajos",
-      "company": "chiletrabajos.cl",
-      "workCommunes": [
-        "Ercilla",
-        "Temuco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/reemplazo-secretaria-o-contable-aft-pf-ercilla-3849478",
-      "urlHashSha256": "cafadb8a86d09015704899fe1b3bfa7e244809699b634891936c93c1d9934c70"
     },
     {
       "id": "eb54af21-eccd-4e3c-ace2-d06da87235c3",
@@ -1380,17 +1236,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/teletrabajo-full-time-3754448",
       "urlHashSha256": "3bd8e454be7ae94fea863ad161d94a3282f046b715a2e7b399e831d72003c546"
-    },
-    {
-      "id": "fde7b165-fb34-4961-ae5a-3c3a13fde29d",
-      "title": "Ejecutivo Atención al Cliente Sucursal TEMUCO",
-      "company": "Importante AFP",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-atencion-al-cliente-sucursal-temuco-3908191",
-      "urlHashSha256": "544d0ab135d098e8e3979191b2d94f54ba454a897d6e500710754e799febc495"
     },
     {
       "id": "free-01131e7f1a9a418dbbd6517068c1b53d87b5fcac",
@@ -1481,6 +1326,17 @@
       "urlHashSha256": "50357b25d2ea74fd81ddf6a06744f5861638ef73df45d4f6e8ede64c0b46f2c1"
     },
     {
+      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
+    },
+    {
       "id": "free-0e04eb3bd57991d9c616eec3ab5bde90d5eda964",
       "title": "Vendedora - Part-Time - Temuco",
       "company": "LORENZO DI PONTTI",
@@ -1556,17 +1412,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-de-turno-3904674",
       "urlHashSha256": "0d197fa56f0771e1e55eaff5e328c0cb08c82e51ce4dd85c70250518b63a1bbc"
-    },
-    {
-      "id": "free-1d5df8c34e6fe75a051ee1f061e1a8ca446a3cb9",
-      "title": "ASISTENTE ADMINISTRATIVO(A) - PARTIME TEMUCO",
-      "company": "BSM Asesorías Empresariales Limitada",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-administrativo-a-partime-temuco-3919723",
-      "urlHashSha256": "501da542c8cea83117e3411f2fa1ecb76538c78488e254a01b45486162933599"
     },
     {
       "id": "free-1e1f852485e203d193c60d7433a8f09cf0a2b409",
@@ -1657,6 +1502,17 @@
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
     },
     {
+      "id": "free-28fae9d5245bf81a0f61ceec0db96f743ac03cdc",
+      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
+      "company": "Confidencial",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
+      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
+    },
+    {
       "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
       "title": "Relator para curso de Administración Gastronómica",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -1666,6 +1522,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
+    },
+    {
+      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-2fcd588aae3ba3abc69163cb1d98623ced600cfc",
@@ -1943,17 +1810,6 @@
       "urlHashSha256": "a076cf5993fd714ea4f39f417025ea4bd4b458315911d23c4571811994b4da9e"
     },
     {
-      "id": "free-54e528da7db786668f2bd60d615ac3f03624ce38",
-      "title": "Supervisor Técnico de Obra - Mulchén",
-      "company": "Aguas Andinas",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
-      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
-    },
-    {
       "id": "free-589441136ce7e47f314798250dbee5583189fbff",
       "title": "¡Seguimos Creciendo! Buscamos Talento Comercial en Los Angeles y Chillán",
       "company": "Consolidada Empresa Regional",
@@ -2141,6 +1997,17 @@
       "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
     },
     {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
+    },
+    {
       "id": "free-7d65d64b41320c2ca4a3b5f8f2eb73a49316f8ca",
       "title": "Relator para curso de Producción de Miel en la comuna de Mulchén",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -2315,6 +2182,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-relator-para-curso-admin-de-establecimientos-gastronomicos-3937340",
       "urlHashSha256": "aa2f9fbf6d3ed4869ac8bd04ee6fdf5a775b957aa3f19490d21d017ac183a4cb"
+    },
+    {
+      "id": "free-9e173e643c73999fa7f6e52332a957d0834d0b45",
+      "title": "Se buscan enfierradores Nacimiento",
+      "company": "Constructora aljo",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
+      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
     },
     {
       "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",
@@ -2922,17 +2800,6 @@
       "urlHashSha256": "c608665d95efdc7f352375205edc905c82915eb3db64660f4e8699ded50bf32e"
     },
     {
-      "id": "free-f852b8ae8a782bcf9f2225998ee470f367c5b26e",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
-      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
-    },
-    {
       "id": "free-f96f4616e1fe159deb092d5ccbf04cd0ffd35e2e",
       "title": "Práctica Profesional – Contador",
       "company": "Empresas Agrotop",
@@ -3052,17 +2919,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_e2265a52410f086a0dcb71",
-      "title": "Se requieren Tens o Enfermeras/os",
-      "company": "Expertise Spa",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-requieren-tens-o-enfermeras-os-3918381",
-      "urlHashSha256": "e2265a52410f086a0dcb71a8684cc66e82a97a9d849af2fc45370c09ad971024"
     }
   ]
 }

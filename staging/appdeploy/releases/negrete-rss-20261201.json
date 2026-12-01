@@ -1,0 +1,44 @@
+{
+  "base_version": "1796124955946",
+  "files": [
+    {
+      "filename": "backend/public-source-verifier.ts",
+      "diffs": [
+        {
+          "from": "export function evaluatePublicJob(",
+          "to": "function negreteMunicipalCompetition(raw:string,url:string,source:string,now:number):PublicVerification|null {\n  const official=new URL(url);\n  if(official.hostname.replace(/^www\\./,'')!=='muninegrete.cl' || !/^\\/concurso-publico-[a-z0-9-]+\\/?$/.test(official.pathname))return null;\n  const pending:PublicVerification={status:'pending',reason:'municipal_competition_incomplete_evidence'};\n  const articles=[...raw.matchAll(/<article\\b[^>]*>([\\s\\S]*?)<\\/article>/gi)];\n  if(articles.length!==1)return pending;\n  const article=articles[0][1];\n  const heading=publicText(article.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i)?.[1]||'');\n  const title=heading.match(/^concurso p[uú]blico\\s*[-–—:]\\s*(.{8,150})$/i)?.[1]?.trim();\n  if(!title)return pending;\n  const body=publicText(visibleHtml(article));\n  const employer=body.match(/\\b(?:La )?(Ilustre Municipalidad de Negrete) informa la apertura del Concurso P[uú]blico\\b/i)?.[1];\n  if(!employer||!/planta (?:municipal|directiva)|escala municipal/i.test(body)||!/(?:para proveer el cargo de|provisi[oó]n del cargo de)\\s+/i.test(body))return pending;\n  const period=body.match(/plazo de postulaci[oó]n\\s*:\\s*desde el (\\d{1,2} de [a-z]+)(?: de (20\\d{2}))? hasta el (\\d{1,2} de [a-z]+ de (20\\d{2})),?\\s*a las (\\d{1,2}):(\\d{2})\\s*(?:horas|hrs)\\b/i);\n  const publishedStamp=[...raw.matchAll(/<meta\\b[^>]*>/gi)]\n    .find(tag=>attribute(tag[0],'property')==='article:published_time');\n  const published=socialSourceDate(publishedStamp&&attribute(publishedStamp[0],'content'));\n  const opens=period&&socialSourceDate(period[1]+' de '+(period[2]||period[4]));\n  const closingDay=period&&socialSourceDate(period[3]);\n  if(!period||!published||!opens||!closingDay||Number(period[5])>23||Number(period[6])>59)return pending;\n  const deadline=Date.parse(closingDay)+(Number(period[5])*60+Number(period[6]))*60000;\n  if(deadline<=Date.parse(opens)||Date.parse(published)>=deadline)return pending;\n  if(deadline<=now)return {status:'rejected',reason:'expired_deadline'};\n  if(Date.parse(opens)>now||Date.parse(published)>now)return {status:'pending',reason:'municipal_competition_not_yet_open'};\n  const decree=body.match(/bases aprobadas mediante Decreto Alcaldicio\\s+N[°º.]\\s*(\\d{1,7})\\b/i)?.[1];\n  if(!decree)return pending;\n  const bases=[...article.matchAll(/<a\\b[^>]*>/gi)].map(tag=>safePublicUrl(attribute(tag[0],'href'),url))\n    .filter(link=>{\n      if(!link)return false;\n      const target=new URL(link);\n      return target.protocol==='https:'&&target.hostname.replace(/^www\\./,'')==='muninegrete.cl'&&\n        /^\\/wp-content\\/uploads\\//.test(target.pathname)&&/\\/decreto[^/]*\\.pdf$/i.test(target.pathname)&&\n        new RegExp('(?:^|[^0-9])'+decree+'(?:[^0-9]|$)').test(target.pathname);\n    });\n  if(!bases.length)return pending;\n  return {status:'verified',reason:'municipal_competition_with_dated_official_bases',title,\n    company:employer,work_commune:'Negrete',work_location_verified:true,url,source,\n    source_published_at:published,valid_through:new Date(deadline).toISOString(),\n    application:url,verification_method:'official_municipal_html_evidence',validity_method:'explicit_deadline'};\n}\n\nexport function evaluatePublicJob("
+        },
+        {
+          "from": "  if (!job) return { status:'pending',reason:all.length?'ambiguous_jobposting':'structured_jobposting_missing' };",
+          "to": "  if(!job&&!all.length&&adapter.family==='local'){\n    const competition=negreteMunicipalCompetition(raw,finalUrl,adapter.name,now);\n    if(competition)return competition;\n  }\n  if (!job) return { status:'pending',reason:all.length?'ambiguous_jobposting':'structured_jobposting_missing' };"
+        }
+      ]
+    },
+    {
+      "filename": "backend/free-public-sources.ts",
+      "diffs": [
+        {
+          "from": "  const bootstrapSource=sources.find(source=>source.bootstrap);\n  const bootstrapState=bootstrapSource ? (await db.get<Stored>(SEEDS,[hash(bootstrapSource.key)],{ consistent:true }))[0] : null;",
+          "to": "  const bootstrapSources=sources.filter(source=>source.bootstrap);\n  const bootstrapStates=bootstrapSources.length?await db.get<Stored>(SEEDS,\n    bootstrapSources.map(source=>hash(source.key)),{consistent:true}):[];\n  const bootstrapSource=bootstrapSources.find((_,index)=>!bootstrapStates[index]);"
+        },
+        {
+          "from": "    const onboarding=Boolean(roots===0 && bootstrapSource && !bootstrapState);",
+          "to": "    const onboarding=Boolean(roots===0 && bootstrapSource);"
+        },
+        {
+          "from": "      for (const item of links.candidates) if (!seenPending.has(item.url)) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}",
+          "to": "      let onboardedLocal=0;\n      for (const item of links.candidates) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}\n        // A newly enabled local publisher gets bounded same-cycle checks even\n        // when its verified source URL was already waiting for a regular retry.\n        if (onboarding && localDiscoverySource(source) && onboardedLocal<3 &&\n            publicSourceAdapter(item.url)?.family==='local' && !documentManagedUrls.has(item.url)) {\n          state.pending=state.pending.filter(candidate=>candidate.url!==item.url);\n          state.priorityCandidates=[{url:item.url,source:source.name,priority:true,publisherPage:page.url},\n            ...state.priorityCandidates.filter(candidate=>candidate.url!==item.url)];\n          seenPending.add(item.url);\n          onboardedLocal++;\n          continue;\n        }\n        if(seenPending.has(item.url))continue;"
+        }
+      ]
+    },
+    {
+      "filename": "backend/index.ts",
+      "diffs": [
+        {
+          "from": "  result.push({ key:'negrete-feed',name:'Municipalidad de Negrete · novedades',url:'https://www.muninegrete.cl/feed/',territory:'Negrete',discoveryGroup:'local' });",
+          "to": "  result.push({ key:'negrete-feed',name:'Municipalidad de Negrete · novedades',url:'https://www.muninegrete.cl/feed/',territory:'Negrete',discoveryGroup:'local' });\n  result.push({ key:'negrete-concursos-feed',name:'Municipalidad de Negrete · concursos oficiales',url:'https://www.muninegrete.cl/?s=concurso+publico&feed=rss2',territory:'Negrete',discoveryGroup:'local',bootstrap:true });"
+        }
+      ]
+    }
+  ]
+}

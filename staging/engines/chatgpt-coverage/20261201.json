@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "source_id": "omil-lumaco",
+      "scan_wave": 1,
+      "url": "https://www.munilumaco.cl/",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "unsupported",
+      "evidence": "Portada accesible; noticias 26/11, sin extracción de afiches ni concursos"
+    },
+    {
+      "source_id": "omil-mulchen",
+      "scan_wave": 1,
+      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible por herramienta"
+    },
+    {
+      "source_id": "malleco7-ediciones",
+      "scan_wave": 1,
+      "url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "unsupported",
+      "evidence": "Índice accesible, edición 26/11; PDF no extraído"
+    },
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "url": "https://www.bne.gob.cl/ofertas",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "failed",
+      "evidence": "HTTP 404"
+    },
+    {
+      "source_id": "empleos-publicos",
+      "scan_wave": 1,
+      "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "blocked",
+      "evidence": "HTTP 403"
+    },
+    {
+      "source_id": "registry-omil-concepcion",
+      "scan_wave": 1,
+      "url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
+      "checked_at": "2026-12-01T13:04:41-03:00",
+      "status": "unsupported",
+      "evidence": "Página accesible con formularios generales, no fichas individuales"
+    }
+  ],
+  "discovery": []
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "chatgpt_territorial",
+  "batch_id": "chatgpt-20261201-ae8012d331767f8b5b",
+  "offers": [
+    {
+      "id_fuente": "cg_bef43ecfd4d8417f1770",
+      "cargo": "Prevencionista de Riesgos – Malleco",
+      "empresa": "Constructora",
+      "comunas": [
+        "Purén",
+        "Los Sauces",
+        "Traiguén"
+      ],
+      "ubicacion_trabajo": "Obras ubicadas en Purén, Los Sauces y Traiguén (Región de La Araucanía).",
+      "modalidad": "presencial",
+      "salario": null,
+      "url_original": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
+      "enlace_postulacion": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
+      "fecha_publicacion": "2026-11-02",
+      "fecha_descubrimiento": "2026-12-01",
+      "fecha_cierre": "2027-01-16",
+      "justificacion": "Corrección territorial del aviso existente Chiletrabajos 3924497. La descripción original especifica trabajo en las tres obras. Angol figura como ubicación del portal, ajena al lugar de ejecución en la descripción. Mantener la ficha y su cierre original.",
+      "url_canonica": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
+      "hash_url_sha256": "bef43ecfd4d8417f1770e7caa761d4c2f34a69613fde842f953a77ae69568c86"
+    }
+  ]
+}

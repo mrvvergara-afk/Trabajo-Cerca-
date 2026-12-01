@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "chatgpt_territorial",
+  "batch_id": "chatgpt-20261201-201e8b16e0fbd96521",
+  "offers": [
+    {
+      "id_fuente": "cg_c1480c499212dd939011",
+      "cargo": "Jefe de Mantención, Nacimiento - Biobío (Serv. Plantas Forestales)",
+      "empresa": "Protea Ltda",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "ubicacion_trabajo": "Nacimiento, Región del Biobío, Chile",
+      "modalidad": "no_informada",
+      "salario": null,
+      "url_original": "https://www.trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales",
+      "enlace_postulacion": "https://www.trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales",
+      "fecha_publicacion": "2026-10-29",
+      "fecha_descubrimiento": "2026-12-01",
+      "fecha_cierre": "2026-12-28",
+      "justificacion": "Ficha individual de Trabajando.com revisada el 1 de diciembre. El verificador de producción confirmó el cargo, la consultora reclutadora, el lugar de trabajo en Nacimiento, el plazo del 28 de diciembre y el enlace de postulación.",
+      "url_canonica": "https://trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales",
+      "hash_url_sha256": "c1480c499212dd939011956c84c22cf5adb11d3e0218212e7c092baddbd77e72"
+    }
+  ]
+}

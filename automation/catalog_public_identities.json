@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-01T11:37:39+00:00",
+  "generated_at": "2026-12-01T20:53:22+00:00",
   "complete": true,
-  "totalItemsReported": 266,
-  "jobIdentityCount": 264,
+  "totalItemsReported": 265,
+  "jobIdentityCount": 263,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 108,
-  "outside12CommuneScopeCount": 156,
+  "visibleIn12CommunesCount": 109,
+  "outside12CommuneScopeCount": 154,
   "pagesChecked": 12,
-  "fingerprint": "2b73e44d1976c39e719e2c0ee034e115aecde3cf10b2532bbcc1c53df7ac7124",
+  "fingerprint": "c8705bb2ff2c64e802a79b88ab84bed1ea6de11021c59781dc011aa0a5295946",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -300,15 +300,16 @@
       "urlHashSha256": "59f89cfcb0067637f4c9f26568b22557297630a75b410789b3ea75bca3731edc"
     },
     {
-      "id": "5261274a-80e4-436b-b228-500120c49827",
-      "title": "Asistente de Recursos Humanos y Adm (Reemplazo Pre y Post Natal)",
-      "company": "SOCIEDAD DE TRANSPORTES LLICO LTDA",
+      "id": "50a280a4-8992-4957-9906-251ea7a4546c",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
+      "company": "portal.chiletrabajos.cl",
       "workCommunes": [
+        "Lumaco",
         "Temuco"
       ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-y-adm-reemplazo-pre-y-post-natal-3901379",
-      "urlHashSha256": "e13dfc7db7e6472e9b2554fc0f78f969a543cbc04913e8fc47075c726e6fcab2"
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
     },
     {
       "id": "571a8eed-a8b3-41af-b300-aa9a3dbc0d19",
@@ -421,17 +422,6 @@
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
     },
     {
-      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
-    },
-    {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
       "title": "Promotora 20 horas - Traiguén",
       "company": "Confidencial",
@@ -507,29 +497,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
       "urlHashSha256": "f7ac616ee38e5e08c8c11cce055740d99339032dc07e1cf5d6081c05c15df72c"
-    },
-    {
-      "id": "a08a77a7-c79b-4344-8fe4-b46020ec3477",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
-      "company": "portal.chiletrabajos.cl",
-      "workCommunes": [
-        "Lumaco",
-        "Temuco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
-    },
-    {
-      "id": "a2b3938a-bca6-410d-b222-e64afe7592a9",
-      "title": "Supervisor Técnico de Obra - Mulchén",
-      "company": "Aguas Andinas",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
-      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "a622a4cb-91b4-4810-adc0-e5e19b1e2f6e",
@@ -686,6 +653,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/3915323",
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
+    },
+    {
+      "id": "chatgpt_3923364",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "chatgpt_3923758",
@@ -941,6 +919,17 @@
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
     },
     {
+      "id": "chatgpt_d_4c599ad95a20501aa8c8",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "chatgpt_d_5241af5f68d396e67450",
       "title": "Vendedor Terreno - ANGOL",
       "company": "Distribuidora consumo masivo",
@@ -950,6 +939,28 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
       "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
+    },
+    {
+      "id": "chatgpt_d_561f393870110fb67e2a",
+      "title": "Técnico Telecomunicaciones - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
+      "id": "chatgpt_d_5c980138c7556d6f7de9",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -974,17 +985,6 @@
       "urlHashSha256": "620cf34a98c6cd18c9846c605f07a7b23e2538e3a8c0558bc1e9935da98a8b60"
     },
     {
-      "id": "chatgpt_d_719dc82e84eb93a138d9",
-      "title": "Asesor/a de Socias Rural en Angol (Malleco) (Trabajador/a, Técnico social?",
-      "company": "Fondo Esperanza",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",
-      "urlHashSha256": "719dc82e84eb93a138d9e19951aa4e068daa4e0b708ab886e78d1721e8311d2c"
-    },
-    {
       "id": "chatgpt_d_72a6ff236aed32072a0c",
       "title": "Líder de Procesos y Calidad - Nacimiento",
       "company": "CMPC",
@@ -996,6 +996,17 @@
       "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
     },
     {
+      "id": "chatgpt_d_897ecd5eaa571cd80e36",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
+    },
+    {
       "id": "chatgpt_d_910ceee091936904696e",
       "title": "Analista de Vibraciones - Mininco, Planta Plywood",
       "company": "CMPC",
@@ -1005,6 +1016,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "urlHashSha256": "067853b43b95b63f22f40a1ca0a97d1f5e62eea9649b71f2267657c3b2931869"
+    },
+    {
+      "id": "chatgpt_d_9e173e643c73999fa7f6",
+      "title": "Se buscan enfierradores Nacimiento",
+      "company": "Constructora aljo",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
+      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
     },
     {
       "id": "chatgpt_d_ac99dfccf73d73c896ac",
@@ -1082,6 +1104,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-rubro-celulosa-collipulli-3933145",
       "urlHashSha256": "b82587f333519896e835a1b4fbac447b7f727b2ce8ac259e20ff1aaf29bc5f67"
+    },
+    {
+      "id": "chatgpt_d_c3271f36e2e4551bc026",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
@@ -1192,6 +1225,17 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/encargado-a-de-sala-nacimiento-formato-superbodega-acuenta-walmart-chile-s.a.-1118349826.html",
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
+    },
+    {
+      "id": "e84d3815-1a88-49ee-9ad4-a52aebf3e293",
+      "title": "Supervisor Técnico de Obra - Mulchén",
+      "company": "Aguas Andinas",
+      "workCommunes": [
+        "Mulchén"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
+      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "eb54af21-eccd-4e3c-ace2-d06da87235c3",
@@ -1326,17 +1370,6 @@
       "urlHashSha256": "50357b25d2ea74fd81ddf6a06744f5861638ef73df45d4f6e8ede64c0b46f2c1"
     },
     {
-      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
-    },
-    {
       "id": "free-0e04eb3bd57991d9c616eec3ab5bde90d5eda964",
       "title": "Vendedora - Part-Time - Temuco",
       "company": "LORENZO DI PONTTI",
@@ -1357,17 +1390,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -1524,15 +1546,15 @@
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
     },
     {
-      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
+      "id": "free-2ee12fa1a047c31a5c2e43334d1e0f7718ec2439",
+      "title": "Asesor/a de Socias Rural en Angol (Malleco) (Trabajador/a, Técnico social?",
+      "company": "Fondo Esperanza",
       "workCommunes": [
-        "Nacimiento"
+        "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
+      "url": "https://chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",
+      "urlHashSha256": "719dc82e84eb93a138d9e19951aa4e068daa4e0b708ab886e78d1721e8311d2c"
     },
     {
       "id": "free-2fcd588aae3ba3abc69163cb1d98623ced600cfc",
@@ -1621,17 +1643,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "urlHashSha256": "5813016bef2debcf1ea2421697427dbf282df73bcfeb9e53bb61c863626fd688"
-    },
-    {
-      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -1753,17 +1764,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/operador-de-produccion-3914756",
       "urlHashSha256": "e31caf6da07a16c32a52e57d04db1f8626b1916257c190de75e2d8e1fd9d6971"
-    },
-    {
-      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
     },
     {
       "id": "free-4ce3e39af3dfe15996b0a91c160c8d2dc9f61516",
@@ -1997,17 +1997,6 @@
       "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
     },
     {
-      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
-    },
-    {
       "id": "free-7d65d64b41320c2ca4a3b5f8f2eb73a49316f8ca",
       "title": "Relator para curso de Producción de Miel en la comuna de Mulchén",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -2039,6 +2028,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/auditor-a-relator-a-de-calidad-e-inocuidad-alimentaria-angol-3916578",
       "urlHashSha256": "46607b264d4d83a176c340afd3211484ac27b1957bf7f57c04e52b3afe7d3a98"
+    },
+    {
+      "id": "free-8339f0a5178b4ef50000092d238bed809f293c94",
+      "title": "DIRECTOR(A) DE CONTROL MUNICIPAL",
+      "company": "Ilustre Municipalidad de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://muninegrete.cl/concurso-publico-directora-de-control-municipal",
+      "urlHashSha256": "8339f0a5178b4ef50000092d238bed809f293c945fd7f31467e1db4af46d0056"
     },
     {
       "id": "free-84c3c18aea14211804157a07a1c64ed936a16c66",
@@ -2184,17 +2184,6 @@
       "urlHashSha256": "aa2f9fbf6d3ed4869ac8bd04ee6fdf5a775b957aa3f19490d21d017ac183a4cb"
     },
     {
-      "id": "free-9e173e643c73999fa7f6e52332a957d0834d0b45",
-      "title": "Se buscan enfierradores Nacimiento",
-      "company": "Constructora aljo",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
-      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
-    },
-    {
       "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",
       "title": "Práctica Profesional Ingeniero Mecánico Automotriz Los Angeles",
       "company": "Coseche",
@@ -2316,17 +2305,6 @@
       "urlHashSha256": "5ba17866f0d970e3241b156ff7e6cf381f2e87ade67c47baec40a5c83a46efc4"
     },
     {
-      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2402,6 +2380,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/relator-prevencionista-de-riesgos-temuco-3215730",
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
+    },
+    {
+      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",
@@ -2525,22 +2514,13 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
-    },
-    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
       "workCommunes": [
-        "Angol"
+        "Los Sauces",
+        "Purén",
+        "Traiguén"
       ],
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
@@ -2822,17 +2802,6 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
-      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
-    },
-    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2842,17 +2811,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/asistente-de-marketing-3923593",
       "urlHashSha256": "a15262614b60cef684f3630f71738450f2ab33b9c63114c6e76ccd7c780322b9"
-    },
-    {
-      "id": "free-fe0f7b5ef05052b6e7cfbe631535551e6df262cd",
-      "title": "Mercaderista Temuco",
-      "company": "Empresas Agrotop",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/mercaderista-temuco-3926574",
-      "urlHashSha256": "d1e4baee4379f228b815b7fe391fae66f15f94386880346bf9c1463892c36b4f"
     },
     {
       "id": "omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
@@ -2919,6 +2877,39 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
+      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
+    },
+    {
+      "id": "tcq_fd6f3d91033632ce9dbcc5",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

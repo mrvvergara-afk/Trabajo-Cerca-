@@ -30,7 +30,7 @@
     "Coihue": "Negrete",
     "Coigüe": "Negrete"
   },
-  "count": 143,
+  "count": 144,
   "sources": [
     {
       "key": "indeed-Angol",
@@ -1422,9 +1422,17 @@
       "kind": "public_registry_extension",
       "provider": "source_defs",
       "scan_wave": 4
+    },
+    {
+      "key": "brayben-chiletrabajos-ofertas",
+      "name": "Brayben · portal empresarial de ofertas",
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/ofertas",
+      "territory": "Nacimiento, Mulchén, Collipulli / Mininco",
+      "kind": "local_institutional",
+      "scan_wave": 0
     }
   ],
-  "version_note": "Cobertura complementada con SOURCE_DEFS del catálogo de fuentes en backend/index.ts. Fuentes de descubrimiento sin URL pública requieren búsqueda externa verificable; no clasificarlas como consultadas cuando solo estén registradas. 2026-11-26: Temuco y Los Ángeles son complementarias y fuentes de descubrimiento principal; no mezclar catálogos.; 2026-11-30: Opción Empleo e Indeed tienen objetivos separados; conservar endpoints y distinguir bloqueo de ausencia de vacantes. No usar API de editor como extracción masiva ni fuentes sin permiso.",
+  "version_note": "Cobertura complementada con SOURCE_DEFS del catálogo de fuentes en backend/index.ts. Fuentes de descubrimiento sin URL pública requieren búsqueda externa verificable; no clasificarlas como consultadas cuando solo estén registradas. 2026-11-26: Temuco y Los Ángeles son complementarias y fuentes de descubrimiento principal; no mezclar catálogos.; 2026-11-30: Opción Empleo e Indeed tienen objetivos separados; conservar endpoints y distinguir bloqueo de ausencia de vacantes. No usar API de editor como extracción masiva ni fuentes sin permiso.; 2026-12-01: Brayben se incorpora como fuente empresarial directa y objetivo de búsqueda territorial. No inferir comuna por sede del reclutador. Feed laboral RSS anunciado, lectura XML pendiente de validar.",
   "discovery_targets": [
     {
       "key": "motor-tavily",
@@ -1946,6 +1954,18 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
+      ],
+      "access": "public_search_or_external_evidence_required"
+    },
+    {
+      "key": "brayben-contratista-territorial",
+      "name": "Brayben · búsqueda empresarial y avisos públicos por lugar real de trabajo",
+      "mode": "discovery",
+      "status": "active",
+      "territories": [
+        "Nacimiento",
+        "Mulchén",
+        "Collipulli"
       ],
       "access": "public_search_or_external_evidence_required"
     }

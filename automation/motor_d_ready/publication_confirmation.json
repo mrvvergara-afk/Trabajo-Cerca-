@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-11-30T23:29:12.070853+00:00",
+  "checked_at": "2026-12-01T12:23:53.530153+00:00",
   "feed_complete": true,
-  "feed_rows": 298,
+  "feed_rows": 266,
   "indexed_batches": 39,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 72,
-  "source_confirmed": 64,
+  "source_confirmed": 62,
   "semantic_only": 0,
-  "not_found": 7,
+  "not_found": 9,
   "expired_not_expected": 1,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
@@ -22,7 +22,9 @@
         "Purén"
       ],
       "catalog_work_communes": [
-        "Angol"
+        "Purén",
+        "Los Sauces",
+        "Traiguén"
       ],
       "status": "catalog_territory_mismatch"
     },
@@ -74,9 +76,9 @@
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
       "historically_quarantined": false,
       "offer_count": 6,
-      "source_confirmed": 6,
+      "source_confirmed": 5,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -155,9 +157,9 @@
       "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
       "historically_quarantined": false,
       "offer_count": 4,
-      "source_confirmed": 4,
+      "source_confirmed": 3,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -415,6 +417,18 @@
   ],
   "unresolved_active_batches": [
     {
+      "id_fuente": "d_ddad4ab0c134985d4f9c",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963",
+      "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_930e3ffa3ba2344bd643",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
+      "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
+      "status": "not_found_in_complete_feed"
+    },
+    {
       "id_fuente": "d_e0f58afad664f8f2609d",
       "url_original": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-de-atencion-al-usuario-jornada-nocturna-call-center-42hrs-3907745",
       "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
@@ -458,6 +472,6 @@
     }
   ],
   "previously_flagged_resolved": 0,
-  "previously_flagged_still_pending": 4,
+  "previously_flagged_still_pending": 0,
   "prior_pending_resolution": []
 }

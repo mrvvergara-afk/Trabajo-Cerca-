@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-11-30T22:30:29+00:00",
+  "generated_at": "2026-12-01T02:59:49+00:00",
   "complete": true,
-  "totalItemsReported": 303,
-  "jobIdentityCount": 299,
+  "totalItemsReported": 281,
+  "jobIdentityCount": 277,
   "nonJobItemsExcluded": 4,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 116,
-  "outside12CommuneScopeCount": 183,
+  "visibleIn12CommunesCount": 113,
+  "outside12CommuneScopeCount": 164,
   "pagesChecked": 12,
-  "fingerprint": "65cc3786542fdc7f5516995a65ee0ffbeb2f04a6387f87c8c1ba84f0e23aca98",
+  "fingerprint": "25188a9ae190a4a160b16f57a1a121892a150831618f2d86d45d806c1b91f610",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -1029,17 +1029,6 @@
       "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
-      "id": "chatgpt_d_56d079ed0f37b488c6d6",
-      "title": "Ejecutivo/a Atención a Usuarios, 42hrs, Call Center  Presencial",
-      "company": "Empresa de tecnología e",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-a-atencion-a-usuarios-42hrs-call-center-presencial-3907748",
-      "urlHashSha256": "56d079ed0f37b488c6d6a3d44d0419ac5d8b96848244efa95fadf9dc54104acb"
-    },
-    {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
       "title": "PREVENCIONISTA",
       "company": "MAESTRANZA",
@@ -1271,17 +1260,6 @@
       "urlHashSha256": "0228c36affcb1a1dc883bfabfd613dc91b1c7fda131e25398c651bf025e4f9fa"
     },
     {
-      "id": "chatgpt_d_e0f58afad664f8f2609d",
-      "title": "Ejecutivo/a de Atención al Usuario Jornada Nocturna,  Call Center 42hrs",
-      "company": "Empresa de tecnología e",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-a-de-atencion-al-usuario-jornada-nocturna-call-center-42hrs-3907745",
-      "urlHashSha256": "e0f58afad664f8f2609d5094f3e14b972dc0d98e6493920bd4cd3bddaeab644c"
-    },
-    {
       "id": "chatgpt_d_e98b7b6f8f92dd4d7059",
       "title": "Jefe de Ventas Pt 18hrs - Collipulli",
       "company": "abc",
@@ -1358,17 +1336,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/reemplazo-secretaria-o-contable-aft-pf-ercilla-3849478",
       "urlHashSha256": "cafadb8a86d09015704899fe1b3bfa7e244809699b634891936c93c1d9934c70"
-    },
-    {
-      "id": "e84d3815-1a88-49ee-9ad4-a52aebf3e293",
-      "title": "Supervisor Técnico de Obra - Mulchén",
-      "company": "Aguas Andinas",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
-      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "eb54af21-eccd-4e3c-ace2-d06da87235c3",
@@ -1525,17 +1492,6 @@
       "urlHashSha256": "b5b1ebab30947cdaa04247f281ce5474ebea298e7cbd6ad54068f720f96d4014"
     },
     {
-      "id": "free-0f2015ac693e686510b4ae9ced6f7e6376052694",
-      "title": "Auxiliar Multifuncional de Local Gastronómico",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-multifuncional-de-local-gastronomico-3930623",
-      "urlHashSha256": "0695cf30a46b6c296c1c69e41270854ae5dcce589b861dd2b6829e0631d34b8d"
-    },
-    {
       "id": "free-118da0dc534468acd1eef89dea1c5ac9927f8b2c",
       "title": "Jefe(a) de Sucursal - Los Ángeles",
       "company": "Sur Talent",
@@ -1690,17 +1646,6 @@
       "urlHashSha256": "f36ac8f4fffee910321498d1ca6287d24c69f64502da73b3be8a8af70be9df81"
     },
     {
-      "id": "free-2729f9071b77807f924989d2dfd60e0d28712739",
-      "title": "VENDEDOR FULL 42 HORAS TIENDA BLACK TEMUCO",
-      "company": "BUBBA CHILE SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-full-42-horas-tienda-black-temuco-3929168",
-      "urlHashSha256": "c6ac1e16ddae283ead12133f5728cded3356a945fb3690afb6c71fa84ccc409d"
-    },
-    {
       "id": "free-2853b50483103a35fb7c08bc8c9be59ce464c09c",
       "title": "Se busca relator de curso producción de miel y otros productos de la colmena",
       "company": "Prestación de servicios de capacitación limitada",
@@ -1710,17 +1655,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-relator-de-curso-produccion-de-miel-y-otros-productos-de-la-colmena-3937307",
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
-    },
-    {
-      "id": "free-2ab829531399dcad15901450a0b68f786ca996a6",
-      "title": "VENDEDOR PT 20 BLACK TEMUCO (SAB Y DOM)",
-      "company": "BUBBA CHILE SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-pt-20-black-temuco-sab-y-dom-3929170",
-      "urlHashSha256": "54148f25599b73ef97406b6c532083f0addc25837dc0e05de5ea0ea2cfc48064"
     },
     {
       "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
@@ -1822,17 +1756,6 @@
       "urlHashSha256": "5813016bef2debcf1ea2421697427dbf282df73bcfeb9e53bb61c863626fd688"
     },
     {
-      "id": "free-3e7843cd840ec7cbe08b8922035353907fd1622c",
-      "title": "Bodeguero/a Plan Navidad Preunic Angol",
-      "company": "Preunic",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963",
-      "urlHashSha256": "ddad4ab0c134985d4f9c80bb0590c015df61885c539e8b211dbd0f5314f6f4db"
-    },
-    {
       "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
       "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
       "company": "Empresa de alimentos",
@@ -1864,17 +1787,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/ito-civil-bodega-y-o-logistica-3927903",
       "urlHashSha256": "ccd4e9398872c0d9ba33b060ef4a9134affcc5a732ffc3b91dd034cb2c0a012d"
-    },
-    {
-      "id": "free-40aa0ea3d7133b2bf2dd3e94390954b997828cc0",
-      "title": "Topógrafo/a de Obra",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/topografo-a-de-obra-3927895",
-      "urlHashSha256": "486046cdbedd9d4ca3aff4b37ab55aabaeaba468e89019d8b2a5f252e865961b"
     },
     {
       "id": "free-4181a021061ccc502963290b3ddb8d8309458a44",
@@ -1998,17 +1910,6 @@
       "urlHashSha256": "8ecdb2f07ce6c0942679c24fd76af7919ac1081a3b135ea1446a38d016dbc312"
     },
     {
-      "id": "free-4db422e5e4d5a3f4a9e556a53d0319235e6ba31b",
-      "title": "Vendedora Part Time - Apertura Raindoor Temuco",
-      "company": "Raindoor",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedora-part-time-apertura-raindoor-temuco-3930167",
-      "urlHashSha256": "4965523342589638a2a8065c7b90638a3555719f57374d734627784ac4d318e7"
-    },
-    {
       "id": "free-4e760612815c1dc9ee587e7b8e55cbc90506f446",
       "title": "SUBJEFE DE TIENDA PORTAL TEMUCO",
       "company": "EMPRESA DE RETAIL - MARCA INTERNACIONAL / VESTUARIO",
@@ -2042,26 +1943,15 @@
       "urlHashSha256": "a076cf5993fd714ea4f39f417025ea4bd4b458315911d23c4571811994b4da9e"
     },
     {
-      "id": "free-5656d92711f693c876be6cdbdac3e750a380c782",
-      "title": "Bodeguero/a Plan Navidad Preunic Temuco",
-      "company": "Preunic",
+      "id": "free-54e528da7db786668f2bd60d615ac3f03624ce38",
+      "title": "Supervisor Técnico de Obra - Mulchén",
+      "company": "Aguas Andinas",
       "workCommunes": [
-        "Temuco"
+        "Mulchén"
       ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-temuco-3928804",
-      "urlHashSha256": "a9d14104d73d8fbec52114bd30759a1feebc936aafd1c44e76225b565a7210a1"
-    },
-    {
-      "id": "free-57d40649fd8c5326cc4a66c29810776ed2c97e0c",
-      "title": "TEM vendedor(a) chocolatería",
-      "company": "Empresa del rubro chocolateria",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tem-vendedor-a-chocolateria-3929181",
-      "urlHashSha256": "ca0ae5c67c40059120cc97d3cfcff517db62294855a0ddde3d4f46c23ea97f2f"
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
+      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "free-589441136ce7e47f314798250dbee5583189fbff",
@@ -2174,17 +2064,6 @@
       "urlHashSha256": "7616a16b4580c23f37813e7b37da0356b7a5fd5a6ba0b3ab536583cb5c822df7"
     },
     {
-      "id": "free-67cea1bc5690aa00b96f4fed15774a4e18296b67",
-      "title": "Apoyo de Temporada / MacOnline Los Angeles",
-      "company": "MacOnline",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/apoyo-de-temporada-maconline-los-angeles-3924065",
-      "urlHashSha256": "fc6fce461b315a8ecf8e01ac0877171e864f602bb19ac8e9fdb03b19b9a45ace"
-    },
-    {
       "id": "free-6dbc0516755d0b8d9088692610f1efcdae019f8e",
       "title": "Bodeguero con licencia clase D y B",
       "company": "Bomcort",
@@ -2262,17 +2141,6 @@
       "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
     },
     {
-      "id": "free-785a3730db5fa95e7e0725857969d6bde132fd04",
-      "title": "Operador de Grua Horquilla - Temuco",
-      "company": "Samex",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-de-grua-horquilla-temuco-3927130",
-      "urlHashSha256": "71ede1e9e98142407b97786cdedc9656dbed51b18a268e80db5ac8ff34cb90cc"
-    },
-    {
       "id": "free-7d65d64b41320c2ca4a3b5f8f2eb73a49316f8ca",
       "title": "Relator para curso de Producción de Miel en la comuna de Mulchén",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -2282,17 +2150,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-produccion-de-miel-en-la-comuna-de-mulchen-3919935",
       "urlHashSha256": "c35447ee4e93ab932100be9c56897e6b054ef631cfc0e7d4d765ec0f3080b956"
-    },
-    {
-      "id": "free-7d73f9e27f8a2f927c00390c596abb3956496f43",
-      "title": "Administrativo/a de Operaciones (Inclusivo / Ley 21.015)",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/administrativo-a-de-operaciones-inclusivo-ley-21015-3929537",
-      "urlHashSha256": "d5ca7675e4a6e50d96e7a5d515018d8d133e3d009deb1c708641d52b509e9a27"
     },
     {
       "id": "free-7d9002fc82ee5430a18e72cc311a116fae5bf04d",
@@ -2350,17 +2207,6 @@
       "urlHashSha256": "c65411e81a245bf374540379a905abcc05d8722654d459899996f5f30c4e762f"
     },
     {
-      "id": "free-878ae593fd95de6b3867a0a8eecd01a6d6db0001",
-      "title": "Técnico Mecánico Automotriz",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-mecanico-automotriz-3930190",
-      "urlHashSha256": "844dab9c3f10b64845bd093062eaf54a4e390401bb0f01a0a2006e7c5d80f3ff"
-    },
-    {
       "id": "free-89b1c8e6654b1eb3404249ba5ac24a709966c03d",
       "title": "Personal toma de Inventario/Victoria-Traiqguén",
       "company": "Cultivasp",
@@ -2405,17 +2251,6 @@
       "urlHashSha256": "9382b470caba721d619e47165dcde36926fcb1ee760f6793cb84d5f7353483e4"
     },
     {
-      "id": "free-9336270e82ca8490f76485b909927958c6cdc7eb",
-      "title": "Encargado/a de Marketing y Apoyo Administrativo - Maquinaria de Taller Mecánico",
-      "company": "Importadora JAK",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-a-de-marketing-y-apoyo-administrativo-maquinaria-de-taller-mecanico-3625881",
-      "urlHashSha256": "0a0a9d575287b0090bb3261579896e5c60e9ca0ae3539af828b857ad552a759d"
-    },
-    {
       "id": "free-953ee9b2538f1dffc90bee2b78886034af50c080",
       "title": "FISCALIZADOR TECNICO DE OBRAS (FTO)",
       "company": "INSPECCIONES ILDYGARDY EIRL",
@@ -2458,17 +2293,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/analista-de-recursos-humanos-3924424",
       "urlHashSha256": "8d1b1eed509b409f7b76bd4dd9bd25d7d30dcdb428214e83e3b4468e4333d078"
-    },
-    {
-      "id": "free-9991b10c9353ab1e6bd9819d5a7cc4ed1c66dc2d",
-      "title": "Tecnico en Control de plagas",
-      "company": "COMERCIAL SUR SERVICE",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-control-de-plagas-3923829",
-      "urlHashSha256": "78bfba553b25161a25c9aa75def27d3c511e1acc28482b2eeab1dc3bb1b12054"
     },
     {
       "id": "free-9af7ee1007ba3da28e4085e68d72075edac038bf",
@@ -2867,28 +2691,6 @@
       "urlHashSha256": "c7e2239343ef6bb6129e2a8d436406bb50a23f8fccd5ed7524d2ff19485a13b7"
     },
     {
-      "id": "free-d31ce2a2ed22025a9be370b954ab8de150deb128",
-      "title": "TECNÓLOGO/A MÉDICO ÓPTICA KARUN TEMUCO",
-      "company": "Karun Chile SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnologo-a-medico-optica-karun-temuco-3925239",
-      "urlHashSha256": "782b8f30340b7cdabe814a010ee5454a64210aa95f5e322d372c2caeaaa02e28"
-    },
-    {
-      "id": "free-d374d994f62739ad51a785d9df82762fd2b41791",
-      "title": "Técnico Terreno en Telecomunicaciones - Los Angeles.",
-      "company": "Icetel",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-terreno-en-telecomunicaciones-los-angeles-3916315",
-      "urlHashSha256": "0cdf7579b0c806e38ee2c165888d3bd9cebc3bbc9ea5f3d0b4ed3de77d26d9b9"
-    },
-    {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
       "title": "Jefe de Línea - Temuco",
       "company": "Empresa Distribuidora e Importadora",
@@ -2920,17 +2722,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
-    },
-    {
-      "id": "free-d944864a2813a0335a76e245fa502fec10f0c92a",
-      "title": "VENDEDOR PT 30 HORAS TIENDA BLACK TEMUCO",
-      "company": "BUBBA CHILE SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-pt-30-horas-tienda-black-temuco-3929169",
-      "urlHashSha256": "207e41d31b07243daae0b239785fe0bc01b8333b8eff9bf0f8d93ee77bf13213"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
@@ -3065,17 +2856,6 @@
       "urlHashSha256": "36827e812c7525574cc27bccd88b90e01ce78dbcb33917e2b4842cab8851b0f7"
     },
     {
-      "id": "free-f10ae1d1dfdd665e6d7f1089d9ab9749fcdb5e18",
-      "title": "Técnico en Enfermería Nivel Superior - TEMUCO",
-      "company": "Home Assistance",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-enfermeria-nivel-superior-temuco-3928170",
-      "urlHashSha256": "9c6ab303db524d59a07af1758bfa44fd996592df22f4af4c4358f41b39a6c6cf"
-    },
-    {
       "id": "free-f4a9367901c1c67c257b9abc39b5791be0c9e45f",
       "title": "Jefe de Turno",
       "company": "Planta Productiva",
@@ -3085,17 +2865,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-de-turno-3916332",
       "urlHashSha256": "9fbab0f5376da68e8929c8428159346d22a798d19b0448a23da9d485a2bc9cd5"
-    },
-    {
-      "id": "free-f4ca8408c84d12c902c044855fca0f5f1be24622",
-      "title": "ENCARGADO/A DE RECURSOS HUMANOS",
-      "company": "GRUPO ASA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-a-de-recursos-humanos-3925883",
-      "urlHashSha256": "35e20ff7e2c9edfe99b531c57f1cea005afdb5281325ce25e4f62be941c40615"
     },
     {
       "id": "free-f5c8572c925bdfde37c54473ee50373f9ac1e89b",
@@ -3173,17 +2942,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/practica-profesional-contador-3929338",
       "urlHashSha256": "3faaf7692028fa4b6c6dbb9c8187679edc10cbf6bf73290104f2d4efa21ec964"
-    },
-    {
-      "id": "free-fcb8f7d250282e646018f5fdef51552e1edcb942",
-      "title": "Operador/a de Monitoreo Junior (Inclusivo / Ley 21.015)",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-a-de-monitoreo-junior-inclusivo-ley-21015-3929570",
-      "urlHashSha256": "a0efcafabfadbbdad3f8b9aaa94d1f9f86c57974d0fbf5b0a22810c3edf53812"
     },
     {
       "id": "free-fd4be2d984eeb293eae095a9c3819eb8b9a3df02",

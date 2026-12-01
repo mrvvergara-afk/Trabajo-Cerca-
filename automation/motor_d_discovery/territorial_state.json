@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-01T08:36:50.100833-03:00",
+  "last_run": "2026-12-01T18:26:20.705848-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13602,6 +13602,42 @@
       "first_seen": "2026-12-01T08:36:50.100833-03:00",
       "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0eaf39364e1112051c1505",
       "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "57a435494411d1235b2d": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-con-os10-al-dia-o-spd-chiguayante-3086450.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "55c664afc77102a58120": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-seguridad-efe-4x4-chillan-turno-nocturno-610000-liquidos-3086447.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "34d20dc17957a9a684f3": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0ec8a26be77bb3c0ab823b",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "03a47bf3f20985f7a374": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
+      "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "d51d016017c6463655ac": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-asesor-administrativo-del-contrato-renaico-3941867",
+      "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "cfb903b68647af4f8f04": {
+      "first_seen": "2026-12-01T18:26:20.705848-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-jefe-de-la-asesoria-aif-renaico-3941861",
+      "source": "Motor A · ficha original a verificar",
       "commune": null
     }
   }

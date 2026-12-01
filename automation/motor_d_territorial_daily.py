@@ -218,11 +218,16 @@ def dates_in(soup):
 def links_from(soup,base,limit=35):
     origin=urlsplit(base).hostname
     output={}
+    mipleo_index=origin in ("mipleo.cl","www.mipleo.cl")
     # Include deep links in large indices; rotation then visits them across
     # scheduled runs. The old first-500 cutoff starved later jobs forever.
     for tag in soup.select("a[href]")[:3000]:
         url=safe_link(tag.get("href",""),base,origin)
         if not url:continue
+        if mipleo_index and not re.fullmatch(
+                r"/ofertas-de-trabajo/oferta-de-trabajo-en-(?:araucania|biobio)/[^/]+-\d+\.html",
+                urlsplit(url).path,re.I):
+            continue
         title=" ".join(tag.stripped_strings)[:180]
         if len(title)<6 or NOT_LINK.fullmatch(title) or not TERMS.search(title+" "+urlsplit(url).path.replace("-"," ")):continue
         # El índice municipal puede decir CERRADA aunque la ficha individual antigua diga ABIERTA.
@@ -251,7 +256,8 @@ def genuine_worksite_commune_mention(clause, commune, match):
     # \"Nueva Victoria\" is a mining site in northern Chile.
     # \"Victoria's Secret\" is a retail brand, not a worksite.
     return not (
-        re.search(r"\bnueva\s+$", before) or
+        re.search(r"\b(?:nueva|la)\s+$", before) or
+        re.match(r"\s*[,]?\s*(?:comuna (?:de )?)?(?:la granja|santiago)\b", after) or
         re.match(r"\s*['’´]?s\s+secret\b", after, re.I)
     )
 

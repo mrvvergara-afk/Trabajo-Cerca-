@@ -244,8 +244,10 @@ export async function directChatGPTImport(body:unknown){
           const oldSites=Array.isArray(old.workCommunes)?old.workCommunes as string[]:[];
           const validOldSites=oldSites.length===publicSites.length &&
             oldSites.every(c=>publicSites.includes(c));
-          const validDeadline=!old.sourceValidThrough ||
-            Date.parse(String(old.sourceValidThrough)+'T23:59:59-03:00')>=Date.now();
+          const sourceDeadline=String(old.sourceValidThrough||'');
+          const deadlineAt=Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(sourceDeadline)
+            ? sourceDeadline+'T23:59:59-03:00' : sourceDeadline);
+          const validDeadline=!sourceDeadline || deadlineAt>=Date.now();
           if(validOldSites && validDeadline){
             const {id:_currentId,...rest}=old;
             const updated={...rest,workCommunes:x.comunas,

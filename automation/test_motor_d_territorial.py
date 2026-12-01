@@ -4,6 +4,16 @@ from bs4 import BeautifulSoup
 import motor_d_territorial_daily as engine
 
 class TerritorialSafetyTests(unittest.TestCase):
+    def test_mipleo_spends_detail_budget_only_on_target_region_job_links(self):
+        page=BeautifulSoup('''
+            <a href="/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/operario-123.html">Operario Taltal</a>
+            <a href="/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operario-victoria-456.html">Operario Victoria</a>
+            <a href="/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-nacimiento-789.html">Operario Nacimiento</a>
+            <a href="/ofertas-de-trabajo/en-araucania/">Empleos en Araucanía</a>
+        ''','html.parser')
+        links=engine.links_from(page,'https://www.mipleo.cl/ofertas-de-trabajo/',limit=2)
+        self.assertEqual([label for _,label,_ in links],['Operario Victoria','Operario Nacimiento'])
+
     def test_dedup_keeps_confirmed_individual_page_over_national_fallback(self):
         poor={"http":200,"evidence":"link_candidate_only",
               "source_commune_not_confirmed":True}
@@ -200,6 +210,14 @@ class TerritorialSafetyTests(unittest.TestCase):
     def test_victorias_secret_is_not_a_worksite_commune(self):
         self.assertIsNone(engine.explicit_work_commune(
             "Lugar de trabajo: tienda Victoria's Secret en Santiago."))
+
+    def test_la_victoria_in_la_granja_is_not_victoria_malleco(self):
+        self.assertIsNone(engine.explicit_work_commune(
+            "Lugar de trabajo: La Victoria, comuna de La Granja, Santiago."))
+        self.assertIsNone(engine.explicit_work_commune(
+            "Lugar de trabajo: Victoria, La Granja."))
+        self.assertEqual(engine.explicit_work_commune(
+            "Lugar de trabajo: Victoria, Malleco."), "Victoria")
 
     def test_chiletrabajos_metadata_rejects_mining_homonym_but_keeps_expiry(self):
         page = BeautifulSoup(

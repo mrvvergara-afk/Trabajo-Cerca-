@@ -1,49 +1,9 @@
 {
   "schema_version": 1,
   "scan_date": "2026-12-01",
-  "state": "needs_receipt_review",
-  "historical_missing_from_catalog": 3,
+  "state": "clear",
+  "historical_missing_from_catalog": 0,
   "released_from_quarantine": 0,
   "released_items": [],
-  "items": [
-    {
-      "id_fuente": "d_24aa2b93041da064e5d2",
-      "cargo": "Analista Tecnico",
-      "empresa": "INMEL CHILE SPA",
-      "comunas": [
-        "Victoria"
-      ],
-      "url_original": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-3937254",
-      "prior_batch_ids": [
-        "motor-d-20261123-41e88159a997af13d6"
-      ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery"
-    },
-    {
-      "id_fuente": "d_62e23c5d9bc15004ccf2",
-      "cargo": "Ayudante Obra Civil",
-      "empresa": "INMEL CHILE SPA",
-      "comunas": [
-        "Victoria"
-      ],
-      "url_original": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
-      "prior_batch_ids": [
-        "motor-d-20261123-41e88159a997af13d6"
-      ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery"
-    },
-    {
-      "id_fuente": "d_bf620420ab7734288092",
-      "cargo": "Supervisor Obra Civil",
-      "empresa": "Inmel Chile Spa",
-      "comunas": [
-        "Victoria"
-      ],
-      "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
-      "prior_batch_ids": [
-        "motor-d-20261123-41e88159a997af13d6"
-      ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery"
-    }
-  ]
+  "items": []
 }

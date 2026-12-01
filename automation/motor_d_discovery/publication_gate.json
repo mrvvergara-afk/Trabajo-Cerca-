@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "scan_date": "2026-12-01T07:23:44.515347-03:00",
-  "checked_at": "2026-12-01T07:24:24.053419-03:00",
+  "scan_date": "2026-12-01T08:36:50.100833-03:00",
+  "checked_at": "2026-12-01T08:37:19.293655-03:00",
   "run_local_date": "2026-12-01",
-  "state": "historical_publication_reconciliation_required",
-  "eligible_before_catalog": 38,
+  "state": "completed",
+  "eligible_before_catalog": 35,
   "public_catalog_records_checked": 266,
   "already_published_skipped": 35,
   "ready_batch_offers_staged": 0,
-  "historical_missing_from_catalog": 3,
+  "historical_missing_from_catalog": 0,
   "feed_error": null,
   "feed_complete": true
 }

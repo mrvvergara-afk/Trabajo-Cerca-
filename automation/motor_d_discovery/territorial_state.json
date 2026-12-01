@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-01T07:23:44.515347-03:00",
+  "last_run": "2026-12-01T08:36:50.100833-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13596,6 +13596,12 @@
       "first_seen": "2026-12-01T07:23:44.515347-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/ejecutivo-de-ventas-corporativas-sales-multidisciplinary-3085622.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "990277a48f15ef41cd8f": {
+      "first_seen": "2026-12-01T08:36:50.100833-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b0eaf39364e1112051c1505",
+      "source": "Fashion's Park · portal oficial de contratación",
       "commune": null
     }
   }

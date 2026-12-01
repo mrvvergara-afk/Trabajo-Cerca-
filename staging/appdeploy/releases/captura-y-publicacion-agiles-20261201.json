@@ -1,0 +1,76 @@
+{
+  "base_version": "1796130098097",
+  "files": [
+    {
+      "filename": "backend/free-public-sources.ts",
+      "diffs": [
+        {
+          "from": "bootstrap?:boolean; discoveryGroup?",
+          "to": "bootstrap?:boolean; freshFeed?:boolean; discoveryGroup?"
+        },
+        {
+          "from": "  const candidates = new Map<string,string>(), archives = new Set<string>();",
+          "to": "  const candidates = new Map<string,string>(), archives = new Set<string>();\n  const feedPublicationTimes=new Map<string,number>();"
+        },
+        {
+          "from": "    if(url && publicSourceAdapter(url)?.family==='local' && publicPublisher(url)?.group===publicPublisher(origin)?.group && /oferta|vacante|empleo|concurso|postul/i.test(title+' '+url)) candidates.set(url,title.slice(0,200));",
+          "to": "    if(url && publicSourceAdapter(url)?.family==='local' && publicPublisher(url)?.group===publicPublisher(origin)?.group && /oferta|vacante|empleo|concurso|postul/i.test(title+' '+url)) {\n      candidates.set(url,title.slice(0,200));\n      const stamp=entry[1].match(/<(?:pubDate|published)\\b[^>]*>([^<]+)</i)?.[1];\n      const published=Date.parse(stamp||'');\n      if(Number.isFinite(published))feedPublicationTimes.set(url,published);\n    }"
+        },
+        {
+          "from": "  return {candidates:rotated.items.map(([url,title])=>({url,title})),",
+          "to": "  return {candidates:rotated.items.map(([url,title])=>({url,title,\n    ...(feedPublicationTimes.has(url)?{feedPublishedAt:feedPublicationTimes.get(url)}:{})})),"
+        },
+        {
+          "from": "  const bootstrapSources=sources.filter(source=>source.bootstrap);\n  const bootstrapStates=bootstrapSources.length?await db.get<Stored>(SEEDS,\n    bootstrapSources.map(source=>hash(source.key)),{consistent:true}):[];\n  const bootstrapSource=bootstrapSources.find((_,index)=>!bootstrapStates[index]);",
+          "to": "  const preferredSources=sources.filter(source=>source.bootstrap||source.freshFeed);\n  const preferredStates=preferredSources.length?await db.get<Stored>(SEEDS,\n    preferredSources.map(source=>hash(source.key)),{consistent:true}):[];\n  const bootstrapSource=preferredSources.find((source,index)=>source.bootstrap&&!preferredStates[index]);\n  const freshFeed=preferredSources.find((source,index)=>{\n    const seed=preferredStates[index];\n    const checked=Date.parse(String(seed?.checkedAt||''));\n    const retry=Date.parse(String(seed?.nextAllowedAt||''));\n    return source.freshFeed && !(retry>now) && (!Number.isFinite(checked)||now-checked>=20*60000);\n  });"
+        },
+        {
+          "from": "  // Keep discovery rotating, but reserve more of each run for draining verified leads.\n  // Four sources twice hourly still cover the entire source registry each day.\n  while (reads<8 && roots<Math.min(4,sources.length) && selectionAttempts<20 && Date.now()-started<35000) {\n    const onboarding=Boolean(roots===0 && bootstrapSource);\n    const source = onboarding ? bootstrapSource! : nextPublicSource(sources,state,discoverySlot++);",
+          "to": "  // One extra bounded index read leaves the four rotating slots available.\n  while (reads<8 && roots<Math.min(4+Number(Boolean(freshFeed)),sources.length) && selectionAttempts<20 && Date.now()-started<35000) {\n    const fastPoll=Boolean(freshFeed&&!visitedSources.has(freshFeed.key));\n    const onboarding=Boolean(bootstrapSource&&!visitedSources.has(bootstrapSource.key) &&\n      (fastPoll ? freshFeed?.key===bootstrapSource.key : roots===(freshFeed?1:0)));\n    const source = fastPoll ? freshFeed! : onboarding ? bootstrapSource! : nextPublicSource(sources,state,discoverySlot++);"
+        },
+        {
+          "from": "    if (!queue?.length) { queue=[source.url];seen=[]; }\n    const url = queue[0], page = await fetchPublicPage(url);reads++;roots++;",
+          "to": "    if (!queue?.length) { queue=[source.url];seen=[]; }\n    const url = fastPoll ? source.url : queue[0], page = await fetchPublicPage(url);reads++;roots++;"
+        },
+        {
+          "from": "      let onboardedLocal=0;\n      for (const item of links.candidates) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}\n        // A newly enabled local publisher gets bounded same-cycle checks even\n        // when its verified source URL was already waiting for a regular retry.\n        if (onboarding && localDiscoverySource(source) && onboardedLocal<3 &&\n            publicSourceAdapter(item.url)?.family==='local' && !documentManagedUrls.has(item.url)) {",
+          "to": "      let prioritizedLocal=0;\n      for (const item of links.candidates) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}\n        const rssPublished=item.feedPublishedAt ?? NaN;\n        const freshItem=fastPoll && now-rssPublished>=0 && now-rssPublished<=48*3600000 && !rechecks.has(item.url);\n        // RSS only prioritizes reads. The individual offer still has to pass\n        // the existing original-source checks, including its exact deadline.\n        if ((onboarding || freshItem) && localDiscoverySource(source) && prioritizedLocal<3 &&\n            publicSourceAdapter(item.url)?.family==='local' && !documentManagedUrls.has(item.url)) {"
+        },
+        {
+          "from": "          onboardedLocal++;",
+          "to": "          prioritizedLocal++;"
+        },
+        {
+          "from": "      queue = [...new Set([...queue.slice(1),...links.archives,",
+          "to": "      queue = [...new Set([...queue.filter(item=>item!==url),...links.archives,"
+        },
+        {
+          "from": "    audits.push(audit);if (!onboarding) state.position=(state.position+1)%sources.length;",
+          "to": "    audits.push(audit);if (!onboarding&&!fastPoll) state.position=(state.position+1)%sources.length;"
+        }
+      ]
+    },
+    {
+      "filename": "backend/index.ts",
+      "diffs": [
+        {
+          "from": "  result.push({ key:'negrete-concursos-feed',name:'Municipalidad de Negrete · concursos oficiales',url:'https://www.muninegrete.cl/?s=concurso+publico&feed=rss2',territory:'Negrete',discoveryGroup:'local',bootstrap:true });",
+          "to": "  result.push({ key:'negrete-concursos-feed',name:'Municipalidad de Negrete · concursos oficiales',url:'https://www.muninegrete.cl/?s=concurso+publico&feed=rss2',territory:'Negrete',discoveryGroup:'local',bootstrap:true,freshFeed:true });"
+        }
+      ]
+    },
+    {
+      "filename": "cron.json",
+      "diffs": [
+        {
+          "from": "\"cron\": \"8,38 * * * *\"",
+          "to": "\"cron\": \"16,46 * * * *\""
+        },
+        {
+          "from": "\"cron\": \"12,27,42,57 * * * *\"",
+          "to": "\"cron\": \"3,18,33,48 * * * *\""
+        }
+      ]
+    }
+  ]
+}

@@ -49,6 +49,54 @@
       "checked_at": "2026-12-01T13:04:41-03:00",
       "status": "unsupported",
       "evidence": "Página accesible con formularios generales, no fichas individuales"
+    },
+    {
+      "source_id": "omil-los-sauces",
+      "scan_wave": 2,
+      "url": "https://www.munilossauces.cl/noticias",
+      "status": "unsupported",
+      "evidence": "Solo imagen Loading; sin extracción",
+      "checked_at": "2026-12-01T16:58:20-03:00"
+    },
+    {
+      "source_id": "omil-collipulli",
+      "scan_wave": 2,
+      "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "status": "blocked",
+      "evidence": "Desafío de verificación de acceso",
+      "checked_at": "2026-12-01T16:58:20-03:00"
+    },
+    {
+      "source_id": "radio-nativa",
+      "scan_wave": 2,
+      "url": "https://www.radionativa.cl/",
+      "status": "unsupported",
+      "evidence": "Portada legible con noticias antiguas; sin búsqueda completa",
+      "checked_at": "2026-12-01T16:58:20-03:00"
+    },
+    {
+      "source_id": "radio-viaducto",
+      "scan_wave": 2,
+      "url": "https://radioviaducto.cl/",
+      "status": "unsupported",
+      "evidence": "Portada legible con noticias del 27–30 noviembre; sin búsqueda completa",
+      "checked_at": "2026-12-01T16:58:20-03:00"
+    },
+    {
+      "source_id": "registry-portal-empleo-biobio",
+      "scan_wave": 2,
+      "url": "https://portalempleobiobio.cl/",
+      "status": "unsupported",
+      "evidence": "Sin líneas legibles",
+      "checked_at": "2026-12-01T16:58:20-03:00"
+    },
+    {
+      "source_id": "registry-omil-chillan-ofertas",
+      "scan_wave": 2,
+      "url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
+      "status": "checked_empty",
+      "evidence": "Página municipal declara no contar con ofertas laborales",
+      "checked_at": "2026-12-01T16:58:20-03:00"
     }
   ],
   "discovery": []

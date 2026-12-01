@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-30T19:29:26.041863-03:00",
+  "last_run": "2026-11-30T23:28:18.204514-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13392,6 +13392,132 @@
       "first_seen": "2026-11-30T19:29:26.041863-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operario-segregador-full-time-lunes-a-viernes-renca-y-pudahuel-3085558.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "9ef7473392adf98f297d": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-coquimbo/experto-en-prevencion-proyecto-coquimbo-3085621.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0ac80a4176a35f6d5e23": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-aisen-del-gral-c-ibanez-del-campo/qa-flash-aemobileadaptativechromium-1796089520177-3085620.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ab4ec0cfd02f90ee0eb0": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-libertador-b-o-higgins/mecanico-de-sondas-de-preacondicionamiento-sistemas-hidraulicos-mineria-3085619.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3d19d1c0b7cc7d0236f3": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-libertador-b-o-higgins/mecanico-de-sondas-de-preacondicionamiento-sistemas-hidraulicos-mineria-3085618.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a654a50a9ca51d75b15e": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-libertador-b-o-higgins/mantenedor-electrico-de-sondas-de-preacondicionamiento-faena-minera-3085617.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b75bd7f0c64294882f7e": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/asesor-en-prevencion-de-riesgos-planta-mejillones-3085616.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "5ba882ec5b94caf4e8e3": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/tecnico-electrico-industrial-renca-turnos-rotativos-abc-3085615.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4d269df32a889544e17b": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-los-rios/vendedora-part-time-apoyo-navidad-sabados-y-domingos-valdivia-3085614.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7681074966eb19ad4903": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-de-venta-medios-de-pago-en-terreno-full-time-los-angeles-region-del-bio-bio-oportunidad-y-crecimiento-despega-tu-carrera-comercial-ejecutivo-ventas-pymes-marca-lider-3085613.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e66635253ed90ba95607": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-seguridad-600000-4x4-rotativo-centro-recreativo-en-penalolen-centro-recreativo-en-penalolen-3085612.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "31e6ee82dab30f161c2a": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/operador-de-caldera-renca-turnos-rotativos-abc-3085611.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ada2f6934d2827ed4e21": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/ingeniero-a-de-tecnologia-e-informacion-trainee-antofagasta-3085610.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "dbff988e0029b1442a0c": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-rmetropolitana/guardia-de-sala-de-ventas-temporada-temporada-alta-3085609.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c7c5aca362723d7766ef": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-antofagasta/tecnico-electromecanico-flota-apoyo-antofagasta-3085608.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7cf0b41db56e13fbb8bb": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/promotor-a-vendedor-a-campana-edgewell-san-antonio-36000-liquidos-x-dia-3085607.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e6effbfcae9de20884eb": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/promotor-a-vendedor-a-campana-edgewell-vina-del-mar-36000-liquidos-x-dia-3085606.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "de5e448df46cdbab58c8": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/promotor-a-vendedor-a-campana-edgewell-algarrobo-36000-liquidos-x-dia-3085605.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0002d2cbf6d21160c16b": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-arica-y-parinacota/promotor-a-vendedor-a-campana-edgewell-arica-36000-liquidos-x-dia-3085604.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "40db087bdf0cc8531062": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/promotor-a-vendedor-a-campana-edgewell-calera-36000-liquidos-x-dia-3085603.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "14d47e22e65d218578ac": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-valparaiso/promotor-a-vendedor-a-campana-edgewell-concon-36000-liquidos-x-dia-3085602.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "209afde401300473a1b0": {
+      "first_seen": "2026-11-30T23:28:18.204514-03:00",
+      "url": "https://lasnoticiasdemalleco.cl/policial/conductor-con-signos-de-ebriedad-choco-con-patrulla-policial-en-angol/",
+      "source": "Las Noticias de Malleco",
       "commune": null
     }
   }

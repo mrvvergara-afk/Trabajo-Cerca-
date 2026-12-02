@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-01T18:26:20.705848-03:00",
+  "last_run": "2026-12-02T03:52:39.122728-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13638,6 +13638,18 @@
       "first_seen": "2026-12-01T18:26:20.705848-03:00",
       "url": "https://www.chiletrabajos.cl/trabajo/lic2615-jefe-de-la-asesoria-aif-renaico-3941861",
       "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "7a66fae071b6a0ed4bcf": {
+      "first_seen": "2026-12-02T03:52:39.122728-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/auxiliar-de-grua-y-patio-servicios-transitorios-3086639.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "04b7e43f2fd104169b8f": {
+      "first_seen": "2026-12-02T03:52:39.122728-03:00",
+      "url": "https://www.radionativa.cl/angol-condenan-a-director-de-salud-municipal-de-angol-por-abuso-sexual-en-contra-de-otra-funcionaria/",
+      "source": "Inventario P06",
       "commune": null
     }
   }

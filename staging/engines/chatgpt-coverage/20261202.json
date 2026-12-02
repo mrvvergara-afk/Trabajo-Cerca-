@@ -233,6 +233,54 @@
       "checked_at": "2026-12-02T11:59:00Z",
       "status": "checked_empty",
       "evidence": "Listado empresarial visible indica explícitamente No se encontraron ofertas."
+    },
+    {
+      "source_id": "omil-los-sauces",
+      "scan_wave": 2,
+      "url": "https://www.munilossauces.cl/noticias",
+      "status": "failed",
+      "evidence": "Only loading image; turn865403view0",
+      "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "omil-collipulli",
+      "scan_wave": 2,
+      "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "status": "failed",
+      "evidence": "379 lines, contest table accessible; first visible contest closed September 7; full extraction pending; turn865403view1",
+      "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "radio-nativa",
+      "scan_wave": 2,
+      "url": "https://www.radionativa.cl/",
+      "status": "failed",
+      "evidence": "376 lines, news links accessible, article extraction pending; turn865403view2",
+      "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "radio-viaducto",
+      "scan_wave": 2,
+      "url": "https://radioviaducto.cl/",
+      "status": "failed",
+      "evidence": "125 lines, dated news Nov 29-Dec 1, article extraction pending; turn865403view3",
+      "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "registry-portal-empleo-biobio",
+      "scan_wave": 2,
+      "url": "https://portalempleobiobio.cl/",
+      "status": "failed",
+      "evidence": "Zero readable lines; turn865403view4",
+      "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "registry-omil-chillan-ofertas",
+      "scan_wave": 2,
+      "url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
+      "status": "failed",
+      "evidence": "78 lines, municipal index accessible, full extraction pending; turn865403view5",
+      "checked_at": "2026-12-02T17:02:26-03:00"
     }
   ],
   "discovery": [

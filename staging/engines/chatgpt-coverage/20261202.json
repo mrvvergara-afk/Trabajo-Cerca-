@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "source_id": "chiletrabajos-Angol",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "opcionempleo-Collipulli",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "laborum-Ercilla",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "linkedin-Renaico",
+      "scan_wave": 5,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "computrabajo-Mininco",
+      "scan_wave": 5,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-mininco",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "indeed-Nacimiento",
+      "scan_wave": 5,
+      "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    }
+  ],
+  "discovery": [
+    {
+      "source_id": "motor-territorial-controlled",
+      "scan_wave": 5,
+      "url": "https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/",
+      "checked_at": "2026-12-02T07:58:18.576Z",
+      "status": "checked_found",
+      "evidence": "Public search returned official Director de Control vacancy, applications 25 November to 9 December 2026 14:00; dedup pending."
+    }
+  ]
+}

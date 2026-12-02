@@ -185,6 +185,54 @@
       "checked_at": "2026-12-02T07:58:38.576Z",
       "status": "checked_found",
       "evidence": "Official municipal index lists four open health vacancies, closing December 2, 3, 3 and 7; complementary territory"
+    },
+    {
+      "source_id": "omil-negrete",
+      "scan_wave": 0,
+      "url": "https://www.muninegrete.cl/",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "failed",
+      "evidence": "Portada legible, enlace concurso Director Control 25 noviembre; ficha pendiente"
+    },
+    {
+      "source_id": "malleco7",
+      "scan_wave": 0,
+      "url": "https://www.malleco7.cl/",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "failed",
+      "evidence": "Portada legible, edición digital 26 noviembre pendiente de lectura"
+    },
+    {
+      "source_id": "bne-negrete-pilot-2026-109726",
+      "scan_wave": 0,
+      "url": "https://www.bne.gob.cl/oferta/2026-109726",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "failed",
+      "evidence": "URL no accesible por herramienta web; HTTP desconocido"
+    },
+    {
+      "source_id": "mulchen-feed",
+      "scan_wave": 0,
+      "url": "https://www.munimulchen.cl/?feed=rss2&s=oferta+laboral",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "failed",
+      "evidence": "URL no accesible por herramienta web"
+    },
+    {
+      "source_id": "registry-omil-temuco-portal",
+      "scan_wave": 0,
+      "url": "https://temuco.omil.cl/",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "failed",
+      "evidence": "URL no accesible por herramienta web"
+    },
+    {
+      "source_id": "brayben-chiletrabajos-ofertas",
+      "scan_wave": 0,
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/ofertas",
+      "checked_at": "2026-12-02T11:59:00Z",
+      "status": "checked_empty",
+      "evidence": "Listado empresarial visible indica explícitamente No se encontraron ofertas."
     }
   ],
   "discovery": [

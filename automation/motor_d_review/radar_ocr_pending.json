@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-02T07:02:56.706721+00:00",
+  "updated_at": "2026-12-02T07:16:44.673816+00:00",
   "items_total": 19,
   "pending_total": 19,
   "publication_enabled": false,
@@ -541,7 +541,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "text_excerpt": null
     },
     {
@@ -566,7 +566,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -610,5 +610,6 @@
       "last_seen": "2026-11-29",
       "review_signature": null
     }
-  ]
+  ],
+  "added_this_run": 0
 }

@@ -1,0 +1,15 @@
+{
+  "campaignId": "tc-organico-2026-11-30",
+  "label": "#tcorganico20261130",
+  "appId": "trabajo-cerca-laboratorio-3ojgro",
+  "target": "prod",
+  "brandId": "7187503",
+  "state": "reserved",
+  "publicationDate": "2026-12-03T19:00:00-03:00",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "manifestRevision": "fe67ed1ced6abb37e8939603bc9f04356d51d68f2ef2d8fed1f59b1cece8e357",
+  "reservedAt": "2026-12-02T14:21:35.883Z"
+}

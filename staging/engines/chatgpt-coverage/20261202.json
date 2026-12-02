@@ -49,6 +49,142 @@
       "checked_at": "2026-12-02T07:58:18.576Z",
       "status": "failed",
       "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "trabajando-Nacimiento",
+      "scan_wave": 5,
+      "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "chiletrabajos-Negrete",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "opcionempleo-Mulchén",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "laborum-Los Sauces",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "linkedin-Purén",
+      "scan_wave": 5,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "computrabajo-Traiguén",
+      "scan_wave": 5,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "blocked",
+      "evidence": "JavaScript robot verification challenge; not bypassed"
+    },
+    {
+      "source_id": "indeed-Lumaco",
+      "scan_wave": 5,
+      "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "trabajando-Lumaco",
+      "scan_wave": 5,
+      "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "chiletrabajos-Victoria",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "opcionempleo-secondary-Los Ángeles",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-los-angeles.html",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "laborum-secondary-Temuco",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-temuco.html",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "hospital-angol-enlaces",
+      "scan_wave": 5,
+      "url": "https://hospitalangol.cl/enlaces/",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Index readable; concursos link and Bolsa de Trabajo label, individual vacancies not extracted"
+    },
+    {
+      "source_id": "omil-nacimiento",
+      "scan_wave": 5,
+      "url": "https://www.nacimiento.cl/noticias",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Only Loading image returned"
+    },
+    {
+      "source_id": "omil-ercilla",
+      "scan_wave": 5,
+      "url": "https://muniercilla.cl/",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public portal readable; news loading and Concursos Públicos button, no individual vacancy extracted"
+    },
+    {
+      "source_id": "arauco-empleo",
+      "scan_wave": 5,
+      "url": "https://jobs.arauco.com/Chile/search/",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "negrete-feed",
+      "scan_wave": 5,
+      "url": "https://www.muninegrete.cl/feed/",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "failed",
+      "evidence": "Public web open: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "registry-los-angeles-trabaja",
+      "scan_wave": 5,
+      "url": "https://www.losangeles.cl/trabaja-con-nosotros/",
+      "checked_at": "2026-12-02T07:58:38.576Z",
+      "status": "checked_found",
+      "evidence": "Official municipal index lists four open health vacancies, closing December 2, 3, 3 and 7; complementary territory"
     }
   ],
   "discovery": [

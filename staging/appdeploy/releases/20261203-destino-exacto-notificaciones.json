@@ -1,0 +1,77 @@
+{
+  "base_version": "1796305941472",
+  "files": [
+    {
+      "filename": "backend/notification-offer-groups.ts",
+      "content": "import { db, error, json } from '@appdeploy/sdk';\nimport { createHash } from 'node:crypto';\nimport { readPublicFeedItems } from './public-feed';\nimport { offerRetentionReason } from './offer-retention';\n\nconst GROUPS = 'notification_offer_groups';\nconst PAGE_SIZE = 12;\nconst LISTING_ID = /^[A-Za-z0-9_-]{1,128}$/;\nconst GROUP_ID = /^[a-f0-9]{32}$/;\n\ntype Group = { id: string; offerIds: string[] };\n\nexport async function notificationOfferUrl(offers: readonly {id: string}[]) {\n  const offerIds = [...new Set(offers.map(({id}) => id))];\n  if (!offerIds.length || offerIds.some(id => !LISTING_ID.test(id))) {\n    throw Error('Invalid notification offer IDs');\n  }\n  if (offerIds.length === 1) return '/?listing=' + encodeURIComponent(offerIds[0]);\n\n  const fingerprint = JSON.stringify(offerIds);\n  const id = createHash('sha256').update(fingerprint).digest('hex').slice(0, 32);\n  const [saved] = await db.tx.add(GROUPS, [{ id, offerIds }]);\n  if (!saved) {\n    const [existing] = await db.get<Group>(GROUPS, [id], { consistent: true });\n    if (!existing || JSON.stringify(existing.offerIds) !== fingerprint) {\n      throw Error('Notification offers could not be recorded');\n    }\n  }\n  return '/?avisos=' + id;\n}\n\nexport async function notifiedOffersResponse(id: string, requestedPage?: string) {\n  if (!GROUP_ID.test(id)) return error('Este aviso agrupado no está disponible.', 404);\n  if (requestedPage !== undefined && !/^\\d{1,5}$/.test(requestedPage)) {\n    return error('Página de avisos no válida.', 400);\n  }\n  const page = Number(requestedPage ?? 0);\n  const [group] = await db.get<Group>(GROUPS, [id], { consistent: true });\n  if (!group) {\n    return error('Este aviso agrupado ya no está disponible.', 404);\n  }\n\n  const offset = page * PAGE_SIZE;\n  if (offset >= group.offerIds.length) return error('Página de avisos no disponible.', 404);\n\n  const ids = group.offerIds.slice(offset, offset + PAGE_SIZE);\n  const publicOffers = await readPublicFeedItems(ids);\n  if (!publicOffers) return error('El catálogo estará disponible en unos minutos.', 503);\n\n  const items = publicOffers.flatMap(item =>\n    item && item.kind === 'job_offer' && !offerRetentionReason(item)\n      ? [{id: item.id, title: item.title, company: item.company, workLocation: item.workLocation}]\n      : []\n  );\n  return json({\n    items, unavailable: ids.length - items.length, page,\n    hasMore: offset + ids.length < group.offerIds.length,\n  });\n}\n"
+    },
+    {
+      "filename": "backend/public-feed.ts",
+      "diffs": [
+        {
+          "from": "// Lookups must use the current public projection, never private source records.\nexport async function readPublicFeedItem(id:string) {\n  if(!/^[A-Za-z0-9_-]{1,128}$/.test(id))return null;\n  const current=await currentPublicFeedManifest();\n  if(!current)return null;\n  const ref=current.manifest.pages.find(page=>page.keys.some(key=>key.endsWith(':'+id)));\n  if(!ref)return null;\n  const [leaf]=await db.get<{entries:Entry[]}>('public_feed_versions',[ref.id]);\n  if(!leaf)throw Error('Public feed page missing');\n  if (!Array.isArray(leaf.entries) || !Array.isArray(ref.keys) || leaf.entries.length !== ref.keys.length) throw Error('Public feed page corrupt');\n  const item=leaf.entries.find(entry=>entry.sourceId===id && ref.keys.includes(entry.key))?.item;return item&&!confirmedTerritorialWithdrawal(item)?item:null;\n}",
+          "to": "// Lookups must use the current public projection, never private source records.\nexport async function readPublicFeedItems(ids:string[]) {\n  const current=await currentPublicFeedManifest();\n  if(!current)return null;\n  const wanted=new Set(ids.filter(id=>/^[A-Za-z0-9_-]{1,128}$/.test(id)));\n  const refsById=new Map<string,PageRef>();\n  for(const ref of current.manifest.pages) {\n    for(const key of ref.keys) {\n      const id=key.slice(key.indexOf(':')+1);\n      if(wanted.has(id) && !refsById.has(id)) refsById.set(id,ref);\n    }\n  }\n  const refs=[...new Set(refsById.values())];\n  const leaves=refs.length?await db.get<{entries:Entry[]}>('public_feed_versions',refs.map(ref=>ref.id)):[];\n  const entries=new Map<string,Entry[]>();\n  refs.forEach((ref,index)=>{\n    const leaf=leaves[index];\n    if(!leaf)throw Error('Public feed page missing');\n    if(!Array.isArray(leaf.entries)||!Array.isArray(ref.keys)||leaf.entries.length!==ref.keys.length) throw Error('Public feed page corrupt');\n    entries.set(ref.id,leaf.entries);\n  });\n  return ids.map(id=>{\n    const ref=refsById.get(id);\n    const item=ref && entries.get(ref.id)?.find(entry=>entry.sourceId===id&&ref.keys.includes(entry.key))?.item;\n    return item&&!confirmedTerritorialWithdrawal(item)?item:null;\n  });\n}\n\nexport async function readPublicFeedItem(id:string) {\n  if(!/^[A-Za-z0-9_-]{1,128}$/.test(id))return null;\n  return (await readPublicFeedItems([id]))?.[0] ?? null;\n}"
+        }
+      ]
+    },
+    {
+      "filename": "backend/index.ts",
+      "diffs": [
+        {
+          "from": "import { readCachedPublicPage } from './public-feed-http-cache';",
+          "to": "import { readCachedPublicPage } from './public-feed-http-cache';\nimport { notificationOfferUrl, notifiedOffersResponse } from './notification-offer-groups';"
+        },
+        {
+          "from": "    try {\n      const result = await notifications.send({\n        userIds:[pref.userId],\n        notification:{ title, body, url:`/?place=${encodeURIComponent(primaryPlace)}&new=1` },\n        data:{ kind:'new_verified_jobs_catchup', count:String(matches.length), commune:primaryPlace },",
+          "to": "    try {\n      const url = await notificationOfferUrl(matches);\n      const result = await notifications.send({\n        userIds:[pref.userId],\n        notification:{ title, body, url },\n        data:{ kind:'new_verified_jobs_catchup', count:String(matches.length), commune:primaryPlace, url },"
+        },
+        {
+          "from": "        try {\n          const result=await notifications.send({\n            userIds:[pref.userId],\n            notification:{title:matches.length===1?'Nueva oferta en '+primaryPlace:matches.length+' nuevas ofertas en tu zona',body:matches.length===1?first.title+' · '+first.company:first.title+' y '+(matches.length-1)+' más. Todas verificadas por Trabajo Cerca.',url:'/?place='+encodeURIComponent(primaryPlace)+'&new=1'},\n            data:{kind:'new_verified_jobs',count:String(matches.length),commune:primaryPlace},",
+          "to": "        try {\n          const url = await notificationOfferUrl(matches);\n          const result=await notifications.send({\n            userIds:[pref.userId],\n            notification:{title:matches.length===1?'Nueva oferta en '+primaryPlace:matches.length+' nuevas ofertas en tu zona',body:matches.length===1?first.title+' · '+first.company:first.title+' y '+(matches.length-1)+' más. Todas verificadas por Trabajo Cerca.',url},\n            data:{kind:'new_verified_jobs',count:String(matches.length),commune:primaryPlace,url},"
+        },
+        {
+          "from": "  'GET /api/listings/:id': [async ({params})=>{const item=await readPublicFeedItem(params.id);return item?json({item}):error('Esta publicación ya no está disponible en el feed público.',404);}],",
+          "to": "  'GET /api/listings/notified/:group': [async ({params,query}) => notifiedOffersResponse(params.group,query.page)],\n  'GET /api/listings/:id': [async ({params})=>{const item=await readPublicFeedItem(params.id);return item?json({item}):error('Esta publicación ya no está disponible en el feed público.',404);}],"
+        }
+      ]
+    },
+    {
+      "filename": "src/main.tsx",
+      "diffs": [
+        {
+          "from": "import { PwaUpdateNotice } from './pwa-update';",
+          "to": "import { PwaUpdateNotice } from './pwa-update';\nimport { NotifiedOffers } from './notified-offers';"
+        },
+        {
+          "from": "const params = new URLSearchParams(window.location.search);",
+          "to": "const params = new URLSearchParams(window.location.search);\nconst notifiedGroup = params.get('avisos');"
+        },
+        {
+          "from": "    {adminPage ? <OperationsPanel /> : <App />}",
+          "to": "    {adminPage ? <OperationsPanel /> : notifiedGroup !== null ? <NotifiedOffers group={notifiedGroup} /> : <App />}"
+        }
+      ]
+    },
+    {
+      "filename": "src/notified-offers.tsx",
+      "content": "import { useEffect, useState } from 'react';\nimport { api } from '@appdeploy/client';\nimport { ArrowLeft, ArrowRight, MapPin } from 'lucide-react';\nimport { listingShareUrl } from '../shared/listing-links';\nimport { formatListingTitle } from './compact-presentation';\nimport { StitchBrand } from './stitch-brand';\nimport './notified-offers.css';\n\ntype Offer = { id: string; title: string; company?: string; workLocation?: string };\ntype OfferPage = { items: Offer[]; unavailable: number; page: number; hasMore: boolean };\ntype Result = { page: OfferPage } | { error: 'expired' | 'network' } | null;\n\nexport function NotifiedOffers({ group }: { group: string }) {\n  const [page, setPage] = useState(0);\n  const [retry, setRetry] = useState(0);\n  const [result, setResult] = useState<Result>(null);\n\n  useEffect(() => {\n    let active = true;\n    const getPage = async () => {\n      try {\n        const { data } = await api.get('/api/listings/notified/' + encodeURIComponent(group), { params: { page } });\n        if (!Array.isArray(data?.items)) throw Error('Invalid notification offers page');\n        if (active) setResult({ page: data as OfferPage });\n      } catch (cause) {\n        const status = (cause as { response?: { status?: number } })?.response?.status;\n        if (active) setResult({ error: status === 404 ? 'expired' : 'network' });\n      }\n    };\n    void getPage();\n    return () => { active = false; };\n  }, [group, page, retry]);\n\n  const current = result && 'page' in result ? result.page : null;\n  const goTo = (next: number) => {\n    setResult(null);\n    setPage(next);\n  };\n\n  return (\n    <main className='tcStitchShell tcNotifiedOffers'>\n      <section className='neoDiscover' aria-labelledby='tc-notified-title' aria-busy={result === null}>\n        <header className='tcNotifiedHeader'>\n          <StitchBrand subtitle='Avisos recibidos'/>\n          <a href='./'><ArrowLeft aria-hidden='true'/> Ver catálogo</a>\n        </header>\n        <h1 id='tc-notified-title'>Ofertas de esta notificación</h1>\n        {result === null && <p role='status'>Cargando las ofertas del aviso…</p>}\n        {result && 'error' in result && (\n          <div className='neoEmpty'>\n            {result.error === 'expired' ? <p>Esta notificación ya no está disponible.</p> : (\n              <>\n                <p>No pudimos cargar las ofertas. Puedes intentarlo de nuevo.</p>\n                <button type='button' onClick={() => { setResult(null); setRetry(value => value + 1); }}>Reintentar</button>\n              </>\n            )}\n          </div>\n        )}\n        {current && (\n          <>\n            {current.unavailable > 0 && <p role='status'>\n              {current.unavailable === 1 ? 'Una oferta de esta página ya no está disponible.' : current.unavailable + ' ofertas de esta página ya no están disponibles.'}\n            </p>}\n            <div className='neoJobsGrid'>\n              {current.items.map(item => {\n                const title = formatListingTitle(item.title);\n                return (\n                  <article className='neoJobCard' data-offer-id={item.id} key={item.id}>\n                    <div className='neoJobBody'>\n                      {item.workLocation && <div className='neoJobTop'>\n                        <span className='neoJobPlace'><MapPin aria-hidden='true'/><span className='tcWorkplaceLabel'>{item.workLocation}</span></span>\n                      </div>}\n                      <h2 className='tcListingTitle'>{title}</h2>\n                      {item.company && <p className='neoJobCompany'>{item.company}</p>}\n                      <div className='tcOfferActionRow'>\n                        <a className='tcNotifiedLink' href={listingShareUrl(window.location.href,item.id)} aria-label={'Ver oferta: '+title}>\n                          Ver oferta <ArrowRight aria-hidden='true'/>\n                        </a>\n                      </div>\n                    </div>\n                  </article>\n                );\n              })}\n            </div>\n            {(current.page > 0 || current.hasMore) && <nav className='tcResultsPagination' aria-label='Páginas de estas ofertas'>\n              <button type='button' disabled={current.page === 0} onClick={() => goTo(current.page - 1)}>Anterior</button>\n              <span>Página {current.page + 1}</span>\n              <button type='button' disabled={!current.hasMore} onClick={() => goTo(current.page + 1)}>Siguiente</button>\n            </nav>}\n          </>\n        )}\n      </section>\n    </main>\n  );\n}\n"
+    },
+    {
+      "filename": "src/notified-offers.css",
+      "content": ".tcStitchShell.tcNotifiedOffers {\n  padding: clamp(16px, 4vw, 44px) 0 !important;\n}\n\n.tcNotifiedOffers .tcNotifiedHeader {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n}\n\n.tcNotifiedOffers h1 {\n  font-size: clamp(23px, 4vw, 34px);\n  line-height: 1.2;\n  margin: 22px 0 18px;\n}\n\n.tcNotifiedOffers .neoJobCard {\n  min-height: 0;\n}\n\n.tcNotifiedOffers .tcListingTitle {\n  margin: 8px 0 0;\n}\n\n.tcNotifiedOffers .tcOfferActionRow {\n  justify-content: flex-end;\n}\n\n.tcNotifiedOffers .tcNotifiedHeader a,\n.tcNotifiedOffers .tcNotifiedLink {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  min-height: 38px;\n  padding: 6px 10px;\n  border-radius: 8px;\n  color: var(--st-ink);\n  background: var(--st-low);\n  font-weight: 700;\n  text-decoration: none;\n}\n\n.tcNotifiedOffers a svg {\n  width: 16px;\n  height: 16px;\n}\n"
+    },
+    {
+      "filename": "tests/tests.json",
+      "diffs": [
+        {
+          "from": "      \"apertura de la app al tocar una notificación del sistema\",",
+          "to": "      \"apertura de la app al tocar una notificación del sistema\",\n      \"destino exacto de notificaciones individuales y agrupadas\",\n      \"GET /api/listings/notified/:group\","
+        },
+        {
+          "from": "      \"En un teléfono autorizado, minimizar Trabajo Cerca y tocar una notificación nueva para comprobar que se abre la app. Verificar que un aviso de oferta conserva su enlace y que el aviso local abre la app sin enlace explícito.\"",
+          "to": "      \"En un teléfono autorizado, minimizar Trabajo Cerca y tocar una notificación nueva para comprobar que se abre la app. Verificar que un aviso de oferta conserva su enlace y que el aviso local abre la app sin enlace explícito.\",\n      \"Con una notificación nueva de una oferta, tocarla y verificar que abre el detalle con el mismo cargo.\",\n      \"Con una notificación agrupada, tocarla y verificar que solo aparecen sus ofertas, aunque correspondan a distintas comunas.\""
+        }
+      ]
+    }
+  ]
+}

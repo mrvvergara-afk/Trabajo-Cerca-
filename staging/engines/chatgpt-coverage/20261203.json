@@ -49,6 +49,54 @@
       "checked_at": "2026-12-03T01:04:05-03:00",
       "status": "failed",
       "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "chiletrabajos-Angol",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "opcionempleo-Collipulli",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "laborum-Ercilla",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "linkedin-Renaico",
+      "scan_wave": 5,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "computrabajo-Mininco",
+      "scan_wave": 5,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-mininco",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "indeed-Nacimiento",
+      "scan_wave": 5,
+      "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
     }
   ],
   "discovery": []

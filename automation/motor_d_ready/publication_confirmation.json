@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-03T11:57:11.000378+00:00",
+  "checked_at": "2026-12-03T13:37:32.630717+00:00",
   "feed_complete": true,
-  "feed_rows": 264,
-  "indexed_batches": 40,
+  "feed_rows": 267,
+  "indexed_batches": 41,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 74,
-  "source_confirmed": 62,
+  "distinct_nonquarantined_offers": 75,
+  "source_confirmed": 65,
   "semantic_only": 0,
-  "not_found": 11,
+  "not_found": 9,
   "expired_not_expected": 1,
-  "territory_mismatches_count": 3,
+  "territory_mismatches_count": 5,
   "territory_mismatches": [
     {
       "id_fuente": "d_bef43ecfd4d8417f1770",
@@ -51,15 +51,35 @@
         "Collipulli"
       ],
       "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_d07c38d7a48fa6c122e7",
+      "url_original": "https://www.instagram.com/omil_traiguen/",
+      "catalog_id": "chatgpt_d_ac75ffeb1f27f3a2ce80",
+      "expected_work_communes": [
+        "Traiguén"
+      ],
+      "catalog_work_communes": [],
+      "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_d07c38d7a48fa6c122e7",
+      "url_original": "https://www.instagram.com/omil_traiguen/",
+      "catalog_id": "chatgpt_d_d07c38d7a48fa6c122e7",
+      "expected_work_communes": [
+        "Traiguén"
+      ],
+      "catalog_work_communes": [],
+      "status": "catalog_territory_mismatch"
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261203-f44904b8e85d949158",
+    "batch_id": "motor-d-20261203-19488a7c7b3f5e566f",
     "historically_quarantined": false,
-    "offer_count": 2,
-    "source_confirmed": 0,
+    "offer_count": 1,
+    "source_confirmed": 1,
     "semantic_only": 0,
-    "not_found": 2,
+    "not_found": 0,
     "expired_not_expected": 0
   },
   "batches": [
@@ -418,9 +438,18 @@
       "batch_id": "motor-d-20261203-f44904b8e85d949158",
       "historically_quarantined": false,
       "offer_count": 2,
-      "source_confirmed": 0,
+      "source_confirmed": 2,
       "semantic_only": 0,
-      "not_found": 2,
+      "not_found": 0,
+      "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261203-19488a7c7b3f5e566f",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
       "expired_not_expected": 0
     }
   ],
@@ -477,18 +506,6 @@
       "id_fuente": "d_bf620420ab7734288092",
       "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
       "batch_id": "motor-d-20261123-41e88159a997af13d6",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_d07c38d7a48fa6c122e7",
-      "url_original": "https://www.instagram.com/omil_traiguen/",
-      "batch_id": "motor-d-20261203-f44904b8e85d949158",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_ac75ffeb1f27f3a2ce80",
-      "url_original": "https://www.instagram.com/omil_traiguen/",
-      "batch_id": "motor-d-20261203-f44904b8e85d949158",
       "status": "not_found_in_complete_feed"
     }
   ],

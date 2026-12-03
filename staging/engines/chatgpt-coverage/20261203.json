@@ -97,7 +97,152 @@
       "checked_at": "2026-12-03T05:03:12-03:00",
       "status": "failed",
       "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas."
+    },
+    {
+      "source_id": "trabajando-Nacimiento",
+      "scan_wave": 5,
+      "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "chiletrabajos-Negrete",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "opcionempleo-Mulchén",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "laborum-Los Sauces",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "linkedin-Purén",
+      "scan_wave": 5,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "computrabajo-Traiguén",
+      "scan_wave": 5,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "indeed-Lumaco",
+      "scan_wave": 5,
+      "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "trabajando-Lumaco",
+      "scan_wave": 5,
+      "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "chiletrabajos-Victoria",
+      "scan_wave": 5,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "opcionempleo-secondary-Los Ángeles",
+      "scan_wave": 5,
+      "url": "https://www.opcionempleo.cl/empleo-en-los-angeles.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "laborum-secondary-Temuco",
+      "scan_wave": 5,
+      "url": "https://www.laborum.cl/empleos-busqueda-temuco.html",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "hospital-angol-enlaces",
+      "scan_wave": 5,
+      "url": "https://hospitalangol.cl/enlaces/",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "unsupported",
+      "evidence": "62 líneas; índice con enlace concursos, sin extracción individual"
+    },
+    {
+      "source_id": "omil-nacimiento",
+      "scan_wave": 5,
+      "url": "https://www.nacimiento.cl/noticias",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "Solo imagen Loading"
+    },
+    {
+      "source_id": "omil-ercilla",
+      "scan_wave": 5,
+      "url": "https://muniercilla.cl/",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "unsupported",
+      "evidence": "1063 líneas; noticias y concursos con carga dinámica, sin fichas extraídas"
+    },
+    {
+      "source_id": "arauco-empleo",
+      "scan_wave": 5,
+      "url": "https://jobs.arauco.com/Chile/search/",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "negrete-feed",
+      "scan_wave": 5,
+      "url": "https://www.muninegrete.cl/feed/",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "failed",
+      "evidence": "RSS inaccesible; ruta alternativa oficial https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/ confirma cierre 09/12 14:00"
+    },
+    {
+      "source_id": "registry-los-angeles-trabaja",
+      "scan_wave": 5,
+      "url": "https://www.losangeles.cl/trabaja-con-nosotros/",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "checked_found",
+      "evidence": "507 líneas; cinco convocatorias abiertas con PDF individual comprobado"
     }
   ],
-  "discovery": []
+  "discovery": [
+    {
+      "source_id": "motor-territorial-controlled",
+      "scan_wave": 5,
+      "url": "https://www.empleosconproposito.cl/empleo-publico-la-araucania",
+      "checked_at": "2026-12-03T05:03:12-03:00",
+      "status": "checked_found",
+      "evidence": "Búsqueda territorial: salud Angol y Traiguén, judicial Purén; pendientes fichas originales. Chiletrabajos Angol índice reciente contradice apertura antigua de 2025."
+    }
+  ]
 }

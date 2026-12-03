@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T12:56:28.095675+00:00",
+  "updated_at": "2026-12-03T19:37:53.181389+00:00",
   "items_total": 13,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-03T12:56:28.095675+00:00",
+      "last_checked_at": "2026-12-03T19:37:53.181389+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -25,22 +25,6 @@
       ]
     },
     {
-      "id": "a_03a47bf3f20985f7a374",
-      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Renaico",
-      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-01 14:42:51",
-      "deadline_hint": "2027-02-14T14:42:51",
-      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-03T12:56:28.095675+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
       "id": "a_d51d016017c6463655ac",
       "url": "https://www.chiletrabajos.cl/trabajo/lic2615-asesor-administrativo-del-contrato-renaico-3941867",
       "source": "Motor A Chiletrabajos",
@@ -49,7 +33,7 @@
       "date_source_hint": "2026-12-01 14:43:20",
       "deadline_hint": "2027-02-14T14:43:20",
       "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-02T17:33:49.775813+00:00",
+      "last_checked_at": "2026-12-03T19:37:53.181389+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -65,7 +49,23 @@
       "date_source_hint": "2026-12-01 14:40:57",
       "deadline_hint": "2027-02-14T14:40:57",
       "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-02T17:33:49.775813+00:00",
+      "last_checked_at": "2026-12-03T19:37:53.181389+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_03a47bf3f20985f7a374",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Renaico",
+      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-01 14:42:51",
+      "deadline_hint": "2027-02-14T14:42:51",
+      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
+      "last_checked_at": "2026-12-03T12:56:28.095675+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -234,12 +234,12 @@
     }
   ],
   "metrics": {
-    "added": 15,
-    "updated": 2,
+    "added": 13,
+    "updated": 3,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 15,
+    "published_reconciled": 13,
     "territory_mismatch": 5
   }
 }

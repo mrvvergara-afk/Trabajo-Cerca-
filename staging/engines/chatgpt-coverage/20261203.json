@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "sources": [
+    {
+      "source_id": "opcionempleo-Angol",
+      "scan_wave": 4,
+      "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "laborum-Collipulli",
+      "scan_wave": 4,
+      "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "linkedin-Ercilla",
+      "scan_wave": 4,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "computrabajo-Renaico",
+      "scan_wave": 4,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "blocked",
+      "evidence": "Pantalla de verificación antirrobot"
+    },
+    {
+      "source_id": "indeed-Mininco",
+      "scan_wave": 4,
+      "url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    },
+    {
+      "source_id": "trabajando-Mininco",
+      "scan_wave": 4,
+      "url": "https://www.trabajando.cl/trabajo-empleo/mininco",
+      "checked_at": "2026-12-03T01:04:05-03:00",
+      "status": "failed",
+      "evidence": "URL no accesible mediante lector web"
+    }
+  ],
+  "discovery": []
+}

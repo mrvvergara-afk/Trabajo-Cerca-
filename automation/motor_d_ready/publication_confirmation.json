@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-02T11:01:16.880554+00:00",
+  "checked_at": "2026-12-03T11:57:11.000378+00:00",
   "feed_complete": true,
-  "feed_rows": 265,
-  "indexed_batches": 39,
+  "feed_rows": 264,
+  "indexed_batches": 40,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 72,
+  "distinct_nonquarantined_offers": 74,
   "source_confirmed": 62,
   "semantic_only": 0,
-  "not_found": 9,
+  "not_found": 11,
   "expired_not_expected": 1,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
@@ -54,12 +54,12 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261130-291125de7c03824486",
+    "batch_id": "motor-d-20261203-f44904b8e85d949158",
     "historically_quarantined": false,
-    "offer_count": 1,
-    "source_confirmed": 1,
+    "offer_count": 2,
+    "source_confirmed": 0,
     "semantic_only": 0,
-    "not_found": 0,
+    "not_found": 2,
     "expired_not_expected": 0
   },
   "batches": [
@@ -413,6 +413,15 @@
       "semantic_only": 0,
       "not_found": 0,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261203-f44904b8e85d949158",
+      "historically_quarantined": false,
+      "offer_count": 2,
+      "source_confirmed": 0,
+      "semantic_only": 0,
+      "not_found": 2,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
@@ -468,6 +477,18 @@
       "id_fuente": "d_bf620420ab7734288092",
       "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
       "batch_id": "motor-d-20261123-41e88159a997af13d6",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_d07c38d7a48fa6c122e7",
+      "url_original": "https://www.instagram.com/omil_traiguen/",
+      "batch_id": "motor-d-20261203-f44904b8e85d949158",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_ac75ffeb1f27f3a2ce80",
+      "url_original": "https://www.instagram.com/omil_traiguen/",
+      "batch_id": "motor-d-20261203-f44904b8e85d949158",
       "status": "not_found_in_complete_feed"
     }
   ],

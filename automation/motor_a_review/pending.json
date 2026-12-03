@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T17:33:49.775813+00:00",
+  "updated_at": "2026-12-03T12:56:28.095675+00:00",
   "items_total": 13,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-02T17:33:49.775813+00:00",
+      "last_checked_at": "2026-12-03T12:56:28.095675+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,22 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_03a47bf3f20985f7a374",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Renaico",
+      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-01 14:42:51",
+      "deadline_hint": "2027-02-14T14:42:51",
+      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
+      "last_checked_at": "2026-12-03T12:56:28.095675+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_d51d016017c6463655ac",
@@ -71,22 +87,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_03a47bf3f20985f7a374",
-      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Renaico",
-      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-01 14:42:51",
-      "deadline_hint": "2027-02-14T14:42:51",
-      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-02T08:18:18.246915+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_b5ba3957f4525c1661b0",
@@ -234,12 +234,12 @@
     }
   ],
   "metrics": {
-    "added": 11,
-    "updated": 4,
+    "added": 15,
+    "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 11,
+    "published_reconciled": 15,
     "territory_mismatch": 5
   }
 }

@@ -281,6 +281,54 @@
       "status": "failed",
       "evidence": "78 lines, municipal index accessible, full extraction pending; turn865403view5",
       "checked_at": "2026-12-02T17:02:26-03:00"
+    },
+    {
+      "source_id": "laborum-Angol",
+      "scan_wave": 3,
+      "url": "https://www.laborum.cl/empleos-busqueda-angol.html",
+      "checked_at": "2026-12-03T00:00:08.370Z",
+      "status": "failed",
+      "evidence": "Public web: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "linkedin-Collipulli",
+      "scan_wave": 3,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "checked_at": "2026-12-03T00:00:08.376Z",
+      "status": "failed",
+      "evidence": "Public web: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "computrabajo-Ercilla",
+      "scan_wave": 3,
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla",
+      "checked_at": "2026-12-03T00:00:08.376Z",
+      "status": "blocked",
+      "evidence": "Public web: explicit robot verification, JavaScript required."
+    },
+    {
+      "source_id": "indeed-Renaico",
+      "scan_wave": 3,
+      "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45",
+      "checked_at": "2026-12-03T00:00:08.376Z",
+      "status": "failed",
+      "evidence": "Public web: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "trabajando-Renaico",
+      "scan_wave": 3,
+      "url": "https://www.trabajando.cl/trabajo-empleo/renaico",
+      "checked_at": "2026-12-03T00:00:08.376Z",
+      "status": "failed",
+      "evidence": "Public web: URL not accessible via this tool; HTTP status unknown."
+    },
+    {
+      "source_id": "chiletrabajos-Mininco",
+      "scan_wave": 3,
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
+      "checked_at": "2026-12-03T00:00:08.376Z",
+      "status": "failed",
+      "evidence": "Public web: URL not accessible via this tool; HTTP status unknown."
     }
   ],
   "discovery": [

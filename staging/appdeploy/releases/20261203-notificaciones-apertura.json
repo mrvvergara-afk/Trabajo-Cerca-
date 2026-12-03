@@ -1,0 +1,36 @@
+{
+  "base_version": "1796298909338",
+  "files": [
+    {
+      "filename": "public/sw.js",
+      "diffs": [
+        {
+          "from": "self.addEventListener('fetch', event => {",
+          "to": "const PUSH_ICON = './tc-brand-20261126-v6-192.png';\n\nfunction appNotificationUrl(value) {\n  const scope = new URL(self.registration.scope);\n  if (typeof value !== 'string' || !value.trim()) return scope;\n  try {\n    const target = new URL(value, scope);\n    if (target.origin === scope.origin && !target.username && !target.password &&\n        target.pathname.startsWith(scope.pathname)) return target;\n  } catch {\n    // A missing or malformed destination still opens the app.\n  }\n  return scope;\n}\n\nself.addEventListener('push', event => {\n  event.waitUntil((async () => {\n    let payload;\n    try { payload = event.data?.json(); } catch {}\n    const message = payload?.notification;\n    const data = payload?.data;\n    const title = message?.title || data?.title || 'Trabajo Cerca';\n    const body = message?.body || data?.body || 'Toca para abrir Trabajo Cerca.';\n    const target = appNotificationUrl(\n      data?.url || message?.url || payload?.fcmOptions?.link ||\n      payload?.fcm_options?.link || message?.click_action\n    );\n    const id = payload?.messageId || payload?.fcmMessageId || data?.messageId;\n    await self.registration.showNotification(title, {\n      body,\n      icon: new URL(PUSH_ICON, self.registration.scope).href,\n      ...(typeof id === 'string' && id ? { tag: 'tc-push-' + id } : {}),\n      data: { url: target.href },\n    });\n    const windows = await self.clients.matchAll({ type: 'window' });\n    for (const client of windows) {\n      if (client.visibilityState === 'visible') {\n        client.postMessage({ type: 'TC_PUSH_RECEIVED', title, kind: data?.kind });\n      }\n    }\n  })());\n});\n\nself.addEventListener('notificationclick', event => {\n  event.notification.close();\n  event.waitUntil((async () => {\n    const target = appNotificationUrl(event.notification.data?.url);\n    const scope = new URL(self.registration.scope);\n    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });\n    const appWindows = windows.filter(client => {\n      const url = new URL(client.url);\n      return url.origin === scope.origin && url.pathname.startsWith(scope.pathname);\n    });\n    const existing = appWindows.find(client => client.url === target.href) || appWindows[0];\n    if (existing) {\n      try {\n        // Opening the home page can reuse the current app without clearing a form.\n        if (existing.url === target.href || target.href === scope.href) {\n          await existing.focus();\n          return;\n        }\n        const navigated = await existing.navigate(target.href);\n        if (navigated) {\n          await navigated.focus();\n          return;\n        }\n      } catch {\n        // A tab can disappear between matchAll and navigation.\n      }\n    }\n    await self.clients.openWindow(target.href);\n  })());\n});\n\nself.addEventListener('fetch', event => {"
+        }
+      ]
+    },
+    {
+      "filename": "src/App.tsx",
+      "diffs": [
+        {
+          "from": "    const off = notifications.onMessage(payload => {\n      const title = 'notification' in payload ? payload.notification?.title : undefined;\n      setNotice(title || 'Llegó una nueva actualización de Trabajo Cerca.');\n      const data = 'data' in payload ? payload.data : undefined;\n      window.dispatchEvent(new CustomEvent('tc-push-received', { detail:data || {} }));\n      if (data?.kind !== 'notification_test') void load(undefined, true);\n    });\n    return off;",
+          "to": "    const recordPush = (title?: string, data: Record<string, string> = {}) => {\n      setNotice(title || 'Llegó una nueva actualización de Trabajo Cerca.');\n      window.dispatchEvent(new CustomEvent('tc-push-received', { detail:data }));\n      if (data.kind !== 'notification_test') void load(undefined, true);\n    };\n    const off = notifications.onMessage(payload => {\n      recordPush(\n        'notification' in payload ? payload.notification?.title : undefined,\n        'data' in payload ? payload.data : undefined,\n      );\n    });\n    const onWorkerMessage = (event: MessageEvent) => {\n      if (event.data?.type !== 'TC_PUSH_RECEIVED') return;\n      const { title, kind } = event.data;\n      recordPush(typeof title === 'string' ? title : undefined, typeof kind === 'string' ? { kind } : {});\n    };\n    navigator.serviceWorker?.addEventListener('message', onWorkerMessage);\n    return () => {\n      off();\n      navigator.serviceWorker?.removeEventListener('message', onWorkerMessage);\n    };"
+        }
+      ]
+    },
+    {
+      "filename": "tests/tests.json",
+      "diffs": [
+        {
+          "from": "      \"recepción push en primer plano\",\n      \"diagnóstico local independiente\",",
+          "to": "      \"recepción push en primer plano\",\n      \"apertura de la app al tocar una notificación del sistema\",\n      \"diagnóstico local independiente\","
+        },
+        {
+          "from": "      \"Usar Comprobar aviso local para distinguir permisos del sistema de transporte remoto.\"",
+          "to": "      \"Usar Comprobar aviso local para distinguir permisos del sistema de transporte remoto.\",\n      \"En un teléfono autorizado, minimizar Trabajo Cerca y tocar una notificación nueva para comprobar que se abre la app. Verificar que un aviso de oferta conserva su enlace y que el aviso local abre la app sin enlace explícito.\""
+        }
+      ]
+    }
+  ]
+}

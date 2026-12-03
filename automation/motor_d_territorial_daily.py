@@ -95,7 +95,7 @@ INDEED_SEEDS=[(town,"Indeed · "+town,
 
 # Integrate all registered permanent source indexes and social references.
 # Individual historical vacancies are NOT permanent search sources.
-from motor_d_employer_portal import read_employer_vacancy
+from motor_d_employer_portal import employer_sitemap_account, employer_sitemap_links, read_employer_vacancy
 from motor_d_cmpc_api import source_is_official_cmpc,read_cmpc_requisitions
 from motor_d_safco import allowed_source as official_safco_home, extract_open_safco_cards
 from motor_d_source_registry import plan as source_plan, ranked as ranked_sources, assess as assess_source_coverage, learn as learn_source_performance
@@ -192,7 +192,9 @@ def request_page(url):
                 continue
             if resp.status_code!=200:
                 return resp.status_code,None,None
-            if not ("html" in resp.headers.get("Content-Type","").lower()):
+            content_type = resp.headers.get("Content-Type", "").split(";", 1)[0].lower().strip()
+            employer_xml = employer_sitemap_account(url) and content_type in ("application/xml", "text/xml")
+            if "html" not in content_type and not employer_xml:
                 return 200,None,"non_html"
             size=0;parts=[]
             for chunk in resp.iter_content(32768):
@@ -556,8 +558,9 @@ def inspect(seed):
         # when it exposes more than the current 35-detail budget or >500 links.
         # Keep scanning 35 safely, but mark the source as NOT fully covered,
         # so a pagination/structured adapter is a mandatory next action.
-        index_all=links_from(soup,links_base,limit=None)
-        index_raw_anchors=len(soup.select("a[href]"))
+        sitemap_links = employer_sitemap_links(soup, links_base)
+        index_all = links_from(soup, links_base, limit=None) if sitemap_links is None else sitemap_links
+        index_raw_anchors = len(soup.select("a[href]")) if sitemap_links is None else len(soup.select("urlset > url > loc"))
         detail_budget=35
         index_count=len(index_all)
         rotation_offset=((previous_attempts*detail_budget)%index_count

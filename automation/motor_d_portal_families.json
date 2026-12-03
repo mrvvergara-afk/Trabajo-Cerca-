@@ -99,6 +99,21 @@
       "url": "https://safcoltda.cl/",
       "tag": "forestry_careers_page",
       "note": "Página de empresa forestal de Collipulli contiene sección Trabaje con Nosotros; falta evidencia de fecha individual para publicar."
+    },
+    {
+      "name": "Municipalidad de Victoria · bases y decretos de concursos",
+      "territory": "Victoria",
+      "url": "https://victoriachile.cl/home-nature-v1/documentos-bases/"
+    },
+    {
+      "name": "Brayben · mapa de ofertas del empleador",
+      "work_cities": [
+        "Nacimiento",
+        "Mulchén",
+        "Collipulli"
+      ],
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/rss.xml",
+      "tag": "regional_employer"
     }
   ],
   "employer_prospects": [

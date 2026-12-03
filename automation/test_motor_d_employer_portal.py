@@ -4,12 +4,12 @@ All HTML fixtures model visible official page fields. No network or publication.
 """
 import unittest
 from datetime import date,datetime
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from bs4 import BeautifulSoup
 from zoneinfo import ZoneInfo
 
 import motor_d_territorial_daily as engine
-from motor_d_employer_portal import read_employer_vacancy
+from motor_d_employer_portal import employer_sitemap_links, read_employer_vacancy
 from motor_d_express import classify,job_source_identity
 
 URL="https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mecanico-a-soldador-a-de-maquinaria-nacimiento-3923358"
@@ -95,6 +95,36 @@ class EmployerPortalEvidenceTests(unittest.TestCase):
         self.assertEqual(job_source_identity(URL),"chiletrabajos:3923358")
         self.assertEqual(job_source_identity(MAIN),"chiletrabajos:3923358")
         self.assertIsNone(job_source_identity(INDEX))
+
+    def test_branded_sitemap_opens_original_detail_and_ignores_foreign_links(self):
+        sitemap = "https://portal.chiletrabajos.cl/empresa/serfonac/rss.xml"
+        paths = [URL, URL, URL+"?ref=x", MAIN, INDEX,
+                 URL.replace("/serfonac/", "/brayben/")]
+        xml = BeautifulSoup(
+            "<urlset>"+"".join("<url><loc>"+url+"</loc></url>" for url in paths)+"</urlset>",
+            "html.parser",
+        )
+        self.assertEqual(employer_sitemap_links(xml, sitemap), [(URL, "", "not_indicated")])
+        self.assertIsNone(employer_sitemap_links(xml, INDEX))
+        http = Mock(status_code=200, headers={"Content-Type": "application/xml"})
+        http.iter_content.return_value = [str(xml).encode()]
+        with patch.object(engine.requests, "get", return_value=http):
+            status, decoded, issue = engine.request_page(sitemap)
+            self.assertEqual((status, issue), (200, None))
+            self.assertEqual(employer_sitemap_links(decoded, sitemap), [(URL, "", "not_indicated")])
+            self.assertEqual(engine.request_page(INDEX), (200, None, "non_html"))
+        listing = page()
+        def response(url):
+            if url == sitemap:
+                return 200, xml, None
+            self.assertEqual(url, URL)
+            return 200, listing, None
+        at = datetime(2026, 11, 11, 18, 0, tzinfo=ZoneInfo("America/Santiago"))
+        with patch.object(engine, "NOW", at), patch.object(engine, "request_page", side_effect=response):
+            row = engine.inspect(("Nacimiento", "SERFONAC · mapa de avisos", sitemap))
+        self.assertEqual(row["links_found"], 1)
+        self.assertEqual(row["candidates"][0]["work_commune"], "Nacimiento")
+        self.assertEqual(row["candidates"][0]["date_source"], "2026-11-05")
 
     def test_full_scan_to_recovery_classification_uses_official_evidence(self):
         idx=BeautifulSoup('<html><a href="'+URL+'">'+TITLE+'</a></html>',"html.parser")

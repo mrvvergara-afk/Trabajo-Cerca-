@@ -32,6 +32,34 @@ def _valid(raw,as_of,allow_future=False):
     return value.isoformat()
 
 
+def employer_sitemap_account(url):
+    index = urlsplit(url)
+    account = re.fullmatch(r"/empresa/([a-z0-9-]{2,75})/rss\.xml", index.path)
+    if (index.scheme == "https" and index.netloc == "portal.chiletrabajos.cl"
+        and not index.query and not index.fragment and account):
+        return account.group(1)
+    return None
+
+
+def employer_sitemap_links(soup, url):
+    """Discover same-company details; the sitemap proves no job fields."""
+    account = employer_sitemap_account(url)
+    if not account or not soup.find("urlset"):
+        return None
+    found = {}
+    for node in soup.select("urlset > url > loc")[:3000]:
+        try:
+            target = urlsplit(node.get_text(strip=True))
+        except ValueError:
+            continue
+        if target.scheme != "https" or target.netloc != "portal.chiletrabajos.cl" or target.query or target.fragment:
+            continue
+        detail = _PATH.fullmatch(target.path)
+        if detail and detail.group(1) == account:
+            found.setdefault(target.geturl(), (target.geturl(), "", "not_indicated"))
+    return list(found.values())
+
+
 def read_employer_vacancy(soup,url,label,worksite_parser,as_of=None):
     """Read an individual verified HTML job page; None means unsupported URL.
 

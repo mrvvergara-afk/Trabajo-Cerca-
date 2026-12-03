@@ -1,0 +1,121 @@
+{
+  "base_version": "1796132534261",
+  "files": [
+    {
+      "filename": "backend/free-public-sources.ts",
+      "diffs": [
+        {
+          "from": "import { rotateIndex } from './index-rotation';",
+          "to": "import { rotateIndex } from './index-rotation';\nimport { socialSourceDate } from './social-evidence';"
+        },
+        {
+          "from": "    const adapter = publicSourceAdapter(url);\n    if (publicPublisher(origin)?.group==='malleco7.cl'",
+          "to": "    const adapter = publicSourceAdapter(url);\n    if (adapter?.name==='Chiletrabajos' && publicPublisher(origin)?.group==='chiletrabajos' &&\n        /\\bfa-calendar\\b/i.test(anchor[4])) {\n      const published=Date.parse(socialSourceDate(title) || '');\n      if (Number.isFinite(published)) feedPublicationTimes.set(url,published);\n    }\n    if (publicPublisher(origin)?.group==='malleco7.cl'"
+        },
+        {
+          "from": "  const freshFeed=preferredSources.find((source,index)=>{",
+          "to": "  const freshFeeds=preferredSources.filter((source,index)=>{"
+        },
+        {
+          "from": "  });\n  const visitedSources=new Set<string>();\n  let discoverySlot=0,selectionAttempts=0;\n  // One extra bounded index read leaves the four rotating slots available.\n  while (reads<8 && roots<Math.min(4+Number(Boolean(freshFeed)),sources.length) && selectionAttempts<20 && Date.now()-started<35000) {\n    const fastPoll=Boolean(freshFeed&&!visitedSources.has(freshFeed.key));\n    const onboarding=Boolean(bootstrapSource&&!visitedSources.has(bootstrapSource.key) &&\n      (fastPoll ? freshFeed?.key===bootstrapSource.key : roots===(freshFeed?1:0)));\n    const source = fastPoll ? freshFeed! : onboarding ? bootstrapSource! : nextPublicSource(sources,state,discoverySlot++);",
+          "to": "  }).slice(0,2);\n  const visitedSources=new Set<string>();\n  let discoverySlot=0,selectionAttempts=0;\n  while (reads<8 && roots<Math.min(4+freshFeeds.length,sources.length) && selectionAttempts<20 && Date.now()-started<35000) {\n    const freshFeed=freshFeeds.find(source=>!visitedSources.has(source.key));\n    const fastPoll=Boolean(freshFeed);\n    const onboarding=Boolean(bootstrapSource&&!visitedSources.has(bootstrapSource.key) &&\n      (freshFeed ? freshFeed.key===bootstrapSource.key : roots===freshFeeds.length));\n    const source = freshFeed ?? (onboarding ? bootstrapSource! : nextPublicSource(sources,state,discoverySlot++));"
+        },
+        {
+          "from": "      let prioritizedLocal=0;\n      for (const item of links.candidates) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}\n        const rssPublished=item.feedPublishedAt ?? NaN;\n        const freshItem=fastPoll && now-rssPublished>=0 && now-rssPublished<=48*3600000 && !rechecks.has(item.url);\n        // RSS only prioritizes reads. The individual offer still has to pass\n        // the existing original-source checks, including its exact deadline.\n        if ((onboarding || freshItem) && localDiscoverySource(source) && prioritizedLocal<3 &&\n            publicSourceAdapter(item.url)?.family==='local' && !documentManagedUrls.has(item.url)) {\n          state.pending=state.pending.filter(candidate=>candidate.url!==item.url);\n          state.priorityCandidates=[{url:item.url,source:source.name,priority:true,publisherPage:page.url},\n            ...state.priorityCandidates.filter(candidate=>candidate.url!==item.url)];\n          seenPending.add(item.url);\n          prioritizedLocal++;\n          continue;\n        }",
+          "to": "      const prioritized:PublicCandidate[]=[];\n      const items=fastPoll?[...links.candidates].sort((a,b)=>\n        Number(rechecks.has(b.url))-Number(rechecks.has(a.url)) ||\n        (b.feedPublishedAt ?? 0)-(a.feedPublishedAt ?? 0)):links.candidates;\n      for (const item of items) {\n        if (staleDocumentUploadPath(item.url,now) || nonEmploymentStory(item.url) || nonEmploymentStory(page.url)){seenPending.add(item.url);continue;}\n        const itemAdapter=publicSourceAdapter(item.url);\n        const known=rechecks.get(item.url);\n        const indexDate=item.feedPublishedAt ?? NaN;\n        const lastCheck=Date.parse(known?.lastAttemptAt || '');\n        const age=now-indexDate;\n        // An index date only orders reads; the original offer supplies the publication date and deadline.\n        const recentFromIndex=fastPoll && age>=0 && age<=(known?7*24:48)*3600000 &&\n          (!Number.isFinite(lastCheck) || indexDate>lastCheck);\n        const priorityLocal=itemAdapter?.family==='local' && localDiscoverySource(source) && (onboarding || recentFromIndex);\n        const priorityPortal=itemAdapter?.name==='Chiletrabajos' && recentFromIndex;\n        if ((priorityLocal || priorityPortal) && prioritized.length<3 && !documentManagedUrls.has(item.url)) {\n          state.pending=state.pending.filter(candidate=>candidate.url!==item.url);\n          prioritized.push({url:item.url,source:source.name,priority:true,publisherPage:page.url});\n          seenPending.add(item.url);\n          continue;\n        }"
+        },
+        {
+          "from": "      audit.candidates = links.candidates.length;\n    }\n    const restricted=",
+          "to": "      if (prioritized.length) {\n        const urls=new Set(prioritized.map(item=>item.url));\n        state.priorityCandidates=[...prioritized,...state.priorityCandidates.filter(item=>!urls.has(item.url))];\n      }\n      audit.candidates = links.candidates.length;\n    }\n    const restricted="
+        }
+      ]
+    },
+    {
+      "filename": "backend/index.ts",
+      "diffs": [
+        {
+          "from": "  { key:'omil-traiguen', name:'Municipalidad / OMIL Traiguén', url:'https://mtraiguen.cl/direccion-de-fomento-productivo/', territory:'Traiguén' },",
+          "to": "  { key:'omil-traiguen', name:'Municipalidad / OMIL Traiguén', url:'https://mtraiguen.cl/direccion-de-fomento-productivo/', territory:'Traiguén' },\n  { key:'traiguen-bolsa-municipal', name:'Municipalidad de Traiguén · bolsa y concursos', url:'https://mtraiguen.cl/category/bolsa-de-empleo-o-concurso/', territory:'Traiguén' },"
+        },
+        {
+          "from": "    key:portal.key+'-'+place, name:portal.name+' · '+place, territory:place,\n    url:portal.search",
+          "to": "    key:portal.key+'-'+place, name:portal.name+' · '+place, territory:place,\n    ...(portal.key==='chiletrabajos' && place==='Angol' ? {freshFeed:true} : {}),\n    url:portal.search"
+        },
+        {
+          "from": "  result.push({ key:'bne',name:'Bolsa Nacional de Empleo'",
+          "to": "  result.push({ key:'brayben-company',name:'Brayben · ofertas del empleador',url:'https://portal.chiletrabajos.cl/empresa/brayben/ofertas',territory:'Biobío y Malleco',discoveryGroup:'portal' });\n  result.push({ key:'bne',name:'Bolsa Nacional de Empleo'"
+        }
+      ]
+    },
+    {
+      "filename": "backend/motor-b-sources.ts",
+      "diffs": [
+        {
+          "from": "[\"OMIL Traiguén Facebook\",\"https://www.facebook.com/omil.traiguen.5/\"]",
+          "to": "[\"OMIL Traiguén Facebook\",\"https://www.facebook.com/omil.traiguen.5/\"],[\"OMIL Traiguén Instagram\",\"https://www.instagram.com/omil_traiguen/\"]"
+        }
+      ]
+    },
+    {
+      "filename": "backend/chatgpt-direct-import.ts",
+      "diffs": [
+        {
+          "from": "import { worksiteMentionsCommune } from './worksite-semantics';",
+          "to": "import { worksiteMentionsCommune } from './worksite-semantics';\nimport { socialSourceDate } from './social-evidence';"
+        },
+        {
+          "from": "internal_visibility_days?:number;ubicacion_trabajo?:string;",
+          "to": "internal_visibility_days?:number;posterVisibilityUntil?:string;ubicacion_trabajo?:string;"
+        },
+        {
+          "from": "    const verifiedDay=String(x.fecha_verificacion||'');",
+          "to": "    const posterDay=deadline && /^20\\d{2}-\\d{2}-\\d{2}$/.test(deadline) ? socialSourceDate(deadline) : null;\n    const captured=typeof x.fecha_descubrimiento==='string' ? socialSourceDate(x.fecha_descubrimiento) : null;\n    const capturedAt=Date.parse(captured || '');\n    const traiguenPoster=!strict && url==='https://www.instagram.com/omil_traiguen/' &&\n      x.social_source_account==='omil_traiguen' &&\n      x.social_evidence_type==='user_supplied_official_omil_post_and_poster_screenshots' &&\n      x.territorial_recruitment_verified===true &&\n      Array.isArray(communes) && communes.join('|')==='Traiguén' &&\n      Array.isArray(x.recruitment_communes) && x.recruitment_communes.join('|')==='Traiguén' &&\n      date===null && x.fecha_publicacion_metodo==='original_no_informada_afiche_omil' &&\n      x.application_method==='in_person_omil' && x.fecha_cierre_precision==='morning' &&\n      Boolean(posterDay) && capturedAt<=Date.now() &&\n      Date.now()-capturedAt<=3*86400000 && Date.parse(posterDay || '')>=capturedAt;\n    const verifiedDay=String(x.fecha_verificacion||'');"
+        },
+        {
+          "from": "(!municipalOpen && !strictUndatedOpen && (date===null",
+          "to": "(!municipalOpen && !strictUndatedOpen && !traiguenPoster && (date===null"
+        },
+        {
+          "from": "    if(!omilSocial && (!safePublicUrl(url)",
+          "to": "    if(!omilSocial && !traiguenPoster && (!safePublicUrl(url)"
+        },
+        {
+          "from": "internal_visibility_days:Number(x.internal_visibility_days)}:{})});",
+          "to": "internal_visibility_days:Number(x.internal_visibility_days)}:{}),...(traiguenPoster ? {\n      recruitment_communes:['Traiguén'],work_location:'Lugar de trabajo no informado',\n      territorial_recruitment_verified:true,social_source_account:'omil_traiguen',\n      social_evidence_type:String(x.social_evidence_type),fecha_publicacion_metodo:String(x.fecha_publicacion_metodo),\n      fecha_descubrimiento:String(x.fecha_descubrimiento),application_method:'in_person_omil',\n      posterVisibilityUntil:new Date(Date.parse(posterDay!)+12*3600000).toISOString()\n    }:{} )});"
+        },
+        {
+          "from": "    const social=x.social_source_account==='omilangol2026';",
+          "to": "    const reviewedPoster=Boolean(x.posterVisibilityUntil);\n    const social=Boolean(x.social_source_account);"
+        },
+        {
+          "from": "    if(x.fecha_cierre&&Date.parse(x.fecha_cierre+'T23:59:59-03:00')<Date.now()){",
+          "to": "    const deadlineAt=x.posterVisibilityUntil || (x.fecha_cierre ? x.fecha_cierre+'T23:59:59-03:00' : '');\n    if(deadlineAt && Date.parse(deadlineAt)<=Date.now()){"
+        },
+        {
+          "from": "recruitmentZones:social?['Postulación presencial OMIL Angol']:[],",
+          "to": "recruitmentZones:social?['Postulación presencial OMIL '+x.recruitment_communes?.[0]]:[],"
+        },
+        {
+          "from": "sourceAccount:x.social_source_account,sourceOriginalDateEstimated:true}:{ }),",
+          "to": "sourceAccount:x.social_source_account,...(reviewedPoster?{sourceOriginalDateUnreported:true,sourceDateUnconfirmed:true,sourceDiscoveredAt:x.fecha_descubrimiento,applicationMethod:x.application_method,sourceDeadlinePrecision:'morning'}:{sourceOriginalDateEstimated:true})}:{ }),"
+        },
+        {
+          "from": "date:(municipal||officialUndated)?'Fecha original no informada'",
+          "to": "date:(municipal||officialUndated||reviewedPoster)?'Fecha original no informada'"
+        },
+        {
+          "from": "source:social?'OMIL Angol · Instagram'",
+          "to": "source:social?'OMIL '+x.recruitment_communes?.[0]+' · Instagram'"
+        },
+        {
+          "from": "sourceValidThrough:x.fecha_cierre,expiresAt:x.fecha_cierre||undefined,",
+          "to": "sourceValidThrough:reviewedPoster?null:x.fecha_cierre,expiresAt:x.posterVisibilityUntil||x.fecha_cierre||undefined,"
+        },
+        {
+          "from": "social?'Afiche y publicación OMIL Angol aportados y revisados; reclutamiento presencial acreditado; fecha original estimada.':",
+          "to": "social?(reviewedPoster?'Afiche OMIL Traiguén con postulación presencial y cierre por la mañana. Fecha de publicación no informada.':'Afiche y publicación OMIL Angol aportados y revisados; reclutamiento presencial acreditado; fecha original estimada.'):"
+        }
+      ]
+    }
+  ]
+}

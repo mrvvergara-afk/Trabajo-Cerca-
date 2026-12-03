@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261203-19488a7c7b3f5e566f",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_a458fb10e2e0678bc524",
+      "cargo": "Jefe/a Unidad Mantención",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
+      "fecha_publicacion": "2026-12-02",
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    }
+  ]
+}

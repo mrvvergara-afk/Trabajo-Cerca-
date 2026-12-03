@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-03T09:00:56.191160-03:00",
+  "last_run": "2026-12-03T09:57:00.983472-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13674,6 +13674,12 @@
       "first_seen": "2026-12-03T09:00:56.191160-03:00",
       "url": "https://portal.chiletrabajos.cl/empresa/brayben/trabajo/analista-de-impuestos-reemplazo-3932418",
       "source": "Brayben · mapa de ofertas del empleador",
+      "commune": null
+    },
+    "bb100dd6ae4ad13fed0d": {
+      "first_seen": "2026-12-03T09:57:00.983472-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/prevencionista-de-riesgos-chillan-3087601.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

@@ -1,0 +1,40 @@
+{
+  "base_version": "1796317530620",
+  "files": [
+    {
+      "filename": "src/ux-territorial-cleanup.css",
+      "diffs": [
+        {
+          "from": "  .tcStitchShell .neoJobTop{width:114px!important;max-width:114px!important;min-width:0!important;align-items:flex-end!important;gap:5px!important;}\n",
+          "to": ""
+        },
+        {
+          "from": " .tcStitchShell .neoJobTop{width:104px!important;max-width:104px!important;}\n",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "filename": "src/official-mobile-fix.css",
+      "diffs": [
+        {
+          "from": "  .tcStitchShell .neoJobCard .neoJobTop {\n    flex-direction: row;\n    align-items: flex-start;\n    max-width: none !important;\n  }",
+          "to": "  .tcStitchShell .neoJobCard .neoJobTop {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) auto;\n    align-items: center;\n    width: 100%;\n    max-width: none !important;\n    gap: 6px 12px !important;\n  }\n\n  .tcStitchShell .neoJobCard .neoJobPlace {\n    justify-self: start;\n    align-items: center !important;\n  }\n\n  .tcStitchShell .neoJobCard .neoJobState {\n    grid-column: 2;\n    grid-row: 1;\n    justify-self: end;\n  }"
+        },
+        {
+          "from": "    overflow-wrap: anywhere;\n    -webkit-line-clamp: unset !important;",
+          "to": "    overflow-wrap: break-word;\n    word-break: normal;\n    hyphens: none;\n    -webkit-line-clamp: unset !important;"
+        }
+      ]
+    },
+    {
+      "filename": "tests/tests.json",
+      "diffs": [
+        {
+          "from": "  {\n    \"name\": \"El catálogo comunica avance sin fingir que no tiene ofertas\",\n    \"viewport\": \"mobile\",\n    \"covers\": [\n      \"estado de catálogo\",\n      \"UX carga progresiva\",\n      \"sin parpadeos\",\n      \"tipografía y ajuste de tarjetas de avisos\"\n    ],\n    \"description\": \"Cuando ya se muestra la primera página, el contador indica ofertas visibles y la actualización de inventario.\",\n    \"steps\": [\n      \"Abrir portada móvil\",\n      \"Observar indicador mientras se completan las páginas\",\n      \"Confirmar que las ofertas permanecen visibles\",\n      \"Con las ofertas cargadas, revisar en un ancho móvil un título largo y uno originalmente en mayúsculas. Confirmar que se leen completos con la misma tipografía, que las siglas se conservan y que el botón de detalle sigue visible.\"\n    ],\n    \"expected\": \"Se evita Preparando catálogo completo cuando ya hay contenido en pantalla.\"\n  }",
+          "to": "  {\n    \"name\": \"El catálogo comunica avance sin fingir que no tiene ofertas\",\n    \"viewport\": \"mobile\",\n    \"covers\": [\n      \"estado de catálogo\",\n      \"UX carga progresiva\",\n      \"sin parpadeos\",\n      \"tipografía y ajuste de tarjetas de avisos\"\n    ],\n    \"description\": \"Cuando ya se muestra la primera página, el contador indica ofertas visibles y la actualización de inventario.\",\n    \"steps\": [\n      \"Abrir portada móvil\",\n      \"Observar indicador mientras se completan las páginas\",\n      \"Confirmar que las ofertas permanecen visibles\",\n      \"Con las ofertas cargadas, revisar en un ancho móvil un título largo y uno originalmente en mayúsculas. Confirmar que se leen completos con la misma tipografía, que las siglas se conservan y que el botón de detalle sigue visible.\",\n      \"En móvil, revisar la fila superior de una tarjeta de Nacimiento y otra de Negrete. Confirmar que la comuna aparece completa en una línea junto al ícono y que el estado queda alineado en el extremo derecho. Probar un lugar con varias palabras en el ancho más estrecho.\"\n    ],\n    \"expected\": \"Se evita Preparando catálogo completo cuando ya hay contenido en pantalla.\"\n  }"
+        }
+      ]
+    }
+  ]
+}

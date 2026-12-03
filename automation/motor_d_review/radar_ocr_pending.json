@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-03T17:22:37.871550+00:00",
-  "items_total": 20,
-  "pending_total": 20,
+  "updated_at": "2026-12-03T21:32:59.808115+00:00",
+  "items_total": 21,
+  "pending_total": 21,
   "publication_enabled": false,
   "items": [
     {
@@ -22,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "af7ad085e2bca0260eccd4083346025ca6188e6f438d939fd3453d0ba2777ff7",
+      "document_sha256": "e90772f809229f21b543f330b8bec49ea646ee5c9c266a58b75b8bdfa2a9b240",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-11-30",
+      "date_discovered": "2026-12-03",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "review_signature": null
     },
     {
@@ -622,6 +622,37 @@
       "http": 200,
       "text_excerpt": null,
       "document_sha256": "b4ff4941657716732aa0e8ced680186e730cfc755368226f357e91b1dd2beb38",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-03",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "review_id": "ocr_930e3ffa3ba2344bd64328c6",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
+      "url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
+      "source": "TC-015",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "d6550d1cdc5526dec3a3717a6345cf59041258f637664d2b6b6ee38a244c1e69",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-03",

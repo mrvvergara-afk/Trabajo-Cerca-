@@ -1,0 +1,73 @@
+{
+  "base_version": "1796304124696",
+  "files": [
+    {
+      "filename": "src/App.tsx",
+      "diffs": [
+        {
+          "from": "import {reviewLabel,identifiedEmployer,originalPoster,shortDate} from './compact-presentation';",
+          "to": "import {reviewLabel,identifiedEmployer,originalPoster,shortDate,formatListingTitle} from './compact-presentation';"
+        },
+        {
+          "from": "            {shownResults.map((item, index) => {\n              const own = Boolean(ownerTokens[item.id]);",
+          "to": "            {shownResults.map((item, index) => {\n              const own = Boolean(ownerTokens[item.id]);\n              const title = formatListingTitle(item.title);"
+        },
+        {
+          "from": "aria-label={'Ver afiche de '+item.title}",
+          "to": "aria-label={'Ver afiche de '+title}"
+        },
+        {
+          "from": "alt={'Afiche original de '+item.title}",
+          "to": "alt={'Afiche original de '+title}"
+        },
+        {
+          "from": "\n                    <h3>{item.title}</h3>\n                    {identifiedEmployer",
+          "to": "\n                    <h3 className='tcListingTitle'>{title}</h3>\n                    {identifiedEmployer"
+        },
+        {
+          "from": "aria-label={(item.kind==='job_offer'?'Ver oferta: ':'Ver detalle: ')+item.title}",
+          "to": "aria-label={(item.kind==='job_offer'?'Ver oferta: ':'Ver detalle: ')+title}"
+        },
+        {
+          "from": "            const person = item.kind === 'worker_available';\n            return (",
+          "to": "            const person = item.kind === 'worker_available';\n            const title = formatListingTitle(item.title);\n            return ("
+        },
+        {
+          "from": "\n                  <h3>{item.title}</h3>\n                  <p className='company'>",
+          "to": "\n                  <h3 className='tcListingTitle'>{title}</h3>\n                  <p className='company'>"
+        },
+        {
+          "from": "<h2>{selected.title}</h2>",
+          "to": "<h2>{formatListingTitle(selected.title)}</h2>",
+          "multiple": true
+        },
+        {
+          "from": "aria-label={'Detalle de ' + selected.title}",
+          "to": "aria-label={'Detalle de ' + formatListingTitle(selected.title)}"
+        }
+      ]
+    },
+    {
+      "filename": "src/compact-presentation.ts",
+      "diffs": [
+        {
+          "from": "import {publicReviewLabel,lastConfirmedAt} from '../shared/offer-public-state';",
+          "to": "import {publicReviewLabel,lastConfirmedAt} from '../shared/offer-public-state';\nimport {COMPLEMENTARY_PLACES, PRIMARY_PLACES} from '../shared/territories';\n\nconst listingTitleTerms = new Map([\n  ...PRIMARY_PLACES, ...COMPLEMENTARY_PLACES,\n  'Biobío', 'La Araucanía', 'Mininco', 'Capitán Pastene', 'Coihue', 'Huelehueico',\n  'A1', 'A2', 'A3', 'A4', 'A5', 'AIF', 'API', 'B2B', 'BNE', 'BPM', 'CESFAM', 'CMPC',\n  'CONAF', 'CV', 'FT', 'HACCP', 'ISO', 'ITO', 'IX', 'OMIL', 'PDTI', 'PGP', 'PRLAC',\n  'PRM', 'PRODESAL', 'PSF', 'PT', 'RRHH', 'SAD', 'SAP', 'SEC', 'SENCE', 'SSEE', 'SMU', 'SSOMA', 'TENS', 'VIII',\n  'Power BI', 'WhatsApp',\n].map(term => [term.toLocaleLowerCase('es-CL'), term]));\nconst titleTermsPattern = new RegExp(\n  '(?<![\\\\p{L}\\\\p{N}])(?:' + [...listingTitleTerms.keys()].sort((a, b) => b.length - a.length).join('|') +\n    ')(?![\\\\p{L}\\\\p{N}])',\n  'gu',\n);\n\nexport function formatListingTitle(value: string | null | undefined) {\n  return (value ?? '').normalize('NFC').trim().replace(/\\s+/g, ' ')\n    .toLocaleLowerCase('es-CL')\n    .replace(/(?<!\\p{L})rr\\.?\\s*hh(?!\\p{L})/gu, term => term.toLocaleUpperCase('es-CL'))\n    .replace(titleTermsPattern, term => listingTitleTerms.get(term) ?? term)\n    .replace(/\\p{L}/u, letter => letter.toLocaleUpperCase('es-CL'));\n}\n"
+        }
+      ]
+    },
+    {
+      "filename": "src/official-mobile-fix.css",
+      "content": "/* Mobile repair verified against actual source rules: compact five-option dialog,\n   remove the intentional two-line ad truncation, preserve scroll and touch targets. */\n@media (max-width: 767px) {\n  .tcStitchShell .tcPublishBackdrop { padding: 10px !important; }\n  .tcStitchShell .tcPublishDialog {\n    width: min(100%, 440px) !important;\n    max-height: min(82dvh, 620px) !important;\n    padding: 12px !important;\n    overflow-y: auto !important;\n    overscroll-behavior: contain;\n  }\n  .tcStitchShell .tcPublishDialogHeader { gap: 8px !important; }\n  .tcStitchShell .tcPublishDialogHeader h2 {\n    font-size: 19px !important;\n    line-height: 1.2 !important;\n  }\n  .tcStitchShell .tcPublishDialogHeader > button {\n    flex: 0 0 38px !important;\n    width: 38px !important;\n    height: 38px !important;\n  }\n  .tcStitchShell .tcPublishDialog > p {\n    font-size: 12px !important;\n    line-height: 1.35 !important;\n    margin: 6px 0 9px !important;\n  }\n  .tcStitchShell .tcPublishDialog > button {\n    min-height: 48px !important;\n    margin-top: 5px !important;\n    margin-bottom: 0 !important;\n    padding: 7px 9px !important;\n    gap: 9px !important;\n    align-items: center !important;\n  }\n  .tcStitchShell .tcPublishDialog > button > svg {\n    width: 18px !important;\n    height: 18px !important;\n    flex: 0 0 18px !important;\n  }\n  .tcStitchShell .tcPublishDialog > button > span { gap: 1px !important; }\n  .tcStitchShell .tcPublishDialog > button strong {\n    font-size: 13px !important;\n    line-height: 1.25 !important;\n  }\n  .tcStitchShell .tcPublishDialog > button small {\n    font-size: 11px !important;\n    line-height: 1.25 !important;\n  }\n  .tcStitchShell .tcInlineHousePromo .tcInlineHouseCopy p {\n    display: block !important;\n    -webkit-line-clamp: unset !important;\n    overflow: visible !important;\n    white-space: normal !important;\n    text-overflow: clip !important;\n    font-size: 11px !important;\n    line-height: 1.35 !important;\n  }\n  .tcStitchShell .tcStitchBrand.tcUnifiedBrand > .tcStitchBrandArt {\n    border-radius: 25% !important;\n    clip-path: inset(0 round 25%);\n  }\n}\n\n/* Shared typography for public listings, including long titles. */\n.tcStitchShell .neoJobCard,\n.stitchCard {\n  font-family: Inter, Arial, sans-serif;\n  min-width: 0;\n}\n\n.tcStitchShell .neoJobCard .tcListingTitle,\n.stitchCard .tcListingTitle {\n  font-family: inherit;\n  font-size: 18px;\n  line-height: 1.35;\n  font-weight: 700;\n  min-width: 0;\n  min-height: 0;\n  max-width: 100%;\n  display: block;\n  white-space: normal;\n  overflow: visible;\n  overflow-wrap: anywhere;\n  text-overflow: clip;\n  text-transform: none;\n  -webkit-line-clamp: unset;\n}\n\n.tcStitchShell .neoJobCard .neoJobPlace {\n  text-transform: none;\n  letter-spacing: normal;\n}\n\n.tcStitchShell .neoJobCard .neoJobCompany,\n.tcStitchShell .neoJobCard .neoJobFacts b,\n.stitchCard .company {\n  min-width: 0;\n  white-space: normal;\n  overflow-wrap: anywhere;\n  text-overflow: clip;\n}\n\n@media (max-width: 767px) {\n  .tcStitchShell .neoJobCard .neoJobBody {\n    display: flex;\n  }\n\n  .tcStitchShell .neoJobCard .neoJobTop {\n    flex-direction: row;\n    align-items: flex-start;\n    max-width: none !important;\n  }\n\n  .tcStitchShell .neoJobCard .tcListingTitle,\n  .stitchCard .tcListingTitle {\n    display: block !important;\n    font-size: 15px !important;\n    line-height: 1.35 !important;\n    font-weight: 700 !important;\n    white-space: normal !important;\n    overflow: visible !important;\n    text-overflow: clip !important;\n    -webkit-line-clamp: unset !important;\n  }\n\n  .tcStitchShell .neoJobCard .tcWorkplaceLabel {\n    display: block !important;\n    overflow: visible !important;\n    overflow-wrap: anywhere;\n    -webkit-line-clamp: unset !important;\n  }\n\n  .tcStitchShell .neoJobCard:has(.tcPosterThumb) .neoJobTop {\n    padding-inline-end: 32px;\n  }\n\n  .tcStitchShell .neoJobCard .tcPosterThumb {\n    top: 11px;\n    bottom: auto;\n    right: 12px;\n  }\n}\n"
+    },
+    {
+      "filename": "tests/tests.json",
+      "diffs": [
+        {
+          "from": "  {\n    \"name\": \"El catálogo comunica avance sin fingir que no tiene ofertas\",\n    \"viewport\": \"mobile\",\n    \"covers\": [\n      \"estado de catálogo\",\n      \"UX carga progresiva\",\n      \"sin parpadeos\"\n    ],\n    \"description\": \"Cuando ya se muestra la primera página, el contador indica ofertas visibles y la actualización de inventario.\",\n    \"steps\": [\n      \"Abrir portada móvil\",\n      \"Observar indicador mientras se completan las páginas\",\n      \"Confirmar que las ofertas permanecen visibles\"\n    ],\n    \"expected\": \"Se evita Preparando catálogo completo cuando ya hay contenido en pantalla.\"\n  }",
+          "to": "  {\n    \"name\": \"El catálogo comunica avance sin fingir que no tiene ofertas\",\n    \"viewport\": \"mobile\",\n    \"covers\": [\n      \"estado de catálogo\",\n      \"UX carga progresiva\",\n      \"sin parpadeos\",\n      \"tipografía y ajuste de tarjetas de avisos\"\n    ],\n    \"description\": \"Cuando ya se muestra la primera página, el contador indica ofertas visibles y la actualización de inventario.\",\n    \"steps\": [\n      \"Abrir portada móvil\",\n      \"Observar indicador mientras se completan las páginas\",\n      \"Confirmar que las ofertas permanecen visibles\",\n      \"Con las ofertas cargadas, revisar en un ancho móvil un título largo y uno originalmente en mayúsculas. Confirmar que se leen completos con la misma tipografía, que las siglas se conservan y que el botón de detalle sigue visible.\"\n    ],\n    \"expected\": \"Se evita Preparando catálogo completo cuando ya hay contenido en pantalla.\"\n  }"
+        }
+      ]
+    }
+  ]
+}

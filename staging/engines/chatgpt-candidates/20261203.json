@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "candidates": [
+    {
+      "cargo": "Director(a) de Control Municipal",
+      "empresa": "Municipalidad de Negrete",
+      "comuna": "Negrete",
+      "url_original": "https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/",
+      "enlace_postulacion": "https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-09",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "Convocatoria original confirma recepción 25/11 a 09/12 14:00; decreto 601 adjunto",
+      "status": "pending_deduplication"
+    }
+  ],
+  "complementary": [
+    {
+      "cargo": "Médico cirujano CESFAM Nororiente",
+      "empresa": "Municipalidad de Los Ángeles - Dirección Comunal de Salud",
+      "comuna": "Los Ángeles",
+      "url_original": "https://www.losangeles.cl/wp-content/uploads/2026/12/bases-medico-44hrs.pdf",
+      "enlace_postulacion": "https://www.losangeles.cl/wp-content/uploads/2026/12/bases-medico-44hrs.pdf",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-09",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "PDF individual abierto y plazo 23:59 confirmado en índice municipal oficial; instrucciones en documento",
+      "status": "pending_deduplication"
+    },
+    {
+      "cargo": "Auxiliar paramédico CESFAM Sur",
+      "empresa": "Municipalidad de Los Ángeles - Dirección Comunal de Salud",
+      "comuna": "Los Ángeles",
+      "url_original": "https://www.losangeles.cl/wp-content/uploads/2026/12/aviso-auxiliar-paramedico-44-hras.pdf",
+      "enlace_postulacion": "https://www.losangeles.cl/wp-content/uploads/2026/12/aviso-auxiliar-paramedico-44-hras.pdf",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-09",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "PDF individual abierto y plazo 23:59 confirmado en índice municipal oficial; instrucciones en documento",
+      "status": "pending_deduplication"
+    },
+    {
+      "cargo": "TNS Administración o Logística",
+      "empresa": "Municipalidad de Los Ángeles - Dirección Comunal de Salud",
+      "comuna": "Los Ángeles",
+      "url_original": "https://www.losangeles.cl/wp-content/uploads/2026/11/bases-tans-44hrs-1.pdf",
+      "enlace_postulacion": "https://www.losangeles.cl/wp-content/uploads/2026/11/bases-tans-44hrs-1.pdf",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-07",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "PDF individual abierto y plazo 23:59 confirmado en índice municipal oficial; instrucciones en documento",
+      "status": "pending_deduplication"
+    },
+    {
+      "cargo": "Auxiliar de servicio Salud Rural",
+      "empresa": "Municipalidad de Los Ángeles - Dirección Comunal de Salud",
+      "comuna": "Los Ángeles",
+      "url_original": "https://www.losangeles.cl/wp-content/uploads/2026/11/aviso-auxiliar-de-servicio-2.pdf",
+      "enlace_postulacion": "https://www.losangeles.cl/wp-content/uploads/2026/11/aviso-auxiliar-de-servicio-2.pdf",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-03",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "PDF individual abierto y plazo 23:59 confirmado en índice municipal oficial; instrucciones en documento",
+      "status": "pending_deduplication"
+    },
+    {
+      "cargo": "TNS Mantención Industrial CESFAM Santa Fe",
+      "empresa": "Municipalidad de Los Ángeles - Dirección Comunal de Salud",
+      "comuna": "Los Ángeles",
+      "url_original": "https://www.losangeles.cl/wp-content/uploads/2026/11/bases-tecnico-44hrs-plazo-fijo-2.pdf",
+      "enlace_postulacion": "https://www.losangeles.cl/wp-content/uploads/2026/11/bases-tecnico-44hrs-plazo-fijo-2.pdf",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-03",
+      "fecha_cierre": "2026-12-03",
+      "fecha_verificacion": "2026-12-03",
+      "evidence": "PDF individual abierto y plazo 23:59 confirmado en índice municipal oficial; instrucciones en documento",
+      "status": "pending_deduplication"
+    }
+  ]
+}

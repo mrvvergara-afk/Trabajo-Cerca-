@@ -10,16 +10,22 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import time
 from collections import Counter
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from ingest_municipal_pdf_queue import write_atomic
 from motor_d_catalog_probe import URL_FIELDS, read_full_feed, source_identity
 from qa_motor_d_second_pass import reconcile as reconcile_second_pass
 from trabajo_cerca.municipal_feed import is_broad_municipal_index
 from trabajo_cerca.trabajo_cerca_lector_documental import read_one
 
 DEFAULT_INPUT = Path(__file__).resolve().parent / "motor_d_discovery" / "territorial_daily.json"
+DEFERRED_SCHEMA = "trabajo-cerca.municipal-pdf-deferred.v1"
+DEFAULT_BACKLOG = DEFAULT_INPUT.with_name("municipal_pdf_deferred.json")
+MAX_DOCUMENTS_PER_RUN = 25
+MAX_READING_SECONDS = 7 * 60
 AUDIT_INPUT = Path(__file__).resolve().parent / "motor_d_discovery" / "municipal_external_audit_20261109.json"
 
 
@@ -162,8 +168,11 @@ def classify_document(entry, read, parent_case=None, published=None, today=None,
 
 
 def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, today=None,
-             external_evidence=None):
-    """Reconcile all PDF references without inventing source or publication dates."""
+             external_evidence=None, *, deferred=(), max_reads=MAX_DOCUMENTS_PER_RUN,
+             reading_seconds=MAX_READING_SECONDS, clock=time.monotonic):
+    """Reconcile a bounded batch, carrying unread references into the next cycle."""
+    if max_reads < 1 or reading_seconds <= 0:
+        raise ValueError("invalid_municipal_pdf_read_budget")
     if not isinstance(report,dict) or not isinstance(report.get("documents_for_review"),list):
         raise ValueError("territorial_document_report_invalid")
     if not isinstance(second_pass,dict) or not isinstance(second_pass.get("records"),list):
@@ -180,9 +189,27 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
     seen_urls=set()
     seen_hashes=set()
     new_queue=[]
+    carryover=[]
+    reads=0
+    stop_at=clock()+reading_seconds
     parent_evidence={key:[] for key in parents}
-    for item in report["documents_for_review"]:
-        if not isinstance(item,dict) or not isinstance(item.get("url"),str):
+    # Process carried work first even when Motor D replaces its daily report.
+    # Prefer current metadata if a reference appears in both inputs.
+    fresh=report["documents_for_review"]
+    by_url={_url_key(item.get("url")):item for item in fresh
+            if isinstance(item,dict)}
+    old_keys=set()
+    entries=[]
+    for item in deferred:
+        if not isinstance(item,dict) or not _url_key(item.get("url")):
+            raise ValueError("invalid_deferred_pdf_reference")
+        key=_url_key(item["url"])
+        old_keys.add(key)
+        entries.append(by_url.get(key,item))
+    entries.extend(item for item in fresh if not isinstance(item,dict)
+                   or _url_key(item.get("url")) not in old_keys)
+    for item in entries:
+        if not isinstance(item,dict) or not _url_key(item.get("url")):
             raise ValueError("invalid_pdf_reference")
         url=item["url"]
         key=_url_key(url)
@@ -197,10 +224,15 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
             skipped.append({"url":url,"status":"broad_index_unrelated_pdf_not_queued"})
             continue
         if not feed_complete:
+            carryover.append(item)
             reviewed.append({"url":url,"publisher_page":parent,"source":item.get("source"),
                              "commune":item.get("commune"),"status":"catalog_unavailable",
                              "publication_eligible":False,"owner":None})
             continue
+        if reads >= max_reads or (reads and clock() >= stop_at):
+            carryover.append(item)
+            continue
+        reads+=1
         read=reader({"url":url,"kind":"document",
                      "source":item.get("source"),"publisher_page":parent},today=today)
         sha=read.get("sha256") if isinstance(read,dict) else None
@@ -223,6 +255,7 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
             new_queue.append(outcome)
     owners=Counter(row.get("owner") for row in second_pass["records"]
                    if row.get("owner") in ("B","C"))
+    deferred_parents={_url_key(item.get("publisher_page")) for item in carryover}
     all_cases=[]
     for row in second_pass["records"]:
         if row.get("owner") not in ("B","C"):
@@ -236,7 +269,8 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
             "linked_pdf_external_expiry_evidence_count":audit_expired,
             "documentary_review_recommendation":(
                 "close_reported_expired_call_with_hash_matched_audit_evidence"
-                if audit_expired and audit_expired==len(linked)
+                if (audit_expired and audit_expired==len(linked)
+                    and _url_key(row["url"]) not in deferred_parents)
                 else "continue_evidence_review"),
             "original_B_C_queue_modified":False,
         })
@@ -244,6 +278,9 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
         "schema":"trabajo-cerca.municipal-pdf-closeout.v1",
         "report_day":str(report.get("date",""))[:10],
         "documents_reported":len(report["documents_for_review"]),
+        "documents_carried_in":len(old_keys),
+        "documents_read_this_run":reads,
+        "documents_deferred":len(carryover),
         "documents_examined_or_blocked":len(reviewed),
         "documents_skipped_before_read":len(skipped),
         "public_feed_complete":bool(feed_complete),
@@ -262,6 +299,10 @@ def closeout(report, second_pass, public_rows, feed_complete, reader=read_one, t
         "new_publications":0,
         "quarantine_modified":False,
         "review_receipts":reviewed,
+        "deferred_document_queue":{
+            "schema":DEFERRED_SCHEMA,
+            "items":carryover,
+        },
         "excluded_or_deduplicated_pdf_refs":skipped,
         "status_counts":dict(sorted(Counter(x["status"] for x in reviewed+skipped).items())),
         "joined_existing_review_cases":all_cases,
@@ -278,21 +319,32 @@ def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input",default=str(DEFAULT_INPUT))
     parser.add_argument("--output",default="resultados/municipal_pdf_closeout.json")
+    parser.add_argument("--backlog",type=Path,default=DEFAULT_BACKLOG,
+                        help="Read pending PDF references from the preceding cycle")
     args=parser.parse_args(argv)
     report=json.loads(Path(args.input).read_text(encoding="utf-8"))
+    deferred=[]
+    if args.backlog.exists():
+        state=json.loads(args.backlog.read_text(encoding="utf-8"))
+        if (not isinstance(state,dict) or state.get("schema")!=DEFERRED_SCHEMA
+                or not isinstance(state.get("items"),list)):
+            raise ValueError("invalid_municipal_pdf_deferred_queue")
+        deferred=state["items"]
     today=dt.datetime.now(ZoneInfo("America/Santiago")).date()
     public,complete,error=read_full_feed(max_pages=80)
     second=reconcile_second_pass(report,public,complete,error)
-    result=closeout(report,second,public,complete,today=today)
+    result=closeout(report,second,public,complete,today=today,deferred=deferred)
     result["public_feed_error"]=error
     out=Path(args.output)
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     queue=out.with_name("municipal_pdf_review_only.json")
     queue.write_text(json.dumps(result["new_document_review_queue"],ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    write_atomic(out.with_name("municipal_pdf_deferred.json"),result["deferred_document_queue"])
     print("MUNICIPAL_PDF_CLOSEOUT "+json.dumps({
         k:result[k] for k in (
-            "documents_reported","documents_examined_or_blocked",
+            "documents_reported","documents_carried_in","documents_read_this_run",
+            "documents_deferred","documents_examined_or_blocked",
             "documents_skipped_before_read","public_feed_complete",
             "public_feed_rows","second_pass_review_count",
             "second_pass_review_owners","existing_reviews_with_pdf_evidence",

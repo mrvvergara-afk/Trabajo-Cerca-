@@ -50,43 +50,75 @@ jobs:
           python -m unittest discover -s automation/trabajo_cerca -p 'test_descubrir_ofertas_municipales.py' -v
           python -m unittest discover -s automation -p 'test_motor_d_territorial.py' -v
       - name: Real read-only PDF reconciliation and catalog check
+        id: closeout
         env:
           PYTHONPATH: automation:automation/trabajo_cerca
-        run: python automation/qa_municipal_pdf_closeout.py --output resultados/municipal_pdf_closeout.json
-      - name: Persist B/C PDF review evidence without reopening or overwriting signatures
-        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          set -euo pipefail
+          input=automation/motor_d_discovery/territorial_daily.json
+          backlog=automation/motor_d_discovery/municipal_pdf_deferred.json
+          # A queued schedule can start from an older commit. Read the latest
+          # state without replacing the checked-out code or resetting PR tests.
+          if [ "$GITHUB_REF" = refs/heads/main ]; then
+            git fetch origin main
+            latest=$(mktemp -d)
+            git show origin/main:"$input" > "$latest/territorial_daily.json"
+            if git cat-file -e origin/main:"$backlog" 2>/dev/null; then
+              git show origin/main:"$backlog" > "$latest/municipal_pdf_deferred.json"
+            fi
+            input="$latest/territorial_daily.json"
+            backlog="$latest/municipal_pdf_deferred.json"
+          fi
+          rc=0
+          python automation/qa_municipal_pdf_closeout.py --input "$input" \
+            --backlog "$backlog" --output resultados/municipal_pdf_closeout.json || rc=$?
+          if [ "$rc" = 2 ] && [ -s resultados/municipal_pdf_deferred.json ]; then
+            echo "catalog_outage_backlog_ready=true" >> "$GITHUB_OUTPUT"
+          fi
+          exit "$rc"
+      - name: Persist pending documents and review evidence, without changing signatures
+        if: >-
+          ${{ !cancelled() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
+          (steps.closeout.outcome == 'success' || steps.closeout.outputs.catalog_outage_backlog_ready == 'true') }}
+        env:
+          CLOSEOUT_OUTCOME: ${{ steps.closeout.outcome }}
         run: |
           set -euo pipefail
           git config user.name "trabajo-cerca-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Refresh the latest reviewer decisions before merging any findings.
+          root=$PWD
+          sync=$(mktemp -d)
           git fetch origin main
-          git show origin/main:automation/motor_d_review/radar_ocr_pending.json \
-            > automation/motor_d_review/radar_ocr_pending.json
-          python automation/ingest_municipal_pdf_queue.py \
-            --input resultados/municipal_pdf_review_only.json \
-            --queue automation/motor_d_review/radar_ocr_pending.json
-          git add automation/motor_d_review/radar_ocr_pending.json
-          if git diff --cached --quiet; then
-            echo "MUNICIPAL_PDF_REVIEW_QUEUE_UNCHANGED"
-            exit 0
-          fi
-          git commit -m "data(review): ingest public municipal PDF cases [skip ci]"
+          git worktree add --detach "$sync/main" origin/main
+          trap 'git worktree remove --force "$sync/main"; rmdir "$sync"' EXIT
+          backlog=automation/motor_d_discovery/municipal_pdf_deferred.json
+          review_queue=automation/motor_d_review/radar_ocr_pending.json
           for attempt in 1 2 3; do
+            # Apply results over the latest state, including any reviewer changes.
+            # A racing writer causes a non-fast-forward rejection, not an overwrite.
             git fetch origin main
-            if ! git rebase origin/main; then
-              git rebase --abort || true
-              echo "::error::Reviewer queue changed concurrently: no overwrite performed."
-              exit 1
+            git -C "$sync/main" reset --hard origin/main
+            cp resultados/municipal_pdf_deferred.json "$sync/main/$backlog"
+            git -C "$sync/main" add -- "$backlog"
+            if [ "$CLOSEOUT_OUTCOME" = success ]; then
+              python "$root/automation/ingest_municipal_pdf_queue.py" \
+                --input "$root/resultados/municipal_pdf_review_only.json" \
+                --queue "$sync/main/$review_queue"
+              git -C "$sync/main" add -- "$review_queue"
             fi
-            if git push origin HEAD:main; then
+            if git -C "$sync/main" diff --cached --quiet; then
+              echo "MUNICIPAL_PDF_REVIEW_QUEUE_UNCHANGED"
+              exit 0
+            fi
+            git -C "$sync/main" commit -m "data(review): persist municipal PDF queues [skip ci]"
+            if git -C "$sync/main" push origin HEAD:main; then
               echo "MUNICIPAL_PDF_REVIEW_PERSISTED attempt=$attempt"
               exit 0
             fi
             sleep 3
           done
           exit 1
-      - name: Preserve JSON receipt and bounded B-only review queue
+      - name: Preserve JSON receipt and both pending queues
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -94,5 +126,6 @@ jobs:
           path: |
             resultados/municipal_pdf_closeout.json
             resultados/municipal_pdf_review_only.json
+            resultados/municipal_pdf_deferred.json
           if-no-files-found: warn
           retention-days: 21

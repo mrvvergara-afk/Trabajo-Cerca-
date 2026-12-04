@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-04T18:22:31.507410+00:00",
+  "updated_at": "2026-12-04T22:36:26.842111+00:00",
   "items_total": 30,
   "pending_total": 30,
   "publication_enabled": false,
@@ -22,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "e90772f809229f21b543f330b8bec49ea646ee5c9c266a58b75b8bdfa2a9b240",
+      "document_sha256": "3e53fcb573b85fc51bd471d712ea5cae0b66341ad7847d4330c30dc97f620ca8",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-03",
+      "date_discovered": "2026-12-04",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "review_signature": null
     },
     {
@@ -617,14 +617,14 @@
         "Angol"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d6550d1cdc5526dec3a3717a6345cf59041258f637664d2b6b6ee38a244c1e69",
+      "document_sha256": "a85163d468bcc55b634e1bfe288de2107645dfe613bfe1374a6e47d38d433eb4",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-03",
+      "date_discovered": "2026-12-04",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -633,7 +633,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04",
+      "review_signature": null
     },
     {
       "review_id": "ocr_e2265a52410f086a0dcb71a8",
@@ -891,6 +892,5 @@
       "last_seen": "2026-12-04",
       "text_excerpt": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

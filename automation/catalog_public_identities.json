@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-03T18:43:53+00:00",
+  "generated_at": "2026-12-04T08:18:57+00:00",
   "complete": true,
-  "totalItemsReported": 266,
-  "jobIdentityCount": 264,
+  "totalItemsReported": 264,
+  "jobIdentityCount": 262,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 110,
-  "outside12CommuneScopeCount": 154,
+  "outside12CommuneScopeCount": 152,
   "pagesChecked": 12,
-  "fingerprint": "e8ef6560409d5d3291cef3b0420ab3eb6a9f58f348b49e6205b11869b4b89c59",
+  "fingerprint": "5f12486076de9b9526b67039ac6754b3a250098e45e47944a87708bec4700554",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -113,17 +113,6 @@
       "urlHashSha256": "f8fc291475dd5bb70c9e9bec22c400dce562a7262e3f64e0af2e5d09be8ba596"
     },
     {
-      "id": "129a38ae-0d9c-431a-bd70-9641825d9923",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
-    },
-    {
       "id": "1318f06f-b125-429c-bf9f-1cbbc6413dbb",
       "title": "Laboratorista Vial Clase B para AIF - Angol",
       "company": "Consultores 2000",
@@ -157,17 +146,6 @@
       "urlHashSha256": "3c3139f46dc81ea2c319b3de21cd5d387754b20c2452d4aa21548686d8d13ae3"
     },
     {
-      "id": "16e8629e-3f85-428e-ab1c-8ef40fffc048",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco",
-      "company": "Layner",
-      "workCommunes": [
-        "Lumaco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "d56df5112a06bb23e2a29618bcace5922d2fcbcbf982d6815c4e03b62a1d551c"
-    },
-    {
       "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
       "title": "Promotor(a) Full Time Martes a Sábado Angol Falabella -TOP",
       "company": "TOP",
@@ -177,17 +155,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/promotora-full-time-martes-a-sabado-angol-falabella-top-top-1118456156.html",
       "urlHashSha256": "c8af3a136933055c503dce27e86dbe05bf4f053e02cec0fd57363a7640d4c865"
-    },
-    {
-      "id": "1f723e1a-993c-4033-b1a0-9cd4c5d3cd36",
-      "title": "Asistente Dental Full Time / Angol",
-      "company": "Importante empresa del rubro de la Salud",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
-      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
     },
     {
       "id": "259a64bb-54fb-43bd-99ad-e15983631cb6",
@@ -377,6 +344,17 @@
       "urlHashSha256": "5840f1e82bcad048c3e0913c2836a4edb75d393d08e9dca6a8c408ddf161147e"
     },
     {
+      "id": "70ce88ad-0033-4f3f-ba97-35284d168496",
+      "title": "Asistente Dental Full Time / Angol",
+      "company": "Importante empresa del rubro de la Salud",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
+      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
+    },
+    {
       "id": "76ef5f47-a989-4cc9-9f9a-c15e79f5bbed",
       "title": "Encargado(a) de Administración y Finanzas - Temuco",
       "company": "Sur Talent",
@@ -419,6 +397,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
+    },
+    {
+      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -652,17 +641,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/3915323",
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
-    },
-    {
-      "id": "chatgpt_3923364",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "chatgpt_3923758",
@@ -927,17 +905,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_5c980138c7556d6f7de9",
@@ -1255,17 +1222,6 @@
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
     },
     {
-      "id": "e84d3815-1a88-49ee-9ad4-a52aebf3e293",
-      "title": "Supervisor Técnico de Obra - Mulchén",
-      "company": "Aguas Andinas",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
-      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
-    },
-    {
       "id": "eb54af21-eccd-4e3c-ace2-d06da87235c3",
       "title": "Psicólogo (a)",
       "company": "PROGRAMA AFT PF FREIRE TOLTÉN TEODORO SCHMIDT",
@@ -1420,6 +1376,17 @@
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
     },
     {
+      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
       "title": "ENCUESTADOR EN TERRENO TEMUCO",
       "company": "Metaservicios Spa",
@@ -1563,15 +1530,15 @@
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
     },
     {
-      "id": "free-2fcd588aae3ba3abc69163cb1d98623ced600cfc",
-      "title": "Práctica Profesional - Tesorería",
-      "company": "Empresas Agrotop",
+      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
       "workCommunes": [
-        "Temuco"
+        "Nacimiento"
       ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-tesoreria-3928348",
-      "urlHashSha256": "3c785e0a6015b654b4754d6533f04f8b3468e34b97b08fb59cd6f8efcc30c946"
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-327ec5a62ab6a602a4a86044a63a08e9b92b15ae",
@@ -1649,6 +1616,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "urlHashSha256": "5813016bef2debcf1ea2421697427dbf282df73bcfeb9e53bb61c863626fd688"
+    },
+    {
+      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -1814,6 +1792,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/ejecutivo-atencion-publico-sucursal-temuco-3928272",
       "urlHashSha256": "a076cf5993fd714ea4f39f417025ea4bd4b458315911d23c4571811994b4da9e"
+    },
+    {
+      "id": "free-54e528da7db786668f2bd60d615ac3f03624ce38",
+      "title": "Supervisor Técnico de Obra - Mulchén",
+      "company": "Aguas Andinas",
+      "workCommunes": [
+        "Mulchén"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3900996",
+      "urlHashSha256": "970437a2ef96421bbc171863c478a3172ae91ac7aefc5cd70080355d4fcb35a4"
     },
     {
       "id": "free-589441136ce7e47f314798250dbee5583189fbff",
@@ -2432,17 +2421,6 @@
       "urlHashSha256": "f915fab77a162d120d847d6ae48894dd8f489aa55c51f6e95bc36b0a326e8d4a"
     },
     {
-      "id": "free-c1cddf29afb4502ea892156a37adb6548f0d5adc",
-      "title": "Práctica Profesional - Cobertura Financieras",
-      "company": "Empresas Agrotop",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-cobertura-financieras-3928360",
-      "urlHashSha256": "987c0aa5f2cfc1bbb6d10a1b367da9f611f0ebd132f7ac3cf38c53837d53cb29"
-    },
-    {
       "id": "free-c1e54bfaa89e6283c3390d2f7f3a7dc6d8bd0eac",
       "title": "Asistente dental",
       "company": "Dental",
@@ -2485,6 +2463,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/cajero-bancario-3921990",
       "urlHashSha256": "974001793a5d2304cc71fda6de1e9b75cf5bdd8e6a6b5de3254c23b9c54bfcfd"
+    },
+    {
+      "id": "free-c4c786d406e19ea9db7e112a29e1cac97729be12",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco",
+      "company": "Layner",
+      "workCommunes": [
+        "Lumaco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "d56df5112a06bb23e2a29618bcace5922d2fcbcbf982d6815c4e03b62a1d551c"
     },
     {
       "id": "free-c6cf2427c078f3c343257b30d0172c666b8e762e",
@@ -2575,6 +2564,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
+    },
+    {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
@@ -2808,6 +2808,17 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
+      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
+    },
+    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2883,39 +2894,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
-      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
-    },
-    {
-      "id": "tcq_fd6f3d91033632ce9dbcc5",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T19:37:27.976280+00:00",
-  "local_discovery_at": "2026-12-03T19:37:17.094631+00:00",
+  "checked_at": "2026-12-04T10:20:27.356636+00:00",
+  "local_discovery_at": "2026-12-04T10:20:17.850159+00:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -48,7 +48,7 @@
   "municipalities_unreadable": [],
   "local_sources_expected": 17,
   "local_sources_attempted": 17,
-  "local_candidates": 90,
+  "local_candidates": 86,
   "chiletrabajos_queries_attempted": 15,
   "chiletrabajos_candidates": 141,
   "job_details_checked": 60,

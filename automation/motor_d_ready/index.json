@@ -240,10 +240,17 @@
       "file": "20261203/motor-d-20261203-19488a7c7b3f5e566f.json",
       "count": 1,
       "batch_type": "recovery"
+    },
+    {
+      "batch_id": "motor-d-20261204-574c248a69e4777e71",
+      "file": "20261204/motor-d-20261204-574c248a69e4777e71.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
     "d_000ee049f91cba301df5",
+    "d_0110cdfd08bf5fca896f",
     "d_01d76b0d3eabfed48d2f",
     "d_06be2b623b31c335001a",
     "d_074cdef4c2f1125ff8f0",
@@ -323,6 +330,7 @@
     "d_restore_aba6c908a9d7b1936b"
   ],
   "seen_identity_keys": [
+    "job:[\"alarife angol\", \"consultores 2000\", [\"angol\"]]",
     "job:[\"analista de vibraciones mininco planta plywood\", \"cmpc\", [\"collipulli\"]]",
     "job:[\"analista de vibraciones mininco planta plywood\", \"cmpc\", [\"puren\"]]",
     "job:[\"analista laboratorio i turno\", \"cmpc\", [\"nacimiento\"]]",
@@ -461,6 +469,8 @@
     "source:chiletrabajos:3938842",
     "source:chiletrabajos:3939921",
     "source:chiletrabajos:3940244",
+    "source:chiletrabajos:3944317",
+    "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
     "url:https://chiletrabajos.cl/trabajo/analista-tecnico-3937254",
     "url:https://chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",

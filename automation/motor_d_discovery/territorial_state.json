@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-04T14:55:25.145078-03:00",
+  "last_run": "2026-12-04T16:48:12.209020-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13734,6 +13734,36 @@
       "first_seen": "2026-12-04T14:55:25.145078-03:00",
       "url": "https://www.angolnoticiasnew.cl/regional/sence-la-araucania-realizo-dialogo-relativo-a-vinculacion-entre-la-capacitacion-y-el-empleo/",
       "source": "Inventario P03",
+      "commune": null
+    },
+    "94f8b60b41b8fb291fb8": {
+      "first_seen": "2026-12-04T16:48:12.209020-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
+      "source": "Chiletrabajos · Angol",
+      "commune": "Angol"
+    },
+    "042e66543af92859df5e": {
+      "first_seen": "2026-12-04T16:48:12.209020-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asistente-normalizacion-temuco-3088963.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "42931f160987d6cb0b60": {
+      "first_seen": "2026-12-04T16:48:12.209020-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-produccion-san-pedro-de-la-paz-3088959.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d9f91db5dad72894c641": {
+      "first_seen": "2026-12-04T16:48:12.209020-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/supervisor-zonal-region-bio-bio-3088951.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "288522a911b2d1c2884b": {
+      "first_seen": "2026-12-04T16:48:12.209020-03:00",
+      "url": "https://ssan.redsalud.gob.cl/cecosf-santa-monica-da-cuenta-de-su-gestion-y-trabajo-comunitario-en-collipulli/",
+      "source": "Salud Araucanía Norte",
       "commune": null
     }
   }

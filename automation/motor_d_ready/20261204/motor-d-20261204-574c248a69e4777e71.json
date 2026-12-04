@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261204-574c248a69e4777e71",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_0110cdfd08bf5fca896f",
+      "cargo": "Alarife - Angol",
+      "empresa": "Consultores 2000",
+      "comunas": [
+        "Angol"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_descubrimiento": "2026-12-04",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-02-17",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

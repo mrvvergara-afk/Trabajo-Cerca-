@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-03T21:32:59.808115+00:00",
-  "items_total": 21,
-  "pending_total": 21,
+  "updated_at": "2026-12-04T01:25:15.763536+00:00",
+  "items_total": 30,
+  "pending_total": 30,
   "publication_enabled": false,
   "items": [
     {
@@ -561,7 +561,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -605,6 +605,37 @@
       "review_signature": null
     },
     {
+      "review_id": "ocr_930e3ffa3ba2344bd64328c6",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
+      "url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
+      "source": "TC-015",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "d6550d1cdc5526dec3a3717a6345cf59041258f637664d2b6b6ee38a244c1e69",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-03",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
       "review_id": "ocr_e2265a52410f086a0dcb71a8",
       "canonical_url": "https://chiletrabajos.cl/trabajo/se-requieren-tens-o-enfermeras-os-3918381",
       "url": "https://chiletrabajos.cl/trabajo/se-requieren-tens-o-enfermeras-os-3918381",
@@ -636,35 +667,221 @@
       "last_seen": "2026-12-03"
     },
     {
-      "review_id": "ocr_930e3ffa3ba2344bd64328c6",
-      "canonical_url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
-      "url": "https://chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
-      "source": "TC-015",
-      "origin": "semilla_2026_10_25",
+      "review_id": "pdf_5959f9de931431b437aa",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/10/APRUEBA-BASES-LLAMADO-A-CONCURSO-PROVISION-DE-CARGO-ENCARGADAO-DE-ORIENTACION-E-INFORMACION-CENTRO-DE-LAS-MUJERES.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/10/APRUEBA-BASES-LLAMADO-A-CONCURSO-PROVISION-DE-CARGO-ENCARGADAO-DE-ORIENTACION-E-INFORMACION-CENTRO-DE-LAS-MUJERES.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
       "reported_territories": [
-        "Angol"
+        "Victoria"
       ],
-      "possible_communes": [
-        "Angol"
-      ],
-      "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
-      "extractor": "html_text",
-      "http": 200,
-      "text_excerpt": null,
-      "document_sha256": "d6550d1cdc5526dec3a3717a6345cf59041258f637664d2b6b6ee38a244c1e69",
-      "original_classification": null,
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
       "date_source": null,
-      "date_discovered": "2026-12-03",
-      "deadline": null,
+      "date_discovered": "2026-12-04",
       "publication_date_confirmed": false,
       "work_location_verified": false,
       "employer_verified": false,
       "application_route_verified": false,
       "publication_eligible": false,
       "review_status": "pending",
-      "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_7847236cf80cb4f40c44",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-COORDINADOR-SAD-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-COORDINADOR-SAD-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_970fdff4e60c368b0e1e",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/09/Bases-llamado-a-concurso-cargo-director-de-transito.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/09/Bases-llamado-a-concurso-cargo-director-de-transito.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_ocr_or_full_review_required",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_972c4ce89347596fe8b0",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-GESTOR-COMUNITARIO.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-GESTOR-COMUNITARIO.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_a2b3749e2e055e312686",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-COORDINADOR-SSEE-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-COORDINADOR-SSEE-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_c0daaf724aafa05f7a9e",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-CONCURSO-PROFESIONALES-SSEE-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-CONCURSO-PROFESIONALES-SSEE-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_f19e250d6b082c2ffded",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DA-Modifica-fechas-concurso-bases-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DA-Modifica-fechas-concurso-bases-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_fa82df62b642abddf3fd",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-ENCARGADO-RED-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/11/DECRETO-Y-BASES-ENCARGADO-RED-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_evidence_requires_signed_review",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "review_id": "pdf_ff8f674bfdfe9032761d",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/04/BASES-LLAMADO-CONCURSO-PUBLICO-CARGO-ABOGADO.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/04/BASES-LLAMADO-CONCURSO-PUBLICO-CARGO-ABOGADO.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_ocr_or_full_review_required",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-04",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-04",
+      "last_seen": "2026-12-04"
     }
-  ]
+  ],
+  "added_this_run": 9
 }

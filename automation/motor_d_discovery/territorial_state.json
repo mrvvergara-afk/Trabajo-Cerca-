@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-04T07:21:04.480327-03:00",
+  "last_run": "2026-12-04T14:55:25.145078-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13698,6 +13698,42 @@
       "first_seen": "2026-12-03T16:38:10.893540-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-de-ventas-3088167.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "24eaf7424489e7017aa7": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://www.munimulchen.cl/4-version-concursos-arreglos-navidenos/",
+      "source": "Mulchén · empleos búsqueda",
+      "commune": null
+    },
+    "4dd20cdc8f2543d28bc0": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ingeniero-civil-industrial-con-experiencia-3088893.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b5bcb3a100b46e806faf": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/jardinero-coronel-5x2-650000-3088890.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "27d0ea705aaec544fd86": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b12edb822388c298a57b92e",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "e0a9188a6e1afc68a75a": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://www.angolnoticiasnew.cl/regional/angol-fortalece-la-atencion-a-victimas-de-violencia-sexual-con-trabajo-interinstitucional/",
+      "source": "Inventario P03",
+      "commune": null
+    },
+    "b795596945a436060ec7": {
+      "first_seen": "2026-12-04T14:55:25.145078-03:00",
+      "url": "https://www.angolnoticiasnew.cl/regional/sence-la-araucania-realizo-dialogo-relativo-a-vinculacion-entre-la-capacitacion-y-el-empleo/",
+      "source": "Inventario P03",
       "commune": null
     }
   }

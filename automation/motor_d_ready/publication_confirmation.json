@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-04T08:26:04.059591+00:00",
+  "checked_at": "2026-12-04T17:14:02.397453+00:00",
   "feed_complete": true,
-  "feed_rows": 264,
+  "feed_rows": 262,
   "indexed_batches": 41,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 75,
-  "source_confirmed": 65,
+  "source_confirmed": 64,
   "semantic_only": 0,
-  "not_found": 9,
+  "not_found": 10,
   "expired_not_expected": 1,
   "territory_mismatches_count": 5,
   "territory_mismatches": [
@@ -231,9 +231,9 @@
       "batch_id": "motor-d-20261113-f1f5321e2fa710cca9",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -476,6 +476,12 @@
       "id_fuente": "d_56d079ed0f37b488c6d6",
       "url_original": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-atencion-a-usuarios-42hrs-call-center-presencial-3907748",
       "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_719dc82e84eb93a138d9",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",
+      "batch_id": "motor-d-20261113-f1f5321e2fa710cca9",
       "status": "not_found_in_complete_feed"
     },
     {

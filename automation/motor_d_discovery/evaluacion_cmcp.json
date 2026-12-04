@@ -75,6 +75,14 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
+      "title": "Analista de Bodegas de Despacho",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19501?c=cmpc",
       "title": "AUXILIAR EVENTUAL - Til Til",
       "workplaces": [],
@@ -116,7 +124,7 @@
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
-      "title": "Técnico Desarrollo - Puente Alto",
+      "title": "Operador/a Técnico Desarrollo - Puente Alto",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -133,6 +141,14 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
       "title": "LIDER CONTROL SINTOMATICO",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19362?c=cmpc",
+      "title": "TECHNICAL LEAD SR",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -163,8 +179,8 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19268?c=cmpc",
-      "title": "Operador Montacarga Turno - Planta Puente Alto",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19241?c=cmpc",
+      "title": "Coordinador/a Transporte",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -208,24 +224,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
       "title": "Conductor/a de autoelevador",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
-      "title": "Coordinador de Soporte Técnico SAP",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1450?c=cmpc",
-      "title": "Analista de Comercio Exterior",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

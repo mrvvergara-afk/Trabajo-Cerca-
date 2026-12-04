@@ -11,6 +11,8 @@ on:
       - 'automation/motor_d_ready/index.json'
       - 'automation/motor_d_publication_reconciler.py'
       - 'automation/motor_d_catalog_probe.py'
+      - 'automation/motor_d_source_review.py'
+      - 'automation/motor_d_ready/publication_source_review.json'
       - 'automation/test_motor_d_publication_reconciler.py'
       - '.github/workflows/motor-d-publication-reconciliation.yml'
   pull_request:
@@ -18,6 +20,8 @@ on:
     paths:
       - 'automation/motor_d_publication_reconciler.py'
       - 'automation/motor_d_catalog_probe.py'
+      - 'automation/motor_d_source_review.py'
+      - 'automation/motor_d_ready/publication_source_review.json'
       - 'automation/test_motor_d_publication_reconciler.py'
       - '.github/workflows/motor-d-publication-reconciliation.yml'
 

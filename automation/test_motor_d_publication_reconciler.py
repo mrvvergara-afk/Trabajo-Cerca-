@@ -42,12 +42,12 @@ class PublicReconciliationTests(unittest.TestCase):
              "cargo":i["cargo"],"empresa":i["empresa"],"comunas":i["comunas"],
              "prior_batch_ids":[OLD,NEW]} for i in (self.first,self.second)]}
 
-    def compute(self, rows, index=None, history=None):
+    def compute(self, rows, index=None, history=None, source_review=None, at="2026-11-12T16:00:00+00:00"):
         return reconcile(
             index if index is not None else self.index,
             history if history is not None else self.history,
             rows, lambda batch:self.batches[batch["batch_id"]],
-            "2026-11-12T16:00:00+00:00")
+            at, source_review=source_review)
 
     def test_both_public_urls_clear_stale_historical_gap(self):
         confirmation,updated=self.compute([feed(self.first),feed(self.second)])
@@ -135,6 +135,77 @@ class PublicReconciliationTests(unittest.TestCase):
         self.assertEqual(result["expired_not_expected"],1)
         self.assertEqual(result["unresolved_active_batches"],[])
         self.assertEqual(updated["state"],"clear")
+
+
+    def evidence(self, item, decision, **overrides):
+        return {"schema_version":1, "items":[{
+            "id_fuente":item["id_fuente"], "url_original":item["url_original"],
+            "reviewed_at":"2026-11-12T15:00:00Z", "decision":decision,
+            "evidence":"Reviewed direct ficha", **overrides}]}
+
+    def test_closed_with_future_nominal_cutoff_is_not_missing(self):
+        evidence=self.evidence(self.first,"closed_at_source")
+        c,u=self.compute([feed(self.second)], source_review=evidence)
+        self.assertEqual(c["source_closed"],1)
+        self.assertEqual(c["not_found"],0)
+        self.assertEqual(c["source_review_receipts"][0]["status"],"closed_at_source")
+        self.assertEqual(u["state"],"clear")
+        self.assertEqual(self.first["fecha_cierre"], "2026-12-15")
+
+    def test_closed_visible_is_flagged_never_claimed_as_ready(self):
+        c,u=self.compute([feed(self.first),feed(self.second)],
+                         source_review=self.evidence(self.first,"closed_at_source"))
+        self.assertEqual(c["source_confirmed"],1)
+        self.assertEqual(c["visible_known_ineligible"],1)
+        self.assertEqual(u["state"],"visible_known_ineligible")
+
+    def test_nonlocal_evidence_separate_from_unknown_missing(self):
+        c,u=self.compute([],source_review=self.evidence(self.first,"no_target_worksite"))
+        self.assertEqual(c["outside_or_unverified_territory"],1)
+        self.assertEqual(c["not_found"],1)
+        self.assertEqual([x["id_fuente"] for x in c["unresolved_active_batches"]],
+                         [self.second["id_fuente"]])
+
+    def test_stale_future_wrong_vacancy_or_bad_registry_never_masks_absence(self):
+        for override in ({"reviewed_at":"2026-11-06T13:00:00Z"},
+                         {"reviewed_at":"2026-11-12T17:00:00Z"},
+                         {"url_original":self.second["url_original"]}):
+            with self.subTest(override=override):
+                c,_=self.compute([],source_review=self.evidence(self.first,"closed_at_source",**override))
+                self.assertEqual(c["not_found"],2)
+        with self.assertRaises(ValueError):
+            self.compute([],source_review=self.evidence(self.first,"closed_at_source",
+                                                        reviewed_at="2026-11-12T15:00:00"))
+
+    def test_corrected_location_fixes_audit_not_historical_data(self):
+        official={**feed(self.first),"workCommunes":["Collipulli"]}
+        c,u=self.compute([official,feed(self.second)],source_review=self.evidence(
+            self.first,"worksite_confirmed",work_communes=["Collipulli"]))
+        self.assertEqual(c["territory_mismatches_count"],0)
+        self.assertEqual(u["state"],"clear")
+        self.assertEqual(self.first["comunas"],["Angol"])
+
+    def test_two_posts_sharing_generic_social_profile_never_confirm_publication(self):
+        self.first["url_original"]="https://www.instagram.com/omil_traiguen/"
+        self.second["url_original"]=self.first["url_original"]
+        c,u=self.compute([feed(self.first),feed(self.second)],history={"items":[]})
+        self.assertEqual(c["source_confirmed"],0)
+        self.assertEqual(c["insufficient_source_evidence"],2)
+        self.assertEqual(c["not_found"],0)
+        self.assertEqual(c["territory_mismatches_count"],0)
+        self.assertEqual(u["state"],"needs_source_evidence")
+
+    def test_social_permalink_is_specific_and_chile_cutoff_is_respected(self):
+        self.first.update(url_original="https://www.instagram.com/p/specificPost/",
+                          fecha_cierre="2026-11-12")
+        c,_=self.compute([feed(self.first),feed(self.second)],at="2026-11-13T01:00:00Z")
+        self.assertEqual(c["source_confirmed"],2)
+        self.first.update(url_original="https://www.instagram.com/omil_traiguen/",
+                          fecha_cierre_precision="morning")
+        c,_=self.compute([feed(self.second)],at="2026-11-13T01:00:00Z")
+        self.assertEqual(c["expired_not_expected"],1)
+        c,_=self.compute([feed(self.second)],at="2026-11-12T13:00:00Z")
+        self.assertEqual(c["insufficient_source_evidence"],1)
 
 
 if __name__=="__main__":

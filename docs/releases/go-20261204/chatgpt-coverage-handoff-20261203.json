@@ -1,0 +1,1013 @@
+{
+  "schema": "trabajo-cerca.chatgpt-coverage-handoff.v1",
+  "date": "2026-12-03",
+  "read_only": true,
+  "staging_ref": "git-blob:37b9d357f5554966bc68115670f920283ce3de84",
+  "audit": {
+    "inventory_endpoints": 143,
+    "discovery_targets": 29,
+    "recorded_sources": 29,
+    "effective_reads": 1,
+    "attempted": 29,
+    "status_counts": {
+      "failed": 25,
+      "not_attempted": 0,
+      "unsupported": 2,
+      "blocked": 1,
+      "checked_empty": 0,
+      "checked_found": 1
+    },
+    "waves": {
+      "0": {
+        "planned": 24,
+        "recorded": 0,
+        "attempted": 0,
+        "effective_reads": 0,
+        "blocked": 0,
+        "failed": 0,
+        "unsupported": 0,
+        "missing": [
+          "indeed-Angol",
+          "trabajando-Angol",
+          "chiletrabajos-Collipulli",
+          "opcionempleo-Ercilla",
+          "laborum-Renaico",
+          "linkedin-Mininco",
+          "computrabajo-Nacimiento",
+          "indeed-Negrete",
+          "trabajando-Negrete",
+          "chiletrabajos-Mulchén",
+          "opcionempleo-Los Sauces",
+          "laborum-Purén",
+          "linkedin-Traiguén",
+          "computrabajo-Lumaco",
+          "indeed-Victoria",
+          "trabajando-Victoria",
+          "chiletrabajos-secondary-Los Ángeles",
+          "opcionempleo-secondary-Temuco",
+          "fashions-park-empleo-angol",
+          "omil-negrete",
+          "malleco7",
+          "bne-negrete-pilot-2026-109726",
+          "mulchen-feed",
+          "registry-omil-temuco-portal"
+        ]
+      },
+      "1": {
+        "planned": 24,
+        "recorded": 0,
+        "attempted": 0,
+        "effective_reads": 0,
+        "blocked": 0,
+        "failed": 0,
+        "unsupported": 0,
+        "missing": [
+          "computrabajo-Angol",
+          "indeed-Collipulli",
+          "trabajando-Collipulli",
+          "chiletrabajos-Ercilla",
+          "opcionempleo-Renaico",
+          "laborum-Mininco",
+          "linkedin-Nacimiento",
+          "computrabajo-Negrete",
+          "indeed-Mulchén",
+          "trabajando-Mulchén",
+          "chiletrabajos-Los Sauces",
+          "opcionempleo-Purén",
+          "laborum-Traiguén",
+          "linkedin-Lumaco",
+          "computrabajo-Victoria",
+          "indeed-secondary-Los Ángeles",
+          "trabajando-secondary-Los Ángeles",
+          "chiletrabajos-secondary-Temuco",
+          "omil-lumaco",
+          "omil-mulchen",
+          "malleco7-ediciones",
+          "bne",
+          "empleos-publicos",
+          "registry-omil-concepcion"
+        ]
+      },
+      "2": {
+        "planned": 24,
+        "recorded": 0,
+        "attempted": 0,
+        "effective_reads": 0,
+        "blocked": 0,
+        "failed": 0,
+        "unsupported": 0,
+        "missing": [
+          "linkedin-Angol",
+          "computrabajo-Collipulli",
+          "indeed-Ercilla",
+          "trabajando-Ercilla",
+          "chiletrabajos-Renaico",
+          "opcionempleo-Mininco",
+          "laborum-Nacimiento",
+          "linkedin-Negrete",
+          "computrabajo-Mulchén",
+          "indeed-Los Sauces",
+          "trabajando-Los Sauces",
+          "chiletrabajos-Purén",
+          "opcionempleo-Traiguén",
+          "laborum-Lumaco",
+          "linkedin-Victoria",
+          "computrabajo-secondary-Los Ángeles",
+          "indeed-secondary-Temuco",
+          "trabajando-secondary-Temuco",
+          "omil-los-sauces",
+          "omil-collipulli",
+          "radio-nativa",
+          "radio-viaducto",
+          "registry-portal-empleo-biobio",
+          "registry-omil-chillan-ofertas"
+        ]
+      },
+      "3": {
+        "planned": 24,
+        "recorded": 0,
+        "attempted": 0,
+        "effective_reads": 0,
+        "blocked": 0,
+        "failed": 0,
+        "unsupported": 0,
+        "missing": [
+          "laborum-Angol",
+          "linkedin-Collipulli",
+          "computrabajo-Ercilla",
+          "indeed-Renaico",
+          "trabajando-Renaico",
+          "chiletrabajos-Mininco",
+          "opcionempleo-Nacimiento",
+          "laborum-Negrete",
+          "linkedin-Mulchén",
+          "computrabajo-Los Sauces",
+          "indeed-Purén",
+          "trabajando-Purén",
+          "chiletrabajos-Traiguén",
+          "opcionempleo-Lumaco",
+          "laborum-Victoria",
+          "linkedin-secondary-Los Ángeles",
+          "computrabajo-secondary-Temuco",
+          "omil-angol",
+          "omil-traiguen",
+          "omil-victoria-news",
+          "cmpc-empleo-csod",
+          "las-noticias-malleco",
+          "registry-cvtrabajos-los-angeles",
+          "registry-collipulli-web"
+        ]
+      },
+      "4": {
+        "planned": 24,
+        "recorded": 6,
+        "attempted": 6,
+        "effective_reads": 0,
+        "blocked": 1,
+        "failed": 5,
+        "unsupported": 0,
+        "missing": [
+          "chiletrabajos-Nacimiento",
+          "opcionempleo-Negrete",
+          "laborum-Mulchén",
+          "linkedin-Los Sauces",
+          "computrabajo-Purén",
+          "indeed-Traiguén",
+          "trabajando-Traiguén",
+          "chiletrabajos-Lumaco",
+          "opcionempleo-Victoria",
+          "laborum-secondary-Los Ángeles",
+          "linkedin-secondary-Temuco",
+          "hospital-angol-concursos",
+          "omil-renaico",
+          "omil-puren-2026",
+          "cmpc-empleo-trabajando",
+          "ssan-indice",
+          "registry-omil-los-angeles-ofertas",
+          "registry-radio-surena-collipulli"
+        ]
+      },
+      "5": {
+        "planned": 23,
+        "recorded": 23,
+        "attempted": 23,
+        "effective_reads": 1,
+        "blocked": 0,
+        "failed": 20,
+        "unsupported": 2,
+        "missing": []
+      }
+    },
+    "discovery_missing": [
+      "motor-tavily",
+      "los-angeles-bridge",
+      "temuco-bridge",
+      "concepcion-bridge",
+      "chillan-bridge",
+      "bne",
+      "chiletrabajos",
+      "aggregators",
+      "laborum",
+      "trabajando",
+      "local-job-pages",
+      "computrabajo",
+      "social-public",
+      "linkedin",
+      "mi-mininco",
+      "radio-mininco",
+      "teleangol",
+      "radio-montecarlo-angol",
+      "millaray-collipulli",
+      "radio-ercilla",
+      "renaico-fm",
+      "radio-victoria",
+      "radio-colonos-victoria",
+      "millaray-puren-sauces",
+      "cordialisima-sauces",
+      "alfarero-nacimiento",
+      "dinastia-mulchen",
+      "community"
+    ],
+    "discovery_pending": [
+      "motor-tavily",
+      "los-angeles-bridge",
+      "temuco-bridge",
+      "concepcion-bridge",
+      "chillan-bridge",
+      "bne",
+      "chiletrabajos",
+      "aggregators",
+      "laborum",
+      "trabajando",
+      "local-job-pages",
+      "computrabajo",
+      "social-public",
+      "linkedin",
+      "mi-mininco",
+      "radio-mininco",
+      "teleangol",
+      "radio-montecarlo-angol",
+      "millaray-collipulli",
+      "radio-ercilla",
+      "renaico-fm",
+      "radio-victoria",
+      "radio-colonos-victoria",
+      "millaray-puren-sauces",
+      "cordialisima-sauces",
+      "alfarero-nacimiento",
+      "dinastia-mulchen",
+      "community"
+    ],
+    "discovery_records_total": 1,
+    "discovery_recorded_unique": 1,
+    "discovery_retry_rows": 0,
+    "invalid_source_records": [],
+    "invalid_discovery_records": [],
+    "retry_candidates": [
+      {
+        "source_id": "opcionempleo-Angol",
+        "scan_wave": 4,
+        "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "chiletrabajos-Angol",
+        "scan_wave": 5,
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "laborum-Collipulli",
+        "scan_wave": 4,
+        "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "opcionempleo-Collipulli",
+        "scan_wave": 5,
+        "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "linkedin-Ercilla",
+        "scan_wave": 4,
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "laborum-Ercilla",
+        "scan_wave": 5,
+        "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "computrabajo-Renaico",
+        "scan_wave": 4,
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+        "last_status": "blocked",
+        "reason": "",
+        "recovery_strategy": "indexed_search_or_official_source"
+      },
+      {
+        "source_id": "linkedin-Renaico",
+        "scan_wave": 5,
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "indeed-Mininco",
+        "scan_wave": 4,
+        "url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "computrabajo-Mininco",
+        "scan_wave": 5,
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-mininco",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "trabajando-Mininco",
+        "scan_wave": 4,
+        "url": "https://www.trabajando.cl/trabajo-empleo/mininco",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "indeed-Nacimiento",
+        "scan_wave": 5,
+        "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "trabajando-Nacimiento",
+        "scan_wave": 5,
+        "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "chiletrabajos-Negrete",
+        "scan_wave": 5,
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "opcionempleo-Mulchén",
+        "scan_wave": 5,
+        "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "laborum-Los Sauces",
+        "scan_wave": 5,
+        "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "linkedin-Purén",
+        "scan_wave": 5,
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "computrabajo-Traiguén",
+        "scan_wave": 5,
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "indeed-Lumaco",
+        "scan_wave": 5,
+        "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "trabajando-Lumaco",
+        "scan_wave": 5,
+        "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "chiletrabajos-Victoria",
+        "scan_wave": 5,
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "opcionempleo-secondary-Los Ángeles",
+        "scan_wave": 5,
+        "url": "https://www.opcionempleo.cl/empleo-en-los-angeles.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "laborum-secondary-Temuco",
+        "scan_wave": 5,
+        "url": "https://www.laborum.cl/empleos-busqueda-temuco.html",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "hospital-angol-enlaces",
+        "scan_wave": 5,
+        "url": "https://hospitalangol.cl/enlaces/",
+        "last_status": "unsupported",
+        "reason": "",
+        "recovery_strategy": "indexed_search_or_official_source"
+      },
+      {
+        "source_id": "omil-nacimiento",
+        "scan_wave": 5,
+        "url": "https://www.nacimiento.cl/noticias",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "omil-ercilla",
+        "scan_wave": 5,
+        "url": "https://muniercilla.cl/",
+        "last_status": "unsupported",
+        "reason": "",
+        "recovery_strategy": "indexed_search_or_official_source"
+      },
+      {
+        "source_id": "arauco-empleo",
+        "scan_wave": 5,
+        "url": "https://jobs.arauco.com/Chile/search/",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      },
+      {
+        "source_id": "negrete-feed",
+        "scan_wave": 5,
+        "url": "https://www.muninegrete.cl/feed/",
+        "last_status": "failed",
+        "reason": "",
+        "recovery_strategy": "bounded_retry_then_alternative"
+      }
+    ],
+    "daily_attempt_coverage_complete": false,
+    "daily_effective_coverage_complete": false,
+    "publication_confirmed": 0,
+    "note": "No percentage threshold blocks verified offers. Blocked/failed/unsupported are attempts, not successful reads."
+  },
+  "excluded_staging_rows": [],
+  "validated_coverage": {
+    "date": "2026-12-03",
+    "sources": [
+      {
+        "source_id": "opcionempleo-Angol",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Collipulli",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Ercilla",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Renaico",
+        "scan_wave": 4,
+        "status": "blocked",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+        "evidence": "Pantalla de verificación antirrobot",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Mininco",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Mininco",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/mininco",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Angol",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-Collipulli",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Ercilla",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Renaico",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Mininco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-mininco",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Negrete",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-Mulchén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Los Sauces",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Purén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Traiguén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Lumaco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Lumaco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Victoria",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-secondary-Los Ángeles",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-los-angeles.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-secondary-Temuco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-temuco.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "hospital-angol-enlaces",
+        "scan_wave": 5,
+        "status": "unsupported",
+        "url": "https://hospitalangol.cl/enlaces/",
+        "evidence": "62 líneas; índice con enlace concursos, sin extracción individual",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "omil-nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.nacimiento.cl/noticias",
+        "evidence": "Solo imagen Loading",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "omil-ercilla",
+        "scan_wave": 5,
+        "status": "unsupported",
+        "url": "https://muniercilla.cl/",
+        "evidence": "1063 líneas; noticias y concursos con carga dinámica, sin fichas extraídas",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "arauco-empleo",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://jobs.arauco.com/Chile/search/",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "negrete-feed",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.muninegrete.cl/feed/",
+        "evidence": "RSS inaccesible; ruta alternativa oficial https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/ confirma cierre 09/12 14:00",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "registry-los-angeles-trabaja",
+        "scan_wave": 5,
+        "status": "checked_found",
+        "url": "https://www.losangeles.cl/trabaja-con-nosotros/",
+        "evidence": "507 líneas; cinco convocatorias abiertas con PDF individual comprobado",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      }
+    ],
+    "discovery": [
+      {
+        "source_id": "motor-territorial-controlled",
+        "scan_wave": 5,
+        "status": "checked_found",
+        "url": "https://www.empleosconproposito.cl/empleo-publico-la-araucania",
+        "evidence": "Búsqueda territorial: salud Angol y Traiguén, judicial Purén; pendientes fichas originales. Chiletrabajos Angol índice reciente contradice apertura antigua de 2025.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00"
+      }
+    ],
+    "publication_confirmed": 0,
+    "schema_version": 1,
+    "source_results": [
+      {
+        "source_id": "opcionempleo-Angol",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Collipulli",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Ercilla",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Renaico",
+        "scan_wave": 4,
+        "status": "blocked",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+        "evidence": "Pantalla de verificación antirrobot",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Mininco",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Mininco",
+        "scan_wave": 4,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/mininco",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T04:04:05.000000+00:00",
+        "attempted_at": "2026-12-03T04:04:05.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Angol",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-Collipulli",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Ercilla",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Renaico",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Mininco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-mininco",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+        "evidence": "URL no accesible mediante lector web; no implica ausencia de ofertas.",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Negrete",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-Mulchén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-Los Sauces",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "linkedin-Purén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "computrabajo-Traiguén",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "indeed-Lumaco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "trabajando-Lumaco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "chiletrabajos-Victoria",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "opcionempleo-secondary-Los Ángeles",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.opcionempleo.cl/empleo-en-los-angeles.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "laborum-secondary-Temuco",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.laborum.cl/empleos-busqueda-temuco.html",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "hospital-angol-enlaces",
+        "scan_wave": 5,
+        "status": "unsupported",
+        "url": "https://hospitalangol.cl/enlaces/",
+        "evidence": "62 líneas; índice con enlace concursos, sin extracción individual",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "omil-nacimiento",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.nacimiento.cl/noticias",
+        "evidence": "Solo imagen Loading",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "omil-ercilla",
+        "scan_wave": 5,
+        "status": "unsupported",
+        "url": "https://muniercilla.cl/",
+        "evidence": "1063 líneas; noticias y concursos con carga dinámica, sin fichas extraídas",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "arauco-empleo",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://jobs.arauco.com/Chile/search/",
+        "evidence": "URL no accesible mediante lector web",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "negrete-feed",
+        "scan_wave": 5,
+        "status": "failed",
+        "url": "https://www.muninegrete.cl/feed/",
+        "evidence": "RSS inaccesible; ruta alternativa oficial https://www.muninegrete.cl/concurso-publico-directora-de-control-municipal/ confirma cierre 09/12 14:00",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      },
+      {
+        "source_id": "registry-los-angeles-trabaja",
+        "scan_wave": 5,
+        "status": "checked_found",
+        "url": "https://www.losangeles.cl/trabaja-con-nosotros/",
+        "evidence": "507 líneas; cinco convocatorias abiertas con PDF individual comprobado",
+        "checked_at": "2026-12-03T08:03:12.000000+00:00",
+        "attempted_at": "2026-12-03T08:03:12.000000+00:00"
+      }
+    ],
+    "run_at": "2026-12-03T08:03:12.000000+00:00",
+    "inventory_endpoints": 143,
+    "coverage_complete": false
+  }
+}

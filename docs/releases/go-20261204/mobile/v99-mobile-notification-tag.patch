@@ -1,0 +1,24 @@
+--- a/public/sw.js
++++ b/public/sw.js
+@@ -119,10 +119,20 @@
+       payload?.fcm_options?.link || message?.click_action
+     );
+     const id = payload?.messageId || payload?.fcmMessageId || data?.messageId;
++    const listingId = target.searchParams.get('listing');
++    const offerGroup = target.searchParams.get('avisos');
++    // A transport retry can carry a new provider message ID. Replace the
++    // same visible job alert on this device without dropping delivery retries.
++    const stableOfferTag = data?.kind === 'new_verified_jobs'
++      ? (listingId && /^[A-Za-z0-9_-]{1,128}$/.test(listingId) ? 'tc-job-' + listingId
++        : offerGroup && /^[a-f0-9]{32}$/.test(offerGroup) ? 'tc-job-group-' + offerGroup
++        : undefined)
++      : undefined;
++    const tag = stableOfferTag || (typeof id === 'string' && id ? 'tc-push-' + id : undefined);
+     await self.registration.showNotification(title, {
+       body,
+       icon: new URL(PUSH_ICON, self.registration.scope).href,
+-      ...(typeof id === 'string' && id ? { tag: 'tc-push-' + id } : {}),
++      ...(tag ? { tag } : {}),
+       data: { url: target.href },
+     });
+     const windows = await self.clients.matchAll({ type: 'window' });

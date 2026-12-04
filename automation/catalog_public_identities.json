@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-04T17:56:18+00:00",
+  "generated_at": "2026-12-04T18:54:13+00:00",
   "complete": true,
   "totalItemsReported": 262,
   "jobIdentityCount": 260,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 109,
   "outside12CommuneScopeCount": 151,
   "pagesChecked": 12,
-  "fingerprint": "5356195c4fd2bda4691ae88575fde917adeff1c547a6aa842a19123a90f5eecf",
+  "fingerprint": "cf64ef6099b2bfbbbaf4844f690b2150c8017e4b1a2fe913018d40b22cc9d5c7",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -146,6 +146,17 @@
       "urlHashSha256": "3c3139f46dc81ea2c319b3de21cd5d387754b20c2452d4aa21548686d8d13ae3"
     },
     {
+      "id": "16e8629e-3f85-428e-ab1c-8ef40fffc048",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco",
+      "company": "Layner",
+      "workCommunes": [
+        "Lumaco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "d56df5112a06bb23e2a29618bcace5922d2fcbcbf982d6815c4e03b62a1d551c"
+    },
+    {
       "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
       "title": "Promotor(a) Full Time Martes a Sábado Angol Falabella -TOP",
       "company": "TOP",
@@ -155,6 +166,28 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/promotora-full-time-martes-a-sabado-angol-falabella-top-top-1118456156.html",
       "urlHashSha256": "c8af3a136933055c503dce27e86dbe05bf4f053e02cec0fd57363a7640d4c865"
+    },
+    {
+      "id": "1f723e1a-993c-4033-b1a0-9cd4c5d3cd36",
+      "title": "Asistente Dental Full Time / Angol",
+      "company": "Importante empresa del rubro de la Salud",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
+      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
+    },
+    {
+      "id": "259a64bb-54fb-43bd-99ad-e15983631cb6",
+      "title": "Profesional de Programas Generales / LAE Angol Reemplazo",
+      "company": "Fundación Tierra de Esperanza",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/profesional-de-programas-generales-lae-angol-reemplazo-3904472",
+      "urlHashSha256": "01d76b0d3eabfed48d2f64883d905ae4df13bf0505116fdc104bf3f32a708875"
     },
     {
       "id": "2d589ccb-0ff5-468a-b3a0-bb93ab70b640",
@@ -333,17 +366,6 @@
       "urlHashSha256": "5840f1e82bcad048c3e0913c2836a4edb75d393d08e9dca6a8c408ddf161147e"
     },
     {
-      "id": "70ce88ad-0033-4f3f-ba97-35284d168496",
-      "title": "Asistente Dental Full Time / Angol",
-      "company": "Importante empresa del rubro de la Salud",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
-      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
-    },
-    {
       "id": "76ef5f47-a989-4cc9-9f9a-c15e79f5bbed",
       "title": "Encargado(a) de Administración y Finanzas - Temuco",
       "company": "Sur Talent",
@@ -386,17 +408,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
-    },
-    {
-      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -1264,28 +1275,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/psicologo-a-3908370",
       "urlHashSha256": "fc77132b6ef52d5cce29404d3d6e42ac9a6c7087306013735bbdb5eb07668e54"
-    },
-    {
-      "id": "efabd19d-6f7a-4446-9ad4-1beb6b324c63",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco",
-      "company": "Layner",
-      "workCommunes": [
-        "Lumaco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "d56df5112a06bb23e2a29618bcace5922d2fcbcbf982d6815c4e03b62a1d551c"
-    },
-    {
-      "id": "f0d7f8bd-e0a8-4648-8a76-b6ddb1c412ca",
-      "title": "Profesional de Programas Generales / LAE Angol Reemplazo",
-      "company": "Fundación Tierra de Esperanza",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/profesional-de-programas-generales-lae-angol-reemplazo-3904472",
-      "urlHashSha256": "01d76b0d3eabfed48d2f64883d905ae4df13bf0505116fdc104bf3f32a708875"
     },
     {
       "id": "f33b614f-626c-4c26-8d83-d9d982d21979",
@@ -2375,6 +2364,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/relator-prevencionista-de-riesgos-temuco-3215730",
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
+    },
+    {
+      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",

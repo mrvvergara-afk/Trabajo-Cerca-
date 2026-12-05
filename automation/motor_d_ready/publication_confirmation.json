@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-05T08:06:17.484426+00:00",
+  "checked_at": "2026-12-05T17:19:56.298484+00:00",
   "feed_complete": true,
-  "feed_rows": 263,
+  "feed_rows": 258,
   "indexed_batches": 42,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 76,
-  "source_confirmed": 65,
+  "source_confirmed": 63,
   "semantic_only": 0,
   "not_found": 10,
-  "expired_not_expected": 1,
-  "territory_mismatches_count": 5,
+  "expired_not_expected": 3,
+  "territory_mismatches_count": 3,
   "territory_mismatches": [
     {
       "id_fuente": "d_bef43ecfd4d8417f1770",
@@ -50,26 +50,6 @@
       "catalog_work_communes": [
         "Collipulli"
       ],
-      "status": "catalog_territory_mismatch"
-    },
-    {
-      "id_fuente": "d_d07c38d7a48fa6c122e7",
-      "url_original": "https://www.instagram.com/omil_traiguen/",
-      "catalog_id": "chatgpt_d_ac75ffeb1f27f3a2ce80",
-      "expected_work_communes": [
-        "Traiguén"
-      ],
-      "catalog_work_communes": [],
-      "status": "catalog_territory_mismatch"
-    },
-    {
-      "id_fuente": "d_d07c38d7a48fa6c122e7",
-      "url_original": "https://www.instagram.com/omil_traiguen/",
-      "catalog_id": "chatgpt_d_d07c38d7a48fa6c122e7",
-      "expected_work_communes": [
-        "Traiguén"
-      ],
-      "catalog_work_communes": [],
       "status": "catalog_territory_mismatch"
     }
   ],
@@ -438,10 +418,10 @@
       "batch_id": "motor-d-20261203-f44904b8e85d949158",
       "historically_quarantined": false,
       "offer_count": 2,
-      "source_confirmed": 2,
+      "source_confirmed": 0,
       "semantic_only": 0,
       "not_found": 0,
-      "expired_not_expected": 0
+      "expired_not_expected": 2
     },
     {
       "batch_id": "motor-d-20261203-19488a7c7b3f5e566f",

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-04T18:54:13+00:00",
+  "generated_at": "2026-12-05T01:40:32+00:00",
   "complete": true,
-  "totalItemsReported": 262,
-  "jobIdentityCount": 260,
+  "totalItemsReported": 263,
+  "jobIdentityCount": 261,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 109,
+  "visibleIn12CommunesCount": 110,
   "outside12CommuneScopeCount": 151,
   "pagesChecked": 12,
-  "fingerprint": "cf64ef6099b2bfbbbaf4844f690b2150c8017e4b1a2fe913018d40b22cc9d5c7",
+  "fingerprint": "b6b67fd01d1e47541afd619e20dcbc367ff57ec1cfb33feb90fccdb1379a5737",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -146,17 +146,6 @@
       "urlHashSha256": "3c3139f46dc81ea2c319b3de21cd5d387754b20c2452d4aa21548686d8d13ae3"
     },
     {
-      "id": "16e8629e-3f85-428e-ab1c-8ef40fffc048",
-      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco",
-      "company": "Layner",
-      "workCommunes": [
-        "Lumaco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
-      "urlHashSha256": "d56df5112a06bb23e2a29618bcace5922d2fcbcbf982d6815c4e03b62a1d551c"
-    },
-    {
       "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
       "title": "Promotor(a) Full Time Martes a Sábado Angol Falabella -TOP",
       "company": "TOP",
@@ -166,17 +155,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/promotora-full-time-martes-a-sabado-angol-falabella-top-top-1118456156.html",
       "urlHashSha256": "c8af3a136933055c503dce27e86dbe05bf4f053e02cec0fd57363a7640d4c865"
-    },
-    {
-      "id": "1f723e1a-993c-4033-b1a0-9cd4c5d3cd36",
-      "title": "Asistente Dental Full Time / Angol",
-      "company": "Importante empresa del rubro de la Salud",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
-      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
     },
     {
       "id": "259a64bb-54fb-43bd-99ad-e15983631cb6",
@@ -311,6 +289,18 @@
       "urlHashSha256": "59f89cfcb0067637f4c9f26568b22557297630a75b410789b3ea75bca3731edc"
     },
     {
+      "id": "50a280a4-8992-4957-9906-251ea7a4546c",
+      "title": "TENS para Cuidados Pacientes Domiciliarios / Lumaco - Temuco",
+      "company": "portal.chiletrabajos.cl",
+      "workCommunes": [
+        "Lumaco",
+        "Temuco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/layner/trabajo/tens-para-cuidados-pacientes-domiciliarios-lumaco-3902931",
+      "urlHashSha256": "f6ffd6d1be2e1948a33288b5445d91ab6df677ee7c0cc69f7266c961630d9e90"
+    },
+    {
       "id": "571a8eed-a8b3-41af-b300-aa9a3dbc0d19",
       "title": "Administrativo/a de RRHH",
       "company": "Vigias Security SpA",
@@ -366,6 +356,17 @@
       "urlHashSha256": "5840f1e82bcad048c3e0913c2836a4edb75d393d08e9dca6a8c408ddf161147e"
     },
     {
+      "id": "70ce88ad-0033-4f3f-ba97-35284d168496",
+      "title": "Asistente Dental Full Time / Angol",
+      "company": "Importante empresa del rubro de la Salud",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
+      "urlHashSha256": "f0ce646c3cd3ba45b19c4857acad3a568be9ecc16b36d6e14fe2dee73d6d8697"
+    },
+    {
       "id": "76ef5f47-a989-4cc9-9f9a-c15e79f5bbed",
       "title": "Encargado(a) de Administración y Finanzas - Temuco",
       "company": "Sur Talent",
@@ -408,6 +409,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
+    },
+    {
+      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -786,6 +798,17 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
+      "id": "chatgpt_d_0110cdfd08bf5fca896f",
+      "title": "Alarife - Angol",
+      "company": "Consultores 2000",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
+      "urlHashSha256": "0110cdfd08bf5fca896fd6bbdb104e65804230de4d04d1bcd8f0701e1b753173"
+    },
+    {
       "id": "chatgpt_d_06be2b623b31c335001a",
       "title": "Cajero/a Bancario/a ANGOL",
       "company": "SERVICIOS HELPBANK S.A",
@@ -927,17 +950,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -1407,17 +1419,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -2366,17 +2367,6 @@
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
     },
     {
-      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
-    },
-    {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",
       "title": "19.876 ITO Sanitario - Proyecto Planta de Alimento - Los Angeles",
       "company": "DRS Ingeniería",
@@ -2553,6 +2543,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
+    },
+    {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
@@ -2850,6 +2851,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

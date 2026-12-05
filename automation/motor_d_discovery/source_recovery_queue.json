@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-05T14:56:14.262012-03:00",
+  "source_scan_date": "2026-12-05T17:40:05.834751-03:00",
   "registered_total": 205,
-  "total_pending": 87,
+  "total_pending": 84,
   "group_counts": {
-    "failed_public_source": 14,
-    "partial_index": 2,
+    "failed_public_source": 12,
+    "partial_index": 1,
     "regional_query": 2,
     "restricted_job_portal": 38,
     "social_reference": 28,
@@ -15,7 +15,7 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 26,
+      "pending": 25,
       "high_priority": 5
     },
     "Collipulli": {
@@ -27,7 +27,7 @@
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 16,
+      "pending": 15,
       "high_priority": 5
     },
     "Los Sauces": {
@@ -51,11 +51,11 @@
       "high_priority": 5
     },
     "Mulchén": {
-      "pending": 16,
-      "high_priority": 6
+      "pending": 14,
+      "high_priority": 5
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Nacimiento": {
@@ -204,20 +204,6 @@
       "recovered": false
     },
     {
-      "id": "6a1f646aeeab2be90424",
-      "name": "Mulchén · empleos búsqueda",
-      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
-      "communes": [
-        "Mulchén"
-      ],
-      "status": "index_pagination_required",
-      "recovery_group": "partial_index",
-      "priority_tier": 2,
-      "previously_verified_job_count": 0,
-      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
-      "recovered": false
-    },
-    {
       "id": "0f4e53d2dc697db34210",
       "name": "Portal LinkedIn · Traiguén",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
@@ -299,20 +285,6 @@
       "recovered": false
     },
     {
-      "id": "41ee43e2357d46fe9d44",
-      "name": "Portal LinkedIn · Angol",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "4330eac222635c780d2a",
       "name": "CMPC empleo",
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
@@ -377,25 +349,11 @@
       "recovered": false
     },
     {
-      "id": "ac864a211d99933b8ef1",
-      "name": "Portal LinkedIn · Lumaco",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "b6fdcc3d375d283f4f7b",
-      "name": "Portal LinkedIn · Mulchén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Mulchén"
+        "Negrete"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

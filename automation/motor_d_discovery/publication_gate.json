@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "scan_date": "2026-12-04T16:48:12.209020-03:00",
-  "checked_at": "2026-12-04T16:48:47.647970-03:00",
+  "scan_date": "2026-12-04T23:14:47.460861-03:00",
+  "checked_at": "2026-12-04T23:15:23.802806-03:00",
   "run_local_date": "2026-12-04",
   "state": "completed",
   "eligible_before_catalog": 33,
-  "public_catalog_records_checked": 262,
-  "already_published_skipped": 32,
-  "ready_batch_offers_staged": 1,
+  "public_catalog_records_checked": 263,
+  "already_published_skipped": 33,
+  "ready_batch_offers_staged": 0,
   "historical_missing_from_catalog": 0,
   "feed_error": null,
   "feed_complete": true

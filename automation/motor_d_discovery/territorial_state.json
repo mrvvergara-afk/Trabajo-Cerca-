@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-05T09:11:47.227204-03:00",
+  "last_run": "2026-12-05T14:56:14.262012-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13775,6 +13775,24 @@
     "7550caa7b0f5384972eb": {
       "first_seen": "2026-12-04T23:53:41.136565-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/vendedor-a-full-time-portal-temuco-3089053.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "783dc77ff8b63c1723ee": {
+      "first_seen": "2026-12-05T14:56:14.262012-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotor-a-vestuario-concepcion-concepcion-3089214.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ceb8f968cb814cc6baa5": {
+      "first_seen": "2026-12-05T14:56:14.262012-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/mujeres-tres-horas-por-dia-448000-3089211.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "34c3866a69896958d236": {
+      "first_seen": "2026-12-05T14:56:14.262012-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotor-a-vestuario-temuco-temuco-3089207.html",
       "source": "Inventario D04",
       "commune": null
     }

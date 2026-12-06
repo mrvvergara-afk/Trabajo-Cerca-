@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-06T08:41:58+00:00",
+  "generated_at": "2026-12-06T17:46:12+00:00",
   "complete": true,
   "totalItemsReported": 258,
   "jobIdentityCount": 256,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 108,
   "outside12CommuneScopeCount": 148,
   "pagesChecked": 12,
-  "fingerprint": "bc6a76d951c48fdcc7adaff7088261d3011a6510c2c118ce140feb4e73f20018",
+  "fingerprint": "b7c2364d6cfa2ea4c42dd5375be3d7310d0bd2c8aa6112eb28b27e081d8f9d39",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -776,15 +776,15 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
+      "id": "chatgpt_d_09fc627c3f134314a6b1",
+      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
+      "company": "Confidencial",
       "workCommunes": [
-        "Angol"
+        "Nacimiento"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
+      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
     },
     {
       "id": "chatgpt_d_2795b5d75320388ba141",
@@ -886,17 +886,6 @@
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
     },
     {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
       "id": "chatgpt_d_561f393870110fb67e2a",
       "title": "Técnico Telecomunicaciones - Angol",
       "company": "DOMINION SPA",
@@ -906,17 +895,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
       "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -1326,6 +1304,17 @@
       "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
     },
     {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
       "title": "Lavador-Movilizador de Vehículos - Temuco",
       "company": "People Match",
@@ -1445,17 +1434,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-relator-de-curso-produccion-de-miel-y-otros-productos-de-la-colmena-3937307",
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
-    },
-    {
-      "id": "free-28fae9d5245bf81a0f61ceec0db96f743ac03cdc",
-      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
-      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
     },
     {
       "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
@@ -2217,6 +2195,17 @@
       "urlHashSha256": "5ba17866f0d970e3241b156ff7e6cf381f2e87ade67c47baec40a5c83a46efc4"
     },
     {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2426,6 +2415,17 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
+    },
+    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2494,15 +2494,15 @@
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
     },
     {
-      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
       "title": "Vendedor Terreno - ANGOL - IXRegion",
       "company": "Distribuidora consumo masivo",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",

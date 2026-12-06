@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-05T23:26:04.715280-03:00",
+  "last_run": "2026-12-06T09:08:33.547125-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13793,6 +13793,12 @@
     "34c3866a69896958d236": {
       "first_seen": "2026-12-05T14:56:14.262012-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotor-a-vestuario-temuco-temuco-3089207.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "70a7a7496c9e5c6f686e": {
+      "first_seen": "2026-12-06T09:08:33.547125-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asesor-prevencionista-para-temuco-con-movilidad-por-la-zona-3089236.html",
       "source": "Inventario D04",
       "commune": null
     }

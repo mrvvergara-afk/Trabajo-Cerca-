@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-06T09:08:33.547125-03:00",
+  "last_run": "2026-12-06T14:50:48.923146-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13799,6 +13799,12 @@
     "70a7a7496c9e5c6f686e": {
       "first_seen": "2026-12-06T09:08:33.547125-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asesor-prevencionista-para-temuco-con-movilidad-por-la-zona-3089236.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "09e6584d8c6d4c3ac7d3": {
+      "first_seen": "2026-12-06T14:50:48.923146-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/administrativo-de-servicios-malleco-3089284.html",
       "source": "Inventario D04",
       "commune": null
     }

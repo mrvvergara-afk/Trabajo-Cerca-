@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-06T17:46:12+00:00",
+  "generated_at": "2026-12-06T17:52:04+00:00",
   "complete": true,
   "totalItemsReported": 258,
   "jobIdentityCount": 256,

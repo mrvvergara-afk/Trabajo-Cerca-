@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:08:18.596467+00:00",
+  "updated_at": "2026-12-06T20:41:33.047004+00:00",
   "items_total": 14,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-06T12:08:18.596467+00:00",
+      "last_checked_at": "2026-12-06T20:41:33.047004+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,38 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_d51d016017c6463655ac",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-asesor-administrativo-del-contrato-renaico-3941867",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Renaico",
+      "title_hint": "LIC2615 - Asesor Administrativo del Contrato - Renaico - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-01 14:43:20",
+      "deadline_hint": "2027-02-14T14:43:20",
+      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
+      "last_checked_at": "2026-12-06T20:41:33.047004+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_cfb903b68647af4f8f04",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-jefe-de-la-asesoria-aif-renaico-3941861",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Renaico",
+      "title_hint": "LIC2615 - Jefe de la Asesoría AIF - Renaico - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-01 14:40:57",
+      "deadline_hint": "2027-02-14T14:40:57",
+      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
+      "last_checked_at": "2026-12-06T20:41:33.047004+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_03a47bf3f20985f7a374",
@@ -66,38 +98,6 @@
       "deadline_hint": "2027-02-05T22:55:57",
       "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
       "last_checked_at": "2026-12-06T12:08:18.596467+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_d51d016017c6463655ac",
-      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-asesor-administrativo-del-contrato-renaico-3941867",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Renaico",
-      "title_hint": "LIC2615 - Asesor Administrativo del Contrato - Renaico - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-01 14:43:20",
-      "deadline_hint": "2027-02-14T14:43:20",
-      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-06T02:25:51.046298+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_cfb903b68647af4f8f04",
-      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-jefe-de-la-asesoria-aif-renaico-3941861",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Renaico",
-      "title_hint": "LIC2615 - Jefe de la Asesoría AIF - Renaico - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-01 14:40:57",
-      "deadline_hint": "2027-02-14T14:40:57",
-      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-06T02:25:51.046298+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -254,12 +254,12 @@
     }
   ],
   "metrics": {
-    "added": 11,
-    "updated": 4,
+    "added": 12,
+    "updated": 3,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 11,
+    "published_reconciled": 12,
     "territory_mismatch": 6
   }
 }

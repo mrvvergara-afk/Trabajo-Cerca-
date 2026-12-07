@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T20:41:33.047004+00:00",
-  "items_total": 14,
+  "updated_at": "2026-12-07T02:39:12.551870+00:00",
+  "items_total": 15,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-06T20:41:33.047004+00:00",
+      "last_checked_at": "2026-12-07T02:39:12.551870+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -22,6 +22,74 @@
       "catalog_territory_mismatch": true,
       "catalog_work_communes": [
         "Ercilla"
+      ]
+    },
+    {
+      "id": "a_03a47bf3f20985f7a374",
+      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Renaico",
+      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-01 14:42:51",
+      "deadline_hint": "2027-02-14T14:42:51",
+      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
+      "last_checked_at": "2026-12-07T02:39:12.551870+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_b5ba3957f4525c1661b0",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-3937254",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Analista Tecnico - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-23 16:20:06",
+      "deadline_hint": "2027-02-06T16:20:06",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-07T02:39:12.551870+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_59336d67ccc4d18a5021",
+      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-23 16:14:57",
+      "deadline_hint": "2027-02-06T16:14:57",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-07T02:39:12.551870+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_d58097d43cd07475b512",
+      "url": "https://www.chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Traiguén",
+      "title_hint": "Vendedor Terreno - ANGOL - IXRegion - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-02 04:08:55",
+      "deadline_hint": "2027-02-15T04:08:55",
+      "first_discovered_at": "2026-12-07T02:39:12.551870+00:00",
+      "last_checked_at": "2026-12-07T02:39:12.551870+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description",
+      "catalog_territory_mismatch": true,
+      "catalog_work_communes": [
+        "Angol"
       ]
     },
     {
@@ -50,22 +118,6 @@
       "deadline_hint": "2027-02-14T14:40:57",
       "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
       "last_checked_at": "2026-12-06T20:41:33.047004+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_03a47bf3f20985f7a374",
-      "url": "https://www.chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Renaico",
-      "title_hint": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-01 14:42:51",
-      "deadline_hint": "2027-02-14T14:42:51",
-      "first_discovered_at": "2026-12-01T21:25:49.558457+00:00",
-      "last_checked_at": "2026-12-06T12:08:18.596467+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -145,38 +197,6 @@
       ]
     },
     {
-      "id": "a_b5ba3957f4525c1661b0",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-3937254",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Analista Tecnico - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-23 16:20:06",
-      "deadline_hint": "2027-02-06T16:20:06",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-05T20:39:50.686059+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_59336d67ccc4d18a5021",
-      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-23 16:14:57",
-      "deadline_hint": "2027-02-06T16:14:57",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-05T20:39:50.686059+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
       "id": "a_94f8b60b41b8fb291fb8",
       "url": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
       "source": "Motor A Chiletrabajos",
@@ -254,12 +274,12 @@
     }
   ],
   "metrics": {
-    "added": 12,
-    "updated": 3,
+    "added": 15,
+    "updated": 4,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 12,
-    "territory_mismatch": 6
+    "published_reconciled": 14,
+    "territory_mismatch": 7
   }
 }

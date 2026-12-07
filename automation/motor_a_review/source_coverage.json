@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T02:39:07.603995+00:00",
-  "local_discovery_at": "2026-12-07T02:39:00.242134+00:00",
+  "checked_at": "2026-12-07T13:44:51.147887+00:00",
+  "local_discovery_at": "2026-12-07T13:44:42.290458+00:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -48,24 +48,17 @@
   "municipalities_unreadable": [],
   "local_sources_expected": 17,
   "local_sources_attempted": 17,
-  "local_candidates": 84,
+  "local_candidates": 97,
   "chiletrabajos_queries_attempted": 15,
-  "chiletrabajos_candidates": 140,
-  "job_details_checked": 60,
-  "ready_for_d_review": 19,
+  "chiletrabajos_candidates": 0,
+  "job_details_checked": 0,
+  "ready_for_d_review": 0,
   "publication_confirmed": false,
   "coverage_complete": false,
   "source_failures": [
     {
       "source": "Municipio Angol",
       "commune": "Angol",
-      "pages_scanned": 1,
-      "status": "partial",
-      "errors": 1
-    },
-    {
-      "source": "Municipio Purén",
-      "commune": "Purén",
       "pages_scanned": 1,
       "status": "partial",
       "errors": 1
@@ -80,7 +73,7 @@
     {
       "source": "Brayben ofertas",
       "commune": "regional",
-      "pages_scanned": 2,
+      "pages_scanned": 11,
       "status": "partial",
       "errors": 1
     }

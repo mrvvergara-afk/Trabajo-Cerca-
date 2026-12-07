@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-06T23:39:28.526943-03:00",
+  "last_run": "2026-12-07T11:40:16.158167-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13818,6 +13818,48 @@
       "first_seen": "2026-12-06T23:31:08.890770-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/administrador-de-contrato-servicio-aseo-concepcion-concepcion-3089503.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "a0b78c23417953f5f7ae": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/cajero-a-de-servicios-con-experiencia-3089923.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2c29c6fe3394b60d2ec6": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/cajero-a-de-servicios-con-experiencia-3089920.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b8f09562c47b9c29a482": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedor-productos-tecnologicos-alta-gama-full-time-3089908.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "66c9225985c47eb8e33b": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Valdivia-Operadora-Maquinaria-Forestal-Procesado-CIMA-Valdivia-LR/1456320400/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "1a0dbd76381d9f53a74c": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b16960cc51bb7993e124d56",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "bf1ae9f887db7da30b34": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/trabajo/ayudante-montajista-obra-3944732",
+      "source": "Brayben · ofertas de empresa de servicios transitorios",
+      "commune": null
+    },
+    "c3465a7fa6d8639b9097": {
+      "first_seen": "2026-12-07T11:40:16.158167-03:00",
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/trabajo/administrativo-reclutamiento-y-puesta-a-disposicion-3944723",
+      "source": "Brayben · ofertas de empresa de servicios transitorios",
       "commune": null
     }
   }

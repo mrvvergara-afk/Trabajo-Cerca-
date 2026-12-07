@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-07T08:50:36+00:00",
+  "generated_at": "2026-12-07T22:43:53+00:00",
   "complete": true,
-  "totalItemsReported": 257,
-  "jobIdentityCount": 255,
+  "totalItemsReported": 260,
+  "jobIdentityCount": 258,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 108,
+  "visibleIn12CommunesCount": 111,
   "outside12CommuneScopeCount": 147,
   "pagesChecked": 12,
-  "fingerprint": "a2d81ce9066abfe359f3ea63f28016e65c40c3428c3f668432f088bbc542c1fd",
+  "fingerprint": "1a0d8afc4554539fa6b273fdcdf505125db7e8fe4f80bc5b6e3ed79ccc27dbdb",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -133,17 +133,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/promotora-full-time-martes-a-sabado-angol-falabella-top-top-1118456156.html",
       "urlHashSha256": "c8af3a136933055c503dce27e86dbe05bf4f053e02cec0fd57363a7640d4c865"
-    },
-    {
-      "id": "259a64bb-54fb-43bd-99ad-e15983631cb6",
-      "title": "Profesional de Programas Generales / LAE Angol Reemplazo",
-      "company": "Fundación Tierra de Esperanza",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/profesional-de-programas-generales-lae-angol-reemplazo-3904472",
-      "urlHashSha256": "01d76b0d3eabfed48d2f64883d905ae4df13bf0505116fdc104bf3f32a708875"
     },
     {
       "id": "2d589ccb-0ff5-468a-b3a0-bb93ab70b640",
@@ -375,17 +364,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
       "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
-    },
-    {
-      "id": "80c05369-4a99-4508-9b5b-239ac5bb13c5",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -621,6 +599,17 @@
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
     },
     {
+      "id": "chatgpt_3923364",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
+    },
+    {
       "id": "chatgpt_3923758",
       "title": "Conductor transporte carga y personal",
       "company": "Serfonac",
@@ -762,6 +751,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
       "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
+      "id": "chatgpt_d_09fc627c3f134314a6b1",
+      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
+      "company": "Confidencial",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
+      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
     },
     {
       "id": "chatgpt_d_2795b5d75320388ba141",
@@ -971,17 +971,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "urlHashSha256": "067853b43b95b63f22f40a1ca0a97d1f5e62eea9649b71f2267657c3b2931869"
-    },
-    {
-      "id": "chatgpt_d_9e173e643c73999fa7f6",
-      "title": "Se buscan enfierradores Nacimiento",
-      "company": "Constructora aljo",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
-      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
     },
     {
       "id": "chatgpt_d_a458fb10e2e0678bc524",
@@ -1204,6 +1193,17 @@
       "urlHashSha256": "fc77132b6ef52d5cce29404d3d6e42ac9a6c7087306013735bbdb5eb07668e54"
     },
     {
+      "id": "f0d7f8bd-e0a8-4648-8a76-b6ddb1c412ca",
+      "title": "Profesional de Programas Generales / LAE Angol Reemplazo",
+      "company": "Fundación Tierra de Esperanza",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/profesional-de-programas-generales-lae-angol-reemplazo-3904472",
+      "urlHashSha256": "01d76b0d3eabfed48d2f64883d905ae4df13bf0505116fdc104bf3f32a708875"
+    },
+    {
       "id": "f33b614f-626c-4c26-8d83-d9d982d21979",
       "title": "AYUDANTE MECANICO AUTOMOTRIZ",
       "company": "TRANSPORTES TRANS-CAVALIERI",
@@ -1270,6 +1270,17 @@
       "urlHashSha256": "a605df6421276c0744a59f17bb21875e604361e5fe1d7f09049276e58b4300b5"
     },
     {
+      "id": "free-03a47bf3f20985f7a374487783228faa75a11b91",
+      "title": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico",
+      "company": "Ingeniatura",
+      "workCommunes": [
+        "Renaico"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
+      "urlHashSha256": "6aef988a9b2acfba8444486b014f96b06dc689f6c11c4f31ae3db646fb0ebb84"
+    },
+    {
       "id": "free-04989dfe39410fce4f53d87b2738221797eae6a4",
       "title": "Lavador de Vehículos - Temuco",
       "company": "People Match",
@@ -1334,17 +1345,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -1479,17 +1479,6 @@
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
     },
     {
-      "id": "free-28fae9d5245bf81a0f61ceec0db96f743ac03cdc",
-      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
-      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
-    },
-    {
       "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
       "title": "Relator para curso de Administración Gastronómica",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -1499,17 +1488,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
-    },
-    {
-      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-327ec5a62ab6a602a4a86044a63a08e9b92b15ae",
@@ -1587,17 +1565,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "urlHashSha256": "5813016bef2debcf1ea2421697427dbf282df73bcfeb9e53bb61c863626fd688"
-    },
-    {
-      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -2139,6 +2106,17 @@
       "urlHashSha256": "aa2f9fbf6d3ed4869ac8bd04ee6fdf5a775b957aa3f19490d21d017ac183a4cb"
     },
     {
+      "id": "free-9e173e643c73999fa7f6e52332a957d0834d0b45",
+      "title": "Se buscan enfierradores Nacimiento",
+      "company": "Constructora aljo",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
+      "urlHashSha256": "a6c5ab75b47d129e5ebb407a06705cc38ca8615c2ab01581b42d6cf6e8321ec1"
+    },
+    {
       "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",
       "title": "Práctica Profesional Ingeniero Mecánico Automotriz Los Angeles",
       "company": "Coseche",
@@ -2326,6 +2304,17 @@
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
     },
     {
+      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
+    },
+    {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",
       "title": "19.876 ITO Sanitario - Proyecto Planta de Alimento - Los Angeles",
       "company": "DRS Ingeniería",
@@ -2482,6 +2471,17 @@
       "urlHashSha256": "c7e2239343ef6bb6129e2a8d436406bb50a23f8fccd5ed7524d2ff19485a13b7"
     },
     {
+      "id": "free-cfb903b68647af4f8f04a7bca7d52efd6ad7cbfe",
+      "title": "LIC2615 - Jefe de la Asesoría AIF - Renaico",
+      "company": "Ingeniatura",
+      "workCommunes": [
+        "Renaico"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/lic2615-jefe-de-la-asesoria-aif-renaico-3941861",
+      "urlHashSha256": "7de8964b2186b68d5b1b0cc4b606672b870248f929386b1272a599af091be463"
+    },
+    {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
       "title": "Jefe de Línea - Temuco",
       "company": "Empresa Distribuidora e Importadora",
@@ -2502,6 +2502,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/promotor-vendedor-part-time-temuco-3922749",
       "urlHashSha256": "ec98c3c15f0a64ec2f1bc25da582ad608a4eb8172e7d495db66fdadd1b7e94ad"
+    },
+    {
+      "id": "free-d51d016017c6463655ac7de73cd4678baeb23e05",
+      "title": "LIC2615 - Asesor Administrativo del Contrato - Renaico",
+      "company": "Ingeniatura",
+      "workCommunes": [
+        "Renaico"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/lic2615-asesor-administrativo-del-contrato-renaico-3941867",
+      "urlHashSha256": "c75c2cdc13b26fea40d3a2ff9b1ee602adee27b26ac9e5caa3b8147748ceb68f"
     },
     {
       "id": "free-d52bbb32e6d0aa3542933bd141cb0354107d9ee5",
@@ -2735,17 +2746,6 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
-      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
-    },
-    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2821,6 +2821,39 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
+      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
+    },
+    {
+      "id": "tcq_fd6f3d91033632ce9dbcc5",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

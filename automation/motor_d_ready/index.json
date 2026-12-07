@@ -246,6 +246,12 @@
       "file": "20261204/motor-d-20261204-574c248a69e4777e71.json",
       "count": 1,
       "batch_type": "daily"
+    },
+    {
+      "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
+      "file": "20261207/motor-d-20261207-4bbb5a72ab4c9bc9fb.json",
+      "count": 1,
+      "batch_type": "recovery"
     }
   ],
   "seen_offer_ids": [
@@ -294,6 +300,7 @@
     "d_8cd3f39aa6e6f4dfd760",
     "d_8dfb2507759d6af5a6ba",
     "d_8e10d10d8dedf4b7e3b9",
+    "d_8e915cbc2a6d186e18de",
     "d_910ceee091936904696e",
     "d_930e3ffa3ba2344bd643",
     "d_9e173e643c73999fa7f6",
@@ -396,6 +403,7 @@
     "job:[\"se buscan enfierradores nacimiento\", \"constructora aljo\", [\"nacimiento\"]]",
     "job:[\"se buscan enfierradores obra hospital de nacimiento\", \"constructora aljo\", [\"nacimiento\"]]",
     "job:[\"subgerente de tienda papa johns angol\", \"papa johns angol\", [\"angol\"]]",
+    "job:[\"subjefe de tienda victoria s secret trebol\", \"grupo axo\", [\"victoria\"]]",
     "job:[\"supervisor obra civil\", \"inmel chile spa\", [\"victoria\"]]",
     "job:[\"supervisor servicios generales psf\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"tecnico en administracion para aif angol\", \"consultores 2000\", [\"angol\"]]",
@@ -445,6 +453,7 @@
     "source:chiletrabajos:3924463",
     "source:chiletrabajos:3924497",
     "source:chiletrabajos:3924928",
+    "source:chiletrabajos:3925525",
     "source:chiletrabajos:3925963",
     "source:chiletrabajos:3926105",
     "source:chiletrabajos:3926909",
@@ -517,6 +526,7 @@
     "url:https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
     "url:https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
     "url:https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+    "url:https://chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-trebol-3925525",
     "url:https://chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
     "url:https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
     "url:https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",

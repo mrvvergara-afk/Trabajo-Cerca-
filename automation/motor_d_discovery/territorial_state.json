@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-07T11:40:16.158167-03:00",
+  "last_run": "2026-12-07T19:49:25.019877-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13860,6 +13860,24 @@
       "first_seen": "2026-12-07T11:40:16.158167-03:00",
       "url": "https://portal.chiletrabajos.cl/empresa/brayben/trabajo/administrativo-reclutamiento-y-puesta-a-disposicion-3944723",
       "source": "Brayben · ofertas de empresa de servicios transitorios",
+      "commune": null
+    },
+    "3587da09cb687445c223": {
+      "first_seen": "2026-12-07T19:49:25.019877-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/San-Jose-de-la-Mariquina-Operadora-Maquinaria-Forestal-Skidder-CIMA-Valdivia-LR-5150000/1454007800/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "18b6c6c6dd7d46bc3f6a": {
+      "first_seen": "2026-12-07T19:49:25.019877-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b16eb1fc51bb7993e12d8fa",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "6a75f8be569fceb7fc4e": {
+      "first_seen": "2026-12-07T19:49:25.019877-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b16e95b1c25242bcf32c197",
+      "source": "Fashion's Park · portal oficial de contratación",
       "commune": null
     }
   }

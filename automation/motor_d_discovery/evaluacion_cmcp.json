@@ -51,6 +51,15 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
+      "title": "Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
       "title": "Analista de Bodegas de Despacho",
       "workplaces": [],
@@ -213,15 +222,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1167?c=cmpc",
       "title": "EJECUTOR/A MECANICO",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/502?c=cmpc",
-      "title": "Ayudante Embolsado Sanitario",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

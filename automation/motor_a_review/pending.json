@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T03:38:00.670462+00:00",
+  "updated_at": "2026-12-08T15:38:47.912134+00:00",
   "items_total": 12,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-08T03:38:00.670462+00:00",
+      "last_checked_at": "2026-12-08T15:38:47.912134+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,22 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_402b80fa0d19da47c1a8",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Supervisor Obra Civil - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-22 22:55:57",
+      "deadline_hint": "2027-02-05T22:55:57",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-08T15:38:47.912134+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_6d438f92b60768acf3ef",
@@ -133,22 +149,6 @@
       ]
     },
     {
-      "id": "a_402b80fa0d19da47c1a8",
-      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Supervisor Obra Civil - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-22 22:55:57",
-      "deadline_hint": "2027-02-05T22:55:57",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-06T12:08:18.596467+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
       "id": "a_94f8b60b41b8fb291fb8",
       "url": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
       "source": "Motor A Chiletrabajos",
@@ -226,12 +226,12 @@
     }
   ],
   "metrics": {
-    "added": 12,
-    "updated": 3,
+    "added": 14,
+    "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 12,
+    "published_reconciled": 14,
     "territory_mismatch": 7
   }
 }

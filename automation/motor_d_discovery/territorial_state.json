@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-07T21:05:45.016619-03:00",
+  "last_run": "2026-12-08T00:38:15.081915-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13907,6 +13907,24 @@
     "a8f7d9c9f8d5535bde51": {
       "first_seen": "2026-12-07T21:05:45.016619-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/conductor-a-operario-par-time-3090830.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9cb6c6070e1c0c67f0c3": {
+      "first_seen": "2026-12-08T00:38:15.081915-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operador-tienda-cajero-a-de-supermercado-en-concepcion-viii-region-horario-rotativos-am-y-pm-3090899.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "905d38614e376ca29b9c": {
+      "first_seen": "2026-12-08T00:38:15.081915-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotor-tecnologia-capilar-ripley-concepcion-3090894.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ac033a6d19e881d1bf11": {
+      "first_seen": "2026-12-08T00:38:15.081915-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operador-tienda-cajero-a-de-supermercado-en-talcahuano-viii-region-3090889.html",
       "source": "Inventario D04",
       "commune": null
     }

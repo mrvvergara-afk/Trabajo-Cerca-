@@ -1,31 +1,9 @@
 {
   "schema_version": 1,
   "scan_date": "2026-12-08",
-  "checked_at": "2026-12-08T13:32:05.420870+00:00",
-  "feed_complete": true,
-  "feed_rows": 255,
-  "state": "needs_receipt_review",
-  "territory_mismatches_count": 3,
-  "historical_missing_from_catalog": 1,
+  "state": "clear",
+  "historical_missing_from_catalog": 0,
   "released_from_quarantine": 0,
   "released_items": [],
-  "items": [
-    {
-      "id_fuente": "d_8e915cbc2a6d186e18de",
-      "cargo": "Subjefe de Tienda Victoria´s Secret, Trébol",
-      "empresa": "Grupo Axo",
-      "comunas": [
-        "Victoria"
-      ],
-      "url_original": "https://www.chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-trebol-3925525",
-      "prior_batch_ids": [
-        "motor-d-20261207-4bbb5a72ab4c9bc9fb"
-      ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery",
-      "catalog_status": "not_found_in_complete_feed"
-    }
-  ],
-  "resolved_published_items": [],
-  "confirmation_file": "publication_confirmation.json",
-  "semantic_only_requires_receipt": []
+  "items": []
 }

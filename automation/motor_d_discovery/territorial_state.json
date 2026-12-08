@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-08T00:38:15.081915-03:00",
+  "last_run": "2026-12-08T12:39:07.949766-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13925,6 +13925,18 @@
     "ac033a6d19e881d1bf11": {
       "first_seen": "2026-12-08T00:38:15.081915-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operador-tienda-cajero-a-de-supermercado-en-talcahuano-viii-region-3090889.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "add05f1a9beaf2854847": {
+      "first_seen": "2026-12-08T12:39:07.949766-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/gestor-a-de-ventas-part-time-5-horas-ruta-los-angeles-solo-1-dia-miercoles-16-3090979.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7cacda64708e7061f3e2": {
+      "first_seen": "2026-12-08T12:39:07.949766-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/gestor-a-de-ventas-part-time-5-horas-ruta-concepcion-solo-1-dia-jueves-10-3090978.html",
       "source": "Inventario D04",
       "commune": null
     }

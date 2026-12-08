@@ -84,14 +84,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19471?c=cmpc",
-      "title": "AYUDANTE BLANQUEO 2 - Planta Laja",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19687?c=cmpc",
       "title": "OPERADOR MANTENCION MECANICO",
       "workplaces": [],
@@ -118,22 +110,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
       "title": "LIDER CONTROL SINTOMATICO",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19362?c=cmpc",
-      "title": "TECHNICAL LEAD SR",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19241?c=cmpc",
-      "title": "Coordinador/a Transporte",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -222,6 +198,33 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1167?c=cmpc",
       "title": "EJECUTOR/A MECANICO",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/502?c=cmpc",
+      "title": "Ayudante Embolsado Sanitario",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/794?c=cmpc",
+      "title": "AUXILIARES DE ALMACEN",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/792?c=cmpc",
+      "title": "MONTACARGUISTA REACH",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

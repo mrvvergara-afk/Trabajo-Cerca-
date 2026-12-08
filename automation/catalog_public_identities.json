@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-08T08:06:55+00:00",
+  "generated_at": "2026-12-08T20:46:56+00:00",
   "complete": true,
-  "totalItemsReported": 257,
-  "jobIdentityCount": 255,
+  "totalItemsReported": 255,
+  "jobIdentityCount": 253,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 108,
-  "outside12CommuneScopeCount": 147,
+  "visibleIn12CommunesCount": 107,
+  "outside12CommuneScopeCount": 146,
   "pagesChecked": 12,
-  "fingerprint": "c34a3f6528610a1001ef2d6bb575fb078b67f21bfb86e116569ab6616ef03ac6",
+  "fingerprint": "3684027352e708fae77c63a29e3fa12d1ebc57887bf997de2587fbe43572ad68",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -599,17 +599,6 @@
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
     },
     {
-      "id": "chatgpt_3923364",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
-    },
-    {
       "id": "chatgpt_3923758",
       "title": "Conductor transporte carga y personal",
       "company": "Serfonac",
@@ -731,17 +720,6 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
-      "id": "chatgpt_d_09fc627c3f134314a6b1",
-      "title": "AUXILIAR DE SERVICIO - NACIMIENTO",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-servicio-nacimiento-3938842",
-      "urlHashSha256": "09fc627c3f134314a6b150671abb838e80aada9c31fa369b241d512a892c75d5"
-    },
-    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -828,17 +806,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-en-faena-antofagasta-100-terreno-jornada-5x2-3933560",
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
-    },
-    {
-      "id": "chatgpt_d_47288eca64242952a501",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
@@ -1424,6 +1391,17 @@
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
     },
     {
+      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
+    },
+    {
       "id": "free-327ec5a62ab6a602a4a86044a63a08e9b92b15ae",
       "title": "SUPERVISOR DE MONTAJE GALPON",
       "company": "CONSTRUCTORA GONZALEZ GARCIA",
@@ -1499,6 +1477,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "urlHashSha256": "5813016bef2debcf1ea2421697427dbf282df73bcfeb9e53bb61c863626fd688"
+    },
+    {
+      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -1675,17 +1664,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/seguimos-creciendo-buscamos-talento-comercial-en-los-angeles-y-chillan-3862955",
       "urlHashSha256": "255fc66c9c52e8a8e99b5aee4ac685c42cefd2831cf34b52351a3e30f3273e02"
-    },
-    {
-      "id": "free-5b0ec5cd509c0b635746599a131a06e3fafb009a",
-      "title": "Ejecutivo/a Comercial de Terreno – Energía Solar para Pyme/Empresas – Temuco",
-      "company": "SolarSur",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-a-comercial-de-terreno-energia-solar-para-pyme-empresas-temuco-3927770",
-      "urlHashSha256": "193465153bd6bfbda52e6dd9e37a79a0d86fabee03dde89ea50d33ed34a64831"
     },
     {
       "id": "free-5c501a82c77722bc79c13b4475dcf1655406c664",
@@ -2381,6 +2359,17 @@
       "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
+      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2713,6 +2702,17 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
+      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
+    },
+    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2799,28 +2799,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
       "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
-      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
-    },
-    {
-      "id": "tcq_fd6f3d91033632ce9dbcc5",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

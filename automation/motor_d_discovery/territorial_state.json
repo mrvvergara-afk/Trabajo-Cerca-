@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-08T22:56:59.702354-03:00",
+  "last_run": "2026-12-09T12:02:04.116706-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13955,6 +13955,12 @@
     "249da9a76796a83c3b0c": {
       "first_seen": "2026-12-08T22:56:59.702354-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-bio-bio-rentas-varias-4to-medio-o-curso-os10-3091094.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "aa3091bdaae1d0f4a93e": {
+      "first_seen": "2026-12-09T12:02:04.116706-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotor-vendedor-rubro-ferreteria-pucon-reemplazo-de-vacaciones-con-experiencia-3091565.html",
       "source": "Inventario D04",
       "commune": null
     }

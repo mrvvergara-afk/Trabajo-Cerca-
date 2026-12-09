@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-08T18:20:07.592800-03:00",
+  "last_run": "2026-12-08T22:56:59.702354-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13949,6 +13949,12 @@
     "446839c959559dd11a22": {
       "first_seen": "2026-12-08T18:20:07.592800-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/jefe-a-de-personas-y-desarrollo-organizacional-3091029.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "249da9a76796a83c3b0c": {
+      "first_seen": "2026-12-08T22:56:59.702354-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-bio-bio-rentas-varias-4to-medio-o-curso-os10-3091094.html",
       "source": "Inventario D04",
       "commune": null
     }

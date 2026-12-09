@@ -84,14 +84,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19687?c=cmpc",
-      "title": "OPERADOR MANTENCION MECANICO",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
       "title": "Operador/a Técnico Desarrollo - Puente Alto",
       "workplaces": [],
@@ -225,6 +217,15 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/792?c=cmpc",
       "title": "MONTACARGUISTA REACH",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/788?c=cmpc",
+      "title": "MONTACARGUISTA",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

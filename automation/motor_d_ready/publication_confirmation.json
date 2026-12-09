@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-08T13:32:05.420870+00:00",
+  "checked_at": "2026-12-09T00:23:40.891734+00:00",
   "feed_complete": true,
-  "feed_rows": 255,
+  "feed_rows": 252,
   "indexed_batches": 43,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 77,
-  "source_confirmed": 62,
+  "source_confirmed": 59,
   "semantic_only": 0,
-  "not_found": 12,
+  "not_found": 15,
   "expired_not_expected": 3,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
@@ -67,18 +67,18 @@
       "batch_id": "motor-d-20261105-587316aa026504f6c4",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
       "historically_quarantined": false,
       "offer_count": 6,
-      "source_confirmed": 5,
+      "source_confirmed": 4,
       "semantic_only": 0,
-      "not_found": 1,
+      "not_found": 2,
       "expired_not_expected": 0
     },
     {
@@ -148,9 +148,9 @@
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "historically_quarantined": false,
       "offer_count": 15,
-      "source_confirmed": 15,
+      "source_confirmed": 14,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -453,9 +453,27 @@
   ],
   "unresolved_active_batches": [
     {
+      "id_fuente": "d_9e173e643c73999fa7f6",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
+      "batch_id": "motor-d-20261105-587316aa026504f6c4",
+      "status": "not_found_in_complete_feed"
+    },
+    {
       "id_fuente": "d_ddad4ab0c134985d4f9c",
       "url_original": "https://www.chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963",
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_a6c5ab75b47d129e5ebb",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
+      "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_5813016bef2debcf1ea2",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
+      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "status": "not_found_in_complete_feed"
     },
     {
@@ -526,6 +544,6 @@
     }
   ],
   "previously_flagged_resolved": 0,
-  "previously_flagged_still_pending": 1,
+  "previously_flagged_still_pending": 0,
   "prior_pending_resolution": []
 }

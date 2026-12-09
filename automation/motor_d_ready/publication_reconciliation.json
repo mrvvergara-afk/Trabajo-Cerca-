@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
   "scan_date": "2026-12-08",
-  "state": "clear",
+  "checked_at": "2026-12-09T11:45:17.238121+00:00",
+  "feed_complete": true,
+  "feed_rows": 251,
+  "state": "needs_territory_repair",
+  "territory_mismatches_count": 3,
   "historical_missing_from_catalog": 0,
   "released_from_quarantine": 0,
   "released_items": [],
-  "items": []
+  "items": [],
+  "resolved_published_items": [],
+  "confirmation_file": "publication_confirmation.json",
+  "semantic_only_requires_receipt": []
 }

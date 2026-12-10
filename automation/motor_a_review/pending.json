@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:01:41.075614+00:00",
+  "updated_at": "2026-12-10T05:47:47.542205+00:00",
   "items_total": 11,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-09T15:01:41.075614+00:00",
+      "last_checked_at": "2026-12-10T05:47:47.542205+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,22 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_6d438f92b60768acf3ef",
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-26 10:59:36",
+      "deadline_hint": "2027-02-09T10:59:36",
+      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
+      "last_checked_at": "2026-12-10T05:47:47.542205+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_1843a3809a023ee68321",
@@ -91,22 +107,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_6d438f92b60768acf3ef",
-      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-26 10:59:36",
-      "deadline_hint": "2027-02-09T10:59:36",
-      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
-      "last_checked_at": "2026-12-08T03:38:00.670462+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_dfa1f8d173984ff01036",
@@ -206,12 +206,12 @@
     }
   ],
   "metrics": {
-    "added": 13,
-    "updated": 3,
+    "added": 11,
+    "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 14,
+    "published_reconciled": 11,
     "territory_mismatch": 6
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-09T12:02:04.116706-03:00",
+  "last_run": "2026-12-09T21:02:40.647813-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13962,6 +13962,42 @@
       "first_seen": "2026-12-09T12:02:04.116706-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotor-vendedor-rubro-ferreteria-pucon-reemplazo-de-vacaciones-con-experiencia-3091565.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "0f050c919c04ee5316be": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/capacitacion-gratuita-a-vendedores-ejecutivos-de-ventas-con-licencia-b-chillan-3092616.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ea5b6c3fb1fdc09700e2": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/capacitacion-gratuita-a-vendedores-ejecutivos-de-ventas-con-licencia-b-concepcion-3092615.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ab41eb8e2ff43398a977": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Yungay-Asistente-BMR-Planta-Trup%C3%A1n-Cholgu%C3%A1n-BI-3920000/1457227600/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "cbe432c3f960a436276f": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Valdivia-Operadora-Maquinaria-Forestal-Skidder-CIMA-Valdivia-LR-5110467/1457263800/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "6f474611066228797741": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/San-Jose-de-la-Mariquina-Brigadista-Operadora-LR-5150000/1457316800/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "fb8fa201a5fe702bb560": {
+      "first_seen": "2026-12-09T21:02:40.647813-03:00",
+      "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/tecnico-de-nivel-superior-en-enfermeria-servicio-de-hospitalizacion-indiferenciado/",
+      "source": "Salud Araucanía Norte",
       "commune": null
     }
   }

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-09T11:45:17.238121+00:00",
+  "checked_at": "2026-12-10T01:48:20.292153+00:00",
   "feed_complete": true,
-  "feed_rows": 251,
-  "indexed_batches": 43,
+  "feed_rows": 249,
+  "indexed_batches": 44,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 77,
-  "source_confirmed": 58,
+  "distinct_nonquarantined_offers": 78,
+  "source_confirmed": 57,
   "semantic_only": 0,
   "not_found": 16,
-  "expired_not_expected": 3,
+  "expired_not_expected": 5,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
     {
@@ -54,7 +54,7 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
+    "batch_id": "motor-d-20261210-11e91034c02e34900e",
     "historically_quarantined": false,
     "offer_count": 1,
     "source_confirmed": 0,
@@ -157,10 +157,10 @@
       "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
       "historically_quarantined": false,
       "offer_count": 4,
-      "source_confirmed": 2,
+      "source_confirmed": 1,
       "semantic_only": 0,
-      "not_found": 2,
-      "expired_not_expected": 0
+      "not_found": 1,
+      "expired_not_expected": 2
     },
     {
       "batch_id": "motor-d-20261111-53b485c2b77b7f7fae",
@@ -449,6 +449,15 @@
       "semantic_only": 0,
       "not_found": 1,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261210-11e91034c02e34900e",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 0,
+      "semantic_only": 0,
+      "not_found": 1,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
@@ -479,12 +488,6 @@
     {
       "id_fuente": "d_930e3ffa3ba2344bd643",
       "url_original": "https://www.chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
-      "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_f0ce646c3cd3ba45b19c",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/asistente-dental-full-time-angol-3844114",
       "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
       "status": "not_found_in_complete_feed"
     },
@@ -546,6 +549,12 @@
       "id_fuente": "d_8e915cbc2a6d186e18de",
       "url_original": "https://www.chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-trebol-3925525",
       "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_d636c934b959b92e682b",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "batch_id": "motor-d-20261210-11e91034c02e34900e",
       "status": "not_found_in_complete_feed"
     }
   ],

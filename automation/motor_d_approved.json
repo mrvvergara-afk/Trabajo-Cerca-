@@ -2,8 +2,20 @@
   "schema_version": 1,
   "approval": "approved_for_publication",
   "producer": "motor_d_cmpc_browser",
-  "batch_id": "motor-d-cmpc-44c72096646ac36d",
+  "batch_id": "motor-d-cmpc-c62d75b34b94a77d",
   "offers": [
+    {
+      "id_fuente": "cmpc_19458",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "fecha_publicacion": "2026-12-09",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
     {
       "id_fuente": "cmpc_19473",
       "cargo": "Jefe/a Unidad Mantención",

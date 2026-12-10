@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261210-11e91034c02e34900e",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_d636c934b959b92e682b",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "fecha_publicacion": "2026-12-09",
+      "fecha_descubrimiento": "2026-12-10",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    }
+  ]
+}

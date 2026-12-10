@@ -1,9 +1,34 @@
 {
   "fuente": "CMPC Cornerstone",
-  "checked_at": "2026-12-09T06:07:34.012301+00:00",
+  "checked_at": "2026-12-10T00:20:42.325933+00:00",
   "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "state": "individual_links_found",
   "individual_urls": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
+      "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
+      "evidencia_tarjeta": "ESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
+      "cargo": "Analista de Planificacion y Dibujo",
+      "evidencia_tarjeta": "Analista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19669?c=cmpc",
+      "cargo": "Coordinador de Compras y Gestion Trading",
+      "evidencia_tarjeta": "Coordinador de Compras y Gestion Trading\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
+      "cargo": "Ingeniero/a de Proyectos - Holding Los Angeles",
+      "evidencia_tarjeta": "Ingeniero/a de Proyectos - Holding Los Angeles\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "evidencia_tarjeta": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico\n\nCollipulli, REGIÓN DE LA ARAUCANÍA, Chile\n\n09/12/2026"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
       "cargo": "Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles",
@@ -13,11 +38,6 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
       "cargo": "Analista de Bodegas de Despacho",
       "evidencia_tarjeta": "Analista de Bodegas de Despacho\n\nLos Oivos, Lima, Perú\n\n03/12/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19501?c=cmpc",
-      "cargo": "AUXILIAR EVENTUAL - Til Til",
-      "evidencia_tarjeta": "AUXILIAR EVENTUAL - Til Til\n\nTil Til, Metropolitana, Chile\n\n02/12/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
@@ -53,6 +73,11 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
       "evidencia_tarjeta": "Analista de Vibraciones - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
+      "cargo": "ANALISTA GESTION CALIDAD",
+      "evidencia_tarjeta": "ANALISTA GESTION CALIDAD\n\nTLAJOMULCO, JALISCO, México\n\n19/10/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
@@ -103,38 +128,63 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1168?c=cmpc",
       "cargo": "AYUDANTE GENERAL",
       "evidencia_tarjeta": "AYUDANTE GENERAL\n\nTLAJOMULCO, JALISCO, México\n\n07/01/2021"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1167?c=cmpc",
-      "cargo": "EJECUTOR/A MECANICO",
-      "evidencia_tarjeta": "EJECUTOR/A MECANICO\n\nTLAJOMULCO, JALISCO, México\n\n07/01/2021"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/502?c=cmpc",
-      "cargo": "Ayudante Embolsado Sanitario",
-      "evidencia_tarjeta": "Ayudante Embolsado Sanitario\n\n06/01/2021"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/794?c=cmpc",
-      "cargo": "AUXILIARES DE ALMACEN",
-      "evidencia_tarjeta": "AUXILIARES DE ALMACEN\n\nMéxico\n\n04/11/2020"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/792?c=cmpc",
-      "cargo": "MONTACARGUISTA REACH",
-      "evidencia_tarjeta": "MONTACARGUISTA REACH\n\nMéxico\n\n04/11/2020"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/788?c=cmpc",
-      "cargo": "MONTACARGUISTA",
-      "evidencia_tarjeta": "MONTACARGUISTA\n\nMéxico\n\n04/11/2020"
     }
   ],
   "errors": [],
   "final_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "title": "Vacantes actuales - cmpc",
-  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (12)\nMéxico (8)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nMetropolitana (4)\nJalisco (3)\nBio Bio (2)\nBuenos Aires (2)\nRegión De La Araucanía (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegion Del Biobio (1)\nRegion Metropolitana (1)\nRegión De Los Ríos (1)\nCiudad\nTlajomulco (3)\nCollipulli (2)\nPuente Alto (2)\nSantiago (2)\nZarate (2)\nCollipullli (1)\nLaja (1)\nLos Angeles (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nSan Andres Cholula, Puebla (1)\nTil Til (1)\nValdivia (1)\nFecha colocada\nDentro de 7 días (2)\nDentro de 15 días (7)\nDentro de 30 días (10)\nCualquier momento (28)\nUnidad de Negocio\nCMPC Celulosa (6)\nCMPC BioPackaging (5)\nSoftys (15)\nEmpresas CMPC (2)\nVacantes actuales\n\nIngeniero/a Gestión Base de Datos - Corporativo Los Ángeles\n\nLos Angeles, Bio Bio, Chile\n\n06/12/2026\n\nAnalista de Bodegas de Despacho\n\nLos Oivos, Lima, Perú\n\n03/12/2026\n\nAUXILIAR EVENTUAL - Til Til\n\nTil Til, Metropolitana, Chile\n\n02/12/2026\n\nABOGADO COMPLIANCE\n\nSantiago, Metropolitana, Chile\n\n02/12/2026\n\nJefe/a Unidad Mantención\n\nNacimiento, Bio Bio, Chile\n\n02/12/2026\n\nOperador/a Té",
+  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (16)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nJalisco (4)\nBio Bio (3)\nMetropolitana (3)\nRegion Del Biobio (3)\nRegión De La Araucanía (3)\nBuenos Aires (2)\nRegion Metropolitana (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegión De Los Ríos (1)\nCiudad\nLos Angeles (4)\nTlajomulco (4)\nCollipulli (3)\nSantiago (3)\nPuente Alto (2)\nZarate (2)\nCollipullli (1)\nLaja (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nSan Andres Cholula, Puebla (1)\nValdivia (1)\nFecha colocada\nDentro de 3 días (5)\nDentro de 7 días (7)\nDentro de 15 días (10)\nDentro de 30 días (14)\nCualquier momento (33)\nUnidad de Negocio\nCMPC Celulosa (10)\nCMPC BioPackaging (5)\nSoftys (15)\nEmpresas CMPC (3)\nVacantes actuales\n\nESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026\n\nAnalista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026\n\nCoordinador de Compras y Gestion Trading\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026\n\nIngeniero/a de Proyectos - Holding Los Angeles\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026\n\nIngeniero/a Pro",
   "individual_details": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
+      "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
+      "evidencia_tarjeta": "ESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nESPECIALISTA APRENDIZAJE Y DESARROLLO\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19726\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nDiseñar, gobernar, implementar y evaluar estrategias y soluciones globales de desarrollo de talento y liderazgo, alineadas con la estrategia, cultura y desafíos del negocio de CMPC, articulando liderazgo, HiPos, PDI, desempeño, sucesión y capacidades organizacionales; asegurando coherencia entre geografías, transferencia al trabajo, experiencia de aprendizaje e impacto sostenible.\n\n \n\nDiagnosticar y priorizar necesidades de desarrollo de talento y liderazgo a partir de la estrategia, datos de talento y desempeño, 9Box, sucesión, assessments, feedback y necesidades de negocios, geografías y distintos niveles de liderazgo.\nDiseñar, evolucionar y gobernar arquitecturas, journeys, programas y experiencias para líderes, HiPos y talentos, aplicando principios 70-20-10 y conectando aprendizaje formal, social, coaching/mentoring y experiencias en el trabajo.\nLiderar la implementación y el escalamiento de soluciones globales en articulación con líderes, People Partners/HRBPs, P&O, Excelencia, facilitadores y proveedores, definiendo gobernanza, roles, roadmap, estándares y criterios de adaptación local.\nIntegrar PDI, coaching, mentoring, assessment, feedback y experiencias on-the-job como mecanismos estructurales de desarrollo, definiendo cuándo, para quién y con qué propósito se utilizan.\nDefinir y acompañar métricas de efectividad, transferencia e impacto, combinando participación, experiencia/NPS, aplicación, evolución de capacidades, avance de PDI y, cuando exista relación demostrable, indicadores de talento, sucesión y desempeño. \nConectar las soluciones de desarrollo con los procesos de talento — PDI, desempeño, 9Box/HiPos y sucesión — asegurando una experiencia integrada de desarrollo.\nGestionar estratégicamente el ecosistema de partners y proveedores, desde briefing y criterios de selección hasta calidad, alcance, costos, entregables y aprendizaje para CMPC.\nActuar como referente técnico del COE, influenciando stakeholders sin autoridad formal, facilitando decisiones, tensionando supuestos con evidencia y promoviendo alineamiento entre áreas, países y negocios.\n\n\n\nFormación: Psicología, Administración, Recursos Humanos, Educación, Ingeniería o áreas afines.\nConocimiento específico: Especialización en Desarrollo de Liderazgo, Desarrollo Organizacional, Gestión de Talento, Learning & Development, Coaching o Educación Corporativa. Certificaciones/metodologías de assessment, gestión del cambio o diseño de aprendizaje.\nExperiencia: Mínimo 5 años de experiencia en diseño, arquitectura, implementación y evaluación de estrategias/programas de liderazgo, talento o aprendizaje; diagnóstico de necesidades; gestión de stakeholders y proveedores; uso de datos de talento; y actuación en entornos matriciales. Experiencia con múltiples niveles de liderazgo, geografías y contextos multiculturales.\n\n \n\nContrato: Indefinido. Híbrido 4x1. \nUbicación: Corporativo Santiago. \n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 4144,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:20:53.326570+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
+      "cargo": "Analista de Planificacion y Dibujo",
+      "evidencia_tarjeta": "Analista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAnalista de Planificacion y Dibujo\nLos Angeles, Bio Bio, Chile\n|\nreq19697\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEnfocarse en la creación, gestión y mejora de procesos para la planificación y el dibujo, en contextos de ingeniería, diseño o gestión de proyectos. Sus funciones incluyen la elaboración de planos, la supervisión de procesos, la verificación de especificaciones y el apoyo en la toma de decisiones.  \n\nApoyar al área de planificación de producción con la actualización de planos y mantención de planoteca de p0erfiles para ambas remas. \nEjecutar eficientemente los trabajos necesarios para los programas de mantención que requieran de su participación, realizando levantamiento y pequeños proyectos que ayuden a mantener o mejorar la disponibilidad técnica de la planta. \nInspeccionar los repuestos enviados a fabricar que lleguen a planta e informar de forma inmediata en caso de que no cumplan las especificaciones. \nSupervisar las tareas programadas preventivas, cuando el equipo de mantenimiento lo requiera. \nEvaluar y recopilar las necesidades de herramientas y/o equipos que tiene el personal del área para realizar sus labores. \nMantener actualizado el registro de radios existentes en planta, como también evaluar las reparaciones y nuevas asignaciones de equipos. \nParticipar de las reuniones de programación, reporte diario, EAD, seguridad, medio ambiente y otros. \n\nFormación: \n\nTécnico Nivel Superior en área mecánica o Ingeniería Ejecución con especialidad mecánica,  o afín (excluyente).\n\nExperiencia:\n\nAl menos 1 año de experiencia en el rubro industrial (excluyente). \nAl menos 1 año de experiencia en el área de diseño de proyectos (excluyente). \n\nConocimiento específico:\n\nConocimientos en Materiales ferrosos, mediciones, mecánica industrial (excluyente). \nConocimientos sólidos en software AUTOCAD e Inventor (excluyente). \nInterpretación de planos técnicos (excluyente).\nDominio de Office, AUTOCAD, SAP PM (excluyente).\nConocimiento de normativas técnicas de dibujo (deseable). \n\n \n\nContrato: Indefinido\nUbicación: Planta Los Ángeles \n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3184,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:20:55.863792+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19669?c=cmpc",
+      "cargo": "Coordinador de Compras y Gestion Trading",
+      "evidencia_tarjeta": "Coordinador de Compras y Gestion Trading\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nCoordinador de Compras y Gestion Trading\nLos Angeles, REGION DEL BIOBIO, Chile\n|\nreq19669\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nApoyar en los procesos de compra y control de la Subgerencia de Trading, realizando un continuo seguimiento de los pedidos hasta la entrega de éstos. Gestión de inventario, proyecciones y avances de la compra, colaborando con los labores administrativos del área que le den soporte y apoyo a los representantes de compra.\n\n\n\n\nDar soporte al proceso de compra, seguimiento de despachos, control de inventarios, así como programas de carga diarios, dando el soporte necesario a los compradores. \nApoyar el ordenamiento y seguimiento de las actividades desarrolladas en la Subgerencia de trading, prestando apoyo administrativo a los compradores, al Subgerente de Trading y a alguna otra área que requiera de apoyo para completar el proceso administrativo de compra.\nConstrucción y seguimiento de indicadores de gestión y proyecciones del área, tales como: volumen de compra, inventarios disponibles, control de precios, cumplimiento de pedidos de venta OTIF, objetivo comercial, así como otros KPI del área, que permitan maximizar la gestión de la Subgerencia y visualizar como mejorar el margen del negocio.\nDetectar oportunidades de mejora que permitan facilitar los procesos dentro de la organización.\nCoordinar internamente las reuniones del área, participando y generando los respaldos necesarios para el seguimiento de los compromisos acordados\nEntrega de reportes e informes de Gestión semanales, mensuales y trimestrales de las compras de Trading. Adicionalmente debe hacer el Análisis del Resultado del Negocio en Forma Semestral y Anual.\n\nFormación: Universitaria o Técnico.\n\nCarrera Deseada: Administración de empresas o superior.\n\nConocimiento específico: Manejo de SAP, conocimientos en gestión, costos y compra.\n\nExperiencia: 3 años.\n\nConducir: licencia clase B.\n\nComputación: Manejo de planillas electrónicas y conocimiento básico en sistemas de administración, SAP o similares.\n\n\n\n\nContrato: Indefinido\nUbicación: Los Ángeles\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3183,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:20:58.397330+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
+      "cargo": "Ingeniero/a de Proyectos - Holding Los Angeles",
+      "evidencia_tarjeta": "Ingeniero/a de Proyectos - Holding Los Angeles\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nIngeniero/a de Proyectos - Holding Los Angeles\nLos Angeles, REGION DEL BIOBIO, Chile\n|\nreq19492\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nGarantizar sistemas OT de planta disponibles, seguros y conectados, que transformen datos operacionales en mejoras concretas y de rápida captura para el negocio.\n\n\n\n\nRevisión de configuración de servidores locales OT para sistemas de planta.\nConfigurar y conectar PLC Locales a Servidor on premise.\nConfigurar PLC para captura de nuevos datos Operacionales.\nCapacitar a equipos electrocontrol de turnos. \nDiseñar un plan de mantenimiento OT que asegure la disponibilidad de los sistemas de planta y ajustarlo con una mirada de mejora continua.\nRealizar un levantamiento de redes OT e incorporarlas al plan de mantenimiento.\nFocal Local con equipo de ciberseguridad OT corporativa.\nLevantar, y gobernar mejoras en arquitectura OT.\nGenerar reportes UP Time de herramientas tecnológicas de planta.\nTrabajar activamente en la detección de oportunidades de mejoras operacionales de baja inversión y rápida captura.\n Propuesta de mejoras para notificaciones y reportabilidades con obsolescencia.\nLiderar mejoras a los proyectos pisos de planta.\n\n \n\nFormación:\n\nIngeniero Civil Eléctrico o Electrónico (excluyente).\n\nExperiencia:\n\nAl menos 2 años de experiencia implementando pisos de planta y mejoras de digitalización. \n\n\n\nContrato:3 meses a plazo fijo, con posibilidad de indefinido sujeto a desempeño.\nUbicación: Corporativo de Los Ángeles.\nDisponibilidad para trabajar de manera presencial.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 2638,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:21:00.692450+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "evidencia_tarjeta": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico\n\nCollipulli, REGIÓN DE LA ARAUCANÍA, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nIngeniero/a Procesos y Excelencia Pleno - Planta Pacífico\nCollipulli, REGIÓN DE LA ARAUCANÍA, Chile\n|\nreq19458\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\n Misión del cargo                                          \n\nGestionar de manera autónoma el seguimiento, análisis y optimización de los procesos de un conjunto de áreas asignadas, anticipando desviaciones y fallas de proceso antes de que afecten la estabilidad y asegurando que la operación se mantenga dentro de sus límites operacionales. Facilita los análisis de causa raíz y la aplicación de las herramientas del modelo BEST, lidera iniciativas y proyectos de mejora de complejidad media y actúa como coach de los líderes de las áreas que atiende, entregando feedback basado en datos para lograr resultados sostenibles en costo, calidad y medio ambiente. Orienta técnicamente al Ingeniero Junior. \n\n En este rol tendrás la oportunidad de       \n\nEfectuar seguimiento y análisis de las variables críticas de proceso, consumos específicos, costos y calidad de las áreas asignadas, identificando tendencias que permitan anticipar fallas de proceso y acordar acciones de mejora con las áreas. \nAsegurar que la operación de sus áreas se mantenga dentro de los límites operacionales, generando alertas oportunas y proponiendo ajustes al setting de operación. \nFacilitar los análisis de causa raíz de los problemas operacionales de sus áreas y asegurar el cumplimiento de las acciones derivadas mediante reportes de seguimiento. \nProponer y evaluar mejoras que se deduzcan del análisis de causa raíz, en conjunto con el área operativa. \nImplementar y hacer seguimiento a las metodologías y herramientas del Modelo BEST en las áreas asignadas, y participar en su adaptación y mejora. \nLiderar iniciativas y proyectos de mejora (PDCA, Lean - Six Sigma) de complejidad media y participar activamente en proyectos de mayor envergadura desde la ingeniería de procesos. \nFomentar la estandarización y optimización de rutinas operacionales clave en las áreas asignadas. \nRealizar coaching a los líderes de las áreas asignadas para garantizar la adherencia al método y a las mentalidades y comportamientos. \nApoyar el despliegue estratégico (cascadeo de objetivos, indicadores e iniciativas) y el logro de los objetivos de los contratos de competitividad en las áreas asignadas. \nOrientar y apoyar el desarrollo técnico del Ingeniero Junior. \nPracticar y difundir los valores de CMPC y una cultura preventiva de seguridad, salud ocupacional y cuidado del medio ambiente. \n\n Lo que necesitas para desempeñar este rol \n\nFormación: \n\nIngeniero Civil Químico, Mecánico, Industrial, Forestal o afín, de al menos 10 semestres de duración (excluyente).\nFormación en Mejora Continua o Lean Six Sigma (deseable).\n\nExperiencia:\n\nEntre 2 y 5 años en cargos de procesos, producción, control de gestión, mejora continua, Lean o excelencia operacional, en el rubro celulosa o industria similar.\n\nConocimientos específicos:\n\nConocimientos en control estadístico de procesos (excluyente). \nExperiencia en cálculos, economía y balances de materia y energía (excluyente). \nConocimientos y análisis de costos de operación. (excluyente).\nConocimientos en sistemas de mejora continua (Lean, TPM, TQM, etc.) o Six Sigma, o experiencia en proyectos de mejora continua (excluyente). \nDominio de Excel a nivel intermedio a avanzado(excluyente). \nInglés nivel intermedio, hablado y escrito (deseable). \nConocimientos en análisis de riesgos de los procesos (deseable).\nManejo de SAP (deseable).\nFormación SGEn (deseable).\n\nOtros:\n\nLicencia de conducción clase B vigente (deseable).\n\n Condiciones del cargo                                   \n\nContrato: Indefinido.\nUbicación: Planta Pacífico - Mininco.\n",
+      "ficha_accessible": true,
+      "ficha_content_length": 4833,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:21:03.163519+00:00"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
       "cargo": "Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles",
@@ -143,7 +193,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 2792,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-09T06:07:54.109162+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:15.739916+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
@@ -153,17 +203,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2787,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:07:55.603464+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19501?c=cmpc",
-      "cargo": "AUXILIAR EVENTUAL - Til Til",
-      "evidencia_tarjeta": "AUXILIAR EVENTUAL - Til Til\n\nTil Til, Metropolitana, Chile\n\n02/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAUXILIAR EVENTUAL - Til Til\nTil Til, Metropolitana, Chile\n|\nreq19501\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nRealizar tareas de apoyo directamente relacionadas con el proceso productivo del área en la cual sea asignado, durante el periodo de duración de su contrato a plazo fijo, asegurando el cumplimiento de las metas de producción.                                                         \n\nRealizar diversos tipos de faenas manuales, de acuerdo a las tareas relacionadas con el área asignada.\nRealizar reemplazos de cargos de su mismo nivel de responsabilidad, según el requerimiento de su jefatura.\nRealizar aseo en el área, según requerimientos de jefatura.\n\nFormación: Enseñanza Media completa (excluyente)\nConocimiento específico: BPM, Capacitación en BRCGS, Metodología de bloqueo de energías (LOTOTO).\nExperiencia: No requiere\nComputación:Intermedio\n\nContrato: Plazo fijo, luego indefinido según desempeño\nDISPONIBILIDAD PARA TRABAJAR EN TURNOS ROTATIVOS DE MAÑANA, TARDE Y NOCHE DE LUNES A SÁBADO\nUbicación: Til Til\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2139,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:07:57.239727+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:17.828034+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
@@ -173,7 +213,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2079,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:07:58.760973+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:19.752572+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
@@ -183,7 +223,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5250,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:00.826103+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:22.329911+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
@@ -193,7 +233,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2663,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:02.597863+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:24.488064+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
@@ -203,7 +243,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3458,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:04.069797+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:26.354103+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
@@ -213,7 +253,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2159,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:05.589481+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:28.381725+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
@@ -223,7 +263,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3990,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:06.978040+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:30.489016+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
@@ -233,7 +273,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 2714,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:08.444994+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:32.594237+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
+      "cargo": "ANALISTA GESTION CALIDAD",
+      "evidencia_tarjeta": "ANALISTA GESTION CALIDAD\n\nTLAJOMULCO, JALISCO, México\n\n19/10/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nANALISTA GESTION CALIDAD\nTLAJOMULCO, JALISCO, México\n|\nreq19185\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nAsegurar la estandarización, mantenimiento y mejora continua del Sistema Integral de Gestión (SIG) en la totalidad de los procesos Operativos y Administrativos garanntizando el estricto cumplimiento de ISO 9001 e ISO 22000 mediante auditorias sistemáticas y control documental global para salvaguardar la calidad e inocuidad en cada una de las etapas de valor.\n\n\n\n\nEstablecer la standarización de los procesos\nGarantizar el cumplimiento unifficado de las normas ISO 9001 Y 22000\n\nFormación: Ingeniero Industrial, Químico, QFB ó carrera afin.\n\nConocimiento específico: Dominio e interpretación de las norma ISO 9001, ISO 19011, ISO 22000. FSSC 22000, Sistema HACCP.\n\nExperiencia: Experiiencia mínima de 3 años en implementacion de Sistemas de Calidad e Inocuidad.\n\nComputación: Excel Avanzado, Manejo de MRP\n\n\n\n\nContrato: Indefinido \nUbicación: Guafdalajara a\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 2076,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-10T00:21:35.138119+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
@@ -243,7 +293,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2485,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:09.827816+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:37.507090+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
@@ -253,7 +303,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5754,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:11.251387+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:39.365515+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18723?c=cmpc",
@@ -263,7 +313,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4040,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:12.880361+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:41.315211+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
@@ -273,7 +323,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2781,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:14.287524+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:43.116494+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/13847?c=cmpc",
@@ -283,7 +333,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2259,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:15.661523+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:45.049108+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3524?c=cmpc",
@@ -293,7 +343,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2815,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:17.028230+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:47.099146+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
@@ -303,7 +353,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 1943,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:18.385358+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:49.910844+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
@@ -313,7 +363,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2036,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:19.823432+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:51.631354+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1450?c=cmpc",
@@ -323,7 +373,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2174,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:21.227645+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:54.006442+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1168?c=cmpc",
@@ -333,57 +383,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 1474,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:22.553561+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1167?c=cmpc",
-      "cargo": "EJECUTOR/A MECANICO",
-      "evidencia_tarjeta": "EJECUTOR/A MECANICO\n\nTLAJOMULCO, JALISCO, México\n\n07/01/2021",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nEJECUTOR/A MECANICO\nTLAJOMULCO, JALISCO, México\n|\nreq1167\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a EJECUTOR/A MECANICO para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nMANTENER LAS LÍNEAS EN PERFECTO FUNCIONAMIENTO\n\n\nFunciones específicas:\n\n \n\nConocimientos en análisis de fallas de equipos rotativos y estáticos.\nNociones básicas en planes de mantenimiento de equipos: sellos mecánicos, rodamientos y cojinetes.\nSólidos conocimientos en alineación de equipos rotativos.\nConocimientos generales en la interpretación de vibraciones de equipos rotativos.\n\nRequisitos:\n\nConocimiento y experiencia en mantenimiento mecánico de equipos industriales.\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 1604,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:23.954696+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/502?c=cmpc",
-      "cargo": "Ayudante Embolsado Sanitario",
-      "evidencia_tarjeta": "Ayudante Embolsado Sanitario\n\n06/01/2021",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAyudante Embolsado Sanitario\n|\nreq502\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a Ayudante Embolsado Sanitario para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nFunciones específicas:\n\nMantener el orden y limpieza las herramientas y área de trabajo\nVerificar el correcto codificado de producto.\nProvisionar de insumos a la línea de acuerdo a lo requerido por producto.\nRealizar el correcto embolsado, sellado y paletizado de producto.\nLlenar correctamente los registros de producción para mantener una buena trazabilidad.\nRealizar recuperados y reempaques de producto según se requiera.\nJuntar y trasladar los recortes generados en línea para su descarte a zona pad.\nTrasladar tarimas vacías a planta, y tarimas con productos a esclusas.\nRealizar el despacho y correcto llenado de registro, según programación de despacho.\nApoyo en los mantenimientos de equipos, máquinas y herramientas.\n\n \n\nRequisitos:\nSecundaria completa\nExperiencia de 6 meses realizando funciones similares\nDeseable vivir cerca a Santa Anita/ Ate\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 1954,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:25.428144+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/794?c=cmpc",
-      "cargo": "AUXILIARES DE ALMACEN",
-      "evidencia_tarjeta": "AUXILIARES DE ALMACEN\n\nMéxico\n\n04/11/2020",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAUXILIARES DE ALMACEN\nMéxico\n|\nreq794\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a AUXILIARES DE ALMACEN para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nCUMPLIR CON TODAS LAS CARGAS Y DESCARGAS \n\n\nFunciones específicas:\n\nCARGA\nDESCARGA\nEMPLAYADO\nUSO DE PATIN\n\nRequisitos:\n\nSECUNDARIA\nSEXO INDISTINTO\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 1256,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:26.737898+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/792?c=cmpc",
-      "cargo": "MONTACARGUISTA REACH",
-      "evidencia_tarjeta": "MONTACARGUISTA REACH\n\nMéxico\n\n04/11/2020",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nMONTACARGUISTA REACH\nMéxico\n|\nreq792\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a MONTACARGUISTA REACH para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nRealizar las tareas asociadas con las cargas de producto terminado cuidando la calidad del mismo, retiro en tiempo de producto de las líneas de Conversión; tomando siempre las medidas de seguridad indicadas.\n\n\nFunciones específicas:\n\nRevisar que se tenga todo lo necesario (artículos de limpieza, etc) antes de iniciar sus actividades\nMantiene comunicación con Supervisor de Embarques / Operador de línea para conocer las principales actividades del turno. Cuales fueron realizadas y cuales están pendientes.\nLlega a tiempo y no falta.\nRealiza limpieza en su área de trabajo y mantener el orden en la misma.\nLlena de manera correcta el checklist de limpieza\nUsa el equipo de protección personal en las áreas de trabajo. (Lentes, tapones y zapatos de seguridad)\nCumple con las políticas y reglamentos de seguridad\nRealiza labores de apoyo, de estibado y entarimado de producto terminado.\nReportar al Supervisor de Embarques, cuando las guardas y dispositivos de seguridad no se encuentran en su posición y estén funcionando incorrectamente, así como cualquier situación insegura\nVerificar la calidad y cantidad de producto terminado, al realizar labores de estibado y entarimado.\n\nRequisitos:\n\nConocimientos Específicos (Estudios)\n\nCarrera Técnica / Bachillerato.\n\nExperiencia\n\nExperiencia en operación de montacargas\nConstancia de curso de montacargas DC-3\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n\n\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2467,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:28.078677+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/788?c=cmpc",
-      "cargo": "MONTACARGUISTA",
-      "evidencia_tarjeta": "MONTACARGUISTA\n\nMéxico\n\n04/11/2020",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nMONTACARGUISTA\nMéxico\n|\nreq788\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a MONTACARGUISTA para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nMISION\n\nRealizar las tareas asociadas con el movimiento de mercancías de un lugar a otro, cumpliendo en tiempo y forma las mismas; tomando siempre las medidas de seguridad indicadas.\n\nACTIVIDADES A REALIZAR\n\nRevisar que se tenga todo lo necesario (artículos de limpieza, etc) antes de iniciar sus actividades\nMantiene comunicación con Jefe de turno / Operador de línea para conocer las principales actividades del turno. Cuales fueron realizadas y cuales están pendientes.\nLlega a tiempo y no falta.\nRealiza limpieza en su área de trabajo y mantener el orden en la misma.\nLlena de manera correcta el checklist de limpieza\nUsa el equipo de protección personal en las áreas de trabajo. (Lentes, tapones y zapatos de seguridad)\nCumple con las políticas y reglamentos de seguridad\nRealiza labores de apoyo, de estibado y entarimado de producto terminado.\nReportar al Jefe de turno, cuando las guardas y dispositivos de seguridad no se encuentran en su posición y estén funcionando incorrectamente, así como cualquier situación insegura\nVerificar la calidad y cantidad de producto terminado, al realizar labores de estibado y entarimado.\n\nConocimientos Específicos (Estudios)\n\nCarrera Técnica / Bachillerato.\n\nExperiencia\n\nExperiencia en operación de montacargas\nConstancia de curso de montacargas DC-3\n\n\nSeguridad\n\nInicialmente cada trabajador debe recibir capacitación en seguridad a través de la inducción o capacitación antes de entrar a su área de trabajo (para conocer política de seguridad, riesgos y controles de seguridad que existen al en su estancia en planta).   \nTener conocimientos de reglas generales de seguridad.\nConocer el uso y cuidado de su equipo de protección personal en la planta durante su estancia en ella.\nRealizar reportes o tarjetas de incidentes.\nGestión de riesgos con base SISECO.\nRealizar la investigación de accidentes.\nSaber actuar ante una emergencia y evacuación.\nUso y manejo de herramientas de operación\nRealizar trabajos en altura.\nManejo de residuos Sistema de Seguridad (SISECO) de acuerdo a las actividades de su puesto.\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 3135,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-09T06:08:29.427510+00:00"
+      "ficha_checked_at": "2026-12-10T00:21:55.966570+00:00"
     }
   ]
 }

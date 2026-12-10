@@ -1,0 +1,16 @@
+--- a/backend/index.ts
++++ b/backend/index.ts
+@@ -2865,1 +2865,12 @@
+-  console.warn('FREE_PUBLIC_SCAN '+JSON.stringify(result));
++  const receipts = 'receipts' in result && Array.isArray(result.receipts) ? result.receipts as Record<string,unknown>[] : [];
++  if (receipts.length) {
++    const snapshot = await currentPublicFeedManifest().catch(() => null);
++    for (const receipt of receipts) {
++      const key = String(receipt.table) + ':' + String(receipt.id);
++      const visibility = snapshot
++        ? (snapshot.manifest.pages.some(page => page.keys.includes(key)) ? 'visible' : 'absent_from_current_manifest')
++        : 'manifest_unavailable';
++      console.warn('FREE_PUBLIC_RECEIPT '+JSON.stringify({runId:id,key,visibility,manifestId:snapshot?.manifestId || null}));
++    }
++  }
++  console.warn('FREE_PUBLIC_SCAN '+JSON.stringify(result));

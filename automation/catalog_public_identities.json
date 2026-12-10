@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-09T20:34:36+00:00",
+  "generated_at": "2026-12-10T00:03:52+00:00",
   "complete": true,
   "totalItemsReported": 249,
   "jobIdentityCount": 247,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 103,
   "outside12CommuneScopeCount": 144,
   "pagesChecked": 12,
-  "fingerprint": "2c70d463a0b2c4d9d460c2b6a95e192e11c89bcff86378e0166586aeb4869973",
+  "fingerprint": "18d12c6962078290041ee7f58d7b104c4e8a9717edd67ff657d52e0c13e4c022",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -687,6 +687,17 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
+      "id": "chatgpt_d_06be2b623b31c335001a",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -696,6 +707,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
+    },
+    {
+      "id": "chatgpt_d_286a02fa884ea7ea2859",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
     },
     {
       "id": "chatgpt_d_2e5d13719312865d3636",
@@ -764,17 +786,6 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
-      "id": "chatgpt_d_47288eca64242952a501",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -786,6 +797,28 @@
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
     },
     {
+      "id": "chatgpt_d_4c599ad95a20501aa8c8",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
+      "id": "chatgpt_d_5241af5f68d396e67450",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
+    },
+    {
       "id": "chatgpt_d_561f393870110fb67e2a",
       "title": "Técnico Telecomunicaciones - Angol",
       "company": "DOMINION SPA",
@@ -795,6 +828,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
       "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
+      "id": "chatgpt_d_5c980138c7556d6f7de9",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -828,6 +872,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19129?c=cmpc",
       "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
+    },
+    {
+      "id": "chatgpt_d_897ecd5eaa571cd80e36",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -1213,17 +1268,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-temuco-3907224",
       "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
-    },
-    {
-      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
@@ -1754,17 +1798,6 @@
       "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
     },
     {
-      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
-    },
-    {
       "id": "free-7d65d64b41320c2ca4a3b5f8f2eb73a49316f8ca",
       "title": "Relator para curso de Producción de Miel en la comuna de Mulchén",
       "company": "Prestación de Servicios de Capacitación Limitada",
@@ -2073,17 +2106,6 @@
       "urlHashSha256": "5ba17866f0d970e3241b156ff7e6cf381f2e87ade67c47baec40a5c83a46efc4"
     },
     {
-      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2137,17 +2159,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/gestor-de-ventas-la-3917111",
       "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
-    },
-    {
-      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
     },
     {
       "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
@@ -2293,15 +2304,15 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
+      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
@@ -2392,17 +2403,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
-    },
-    {
-      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
-      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
@@ -2625,6 +2625,17 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
+      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
+    },
+    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2722,17 +2733,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
       "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
-    },
-    {
-      "id": "tcq_fd6f3d91033632ce9dbcc5",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

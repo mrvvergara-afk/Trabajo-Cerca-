@@ -1,0 +1,10 @@
+--- a/backend/public-source-adapters.ts
++++ b/backend/public-source-adapters.ts
+@@ -81,1 +81,6 @@
+-  } else if (host === 'portal.chiletrabajos.cl' && (match=url.pathname.match(/^\/empresa\/[^/]+\/trabajo\/([^/]+)\/?$/))) {
++  } else if (host==='bne.cl' && (match=url.pathname.match(/^\/ofertas\/(\d{1,12})\/?$/))) {
++    name='Bolsa Nacional de Empleo'; identityUrl='https://www.bne.cl/ofertas/'+match[1];
++  } else if (host==='empleospublicos.cl' && /^\/pub\/convocatorias\/(?:avisotrabajoficha|convpostularavisotrabajo)\.aspx$/i.test(url.pathname) && url.searchParams.getAll('i').length===1 && /^\d{1,10}$/.test(url.searchParams.get('i') || '')) {
++    name='Servicio Civil · Empleos Públicos';
++    identityUrl='https://www.empleospublicos.cl/pub/convocatorias/avisotrabajoficha.aspx?i='+url.searchParams.get('i');
++  } else if (host === 'portal.chiletrabajos.cl' && (match=url.pathname.match(/^\/empresa\/[^/]+\/trabajo\/([^/]+)\/?$/))) {

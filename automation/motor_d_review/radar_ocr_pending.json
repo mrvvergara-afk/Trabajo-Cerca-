@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-10T05:49:08.559322+00:00",
+  "updated_at": "2026-12-10T10:23:22.769509+00:00",
   "items_total": 32,
   "pending_total": 32,
   "publication_enabled": false,
@@ -935,11 +935,11 @@
         "Victoria"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "7f4e634a44dedba04c9d837c7090ed93e37caa5f5f705ba39c00b2bc767aeddd",
+      "document_sha256": "eeebc19daeb9b11644ef26878ce022fc192fecbb1e42a6cb7c244aaec91ff54a",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-10",
@@ -951,7 +951,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-10",
+      "review_signature": null
     }
   ]
 }

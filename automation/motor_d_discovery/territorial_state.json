@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-10T02:48:03.989556-03:00",
+  "last_run": "2026-12-10T20:01:39.366068-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -13998,6 +13998,42 @@
       "first_seen": "2026-12-09T21:02:40.647813-03:00",
       "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/tecnico-de-nivel-superior-en-enfermeria-servicio-de-hospitalizacion-indiferenciado/",
       "source": "Salud Araucanía Norte",
+      "commune": null
+    },
+    "88280cb8598a6e504640": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-en-prevencion-de-riesgos-lumaco-region-de-la-araucania-3947022",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "d7d4a271f434c8a4037d": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "3f68607060f270815408": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/teletrabajo-online-area-comercial-3093958.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "63dffd8b95e1c98e092d": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-picking-san-carlos-3093955.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "51abab24386c59afcc23": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-de-bodega-con-licencia-d-san-carlos-3093954.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1ac32e92eda4d38e723b": {
+      "first_seen": "2026-12-10T20:01:39.366068-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b1abc6e8da83f237e34c95f",
+      "source": "Fashion's Park · portal oficial de contratación",
       "commune": null
     }
   }

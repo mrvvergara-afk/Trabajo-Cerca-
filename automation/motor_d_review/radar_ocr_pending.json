@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-10T00:12:25.401999+00:00",
-  "items_total": 30,
-  "pending_total": 30,
+  "updated_at": "2026-12-10T00:22:46.400479+00:00",
+  "items_total": 31,
+  "pending_total": 31,
   "publication_enabled": false,
   "items": [
     {
@@ -536,7 +536,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-13",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -561,7 +561,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -690,7 +690,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -715,7 +715,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -740,7 +740,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -765,7 +765,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -790,7 +790,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -815,7 +815,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -840,7 +840,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -865,7 +865,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "text_excerpt": null
     },
     {
@@ -892,6 +892,31 @@
       "first_discovered": "2026-12-04",
       "last_seen": "2026-12-09",
       "text_excerpt": null
+    },
+    {
+      "review_id": "pdf_cb652ab9ddeaeab35a22",
+      "canonical_url": "https://victoriachile.cl/wp-content/uploads/2026/12/DA-modifica-fechas-de-entrevista-concurso-bases-PRLAC.pdf",
+      "url": "https://victoriachile.cl/wp-content/uploads/2026/12/DA-modifica-fechas-de-entrevista-concurso-bases-PRLAC.pdf",
+      "source": "Municipalidad de Victoria · bases y decretos de concursos",
+      "origin": "qa_municipal_pdf_closeout",
+      "reported_territories": [
+        "Victoria"
+      ],
+      "reader_status": "document_ocr_or_full_review_required",
+      "review_reason": "municipal_pdf_requires_human_evidence_review",
+      "document_sha256": null,
+      "date_source": null,
+      "date_discovered": "2026-12-10",
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "review_signature": null,
+      "first_discovered": "2026-12-10",
+      "last_seen": "2026-12-10"
     }
-  ]
+  ],
+  "added_this_run": 1
 }

@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-10T00:22:46.400479+00:00",
-  "items_total": 31,
-  "pending_total": 31,
+  "updated_at": "2026-12-10T05:49:08.559322+00:00",
+  "items_total": 32,
+  "pending_total": 32,
   "publication_enabled": false,
   "items": [
     {
@@ -243,10 +243,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "f0784995e91a1b9ce577a416c085fb961b8a90433947efe520cbce6d09f6b237",
+      "document_sha256": "8d88540b2f7eeee72a9ac67809726e69ac61eb9fe00324d8670497247a935457",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-09",
+      "date_discovered": "2026-12-10",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -255,7 +255,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "review_signature": null
     },
     {
@@ -275,10 +275,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "31974b126ac550a24baab4dec2b684a05d12ce58c82963a1a2aca269c33a6cee",
+      "document_sha256": "3e8e3db81287788d34bedd1844c1b342be0fd9e39121ab9edcb487b1e35dbebb",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-09",
+      "date_discovered": "2026-12-10",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -287,7 +287,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "review_signature": null
     },
     {
@@ -435,10 +435,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "291555826aae78e19ae8c632ffadee4f93943f9c3b84e6725c8ca8293f35a271",
+      "document_sha256": "1dae0c85b26851c629f9e996343343e1f76bb5a44ab3e545b26558598abfc605",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-09",
+      "date_discovered": "2026-12-10",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -447,7 +447,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "review_signature": null
     },
     {
@@ -915,8 +915,43 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "text_excerpt": null
+    },
+    {
+      "review_id": "ocr_ff36b811ca38c17a8d4027cd",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/vendedor-en-terreno-zona-victoria-angol-traiguen-3915323",
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-en-terreno-zona-victoria-angol-traiguen-3915323",
+      "source": "TC-025",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol",
+        "Victoria",
+        "Traiguén"
+      ],
+      "possible_communes": [
+        "Angol",
+        "Traiguén",
+        "Victoria"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "7f4e634a44dedba04c9d837c7090ed93e37caa5f5f705ba39c00b2bc767aeddd",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-10",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-10",
       "last_seen": "2026-12-10"
     }
-  ],
-  "added_this_run": 1
+  ]
 }

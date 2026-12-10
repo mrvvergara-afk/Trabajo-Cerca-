@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-10T01:48:20.292153+00:00",
+  "checked_at": "2026-12-10T16:02:10.145119+00:00",
   "feed_complete": true,
-  "feed_rows": 249,
+  "feed_rows": 248,
   "indexed_batches": 44,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 78,
@@ -559,6 +559,6 @@
     }
   ],
   "previously_flagged_resolved": 0,
-  "previously_flagged_still_pending": 0,
+  "previously_flagged_still_pending": 1,
   "prior_pending_resolution": []
 }

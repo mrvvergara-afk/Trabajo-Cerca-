@@ -1,0 +1,11 @@
+--- a/backend/free-public-sources.ts
++++ b/backend/free-public-sources.ts
+@@ -426,2 +426,8 @@
+       ?.filter(url=>!publicDocumentUrl(url));
+     let seen = (previousSeed?.seen as string[] | undefined) || state.seen[source.key] || [];
++    // Retire only the former BNE index. Preserve individual offers and other queued pages.
++    if (source.key === 'bne') {
++      const retiredIndex = /^https?:\/\/(?:www\.)?bne\.gob\.cl\/ofertas\/?(?:[?#].*)?$/i;
++      queue = queue?.filter(item => !retiredIndex.test(item));
++      seen = seen.filter(item => !retiredIndex.test(item));
++    }

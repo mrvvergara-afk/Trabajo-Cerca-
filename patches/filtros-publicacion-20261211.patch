@@ -1,0 +1,91 @@
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -84,1 +84,8 @@
+-function publicDate(item:Listing) {
++function publishedWithin(item: Listing, hours: number, now: number) {
++  const date = item.origin === 'direct' ? item.firstPublishedAt || item.createdAt : item.sourcePublishedAt;
++  if (!date || item.kind !== 'job_offer') return false;
++  const time = Date.parse(date);
++  return time <= now && time >= now - hours * 3600000;
++}
++
++function publicDate(item:Listing) {
+@@ -1179,1 +1186,12 @@
+-  const [onlyNew, setOnlyNew] = useState(queryParams.get('new') === '1');
++  const [onlyNew, setOnlyNew] = useState(queryParams.get('new') === '1');
++  const [periodHours,setPeriodHours] = useState(0);
++  const [filterTime,setFilterTime] = useState(Date.now);
++  useEffect(() => {
++    const refresh = () => setFilterTime(Date.now());
++    const timer = window.setInterval(refresh, 60000);
++    window.addEventListener('focus',refresh);
++    return () => {
++      window.clearInterval(timer);
++      window.removeEventListener('focus',refresh);
++    };
++  }, []);
+@@ -1475,1 +1493,1 @@
+-  const visible = useMemo(() => {
++  const matchingListings = useMemo(() => {
+@@ -1490,1 +1508,1 @@
+-      const freshnessMatch = !onlyNew || isFresh(item);
++      const freshnessMatch = periodHours > 0 || !onlyNew || isFresh(item);
+@@ -1495,1 +1513,5 @@
+-  }, [items, section, place, filterMode, q, area, onlyNew, onlyUnread, reading, noveltyCutoff]);
++  }, [items, section, place, filterMode, q, area, periodHours, onlyNew, onlyUnread, reading, noveltyCutoff]);
++  const visible = useMemo(() => periodHours && section === 'opportunities'
++    ? matchingListings.filter(item => publishedWithin(item,periodHours,filterTime))
++    : matchingListings, [matchingListings,periodHours,filterTime,section]);
++  const periodLabel = periodHours === 168 ? '7 días' : periodHours + ' h';
+@@ -1497,1 +1519,1 @@
+-  useEffect(()=>setResultPage(0),[section,place,filterMode,q,area,onlyNew,onlyUnread]);
++  useEffect(()=>setResultPage(0),[section,place,filterMode,q,area,periodHours,onlyNew,onlyUnread]);
+@@ -1560,1 +1582,1 @@
+-  const navigateResults=(next:Section='opportunities',town=place,recent=false,unread=false)=>{setDirectoryMode(null);setResultPage(0);setSection(next);setPlace(town);setFilterMode('work');setQ('');setArea('Todas');setOnlyNew(recent);setOnlyUnread(unread);setResultFocus(n=>n+1);};
++  const navigateResults=(next:Section='opportunities',town=place,recent=false,unread=false)=>{setDirectoryMode(null);setResultPage(0);setSection(next);setPlace(town);setFilterMode('work');setQ('');setArea('Todas');setPeriodHours(0);setOnlyNew(recent);setOnlyUnread(unread);setResultFocus(n=>n+1);};
+@@ -1567,1 +1589,1 @@
+-  const resultsTitle=(section==='opportunities'?'Empleos':section==='people'?'Personas disponibles':section==='needs'?'Necesitan gente':'Servicios')+' · '+(place==='Todas'?'zona local':place)+(onlyNew?' · Incorporadas en 7 días':'')+(onlyUnread?' · No leídas':'')+(q?' · '+q:'')+(area!=='Todas'?' · '+area:'');
++  const resultsTitle=(section==='opportunities'?'Empleos':section==='people'?'Personas disponibles':section==='needs'?'Necesitan gente':'Servicios')+' · '+(place==='Todas'?'zona local':place)+(periodHours?' · Publicación · '+periodLabel:'')+(onlyNew?' · Incorporadas en 7 días':'')+(onlyUnread?' · No leídas':'')+(q?' · '+q:'')+(area!=='Todas'?' · '+area:'');
+@@ -1775,1 +1797,1 @@
+-            <form className='neoSearchDock' role='search' aria-label='Buscar trabajo por comuna' onSubmit={event=>{event.preventDefault();setResultPage(0);setSection('opportunities');setArea('Todas');setOnlyNew(false);setOnlyUnread(false);setResultFocus(n=>n+1);}}>
++            <form className='neoSearchDock' role='search' aria-label='Buscar trabajo por comuna' onSubmit={event=>{event.preventDefault();setResultPage(0);setSection('opportunities');setArea('Todas');setPeriodHours(0);setOnlyNew(false);setOnlyUnread(false);setResultFocus(n=>n+1);}}>
+@@ -1811,1 +1833,1 @@
+-            {(q.trim()!==''||place!=='Todas'||area!=='Todas'||onlyNew||onlyUnread||filterMode!=='work')&&<button className='tcClearFilters' onClick={()=>navigateResults('opportunities','Todas')}>Quitar filtros</button>}
++            {(q.trim()!==''||place!=='Todas'||area!=='Todas'||periodHours>0||onlyNew||onlyUnread||filterMode!=='work')&&<button className='tcClearFilters' onClick={()=>navigateResults('opportunities','Todas')}>Quitar filtros</button>}
+@@ -1821,1 +1843,22 @@
+-                {section==='opportunities'&&<button type='button' aria-pressed={onlyNew} onClick={()=>{setOnlyNew(value=>!value);setOnlyUnread(false);}}><Sparkles aria-hidden='true'/> Incorporadas en 7 días</button>}
++                {section==='opportunities' && <div style={{gridColumn:'1 / -1',minWidth:0}}>
++                  <div style={{fontSize:14,marginBottom:6}}>Fecha de publicación original</div>
++                  <div role="group" aria-label="Fecha de publicación original" style={{display:'grid',gridTemplateColumns:'repeat(3,minmax(0,1fr))',gap:6}}>
++                    {[24,48,168].map(hours => {
++                      const active = periodHours === hours;
++                      const count = feedComplete && !cachedView && !loading && !loadError
++                        ? matchingListings.filter(item => publishedWithin(item,hours,filterTime)).length : '…';
++                      const label = hours === 168 ? '7 días' : hours + ' h';
++                      return <button key={hours} type="button" aria-pressed={active}
++                        onClick={() => {
++                          setOnlyNew(false);
++                          setFilterTime(Date.now());
++                          setPeriodHours(active ? 0 : hours);
++                        }}
++                        style={{minWidth:0,padding:'8px 2px',minHeight:46,justifyContent:'center',fontSize:14,
++                          background:active?'#10583e':hours===48?'#ddf4e5':'#f4f8f5',color:active?'white':'#134a37',
++                          fontWeight:hours===48||active?750:500,border:hours===48?'2px solid #277451':'1px solid #b9d2c2'}}>
++                        {label} ({count})
++                      </button>;
++                    })}
++                  </div>
++                </div>}
+@@ -1846,1 +1889,1 @@
+-                    <div className='tcCardTags'>{isFresh(item)&&<span title='Añadida recientemente a Trabajo Cerca; no indica la fecha original'>Recién incorporada</span>}{reading.known&&!reading.read[item.id]&&<span>No leída</span>}{[item.area,...item.tags].filter(Boolean).slice(0,2).map((tag,n)=><span key={n}>{tag}</span>)}</div>
++                    <div className='tcCardTags'>{publishedWithin(item,48,filterTime)&&<span>Últimas 48 h</span>}{reading.known&&!reading.read[item.id]&&<span>No leída</span>}{[item.area,...item.tags].filter(Boolean).slice(0,2).map((tag,n)=><span key={n}>{tag}</span>)}</div>
+@@ -1849,1 +1892,5 @@
+-                        <span><small>{publicDate(item)}</small><b>{publicSourceLabel(item.source)}</b></span>
++                        <span style={{display:'grid',gap:2,whiteSpace:'normal',overflow:'visible'}}>
++                          <small style={{whiteSpace:'normal'}}>Publicada · {publicDate(item)}</small>
++                          {item.kind==='job_offer' && <small style={{whiteSpace:'normal'}}>En la app · {shortDate(item.firstPublishedAt || '') || 'Sin fecha'}</small>}
++                          <b>{publicSourceLabel(item.source)}</b>
++                        </span>
+@@ -2144,1 +2191,1 @@
+-            <button className={onlyNew ? 'active' : ''} onClick={() => {setOnlyNew(value => !value);setOnlyUnread(false);}}><Sparkles /> {onlyNew ? 'Solo novedades' : 'Ver solo novedades'}</button>
++            <button className={onlyNew ? 'active' : ''} onClick={() => {setPeriodHours(0);setOnlyNew(value => !value);setOnlyUnread(false);}}><Sparkles /> {onlyNew ? 'Solo novedades' : 'Ver solo novedades'}</button>

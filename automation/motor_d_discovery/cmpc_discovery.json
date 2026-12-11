@@ -1,9 +1,24 @@
 {
   "fuente": "CMPC Cornerstone",
-  "checked_at": "2026-12-10T00:20:42.325933+00:00",
+  "checked_at": "2026-12-11T02:52:23.118196+00:00",
   "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "state": "individual_links_found",
   "individual_urls": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
+      "cargo": "Subgerente Compras",
+      "evidencia_tarjeta": "Subgerente Compras\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "cargo": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
+      "evidencia_tarjeta": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19692?c=cmpc",
+      "cargo": "INGENIERO PLANIFICACION SR",
+      "evidencia_tarjeta": "INGENIERO PLANIFICACION SR\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
       "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
@@ -50,11 +65,6 @@
       "evidencia_tarjeta": "Jefe/a Unidad Mantención\n\nNacimiento, Bio Bio, Chile\n\n02/12/2026"
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
-      "cargo": "Operador/a Técnico Desarrollo - Puente Alto",
-      "evidencia_tarjeta": "Operador/a Técnico Desarrollo - Puente Alto\n\nPuente Alto, Metropolitana, Chile\n\n26/11/2026"
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
       "cargo": "Supervisor/a Mantenimiento de Servicios Externos - Puente Alto",
       "evidencia_tarjeta": "Supervisor/a Mantenimiento de Servicios Externos - Puente Alto\n\nPuente Alto, Metropolitana, Chile\n\n25/11/2026"
@@ -73,6 +83,11 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
       "evidencia_tarjeta": "Analista de Vibraciones - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
+      "cargo": "DATA & INFORMATION GOVERNANCE SPECIALIST",
+      "evidencia_tarjeta": "DATA & INFORMATION GOVERNANCE SPECIALIST\n\nSantiago, Metropolitana, Chile\n\n16/11/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
@@ -113,28 +128,43 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
       "cargo": "Conductor/a de autoelevador",
       "evidencia_tarjeta": "Conductor/a de autoelevador\n\nZarate, BUENOS AIRES, Argentina\n\n13/01/2022"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
-      "cargo": "Coordinador de Soporte Técnico SAP",
-      "evidencia_tarjeta": "Coordinador de Soporte Técnico SAP\n\nMONTERREY 1, NUEVO LEÓN, México\n\n24/11/2021"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1450?c=cmpc",
-      "cargo": "Analista de Comercio Exterior",
-      "evidencia_tarjeta": "Analista de Comercio Exterior\n\nPerú\n\n19/02/2021"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1168?c=cmpc",
-      "cargo": "AYUDANTE GENERAL",
-      "evidencia_tarjeta": "AYUDANTE GENERAL\n\nTLAJOMULCO, JALISCO, México\n\n07/01/2021"
     }
   ],
   "errors": [],
   "final_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "title": "Vacantes actuales - cmpc",
-  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (16)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nJalisco (4)\nBio Bio (3)\nMetropolitana (3)\nRegion Del Biobio (3)\nRegión De La Araucanía (3)\nBuenos Aires (2)\nRegion Metropolitana (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegión De Los Ríos (1)\nCiudad\nLos Angeles (4)\nTlajomulco (4)\nCollipulli (3)\nSantiago (3)\nPuente Alto (2)\nZarate (2)\nCollipullli (1)\nLaja (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nSan Andres Cholula, Puebla (1)\nValdivia (1)\nFecha colocada\nDentro de 3 días (5)\nDentro de 7 días (7)\nDentro de 15 días (10)\nDentro de 30 días (14)\nCualquier momento (33)\nUnidad de Negocio\nCMPC Celulosa (10)\nCMPC BioPackaging (5)\nSoftys (15)\nEmpresas CMPC (3)\nVacantes actuales\n\nESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026\n\nAnalista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026\n\nCoordinador de Compras y Gestion Trading\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026\n\nIngeniero/a de Proyectos - Holding Los Angeles\n\nLos Angeles, REGION DEL BIOBIO, Chile\n\n09/12/2026\n\nIngeniero/a Pro",
+  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (19)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nJalisco (4)\nRegion Del Biobio (4)\nRegion Metropolitana (4)\nBio Bio (3)\nMetropolitana (3)\nRegión De La Araucanía (3)\nBuenos Aires (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegión De Los Ríos (1)\nCiudad\nSantiago (6)\nLos Angeles (4)\nTlajomulco (4)\nCollipulli (3)\nZarate (2)\nCollipullli (1)\nCoronel (1)\nLaja (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nPuente Alto (1)\nSan Andres Cholula, Puebla (1)\nValdivia (1)\nFecha colocada\nDentro de 3 días (8)\nDentro de 7 días (9)\nDentro de 15 días (12)\nDentro de 30 días (17)\nCualquier momento (36)\nUnidad de Negocio\nCMPC Celulosa (11)\nCMPC BioPackaging (4)\nSoftys (15)\nEmpresas CMPC (6)\nVacantes actuales\n\nSubgerente Compras\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nSupervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026\n\nINGENIERO PLANIFICACION SR\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026\n\nAnalista de P",
   "individual_details": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
+      "cargo": "Subgerente Compras",
+      "evidencia_tarjeta": "Subgerente Compras\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nSubgerente Compras\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19763\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nDefinir, liderar y asegurar la ejecución de la estrategia de abastecimiento regional de la compañía en Chile, Brasil, Perú y México, administrando un gasto de USD 250 millones y liderando un equipo de 15 personas, con el propósito de capturar valor sostenible, mitigar riesgos de suministro y asegurar la continuidad operacional y competitividad del negocio. Asimismo, garantizar la coordinación entre países, la consistencia de los procesos de compra y el cumplimiento de los cronogramas de abastecimiento de los proyectos estratégicos de la región.\n\n\n\n\nEstrategia de Abastecimiento Regional\n\nDefinir y actualizar la estrategia de abastecimiento de las categorías a su cargo, basada en análisis de mercado, demanda interna y lineamientos corporativos.\nConsolidar y gestionar el gasto regional de USD 250 millones, identificando oportunidades de sinergia y apalancamiento de volumen entre Chile, Brasil, Perú y México.\nValidar análisis técnicos y económicos desarrollados por el equipo (TCO, should cost, modelos bottom-up).\nIdentificar, priorizar e impulsar palancas de ahorro y generación de valor.\nAsegurar la implementación efectiva del roadmap de negociaciones y contratos.\n\nLiderazgo y Gestión de Equipo\n\nLiderar, orientar y desarrollar al equipo de 15 personas, incluyendo a sus líderes de categoría e ingenieros de compras.\nAsignar responsabilidades, supervisar entregables y asegurar cumplimiento de plazos y calidad.\nFomentar el desarrollo de capacidades analíticas, de mercado y negociación dentro del equipo.\nAsegurar consistencia metodológica y de información en la gestión de categorías entre los distintos países.\n\nRelacionamiento con Stakeholders Internos.\n\nActuar como contraparte estratégica de las gerencias usuarias, operaciones y proyectos de cada país.\nAsegurar adecuada definición y validación de requerimientos.\nGestionar y alinear expectativas entre áreas de negocio, operaciones y compras.\nEscalar oportunamente decisiones estratégicas que impacten riesgo, costo o continuidad.\n\nGestión Estratégica de Proveedores\n\nDefinir y liderar el modelo de gestión de proveedores (SRM) a nivel regional.\nConducir negociaciones estratégicas y/o de alto impacto, incluyendo acuerdos regionales y contratos marco.\nGestionar riesgos asociados al mercado proveedor (dependencia, concentración, continuidad).\nPromover el desarrollo de proveedores locales y el aumento de competencia en cada país.\n\nGobierno del Proceso de Compras\n\nAsegurar el cumplimiento de políticas, estándares corporativos y marcos normativos de cada país.\nSupervisar procesos de RFI, licitaciones, evaluación y adjudicación.\nValidar y asegurar la correcta formalización contractual de los acuerdos negociados.\nGarantizar la adecuada implementación y traspaso de contratos a operación.\nImpulsar mejoras continuas y la estandarización de procesos de compras en la región.\n\nGestión de Desempeño y Resultados\n\nDefinir, monitorear y reportar KPIs regionales: ahorros generados, desempeño de proveedores, cumplimiento contractual y nivel de servicio.\nAsegurar trazabilidad y validación de los beneficios capturados.\nAdministrar el presupuesto de la subgerencia y reportar avances, resultados y riesgos a la gerencia.\n\nCoordinación Regional y Compras de Proyectos\n\nCoordinar la planificación, seguimiento y control del cronograma de compras de proyectos de capital y operativos en Chile, Brasil, Perú y México.\nEstablecer una gobernanza de reporte que permita visibilizar el estado de las adquisiciones críticas ante los líderes de proyecto.\nCoordinar con las áreas legales, tributarias y de comercio exterior para asegurar el cumpli",
+      "ficha_accessible": true,
+      "ficha_content_length": 5355,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-11T02:52:32.569634+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "cargo": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
+      "evidencia_tarjeta": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nSupervisor/a de Mantencion Eléctrica - Remanufactura Coronel\nCoronel, REGION DEL BIOBIO, Chile\n|\nreq19699\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nLiderar, coordinar y supervisar la ejecución de las actividades de mantenimiento eléctrico e instrumentación de la planta de remanufactura Coronel, asegurando la continuidad operacional, la confiabilidad de los activos y el cumplimiento de los programas de mantenimiento definidos en SAP PM. Asimismo, promover una cultura de seguridad, disciplina operacional y mejora continua, desarrollando las competencias técnicas y conductuales de su equipo de trabajo para alcanzar los objetivos del área en forma segura, eficiente y sostenible.\n\nAsegurar el cumplimiento oportuno de los planes de mantenimiento preventivo, predictivo y correctivo gestionados en SAP PM, velando por la calidad de la ejecución y el cierre adecuado de evisos y notificacion de OM.\nGarantizar el cumplimiento de los estándares de seguridad, salud ocupacional y medio ambiente de CMPC, promoviendo el control de riesgos, el uso adecuado de herramientas de gestión preventiva y la aplicación efectiva de bloqueos de energía.\nLiderar y desarrollar al equipo eléctrico, fortaleciendo sus competencias técnicas, seguridad, compromiso y desempeño mediante retroalimentación permanente, capacitación y gestión del conocimiento.\nGestionar la planificación y asignación eficiente de recursos humanos, materiales y servicios de apoyo para asegurar el cumplimiento de los programas de mantenimiento.\nMonitorear indicadores de gestión asociados a seguridad, cumplimiento del plan, disponibilidad de equipos, confiabilidad y productividad del área.\nImpulsar iniciativas de mejora continua orientadas a aumentar la confiabilidad de los activos, optimizar costos de mantenimiento y reducir pérdidas operacionales.\nCoordinar la ejecución de trabajos con áreas operativas, empresas de servicio y otras especialidades de mantenimiento, asegurando una intervención segura y efectiva de los equipos.\nPromover un ambiente de trabajo basado en el respeto, la colaboración, el aprendizaje continuo y el alineamiento con los valores corporativos de CMPC.\n\n \n\nFormación:\n\n  Ingeniero o Técnico en automatización, Electrónica o electricidad.\n\nExperiencia: \n\nAl menos 2 años de experiencia en mantención de plantas industriales y liderazgo de equipos.\n\nConocimiento específico:\n\nConocimiento en máquinas del rubro de remanufactura.\nManejo de SAP PM\nDominio de office nivel intermedio\nManejo de Autocad.\n\nContrato: Plazo fijo con posibilidad de contrato indefinido, sujeto a desempeño.\nUbicación: Remanufactura Coronel.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3722,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-11T02:52:34.677087+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19692?c=cmpc",
+      "cargo": "INGENIERO PLANIFICACION SR",
+      "evidencia_tarjeta": "INGENIERO PLANIFICACION SR\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nINGENIERO PLANIFICACION SR\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19692\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEl Ingeniero Sr. de Planificación Financiera debe ser un profesional con autonomía y responsabilidad que le permita ser un elemento clave para ejecutar, en coordinación con las distintas áreas de la compañía, el desarrollo del proceso presupuestario y generación de proyecciones de las distintas verticales de negocios CMPC, al corto y largo plazo. Deberá ser una persona con un alto nivel analítico para plantear distintos análisis operacionales y financieros, que permitan apoyar y anticipar la toma de decisiones del negocio.\n\n\n\n\nCoordinar y consolidar el proceso presupuestario anual de un grupo de negocios.\nConstruir, mantener y actualizar las proyecciones financieras de un grupo de negocios, coordinando con los principales Stakeholders de negocio y de la gerencia CdG, la obtención y validación de los principales inputs y KPI que dan origen a los resultados.\nDesarrollar análisis financieros orientados a la toma de decisiones, incluyendo análisis de sensibilización de variables clave, modelación de escenarios y cuantificación de impactos bajo distintos contextos, con foco en la oportunidad y relevancia estratégica de los entregables.\nApoyar en los procesos de revisión de mejora continua y de calidad del equipo, aportando con su criterio a la proposición de nuevos desarrollos en la agenda de transformación.\n\nExperiencia: 2 a 3 años de experiencia en Planificación Financiera, Control de Gestión, Finanzas Corporativas u otra área afín.\n\nCompetencias: Alta capacidad analítica y de modelación financiera, rigor metodológico, orientación al detalle y precisión en el manejo de números. Capacidad de trabajo autónomo, buen relacionamiento con clientes internos y orientación al logro.\n\nConocimientos técnicos: Manejo avanzado de Excel y construcción de modelos financieros complejos. Conocimiento de herramientas digitales (SAP BPC, Oracle EPM o similares). Manejo de bases de datos y visualizadores (Power BI, SQL u otros). Inglés avanzado.\n\nContrato: Indefinido.\nUbicación: Agustinas 1343.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3236,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-11T02:52:36.452231+00:00"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
       "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
@@ -143,7 +173,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4144,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:20:53.326570+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:38.179516+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
@@ -153,7 +183,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3184,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:20:55.863792+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:40.271539+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19669?c=cmpc",
@@ -163,7 +193,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3183,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:20:58.397330+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:41.917364+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
@@ -173,7 +203,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2638,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:00.692450+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:43.484838+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
@@ -183,7 +213,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4833,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:03.163519+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:45.140501+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
@@ -193,7 +223,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 2792,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-10T00:21:15.739916+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:57.318102+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
@@ -203,7 +233,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2787,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:17.828034+00:00"
+      "ficha_checked_at": "2026-12-11T02:52:58.954116+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
@@ -213,7 +243,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2079,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:19.752572+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:00.530346+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
@@ -223,17 +253,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5250,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:22.329911+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
-      "cargo": "Operador/a Técnico Desarrollo - Puente Alto",
-      "evidencia_tarjeta": "Operador/a Técnico Desarrollo - Puente Alto\n\nPuente Alto, Metropolitana, Chile\n\n26/11/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nOperador/a Técnico Desarrollo - Puente Alto\nPuente Alto, Metropolitana, Chile\n|\nreq19487\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEjecutar la preparación de muestras de productos solicitadas por los clientes y realizar ensayos de laboratorio. Cumplir con normativas y estándares de calidad establecidos por la organización.\nDar soporte al equipo de Desarrollo en el análisis de los ensayos de laboratorio.\n\nTareas SALA MUESTRAS:\n1. Realizar la recepción, inspección e ingreso de placas a la bodega.\n2. Ejecutar la operación de la máquina de corte en sala de muestras y realizar terminaciones en muestras confeccionadas para clientes, esto incluye: revisión, limpieza, pegado y rotulado según definición.\n3. Preparar y Coordinar el despacho de muestras de productos a clientes externos e internos, revisando que toda la información cumpla con lo definido en la OT.\n4. Realizar mantención básica a “Plotter” de corte\nTareas LABORATORIO:\n1. Realizar análisis y ensayos de laboratorio a papeles, cartones y cajas según necesidad, y reportar los mismos.\n2. Brindar soporte al equipo de Diseño Estructural en la realización y análisis de los ensayos de laboratorio.\n\nFormación: Enseñanza Media Completa (excluyente)\nConocimiento específico: Conocimiento en Cartón corrugado\nExperiencia: Experiencia comprobable en plantas industriales de cartón y papel (packaging)\nComputación: Conocimiento de Microsoft Office (Excel y Word) Nivel Usuario\n\nContrato: Plazo fijo 3 meses y luego indefinido según desempeño.\nUbicación: Planta Papeles Cordillera, Puente Alto.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2663,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:24.488064+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:02.294461+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
@@ -243,7 +263,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3458,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:26.354103+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:03.806259+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
@@ -253,7 +273,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2159,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:28.381725+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:05.932764+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
@@ -263,7 +283,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3990,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:30.489016+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:07.476146+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
@@ -273,7 +293,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 2714,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:32.594237+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:09.047254+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
+      "cargo": "DATA & INFORMATION GOVERNANCE SPECIALIST",
+      "evidencia_tarjeta": "DATA & INFORMATION GOVERNANCE SPECIALIST\n\nSantiago, Metropolitana, Chile\n\n16/11/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nDATA & INFORMATION GOVERNANCE SPECIALIST\nSantiago, Metropolitana, Chile\n|\nreq19342\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\n Misión del cargo                                          \n\nLiderar la correcta implementación de los estándares y herramientas de Gobierno de Datos a nivel corporativo, participando activamente en la gestión de consentimiento de datos, calidad de información, catalogación de activos de datos y acompañamiento de iniciativas que impulsan una cultura Data Driven en CMPC.\n\n En este rol tendrás la oportunidad de       \n\n• Liderar proyectos e iniciativas de Gobierno de Datos, asegurando el cumplimiento de alcance, plazos, presupuesto y gestión de stakeholders.\n• Diseñar e implementar el modelo corporativo de Gobierno de Datos, incluyendo políticas, estándares, roles, comités y mecanismos de gestión.\n• Gestionar la calidad, trazabilidad, catalogación y observabilidad de los datos, promoviendo la disponibilidad de información confiable y reutilizable para el negocio.\n• Velar por el cumplimiento de los estándares de seguridad, privacidad y uso responsable de los datos, en coordinación con las áreas correspondientes.\n• Impulsar la adopción del Gobierno de Datos mediante iniciativas de gestión del cambio, capacitación y desarrollo de capacidades de Data Literacy.\n• Coordinar equipos multidisciplinarios, proveedores y áreas de negocio para asegurar la implementación y sostenibilidad de las prácticas de Gobierno de Datos.\n\n Lo que necesitas para desempeñar este rol \n\nFormación: Título profesional en Ingeniería Informática, Ingeniería Civil Industrial, Ingeniería en Información y Control de Gestión, Estadística, Administración, Ciencias de Datos o carrera afín. Deseable especialización, diplomado o certificación en Gobierno de Datos, Data Management, Data Governance, Data Quality o disciplinas relacionadas.\n\nConocimiento específico: \n\n• Experiencia en implementación y operación de frameworks de Gobierno de Datos (DAMA-DMBOK, DCAM o equivalente)\n• Experiencia en modelos de Data Ownership y Data Stewardship, trabajando con Data Owners, Data Stewards y equipos técnicos\n• Experiencia en iniciativas de catalogación de datos, gestión de metadatos, calidad de datos, clasificación de información o definición de políticas y estándares de datos.\n• Coordinación de equipos multidisciplinarios y gestión de stakeholders de negocio y tecnología.\n\nExperiencia: Mínimo 3 años de experiencia en roles de Data Governance, Data Management, Data Quality, Metadata Management o similares.\n\n• Herramientas de gestión y colaboración: Jira, Confluence, Microsoft Planner o similares.\n• Herramientas de Data Catalog / Metadata Management (Microsoft Purview, Unity Catalog, Collibra, Alation, Atlan, Informatica Axon, DataHub o similares).\n• Plataformas cloud de datos: Google Cloud Platform, Microsoft Azure, AWS, Databricks o similares.\n• Manejo de SQL para consulta, análisis y validación de datos en distintas plataformas.\n• Conocimiento de marcos de gestión y gobierno de datos: DAMA-DMBOK, DCAM, ISO 8000 o equivalentes.\n• Conocimiento de Data Quality, incluyendo definición de reglas, dimensiones de calidad, métricas, controles, monitoreo y gestión de incidencias.\n• Nociones de seguridad y privacidad de datos: control de accesos, clasificación y sensibilidad de la información, trazabilidad y regulaciones aplicables.\n• Conocimiento de Information Governance y ciclo de vida de la información, incluyendo clasificación, retención, protección, acceso y disposición de información. (Deseable)\n• Experiencia con herramientas de Data Quality (Great Expectations, Monte Carlo, Soda, etc.). (Deseable)\n• Conocimiento de Python, APIs o herramientas de automatización aplicadas a procesos ",
+      "ficha_accessible": true,
+      "ficha_content_length": 4982,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-11T02:53:10.667133+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
@@ -283,7 +313,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2076,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:35.138119+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:12.357207+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
@@ -293,7 +323,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2485,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:37.507090+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:14.044670+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
@@ -303,7 +333,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5754,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:39.365515+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:15.628842+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18723?c=cmpc",
@@ -313,7 +343,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4040,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:41.315211+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:17.246407+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
@@ -323,7 +353,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2781,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:43.116494+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:18.943068+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/13847?c=cmpc",
@@ -333,7 +363,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2259,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:45.049108+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:20.477010+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3524?c=cmpc",
@@ -343,7 +373,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2815,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:47.099146+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:21.990675+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
@@ -353,37 +383,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 1943,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:49.910844+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
-      "cargo": "Coordinador de Soporte Técnico SAP",
-      "evidencia_tarjeta": "Coordinador de Soporte Técnico SAP\n\nMONTERREY 1, NUEVO LEÓN, México\n\n24/11/2021",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nCoordinador de Soporte Técnico SAP\nMONTERREY 1, NUEVO LEÓN, México\n|\nreq3245\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a Coordinador de Soporte Técnico SAP para nuestra Departamento de Sistemas.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nProveer soporte técnico de primer nivel/contacto en incidencias y requerimientos relacionados con la operación del ERP SAP, gestionando actividades para resolver de manera oportuna y efectiva.\n\n\nFunciones específicas:\n\nProveer soporte de primer nivel en la atención de requerimientos e incidencias relacionados con el ERP SAP.\nParticipar en proyectos relacionados con procesos, aplicaciones y transacciones basados en el ERP SAP.\nProporcionar servicio de consultoría a usuarios de la compañía de manera directa o en colaboración con el equipo de consultores de Corporativo, incluyendo tareas como procesos de prueba, documentación, capacitación, parametrización.\n\nRequisitos:\n\nLicenciatura o Ingeniería en Sistemas, Computación o TI. \nInglés intermedio / avanzado.\nExperiencia de al menos 3 años en atención a usuarios en requerimientos relacionados con el ambiente SAP. \n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte. Postula y sé parte de nuestra fibra.\n\n#LI-DNI\n\n \n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2036,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:51.631354+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1450?c=cmpc",
-      "cargo": "Analista de Comercio Exterior",
-      "evidencia_tarjeta": "Analista de Comercio Exterior\n\nPerú\n\n19/02/2021",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAnalista de Comercio Exterior\nPerú\n|\nreq1450\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a Analista de Comercio Exterior para nuestra Gerencia de Supply Chain\n\nSoftys es una empresa CMPC\n\nObjetivo: Supervisar el envío de las importaciones, coordinando con los proveedores internacionales, operadores logísticos y almacenes; y planificar el envío de las exportaciones en coordinación con el Área de Planeamiento, controlando el despacho de documentos al Área de Contabilidad; para la entrega de materiales, cumplimiento de la meta del mes y la contabilización de archivos.\n\nFunciones:\n\nBrindar seguimiento de las importaciones, a fin de mantener con stock de materiales como PT, repuestos e insumos a la planta para su funcionamiento.\nBrindar seguimiento de las exportaciones, para cumplir con los pedidos de los clientes extranjeros.\nCoordinar el envío de liquidaciones y facturación al área Contable.\nCoordinar la recuperación del Drawback.\nRealizar reportes para la gerencia de Supply Chain indicando las estadísticas de las importaciones y exportaciones.\n\nRequisitos:\n\nExperiencia de 3 años como Analista de Compras.\nInglés nivel intermedio.\nBachiller de las carreras de Administración de Negocios Internacionales, Administración, Ingeniería Industrial.\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2174,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:54.006442+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1168?c=cmpc",
-      "cargo": "AYUDANTE GENERAL",
-      "evidencia_tarjeta": "AYUDANTE GENERAL\n\nTLAJOMULCO, JALISCO, México\n\n07/01/2021",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAYUDANTE GENERAL\nTLAJOMULCO, JALISCO, México\n|\nreq1168\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a AYUDANTE GENERAL para nuestra Gerencia de Operaciones.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nEs ayudar o realizar trabajos como revisar y empacar y checar que el producto vaya en buen estado y con el código correcto y mantener tu área limpia y en orden a lo cual que también puedes operar máquinas de producción depende mucho en el área que te asignen .\n\n\nFunciones específicas:\n\nAPOYO A OPERADORES\n\nRequisitos:\n\nSEXO INDISTINTO\nMAYOR DE 18 AÑOS\n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte.\n\nPostula y sé parte de nuestra fibra.\n\n#LI-DNI\n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 1474,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-10T00:21:55.966570+00:00"
+      "ficha_checked_at": "2026-12-11T02:53:23.532923+00:00"
     }
   ]
 }

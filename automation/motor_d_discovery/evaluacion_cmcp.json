@@ -63,6 +63,30 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
+      "title": "Subgerente Compras",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19692?c=cmpc",
+      "title": "INGENIERO PLANIFICACION SR",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
       "title": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
       "workplaces": [],
@@ -120,14 +144,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19487?c=cmpc",
-      "title": "Operador/a Técnico Desarrollo - Puente Alto",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
       "title": "Supervisor/a Mantenimiento de Servicios Externos - Puente Alto",
       "workplaces": [],
@@ -138,6 +154,14 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
       "title": "LIDER CONTROL SINTOMATICO",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
+      "title": "DATA & INFORMATION GOVERNANCE SPECIALIST",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -198,33 +222,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
       "title": "Conductor/a de autoelevador",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
-      "title": "Coordinador de Soporte Técnico SAP",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1450?c=cmpc",
-      "title": "Analista de Comercio Exterior",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/1168?c=cmpc",
-      "title": "AYUDANTE GENERAL",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

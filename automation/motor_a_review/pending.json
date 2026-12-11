@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:50:47.007709+00:00",
+  "updated_at": "2026-12-11T12:07:44.945833+00:00",
   "items_total": 12,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-11T05:50:47.007709+00:00",
+      "last_checked_at": "2026-12-11T12:07:44.945833+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,12 +33,28 @@
       "date_source_hint": "2026-12-10 16:02:10",
       "deadline_hint": "2027-02-23T16:02:10",
       "first_discovered_at": "2026-12-10T23:01:02.953264+00:00",
-      "last_checked_at": "2026-12-11T05:50:47.007709+00:00",
+      "last_checked_at": "2026-12-11T12:07:44.945833+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_6d438f92b60768acf3ef",
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-26 10:59:36",
+      "deadline_hint": "2027-02-09T10:59:36",
+      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
+      "last_checked_at": "2026-12-11T12:07:44.945833+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_59336d67ccc4d18a5021",
@@ -125,22 +141,6 @@
       "review_reason": "jobposting_structured_location"
     },
     {
-      "id": "a_6d438f92b60768acf3ef",
-      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-26 10:59:36",
-      "deadline_hint": "2027-02-09T10:59:36",
-      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
-      "last_checked_at": "2026-12-10T05:47:47.542205+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_94f8b60b41b8fb291fb8",
       "url": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
       "source": "Motor A Chiletrabajos",
@@ -219,11 +219,11 @@
   ],
   "metrics": {
     "added": 15,
-    "updated": 4,
+    "updated": 3,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 16,
+    "published_reconciled": 15,
     "territory_mismatch": 5
   }
 }

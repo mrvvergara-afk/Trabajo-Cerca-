@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-11T09:07:59.622474-03:00",
+  "last_run": "2026-12-11T14:37:29.065698-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14064,6 +14064,30 @@
       "first_seen": "2026-12-11T09:07:59.622474-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-maritimo-4x4-rot-hualpen-975000-nuevo-servicio-3094114.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "014e6c8571f395271c72": {
+      "first_seen": "2026-12-11T14:37:29.065698-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-en-prevencion-de-riesgos-en-lumaco-3947331",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "ae5615191c1c90ab14e2": {
+      "first_seen": "2026-12-11T14:37:29.065698-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-concepcion-3094815.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "839eb909944c4b1c3b35": {
+      "first_seen": "2026-12-11T14:37:29.065698-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-concepcion-3094808.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "107b358826315831ec31": {
+      "first_seen": "2026-12-11T14:37:29.065698-03:00",
+      "url": "https://traiguencity.cl/daem-de-traiguen-abre-convocatoria-para-contratar-docente-de-filosofia/",
+      "source": "Inventario P01",
       "commune": null
     }
   }

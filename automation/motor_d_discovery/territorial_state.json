@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-10T23:34:49.588217-03:00",
+  "last_run": "2026-12-11T00:52:26.259634-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14034,6 +14034,24 @@
       "first_seen": "2026-12-10T20:01:39.366068-03:00",
       "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b1abc6e8da83f237e34c95f",
       "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "5a2b94ed94761eda4960": {
+      "first_seen": "2026-12-11T00:52:26.259634-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotor-a-campana-de-verano-hawaiian-tropic-banana-boat-y-beauty-care-talcahuano-3094045.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "4cf12567641afc2e4e21": {
+      "first_seen": "2026-12-11T00:52:26.259634-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotores-as-de-vestuario-campana-navidena-11-al-24-portal-temuco-3094041.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0aa5eda07a13a2a6418d": {
+      "first_seen": "2026-12-11T00:52:26.259634-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotor-a-campana-de-verano-hawaiian-tropic-banana-boat-y-beauty-care-concepcion-3094036.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-11T02:51:04.297223-03:00",
+  "last_run": "2026-12-11T09:07:59.622474-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14057,6 +14057,12 @@
     "4a2a061f40a3991b0652": {
       "first_seen": "2026-12-11T02:49:19.575230-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asistente-de-operaciones-chofer-licencia-clase-b-talcahuano-750000-liquidos-3094052.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d073c61aa43d2827b06a": {
+      "first_seen": "2026-12-11T09:07:59.622474-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-maritimo-4x4-rot-hualpen-975000-nuevo-servicio-3094114.html",
       "source": "Inventario D04",
       "commune": null
     }

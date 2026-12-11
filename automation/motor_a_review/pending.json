@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:53:36.735733+00:00",
-  "items_total": 13,
+  "updated_at": "2026-12-11T05:50:47.007709+00:00",
+  "items_total": 12,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-11T03:53:36.735733+00:00",
+      "last_checked_at": "2026-12-11T05:50:47.007709+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,23 @@
       "date_source_hint": "2026-12-10 16:02:10",
       "deadline_hint": "2027-02-23T16:02:10",
       "first_discovered_at": "2026-12-10T23:01:02.953264+00:00",
-      "last_checked_at": "2026-12-11T03:53:36.735733+00:00",
+      "last_checked_at": "2026-12-11T05:50:47.007709+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_59336d67ccc4d18a5021",
+      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-23 16:14:57",
+      "deadline_hint": "2027-02-06T16:14:57",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-11T05:50:47.007709+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -125,42 +141,6 @@
       "review_reason": "jobposting_structured_location"
     },
     {
-      "id": "a_1843a3809a023ee68321",
-      "url": "https://www.chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Traiguén",
-      "title_hint": "Cajero/a Bancario/a ANGOL - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-06 14:20:34",
-      "deadline_hint": "2027-01-20T14:20:34",
-      "first_discovered_at": "2026-11-18T14:12:17.556316+00:00",
-      "last_checked_at": "2026-12-09T15:01:41.075614+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description",
-      "catalog_territory_mismatch": true,
-      "catalog_work_communes": [
-        "Angol"
-      ]
-    },
-    {
-      "id": "a_59336d67ccc4d18a5021",
-      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-23 16:14:57",
-      "deadline_hint": "2027-02-06T16:14:57",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-09T01:56:40.310328+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
       "id": "a_94f8b60b41b8fb291fb8",
       "url": "https://www.chiletrabajos.cl/trabajo/alarife-angol-3944317",
       "source": "Motor A Chiletrabajos",
@@ -238,12 +218,12 @@
     }
   ],
   "metrics": {
-    "added": 19,
-    "updated": 5,
+    "added": 15,
+    "updated": 4,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 18,
-    "territory_mismatch": 6
+    "published_reconciled": 16,
+    "territory_mismatch": 5
   }
 }

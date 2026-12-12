@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-12T00:46:36.183296-03:00",
+  "last_run": "2026-12-12T02:48:37.398739-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14118,6 +14118,12 @@
       "first_seen": "2026-12-12T00:46:36.183296-03:00",
       "url": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-3947337",
       "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "ca68ce5a3edf025c94d7": {
+      "first_seen": "2026-12-12T02:48:37.398739-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/mercaderista-full-time-y-part-time-villarica-y-temuco-ingreso-inmediato-3095241.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

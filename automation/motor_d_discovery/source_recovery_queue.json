@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-12T00:46:36.183296-03:00",
+  "source_scan_date": "2026-12-12T02:48:37.398739-03:00",
   "registered_total": 205,
-  "total_pending": 85,
+  "total_pending": 89,
   "group_counts": {
-    "failed_public_source": 12,
+    "failed_public_source": 16,
     "partial_index": 2,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -15,51 +15,51 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 25,
+      "pending": 31,
       "high_priority": 5
     },
     "Collipulli": {
-      "pending": 16,
+      "pending": 19,
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 15,
+      "pending": 17,
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 16,
+      "pending": 18,
       "high_priority": 5
     },
     "Purén": {
-      "pending": 16,
+      "pending": 18,
       "high_priority": 5
     },
     "Renaico": {
-      "pending": 17,
+      "pending": 18,
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 17,
+      "pending": 18,
       "high_priority": 5
     },
     "Victoria": {
-      "pending": 17,
+      "pending": 20,
       "high_priority": 5
     },
     "Mulchén": {
-      "pending": 16,
+      "pending": 18,
       "high_priority": 6
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 18,
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 17,
+      "pending": 20,
       "high_priority": 5
     }
   },
@@ -218,11 +218,47 @@
       "recovered": false
     },
     {
-      "id": "0f4e53d2dc697db34210",
-      "name": "Portal LinkedIn · Traiguén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "id": "12c6492363d98c60befd",
+      "name": "SERFONAC · ofertas del empleador",
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/ofertas",
       "communes": [
-        "Traiguén"
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 4,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "0e6e60449c91453344aa",
+      "name": "Brayben · ofertas de empresa de servicios transitorios",
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/ofertas",
+      "communes": [
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -271,9 +307,53 @@
       "recovered": false
     },
     {
+      "id": "2c349ab327d03b2c8a2e",
+      "name": "Auditoría Hospital de Angol - bolsa de trabajo",
+      "url": "https://hospitalangol.cl/enlaces/",
+      "communes": [
+        "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "2db7cead27ca4db9aa82",
+      "name": "Brayben · mapa de ofertas del empleador",
+      "url": "https://portal.chiletrabajos.cl/empresa/brayben/rss.xml",
+      "communes": [
+        "Nacimiento",
+        "Mulchén",
+        "Collipulli"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "33d40f93bf9432db64cd",
       "name": "Inventario M08",
       "url": "https://noticias.angol.cl/index.php/noticias",
+      "communes": [
+        "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "41ee43e2357d46fe9d44",
+      "name": "Portal LinkedIn · Angol",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
       "communes": [
         "Angol"
       ],
@@ -310,6 +390,20 @@
       "recovered": false
     },
     {
+      "id": "57486d0f6b5ff6d11e2f",
+      "name": "Hospital Angol concursos",
+      "url": "https://hospitalangol.cl/concursos/",
+      "communes": [
+        "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "8116faf5be99996dde3b",
       "name": "Auditoría Empleos Públicos - convocatoria individual",
       "url": "https://empleospublicos.cl/pub/convocatorias/avisotrabajoficha.aspx?i=143787",
@@ -335,9 +429,9 @@
       "recovered": false
     },
     {
-      "id": "a44b7e6bb56349159931",
-      "name": "Falabella · empleos oficiales",
-      "url": "https://muevete.falabella.com/",
+      "id": "90ed7065a3d5398edd54",
+      "name": "Hospital Angol estado postulaciones",
+      "url": "https://hospitalangol.cl/estado/postulacion/",
       "communes": [
         "Angol"
       ],
@@ -349,39 +443,11 @@
       "recovered": false
     },
     {
-      "id": "ac864a211d99933b8ef1",
-      "name": "Portal LinkedIn · Lumaco",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "id": "a44b7e6bb56349159931",
+      "name": "Falabella · empleos oficiales",
+      "url": "https://muevete.falabella.com/",
       "communes": [
-        "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "b66fcc53a9a46d116825",
-      "name": "Portal LinkedIn · Renaico",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Renaico"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "b6fdcc3d375d283f4f7b",
-      "name": "Portal LinkedIn · Mulchén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Mulchén"
+        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -421,6 +487,20 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "d0dff4fb4776a3a53f1e",
+      "name": "Portal LinkedIn · Victoria",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Victoria"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

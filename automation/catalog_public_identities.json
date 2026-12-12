@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-12T02:27:19+00:00",
+  "generated_at": "2026-12-12T10:16:03+00:00",
   "complete": true,
   "totalItemsReported": 241,
   "jobIdentityCount": 239,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 101,
   "outside12CommuneScopeCount": 138,
   "pagesChecked": 12,
-  "fingerprint": "c39f963b6df88eba06b434cc7c7553f36f03c6d645fba2e335353cd5a04a5648",
+  "fingerprint": "63a58cdf66f01f29d672b24496493fceb3595885986fea94953dec183a7b5327",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -320,17 +320,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-social-y-psicologo-prm-cunco-y-temuco-araucania-3889333",
       "urlHashSha256": "282dc2cec1c16ae0ee72c4f3eefa8fc12d8c94a857d9a0f570264ad18907884a"
-    },
-    {
-      "id": "79b81cf7-7c2a-4409-aad9-3be7a78260f6",
-      "title": "Conductor",
-      "company": "-",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
-      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "7b562eed-a606-49ea-ba30-c5336796f079",
@@ -2115,6 +2104,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/relator-prevencionista-de-riesgos-temuco-3215730",
       "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
+    },
+    {
+      "id": "free-bb02698f8acd323951c80f85ba73a050ec1dcb61",
+      "title": "Conductor",
+      "company": "-",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-3904934",
+      "urlHashSha256": "78bd794104f05a2c3065bc68d33c0c874321c22b0117ea4d95ad7c6295e9f045"
     },
     {
       "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",

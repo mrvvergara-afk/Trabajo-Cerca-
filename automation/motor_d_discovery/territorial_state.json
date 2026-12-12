@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-12T00:45:05.024454-03:00",
+  "last_run": "2026-12-12T00:46:36.183296-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14112,6 +14112,12 @@
       "first_seen": "2026-12-11T23:26:18.451460-03:00",
       "url": "https://radioviaducto.cl/2026/12/11/una-inyeccion-al-futuro-tecnico-profesional-complejo-educacional-collipulli-renovara-sus-talleres-con-historica-inversion-de-125-millones/",
       "source": "Radio Viaducto",
+      "commune": null
+    },
+    "607782f8a7f4f6383b57": {
+      "first_seen": "2026-12-12T00:46:36.183296-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-3947337",
+      "source": "Motor A · ficha original a verificar",
       "commune": null
     }
   }

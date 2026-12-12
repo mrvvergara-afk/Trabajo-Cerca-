@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T12:07:44.945833+00:00",
-  "items_total": 12,
+  "updated_at": "2026-12-12T03:46:15.966948+00:00",
+  "items_total": 13,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-11T12:07:44.945833+00:00",
+      "last_checked_at": "2026-12-12T03:46:15.966948+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,23 @@
       "date_source_hint": "2026-12-10 16:02:10",
       "deadline_hint": "2027-02-23T16:02:10",
       "first_discovered_at": "2026-12-10T23:01:02.953264+00:00",
-      "last_checked_at": "2026-12-11T12:07:44.945833+00:00",
+      "last_checked_at": "2026-12-12T03:46:15.966948+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_607782f8a7f4f6383b57",
+      "url": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-3947337",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Lumaco",
+      "title_hint": "Prevencionista de Riesgos - Temuco | Chiletrabajos",
+      "date_source_hint": "2026-12-11 09:19:54",
+      "deadline_hint": "2027-02-24T09:19:54",
+      "first_discovered_at": "2026-12-12T03:46:15.966948+00:00",
+      "last_checked_at": "2026-12-12T03:46:15.966948+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -218,12 +234,12 @@
     }
   ],
   "metrics": {
-    "added": 15,
-    "updated": 3,
+    "added": 17,
+    "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 15,
+    "published_reconciled": 16,
     "territory_mismatch": 5
   }
 }

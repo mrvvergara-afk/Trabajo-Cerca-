@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-11T14:37:29.065698-03:00",
+  "last_run": "2026-12-11T23:26:18.451460-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14088,6 +14088,30 @@
       "first_seen": "2026-12-11T14:37:29.065698-03:00",
       "url": "https://traiguencity.cl/daem-de-traiguen-abre-convocatoria-para-contratar-docente-de-filosofia/",
       "source": "Inventario P01",
+      "commune": null
+    },
+    "8466351a71f078789eae": {
+      "first_seen": "2026-12-11T23:26:18.451460-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asesor-a-prevencion-de-riesgos-prevencionista-de-riesgo-para-proyecto-ferroviario-3095234.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c91a3c54ac1128f35391": {
+      "first_seen": "2026-12-11T23:26:18.451460-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-aseo-part-time-martes-y-jueves-san-pedro-de-la-paz-20000-liquidos-por-dia-3095230.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f61e64e3b06c44e77bd6": {
+      "first_seen": "2026-12-11T23:26:18.451460-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/aux-de-aseo-para-bomba-de-bencina-lunes-a-sabado-temuco-vilcun-turnos-fijos-tarde-lunes-a-sabado-3095222.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e3ee0f8bcc159b6846ed": {
+      "first_seen": "2026-12-11T23:26:18.451460-03:00",
+      "url": "https://radioviaducto.cl/2026/12/11/una-inyeccion-al-futuro-tecnico-profesional-complejo-educacional-collipulli-renovara-sus-talleres-con-historica-inversion-de-125-millones/",
+      "source": "Radio Viaducto",
       "commune": null
     }
   }

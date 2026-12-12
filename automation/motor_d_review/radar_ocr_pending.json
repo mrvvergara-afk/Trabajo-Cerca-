@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-11T11:34:33.420280+00:00",
+  "updated_at": "2026-12-12T02:35:54.506882+00:00",
   "items_total": 32,
   "pending_total": 32,
   "publication_enabled": false,
@@ -22,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d1a6abd43fa42629c3433dd41626eff8d253dae0f60197f1c9bde9414391f693",
+      "document_sha256": "af5865507010be0c73b5813b1368b407aaf203bdc9d9995597d96074a9368a33",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-10",
+      "date_discovered": "2026-12-11",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "review_signature": null
     },
     {
@@ -621,10 +621,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "32fff2a1ff9f708e35629fbe105308f0131cf507ca77712da55f06a89bc14f33",
+      "document_sha256": "a4e05987e0d718f8ac7cea250dc76c4b4f804b2d3861c99ec4e179bb05c876bc",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-09",
+      "date_discovered": "2026-12-11",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -633,7 +633,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "review_signature": null
     },
     {

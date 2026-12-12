@@ -1,0 +1,6 @@
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -1893,3 +1893,2 @@
+                           <small style={{whiteSpace:'normal'}}>Publicada · {publicDate(item)}</small>
+-                          {item.kind==='job_offer' && <small style={{whiteSpace:'normal'}}>En la app · {shortDate(item.firstPublishedAt || '') || 'Sin fecha'}</small>}
+                           <b>{publicSourceLabel(item.source)}</b>

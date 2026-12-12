@@ -2,7 +2,7 @@
   "schema_version": 1,
   "approval": "approved_for_publication",
   "producer": "motor_d_cmpc_browser",
-  "batch_id": "motor-d-cmpc-c62d75b34b94a77d",
+  "batch_id": "motor-d-cmpc-e81270f6f469490c",
   "offers": [
     {
       "id_fuente": "cmpc_19458",
@@ -42,7 +42,7 @@
     },
     {
       "id_fuente": "cmpc_19427",
-      "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
+      "cargo": "Maestro Mantención - Mininco, Planta Plywood",
       "empresa": "CMPC",
       "comunas": [
         "Collipulli"

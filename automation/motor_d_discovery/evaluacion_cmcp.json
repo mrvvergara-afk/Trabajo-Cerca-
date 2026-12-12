@@ -38,7 +38,7 @@
     },
     {
       "id_fuente": "cmpc_19427",
-      "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
+      "cargo": "Maestro Mantención - Mininco, Planta Plywood",
       "empresa": "CMPC",
       "comunas": [
         "Collipulli"
@@ -62,6 +62,14 @@
     }
   ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19707?c=cmpc",
+      "title": "AUXILIAR MAQUINAS VARIAS - Buin",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
       "title": "Subgerente Compras",
@@ -88,7 +96,7 @@
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
-      "title": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
+      "title": "CONSULTOR APRENDIZAJE Y DESARROLLO",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -136,14 +144,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
-      "title": "ABOGADO COMPLIANCE",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
       "title": "Supervisor/a Mantenimiento de Servicios Externos - Puente Alto",
       "workplaces": [],
@@ -162,14 +162,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
       "title": "DATA & INFORMATION GOVERNANCE SPECIALIST",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
-      "title": "ANALISTA GESTION CALIDAD",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -222,6 +214,15 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
       "title": "Conductor/a de autoelevador",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
+      "title": "Coordinador de Soporte Técnico SAP",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed",

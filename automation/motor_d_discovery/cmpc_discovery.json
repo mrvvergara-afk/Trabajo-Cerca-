@@ -1,9 +1,14 @@
 {
   "fuente": "CMPC Cornerstone",
-  "checked_at": "2026-12-11T02:52:23.118196+00:00",
+  "checked_at": "2026-12-12T02:49:30.839582+00:00",
   "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "state": "individual_links_found",
   "individual_urls": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19707?c=cmpc",
+      "cargo": "AUXILIAR MAQUINAS VARIAS - Buin",
+      "evidencia_tarjeta": "AUXILIAR MAQUINAS VARIAS - Buin\n\nBuin, Metropolitana, Chile\n\n11/12/2026"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
       "cargo": "Subgerente Compras",
@@ -21,8 +26,8 @@
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
-      "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
-      "evidencia_tarjeta": "ESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026"
+      "cargo": "CONSULTOR APRENDIZAJE Y DESARROLLO",
+      "evidencia_tarjeta": "CONSULTOR APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
@@ -55,11 +60,6 @@
       "evidencia_tarjeta": "Analista de Bodegas de Despacho\n\nLos Oivos, Lima, Perú\n\n03/12/2026"
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
-      "cargo": "ABOGADO COMPLIANCE",
-      "evidencia_tarjeta": "ABOGADO COMPLIANCE\n\nSantiago, Metropolitana, Chile\n\n02/12/2026"
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
       "cargo": "Jefe/a Unidad Mantención",
       "evidencia_tarjeta": "Jefe/a Unidad Mantención\n\nNacimiento, Bio Bio, Chile\n\n02/12/2026"
@@ -81,18 +81,13 @@
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
-      "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
-      "evidencia_tarjeta": "Analista de Vibraciones - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026"
+      "cargo": "Maestro Mantención - Mininco, Planta Plywood",
+      "evidencia_tarjeta": "Maestro Mantención - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
       "cargo": "DATA & INFORMATION GOVERNANCE SPECIALIST",
       "evidencia_tarjeta": "DATA & INFORMATION GOVERNANCE SPECIALIST\n\nSantiago, Metropolitana, Chile\n\n16/11/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
-      "cargo": "ANALISTA GESTION CALIDAD",
-      "evidencia_tarjeta": "ANALISTA GESTION CALIDAD\n\nTLAJOMULCO, JALISCO, México\n\n19/10/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
@@ -128,13 +123,28 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
       "cargo": "Conductor/a de autoelevador",
       "evidencia_tarjeta": "Conductor/a de autoelevador\n\nZarate, BUENOS AIRES, Argentina\n\n13/01/2022"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
+      "cargo": "Coordinador de Soporte Técnico SAP",
+      "evidencia_tarjeta": "Coordinador de Soporte Técnico SAP\n\nMONTERREY 1, NUEVO LEÓN, México\n\n24/11/2021"
     }
   ],
   "errors": [],
   "final_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "title": "Vacantes actuales - cmpc",
-  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (19)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nJalisco (4)\nRegion Del Biobio (4)\nRegion Metropolitana (4)\nBio Bio (3)\nMetropolitana (3)\nRegión De La Araucanía (3)\nBuenos Aires (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegión De Los Ríos (1)\nCiudad\nSantiago (6)\nLos Angeles (4)\nTlajomulco (4)\nCollipulli (3)\nZarate (2)\nCollipullli (1)\nCoronel (1)\nLaja (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nPuente Alto (1)\nSan Andres Cholula, Puebla (1)\nValdivia (1)\nFecha colocada\nDentro de 3 días (8)\nDentro de 7 días (9)\nDentro de 15 días (12)\nDentro de 30 días (17)\nCualquier momento (36)\nUnidad de Negocio\nCMPC Celulosa (11)\nCMPC BioPackaging (4)\nSoftys (15)\nEmpresas CMPC (6)\nVacantes actuales\n\nSubgerente Compras\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nSupervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026\n\nINGENIERO PLANIFICACION SR\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026\n\nAnalista de P",
+  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (19)\nMéxico (8)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nRegion Del Biobio (4)\nRegion Metropolitana (4)\nBio Bio (3)\nJalisco (3)\nMetropolitana (3)\nRegión De La Araucanía (3)\nBuenos Aires (2)\nAraucanía (1)\nLima (1)\nNuevo León (1)\nPuebla (1)\nRegión De Los Ríos (1)\nCiudad\nSantiago (5)\nLos Angeles (4)\nCollipulli (3)\nTlajomulco (3)\nZarate (2)\nBuin (1)\nCollipullli (1)\nCoronel (1)\nLaja (1)\nLos Oivos (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nNacimiento (1)\nPuente Alto (1)\nSan Andres Cholula, Puebla (1)\nValdivia (1)\nFecha colocada\nDentro de 3 días (4)\nDentro de 7 días (10)\nDentro de 15 días (12)\nDentro de 30 días (17)\nCualquier momento (35)\nUnidad de Negocio\nCMPC Celulosa (11)\nCMPC BioPackaging (4)\nSoftys (15)\nEmpresas CMPC (5)\nVacantes actuales\n\nAUXILIAR MAQUINAS VARIAS - Buin\n\nBuin, Metropolitana, Chile\n\n11/12/2026\n\nSubgerente Compras\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nSupervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026\n\nINGENIERO PLANIFICACION SR\n\nSantiago, REGION METROPOLITANA, Chile\n\n10/12/2026\n\nCONSULTOR APRENDIZAJ",
   "individual_details": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19707?c=cmpc",
+      "cargo": "AUXILIAR MAQUINAS VARIAS - Buin",
+      "evidencia_tarjeta": "AUXILIAR MAQUINAS VARIAS - Buin\n\nBuin, Metropolitana, Chile\n\n11/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAUXILIAR MAQUINAS VARIAS - Buin\nBuin, Metropolitana, Chile\n|\nreq19707\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nApoyar de manera segura, versátil y comprometida la continuidad operacional en las líneas de Piezas Interiores, Esquineros y Maquila, asistiendo a los maquinistas en equipos y ejecutando faenas manuales según los requerimientos de los clientes. Todo bajo un estricto apego a las normas de seguridad y salud ocupacional, calidad e inocuidad de la planta, cuidando siempre tu integridad y la de tu equipo para lograr entregas confiables y de excelencia.\n\nPriorizar la seguridad: aplicar protocolos preventivos, autocuidado y uso correcto de EPP en cada turno.\nSer polifuncional: rotar entre conversión, esquineros y maquila con una visión integral del proceso.\nAprender de maquinaria: trabajar junto a maquinistas y conocer el funcionamiento de distintos equipos.\nDominar normas clave: capacitarte en estándares como BRCGS y buenas prácticas de planta.\nCrecer internamente: construir base técnica y operativa para proyectarte hacia nuevos desafíos.\n\nFormación: Educación Media completa\n\nExperiencia: Mínimo 2 años en plantas industriales.\n\nComputación: Basico\n\nContrato: plazo fijo\nUbicación: Buin\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 2319,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-12T02:49:39.783242+00:00"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19763?c=cmpc",
       "cargo": "Subgerente Compras",
@@ -143,7 +153,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5355,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:32.569634+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:40.988418+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
@@ -153,7 +163,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3722,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:34.677087+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:42.464177+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19692?c=cmpc",
@@ -163,17 +173,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 3236,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:36.452231+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:43.869618+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19726?c=cmpc",
-      "cargo": "ESPECIALISTA APRENDIZAJE Y DESARROLLO",
-      "evidencia_tarjeta": "ESPECIALISTA APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nESPECIALISTA APRENDIZAJE Y DESARROLLO\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19726\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nDiseñar, gobernar, implementar y evaluar estrategias y soluciones globales de desarrollo de talento y liderazgo, alineadas con la estrategia, cultura y desafíos del negocio de CMPC, articulando liderazgo, HiPos, PDI, desempeño, sucesión y capacidades organizacionales; asegurando coherencia entre geografías, transferencia al trabajo, experiencia de aprendizaje e impacto sostenible.\n\n \n\nDiagnosticar y priorizar necesidades de desarrollo de talento y liderazgo a partir de la estrategia, datos de talento y desempeño, 9Box, sucesión, assessments, feedback y necesidades de negocios, geografías y distintos niveles de liderazgo.\nDiseñar, evolucionar y gobernar arquitecturas, journeys, programas y experiencias para líderes, HiPos y talentos, aplicando principios 70-20-10 y conectando aprendizaje formal, social, coaching/mentoring y experiencias en el trabajo.\nLiderar la implementación y el escalamiento de soluciones globales en articulación con líderes, People Partners/HRBPs, P&O, Excelencia, facilitadores y proveedores, definiendo gobernanza, roles, roadmap, estándares y criterios de adaptación local.\nIntegrar PDI, coaching, mentoring, assessment, feedback y experiencias on-the-job como mecanismos estructurales de desarrollo, definiendo cuándo, para quién y con qué propósito se utilizan.\nDefinir y acompañar métricas de efectividad, transferencia e impacto, combinando participación, experiencia/NPS, aplicación, evolución de capacidades, avance de PDI y, cuando exista relación demostrable, indicadores de talento, sucesión y desempeño. \nConectar las soluciones de desarrollo con los procesos de talento — PDI, desempeño, 9Box/HiPos y sucesión — asegurando una experiencia integrada de desarrollo.\nGestionar estratégicamente el ecosistema de partners y proveedores, desde briefing y criterios de selección hasta calidad, alcance, costos, entregables y aprendizaje para CMPC.\nActuar como referente técnico del COE, influenciando stakeholders sin autoridad formal, facilitando decisiones, tensionando supuestos con evidencia y promoviendo alineamiento entre áreas, países y negocios.\n\n\n\nFormación: Psicología, Administración, Recursos Humanos, Educación, Ingeniería o áreas afines.\nConocimiento específico: Especialización en Desarrollo de Liderazgo, Desarrollo Organizacional, Gestión de Talento, Learning & Development, Coaching o Educación Corporativa. Certificaciones/metodologías de assessment, gestión del cambio o diseño de aprendizaje.\nExperiencia: Mínimo 5 años de experiencia en diseño, arquitectura, implementación y evaluación de estrategias/programas de liderazgo, talento o aprendizaje; diagnóstico de necesidades; gestión de stakeholders y proveedores; uso de datos de talento; y actuación en entornos matriciales. Experiencia con múltiples niveles de liderazgo, geografías y contextos multiculturales.\n\n \n\nContrato: Indefinido. Híbrido 4x1. \nUbicación: Corporativo Santiago. \n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "cargo": "CONSULTOR APRENDIZAJE Y DESARROLLO",
+      "evidencia_tarjeta": "CONSULTOR APRENDIZAJE Y DESARROLLO\n\nSantiago, REGION METROPOLITANA, Chile\n\n09/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nCONSULTOR APRENDIZAJE Y DESARROLLO\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19726\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nDiseñar, gobernar, implementar y evaluar estrategias y soluciones globales de desarrollo de talento y liderazgo, alineadas con la estrategia, cultura y desafíos del negocio de CMPC, articulando liderazgo, HiPos, PDI, desempeño, sucesión y capacidades organizacionales; asegurando coherencia entre geografías, transferencia al trabajo, experiencia de aprendizaje e impacto sostenible.\n\n \n\nDiagnosticar y priorizar necesidades de desarrollo de talento y liderazgo a partir de la estrategia, datos de talento y desempeño, 9Box, sucesión, assessments, feedback y necesidades de negocios, geografías y distintos niveles de liderazgo.\nDiseñar, evolucionar y gobernar arquitecturas, journeys, programas y experiencias para líderes, HiPos y talentos, aplicando principios 70-20-10 y conectando aprendizaje formal, social, coaching/mentoring y experiencias en el trabajo.\nLiderar la implementación y el escalamiento de soluciones globales en articulación con líderes, People Partners/HRBPs, P&O, Excelencia, facilitadores y proveedores, definiendo gobernanza, roles, roadmap, estándares y criterios de adaptación local.\nIntegrar PDI, coaching, mentoring, assessment, feedback y experiencias on-the-job como mecanismos estructurales de desarrollo, definiendo cuándo, para quién y con qué propósito se utilizan.\nDefinir y acompañar métricas de efectividad, transferencia e impacto, combinando participación, experiencia/NPS, aplicación, evolución de capacidades, avance de PDI y, cuando exista relación demostrable, indicadores de talento, sucesión y desempeño. \nConectar las soluciones de desarrollo con los procesos de talento — PDI, desempeño, 9Box/HiPos y sucesión — asegurando una experiencia integrada de desarrollo.\nGestionar estratégicamente el ecosistema de partners y proveedores, desde briefing y criterios de selección hasta calidad, alcance, costos, entregables y aprendizaje para CMPC.\nActuar como referente técnico del COE, influenciando stakeholders sin autoridad formal, facilitando decisiones, tensionando supuestos con evidencia y promoviendo alineamiento entre áreas, países y negocios.\n\n\n\nFormación: Psicología, Administración, Recursos Humanos, Educación, Ingeniería o áreas afines.\nConocimiento específico: Especialización en Desarrollo de Liderazgo, Desarrollo Organizacional, Gestión de Talento, Learning & Development, Coaching o Educación Corporativa. Certificaciones/metodologías de assessment, gestión del cambio o diseño de aprendizaje.\nExperiencia: Mínimo 5 años de experiencia en diseño, arquitectura, implementación y evaluación de estrategias/programas de liderazgo, talento o aprendizaje; diagnóstico de necesidades; gestión de stakeholders y proveedores; uso de datos de talento; y actuación en entornos matriciales. Experiencia con múltiples niveles de liderazgo, geografías y contextos multiculturales.\n\n \n\nContrato: Indefinido. Híbrido 4x1. \nUbicación: Corporativo Santiago. \n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
       "ficha_accessible": true,
-      "ficha_content_length": 4144,
+      "ficha_content_length": 4141,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:38.179516+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:45.215898+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
@@ -183,7 +193,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3184,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:40.271539+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:46.632688+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19669?c=cmpc",
@@ -193,7 +203,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3183,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:41.917364+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:47.907928+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
@@ -203,7 +213,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2638,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:43.484838+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:49.389572+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
@@ -213,7 +223,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4833,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:45.140501+00:00"
+      "ficha_checked_at": "2026-12-12T02:49:50.553531+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
@@ -223,7 +233,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 2792,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-11T02:52:57.318102+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:02.698955+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19733?c=cmpc",
@@ -233,17 +243,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2787,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:52:58.954116+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19490?c=cmpc",
-      "cargo": "ABOGADO COMPLIANCE",
-      "evidencia_tarjeta": "ABOGADO COMPLIANCE\n\nSantiago, Metropolitana, Chile\n\n02/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nABOGADO COMPLIANCE\nSantiago, Metropolitana, Chile\n|\nreq19490\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nProporcionar soporte jurídico al Programa de Integridad / Modelo de Prevención de Delitos, analizando normas locales e integrándolas en los estándares y prácticas corporativos.\n\nMonitoreo y análisis de leyes y regulaciones locales (ley N°20.393 y relacionadas).\nApoyo en gestión de riesgos de cumplimiento.\nApoyo en investigaciones internas.\nApoyo en entrenamientos y difusión en materias de integridad y Compliance.\n\nFormación: Título universitario de Abogado/a.\n\n                    Deseable diplomados, cursos y/o certificaciones en materias de Compliance.\n\nConocimiento específico: Expertise en normativa y estándares internacionales en materias de Compliance.\n\nExperiencia: 1-3 años de experiencia laboral en roles similares.\n\nComputación: Word, Excel, Power Point, herramientas IA.\n\nContrato: Indefinido\n\nUbicación: Edificio Corporativo Agustinas, Santiago.\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2079,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:00.530346+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:03.991623+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
@@ -253,7 +253,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5250,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:02.294461+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:05.322730+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
@@ -263,7 +263,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3458,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:03.806259+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:06.534312+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19359?c=cmpc",
@@ -273,7 +273,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2159,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:05.932764+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:07.850266+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
@@ -283,17 +283,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 3990,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:07.476146+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:09.003726+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
-      "cargo": "Analista de Vibraciones - Mininco, Planta Plywood",
-      "evidencia_tarjeta": "Analista de Vibraciones - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAnalista de Vibraciones - Mininco, Planta Plywood\nCollipullli, Araucanía, Chile\n|\nreq19427\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEl cargo está orientado a el monitoreo de condición equipos mecánicos y ensayos no \ndestructivos, en instalaciones de CMPC Maderas. Confección de Informes de resultados del \nmonitoreo y retroalimentación al equipo de mantención orientado a evitar fallos inesperados \nen las maquinas industriales. Manejo de equipos y software asociados a las labores propias \ndel cargo. \n\n1.- Mediciones de vibraciones equipos industriales \n2.- Medición con equipo termográfico. \n3.- Medición de tintas penetrantes. \n4.- Medición de ultrasonido. \n5.- Análisis e interpretación de resultados \n6.- Retroalimentación de resultados a planificadores de mantención y equipo mantención en \ngeneral. \n7.- Trabajar en dar cumplimiento y mejorar el plan de monitorio de condiciones en planta. \n8.- Generación de avisos en SAP PM. \n\nFormación: Técnico nivel superior o Ing. Mecánica, Ing. en Mantenimiento Industrial o afín\nExperiencia: 2 años de experiencia en cargos similares.\nConocimiento específico: Certificaciones: Analista de vibraciones nivel 1 o 2 por normativa ISO 18436-2 (ASNT SNT\u0002TC-1A). Conocimiento en el Sistema de Gestión de la SST (ISO 45001), política, identificación de peligros y evaluación de riesgos en materias de SST, termografía nivel 1 (ISO 18436-7), ultrasonido, tintas penetrantes. Conocimiento de mecánica general y procesos industriales. Análisis de fallas para generar reportes.\nComputación: Deseable Sap PM\n\nContrato: Indefinido\nUbicación: Mininco, Planta Plywood\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "cargo": "Maestro Mantención - Mininco, Planta Plywood",
+      "evidencia_tarjeta": "Maestro Mantención - Mininco, Planta Plywood\n\nCollipullli, Araucanía, Chile\n\n18/11/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nMaestro Mantención - Mininco, Planta Plywood\nCollipullli, Araucanía, Chile\n|\nreq19427\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEl cargo está orientado a el monitoreo de condición equipos mecánicos y ensayos no \ndestructivos, en instalaciones de CMPC Maderas. Confección de Informes de resultados del \nmonitoreo y retroalimentación al equipo de mantención orientado a evitar fallos inesperados \nen las maquinas industriales. Manejo de equipos y software asociados a las labores propias \ndel cargo. \n\n1.- Mediciones de vibraciones equipos industriales \n2.- Medición con equipo termográfico. \n3.- Medición de tintas penetrantes. \n4.- Medición de ultrasonido. \n5.- Análisis e interpretación de resultados \n6.- Retroalimentación de resultados a planificadores de mantención y equipo mantención en \ngeneral. \n7.- Trabajar en dar cumplimiento y mejorar el plan de monitorio de condiciones en planta. \n8.- Generación de avisos en SAP PM. \n\nFormación: Técnico nivel superior o Ing. Mecánica, Ing. en Mantenimiento Industrial o afín\nExperiencia: 2 años de experiencia en cargos similares.\nConocimiento específico: Certificaciones: Analista de vibraciones nivel 1 o 2 por normativa ISO 18436-2 (ASNT SNT\u0002TC-1A). Conocimiento en el Sistema de Gestión de la SST (ISO 45001), política, identificación de peligros y evaluación de riesgos en materias de SST, termografía nivel 1 (ISO 18436-7), ultrasonido, tintas penetrantes. Conocimiento de mecánica general y procesos industriales. Análisis de fallas para generar reportes.\nComputación: Deseable Sap PM\n\nContrato: Indefinido\nUbicación: Mininco, Planta Plywood\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
       "ficha_accessible": true,
-      "ficha_content_length": 2714,
+      "ficha_content_length": 2709,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:09.047254+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:10.228759+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19342?c=cmpc",
@@ -303,17 +303,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4982,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:10.667133+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19185?c=cmpc",
-      "cargo": "ANALISTA GESTION CALIDAD",
-      "evidencia_tarjeta": "ANALISTA GESTION CALIDAD\n\nTLAJOMULCO, JALISCO, México\n\n19/10/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nANALISTA GESTION CALIDAD\nTLAJOMULCO, JALISCO, México\n|\nreq19185\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nAsegurar la estandarización, mantenimiento y mejora continua del Sistema Integral de Gestión (SIG) en la totalidad de los procesos Operativos y Administrativos garanntizando el estricto cumplimiento de ISO 9001 e ISO 22000 mediante auditorias sistemáticas y control documental global para salvaguardar la calidad e inocuidad en cada una de las etapas de valor.\n\n\n\n\nEstablecer la standarización de los procesos\nGarantizar el cumplimiento unifficado de las normas ISO 9001 Y 22000\n\nFormación: Ingeniero Industrial, Químico, QFB ó carrera afin.\n\nConocimiento específico: Dominio e interpretación de las norma ISO 9001, ISO 19011, ISO 22000. FSSC 22000, Sistema HACCP.\n\nExperiencia: Experiiencia mínima de 3 años en implementacion de Sistemas de Calidad e Inocuidad.\n\nComputación: Excel Avanzado, Manejo de MRP\n\n\n\n\nContrato: Indefinido \nUbicación: Guafdalajara a\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2076,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:12.357207+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:11.450568+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
@@ -323,7 +313,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2485,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:14.044670+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:12.851604+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
@@ -333,7 +323,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5754,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:15.628842+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:14.071106+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18723?c=cmpc",
@@ -343,7 +333,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4040,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:17.246407+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:15.306632+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
@@ -353,7 +343,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2781,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:18.943068+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:16.569294+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/13847?c=cmpc",
@@ -363,7 +353,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2259,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:20.477010+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:17.658830+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3524?c=cmpc",
@@ -373,7 +363,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2815,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:21.990675+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:18.803674+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3523?c=cmpc",
@@ -383,7 +373,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 1943,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-11T02:53:23.532923+00:00"
+      "ficha_checked_at": "2026-12-12T02:50:19.887120+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3245?c=cmpc",
+      "cargo": "Coordinador de Soporte Técnico SAP",
+      "evidencia_tarjeta": "Coordinador de Soporte Técnico SAP\n\nMONTERREY 1, NUEVO LEÓN, México\n\n24/11/2021",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nCoordinador de Soporte Técnico SAP\nMONTERREY 1, NUEVO LEÓN, México\n|\nreq3245\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nEn Softys nos apasiona la innovación y trabajamos diariamente en desarrollar marcas que entreguen el mejor cuidado que las personas necesitan en su día a día en cada etapa de sus vidas. Con presencia en 8 países de Latinoamérica, nuestras líneas de negocios son Tissue, Personal Care y Away From Home.\n\nBuscamos inspirar a todos nuestros colaboradores a vivir el propósito Softys y también nos encontramos en la búsqueda de nuestro/a próximo/a Coordinador de Soporte Técnico SAP para nuestra Departamento de Sistemas.\n\nSoftys es una empresa CMPC\n\nMisión del cargo:\n\nProveer soporte técnico de primer nivel/contacto en incidencias y requerimientos relacionados con la operación del ERP SAP, gestionando actividades para resolver de manera oportuna y efectiva.\n\n\nFunciones específicas:\n\nProveer soporte de primer nivel en la atención de requerimientos e incidencias relacionados con el ERP SAP.\nParticipar en proyectos relacionados con procesos, aplicaciones y transacciones basados en el ERP SAP.\nProporcionar servicio de consultoría a usuarios de la compañía de manera directa o en colaboración con el equipo de consultores de Corporativo, incluyendo tareas como procesos de prueba, documentación, capacitación, parametrización.\n\nRequisitos:\n\nLicenciatura o Ingeniería en Sistemas, Computación o TI. \nInglés intermedio / avanzado.\nExperiencia de al menos 3 años en atención a usuarios en requerimientos relacionados con el ambiente SAP. \n\nEn Softys fomentamos la inclusión laboral, indícanos si posees algún tipo de discapacidad para estar preparados para poder recibirte. Postula y sé parte de nuestra fibra.\n\n#LI-DNI\n\n \n\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 2036,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-12T02:50:21.009329+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-12T02:49:56.999466-03:00",
+  "source_scan_date": "2026-12-12T02:58:23.546182-03:00",
   "registered_total": 205,
   "total_pending": 90,
   "group_counts": {
@@ -15,23 +15,23 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 28,
+      "pending": 27,
       "high_priority": 5
     },
     "Collipulli": {
-      "pending": 20,
+      "pending": 19,
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 18,
-      "high_priority": 5
-    },
-    "Lumaco": {
       "pending": 17,
       "high_priority": 5
     },
+    "Lumaco": {
+      "pending": 18,
+      "high_priority": 5
+    },
     "Los Sauces": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 5
     },
     "Purén": {
@@ -39,11 +39,11 @@
       "high_priority": 5
     },
     "Renaico": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 5
     },
     "Victoria": {
@@ -51,15 +51,15 @@
       "high_priority": 5
     },
     "Mulchén": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 6
     },
     "Negrete": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 21,
+      "pending": 20,
       "high_priority": 5
     }
   },
@@ -268,6 +268,20 @@
       "recovered": false
     },
     {
+      "id": "0f4e53d2dc697db34210",
+      "name": "Portal LinkedIn · Traiguén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Traiguén"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "178f8b8a9c2565ee9c9a",
       "name": "Portal LinkedIn · Purén",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
@@ -321,20 +335,6 @@
       "recovered": false
     },
     {
-      "id": "2d62de66c62bb79d6e4c",
-      "name": "Portal LinkedIn · Nacimiento",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "2db7cead27ca4db9aa82",
       "name": "Brayben · mapa de ofertas del empleador",
       "url": "https://portal.chiletrabajos.cl/empresa/brayben/rss.xml",
@@ -365,34 +365,6 @@
       "recovered": false
     },
     {
-      "id": "361f692c40d13907f684",
-      "name": "Portal LinkedIn · Ercilla",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Ercilla"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "41ee43e2357d46fe9d44",
-      "name": "Portal LinkedIn · Angol",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "4330eac222635c780d2a",
       "name": "CMPC empleo",
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
@@ -409,34 +381,6 @@
         "Victoria",
         "Mulchén",
         "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "5bc54af1a733786aeb73",
-      "name": "Portal LinkedIn · Los Sauces",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Los Sauces"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "790f1e381e46e12ce81f",
-      "name": "Portal LinkedIn · Collipulli",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Collipulli"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -476,6 +420,62 @@
       "url": "https://muevete.falabella.com/",
       "communes": [
         "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Negrete"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "ac864a211d99933b8ef1",
+      "name": "Portal LinkedIn · Lumaco",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Lumaco"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "b66fcc53a9a46d116825",
+      "name": "Portal LinkedIn · Renaico",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Renaico"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "b6fdcc3d375d283f4f7b",
+      "name": "Portal LinkedIn · Mulchén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Mulchén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

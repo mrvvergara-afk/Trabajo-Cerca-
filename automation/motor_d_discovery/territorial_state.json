@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-13T07:03:39.494542-03:00",
+  "last_run": "2026-12-13T12:30:37.383518-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14135,6 +14135,12 @@
     "368a9658321c6dfa80b1": {
       "first_seen": "2026-12-13T01:20:47.069021-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotoras-de-perfumeria-tiendas-retail-los-ngeles-3095421.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3680d963c13badcaee38": {
+      "first_seen": "2026-12-13T12:30:37.383518-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ordenadores-de-carros-para-supermercado-en-concepcion-turnos-continuos-turnos-continuos-3095449.html",
       "source": "Inventario D04",
       "commune": null
     }

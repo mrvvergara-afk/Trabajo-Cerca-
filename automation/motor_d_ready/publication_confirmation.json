@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-12T16:08:18.595201+00:00",
+  "checked_at": "2026-12-13T06:31:21.588845+00:00",
   "feed_complete": true,
-  "feed_rows": 240,
+  "feed_rows": 245,
   "indexed_batches": 44,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 78,
-  "source_confirmed": 57,
+  "source_confirmed": 56,
   "semantic_only": 0,
-  "not_found": 16,
+  "not_found": 17,
   "expired_not_expected": 5,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
@@ -355,9 +355,9 @@
       "batch_id": "motor-d-20261124-856a91bbe43b97b057",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -537,6 +537,12 @@
       "id_fuente": "d_bf620420ab7734288092",
       "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
       "batch_id": "motor-d-20261123-41e88159a997af13d6",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_ac99dfccf73d73c896ac",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/encargado-de-administracion-y-operaciones-de-bases-3937782",
+      "batch_id": "motor-d-20261124-856a91bbe43b97b057",
       "status": "not_found_in_complete_feed"
     },
     {

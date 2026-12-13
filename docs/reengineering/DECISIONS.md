@@ -1,0 +1,1 @@
+AppDeploy muestra transacciones en chatgpt-direct-import.ts 318–320 y condiciones en free-public-sources.ts 531. Faltan paridad de módulos, límites y concurrencia de producción. SQLite 3.53.1 disponible para un único host local. No asumir disco compartido en AppDeploy.

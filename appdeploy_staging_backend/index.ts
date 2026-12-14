@@ -3164,6 +3164,30 @@ const consumeReviewedExchange=reviewedReceiver({
 const ADMIN_EMAILS = ['mrvvergara@gmail.com'];
 
 const applicationRouter = router({
+  'GET /api/admin/core-v2/metrics': [requireAuth(),requireAdminEmailAllowlist(ADMIN_EMAILS),async ({query})=>{
+    const window=String(query.window??'24h'), history=String(query.history??'0');
+    if(!['24h','48h','7d','30d','all'].includes(window)||!['0','1'].includes(history))
+      return error('Período inválido',400);
+    try {
+      const [origin,key]=await Promise.all([
+        secrets.readSecret('CORE_V2_METRICS_ORIGIN'),secrets.readSecret('CORE_V2_METRICS_TOKEN')
+      ]);
+      const url=new URL(origin);
+      if(url.protocol!=='https:'||url.origin!==origin||!key||key.length<32)throw Error('configuration');
+      url.pathname='/api/admin/core-v2/metrics';
+      url.search=new URLSearchParams({window,history}).toString();
+      const upstream=await fetch(url.toString(),{headers:{Authorization:'Bearer '+key},
+        redirect:'error',signal:AbortSignal.timeout(8000)});
+      if(!upstream.ok)throw Error('metrics');
+      const data=await upstream.json() as Record<string,unknown>;
+      if(data.schema!==2||data.window!==window||data.history!==(history==='1')||
+         typeof data.generated!=='number'||Math.abs(Date.now()-data.generated*1000)>120000||
+         !data.metrics||!Array.isArray(data.details))throw Error('contract');
+      const response=json(data);
+      response.headers={...response.headers,'Cache-Control':'private, no-store','Vary':'Authorization'};
+      return response;
+    }catch{return error('Indicadores Core V2 no disponibles',503);}
+  }],
   'GET /api/admin/gemini/status': [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS), async () => {
     const [row]=await db.get<Record<string,unknown>>('gemini_github_pull_status',['current'],{consistent:true});
     return json(row||{state:'not_yet_executed'});

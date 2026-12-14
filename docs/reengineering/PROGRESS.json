@@ -1,1 +1,1 @@
-{"stable":"7d4d7ea","completed":["P0","P1-local","P2-local","P3-readers","P4-copy","P5-contract","P7-replay"],"next":"P26"}
+{"base":"ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8","previous":"fc935a1","lab":["P0","P1","P2","P3","P4","P5","P6","P7","P8","P26"],"next":"P26.6-runtime","status":"NO-GO"}

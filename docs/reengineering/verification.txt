@@ -1,0 +1,100 @@
+test_25_backup (core_v2.test_acceptance.Acceptance.test_25_backup) ... ok
+test_26_cohort_catalog (core_v2.test_acceptance.Acceptance.test_26_cohort_catalog) ... ok
+test_26_no_double_count (core_v2.test_acceptance.Acceptance.test_26_no_double_count) ... ok
+test_authorized_inputs (core_v2.test_acceptance.Acceptance.test_authorized_inputs) ... ok
+test_duplicate_visible_identity_and_catalog_outage (core_v2.test_acceptance.Acceptance.test_duplicate_visible_identity_and_catalog_outage) ... ok
+test_native_alias_and_ambiguous_portal (core_v2.test_acceptance.Acceptance.test_native_alias_and_ambiguous_portal) ... ok
+test_private_api (core_v2.test_acceptance.Acceptance.test_private_api) ... ok
+test_quarantine_and_progress (core_v2.test_acceptance.Acceptance.test_quarantine_and_progress) ... ok
+test_replay_cannot_requeue_a_known_delivery (core_v2.test_acceptance.Acceptance.test_replay_cannot_requeue_a_known_delivery) ... ok
+test_review_conflicts (core_v2.test_acceptance.Acceptance.test_review_conflicts) ... ok
+test_01_02_identity (core_v2.test_core.Lab.test_01_02_identity) ... ok
+test_03_05_24_race_restart (core_v2.test_core.Lab.test_03_05_24_race_restart) ... ok
+test_04_rollback (core_v2.test_core.Lab.test_04_rollback) ... ok
+test_06_07_10_11_21_22_23 (core_v2.test_core.Lab.test_06_07_10_11_21_22_23) ... ok
+test_08_09_expiry (core_v2.test_core.Lab.test_08_09_expiry) ... ok
+test_17_18_incomplete (core_v2.test_core.Lab.test_17_18_incomplete) ... ok
+test_19_20_23_replay (core_v2.test_core.Lab.test_19_20_23_replay) ... ok
+test_12_13_14 (core_v2.test_readers.Readers.test_12_13_14) ... ok
+test_15_pdf (core_v2.test_readers.Readers.test_15_pdf) ... ok
+test_16_poster (core_v2.test_readers.Readers.test_16_poster) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.287s
+
+OK
+...................................
+----------------------------------------------------------------------
+Ran 35 tests in 0.102s
+
+OK
+(node:3022) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+appdeploy_staging/index.ts contract OK
+appdeploy_staging_backend/index.ts contract OK
+GEMINI_PROGRESS_CURSOR_TEST_PASS
+✔ appdeploy_staging/test_gemini_verify_scheduler.ts (45.118802ms)
+RECHECK_POLICY_TESTS_OK
+✔ appdeploy_staging/test_recheck_policy.ts (46.090305ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 97.196283
+
+  ../../tmp/tmp.ajpnZg6hjX/legacy.cjs  5.8kb
+
+⚡ Done in 2ms
+EXECUTIVE_KPI_CONTRACT_PASS 12
+
+  ../../tmp/tmp.ajpnZg6hjX/parse/appdeploy_staging_backend/index.js    309.3kb
+  ../../tmp/tmp.ajpnZg6hjX/parse/appdeploy_staging/index.js            308.4kb
+  ...jpnZg6hjX/parse/appdeploy_staging_ui/src/administrator-access.js   14.9kb
+  ...g6hjX/parse/appdeploy_staging_ui/src/executive-control-center.js    8.3kb
+
+⚡ Done in 24ms
+mirror {'absent': 227, 'source_only': 11, 'same_site': 71, 'territory': 1, 'ambiguous': 1}
+B expired 2
+B ocr 30
+CHATGPT evidence 9
+CHATGPT expired 1
+D evidence 244
+D expired 8
+GEMINI evidence 17
+observations 434
+integrity ok
+12b3c3f3cd3f3f5fe1009b06bedff18e21bc02d0416dbe20e93f40c0dbb99e66
+unique 311
+duplicates 123
+registered 205
+attempted 177
+useful 59
+blocked 66
+coverage 0.28780487804878047
+pending 300
+expired 11
+sufficient 26
+visible None
+conversion None
+unique 311
+duplicates 123
+registered 205
+attempted 177
+useful 59
+blocked 66
+coverage 0.28780487804878047
+pending 300
+expired 11
+sufficient 26
+visible None
+conversion None
+Verified logical restore and foreign keys
+
+  ../../tmp/tmp.hRk8xFs0A2  223.3kb
+
+⚡ Done in 22ms
+Administración OK 311 cohort, 5 windows, archived data isolated
+Ejecutivo OK 311 cohort, 5 windows, archived data isolated

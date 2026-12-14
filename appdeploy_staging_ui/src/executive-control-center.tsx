@@ -1,3 +1,5 @@
+import {CoreMetrics} from './core-v2-metrics';
+const readCoreMetrics=async (path:string)=>(await api.get(path)).data;
 import {useEffect,useState} from 'react';
 import {api} from '@appdeploy/client';
 import {cityCounts,executiveKpis,knownCount,type AdminSnapshot,type Telemetry} from './executive-metrics';
@@ -46,9 +48,11 @@ export function ExecutiveControlCenter({summary}:{summary?:AdminSnapshot}){
  const cards=executiveKpis(summary,telemetry);
  const cities=cityCounts(territory);
  return <section className='tcExecCenter' aria-label='Centro de Control de Trabajo Cerca'>
+   <CoreMetrics view="Ejecutivo" load={readCoreMetrics}/>
+   <details><summary>Consultar indicadores V1 por separado</summary>
    <header className='tcExecHero'>
      <div className='tcExecHeroTitle'>
-      <span className='tcExecEyebrow'>ADMINISTRACIÓN / INTELIGENCIA OPERATIVA</span>
+      <span className='tcExecEyebrow'>INDICADORES ANTERIORES · METODOLOGÍA V1</span>
       <h3>Centro de Control</h3>
       <p>Rastreo, publicaciones y publicidad local, con cifras verificables y trazabilidad.</p>
      </div>
@@ -106,5 +110,6 @@ export function ExecutiveControlCenter({summary}:{summary?:AdminSnapshot}){
      corresponden a sus ejecuciones y no deben sumarse como nuevas ofertas publicadas. Los datos faltantes
      permanecen explícitos. Panel privado, de solo lectura y sin información personal.
    </footer>
+   </details>
  </section>;
 }

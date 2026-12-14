@@ -1,3 +1,5 @@
+import {CoreMetrics} from './core-v2-metrics';
+const readCoreMetrics=async (path:string)=>(await api.get(path)).data;
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 const HouseCampaignAdmin = lazy(() => import('./house-admin').then(module => ({ default: module.HouseCampaignAdmin })));
 const ExecutiveControlCenter = lazy(() => import('./executive-control-center').then(module => ({ default: module.ExecutiveControlCenter })));
@@ -124,6 +126,7 @@ export function AdministratorAccess({summary}:{summary?:AdminSummary}) {
           </section>}
           {section==='ofertas'&&<><TerritorialCoverageAudit/><InternalOfferReconciliation/><PublicInventoryAudit/><RadarReviewInbox/></>}
           {section==='motores'&&<section className='tcAdminInfo'>
+            <CoreMetrics view="Administración" load={readCoreMetrics}/>
             <h3>Motores y fuentes</h3>
             <p>Los motores automáticos siguen su programación. La ejecución manual permanece deshabilitada.</p>
             <p>El diagnóstico técnico está disponible en la sección inferior de esta página.</p>

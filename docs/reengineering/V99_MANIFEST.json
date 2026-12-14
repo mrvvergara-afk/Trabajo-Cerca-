@@ -1,0 +1,650 @@
+{
+  "app": "trabajo-cerca-laboratorio-3ojgro",
+  "snapshot": "1797036931742",
+  "version": "v99",
+  "base": "7d7f3a74cbbffb090eee44e8a26416ba59cdb576",
+  "backend": [
+    {
+      "path": "backend/admin-backup.ts",
+      "sha256_without_final_newlines": "da4b135bc31a34acaf3a0886888a617fe785999e211f68c37725a59030e8227c",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/chatgpt-auto-import.ts",
+      "sha256_without_final_newlines": "193d619a4930938cee44b929b84a68cb242e3d211583ce3101aadeec5078a20c",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/chatgpt-auto-import.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/chatgpt-direct-import.ts",
+      "sha256_without_final_newlines": "4d1f27cdb003ebd139683661c18b1eb0ec7f77be2ead9c24663103e8735c4076",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/chatgpt-direct-import.ts"
+      ],
+      "other_copies": [
+        "automation/fixtures/deployed-importer/chatgpt-direct-import.ts"
+      ]
+    },
+    {
+      "path": "backend/chatgpt-url-identity.ts",
+      "sha256_without_final_newlines": "f9f08eebc16abb57b9fbd7dabda5c6bb2b65ee2d6fd782282abc801b15f7bd80",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/chatgpt-url-identity.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/cmpc-evidence.ts",
+      "sha256_without_final_newlines": "e5952b8d834a2945abc58f5c8dcc58465feca3e9cf64fb98584524b31ec1c869",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/commercial-editor.ts",
+      "sha256_without_final_newlines": "625f0ef7e7f06383d883e8e02dfb0b22fa8cf19d3335610115697dc14a9059cc",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/document-revalidation.ts",
+      "sha256_without_final_newlines": "2137bd0557c0eff6d80b31996d6919dae58a0226810707d03248319d3bc0d4f5",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/engine-metrics-contract.ts",
+      "sha256_without_final_newlines": "70b3078e74a5f017ecd4baba4074136d3012d6a4aed7c0c1d355e3dc00f5c4c2",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/engine-metrics-contract.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/engine-source-audit.ts",
+      "sha256_without_final_newlines": "367413d6ab1bf2512516c5222583990e74bf83f5a40ba9feaad9e65a7a66faec",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/engine-source-audit.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/engine-telemetry-snapshot.ts",
+      "sha256_without_final_newlines": "b1a1f5074e046929989d0fb25f990dae908632881d12a9c707057d891bf5dd2d",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/engine-telemetry.ts",
+      "sha256_without_final_newlines": "b07b8b61e810a23ad52618d2175eff4917010d0cb6e276fa1489fbe7a5898068",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/engine-telemetry.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/fast-bc-html.ts",
+      "sha256_without_final_newlines": "c0323d9f510eaf6b544b26979c7988b13275a68b4d617557af8e3942b0937c89",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/fast-bc-html.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/fast-bc-pipeline.ts",
+      "sha256_without_final_newlines": "3d3abcf8878e83ac693f506d38a0779428cf6f3ba48f56c74791774f51fee815",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/fast-bc-pipeline.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/feed-removal-policy.ts",
+      "sha256_without_final_newlines": "69854303ae259a833c54f1d84efcb4ff9e00fdd963a4e10e670e02e13003ead7",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/first-publication.ts",
+      "sha256_without_final_newlines": "9b052f1bb7c24fec74e2a4f3f383e05464cedd793b6c48135e1b8e51ba411b33",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/free-public-sources.ts",
+      "sha256_without_final_newlines": "24cc1d4d3891cc491dd72f6c19e0b6b4d2ce3fee82842c6a8e1eaf1b81ad1caa",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/free-public-sources.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/gemini-verify-scheduler.ts",
+      "sha256_without_final_newlines": "e1a21522d9d1e7bc256efbdbb9ca5a4104e44258e10de766084d801006634d47",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/gemini-verify-scheduler.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/house-autonomy.ts",
+      "sha256_without_final_newlines": "8a36bce2ad6615c5c00c7d96c950f959df8f7ea25e0169c505a24df3e1cebfeb",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/house-marketing.ts",
+      "sha256_without_final_newlines": "00241da269dfdcaa35cecda856e70bdfca0e163d0164eaccfaa8f9e23dcc1c4b",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/house-metricool.ts",
+      "sha256_without_final_newlines": "2fa57d11e7dd11628dd0ff7f6684e61931ad9a11cd3f9b25fb25d4a97e7d0b2f",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/index-rotation.ts",
+      "sha256_without_final_newlines": "283dfbde88af814fc43fdc4bda30cfc51833d6ec53f095fe701f557c92ad9b54",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/index-rotation.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/index.ts",
+      "sha256_without_final_newlines": "55fdf32ec1d6fddc2df9816a75dd06b3726d324deee5329b45b0a5511c83880d",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/index.ts",
+        "appdeploy_staging_backend/index.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/local-contact-evidence.ts",
+      "sha256_without_final_newlines": "c6cf7f55ce11a71a2b5818b51503f1c24840d2325293ce732af644d36de6598e",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/local-directory.ts",
+      "sha256_without_final_newlines": "5bad3a838b0bd0519241ed4675c706d9ba03933a383d1b2c33433abdfd2e6d92",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/local-source-evidence.ts",
+      "sha256_without_final_newlines": "09adff77d8bccf7b3bab9c2c581c6c846a322ee43b71bf4dca5d919b3e9fff80",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-b-auxiliary.ts",
+      "sha256_without_final_newlines": "2e38407327c2d2023d511098f6cd0abcdadedcec6082feb3d6fedda5f831d1da",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-b-document.ts",
+      "sha256_without_final_newlines": "5bb1c4a49eae827686c9c657e1a40c5c92f3b89fca20fb4613f65a937a553eb8",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-b-independent.ts",
+      "sha256_without_final_newlines": "3f077bece0e631072263621064f7edd6e2301f63753e18604cc6069fb0cbede2",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-b-sources.ts",
+      "sha256_without_final_newlines": "e0aad33977897cb9e4e781dd5ad1ae0c51db702a40df4b6a01e0fd84a1edd5e8",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/motor-b-sources.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-c-github-import.ts",
+      "sha256_without_final_newlines": "f1c020aec7d3d801db045a68a25f6ab6abc13a2c625aecfca40448f4466ecd97",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-c-github-pull.ts",
+      "sha256_without_final_newlines": "13a395a4cdffbf46677bbc25c54aac93ef5373f7d27552f8dbd131c1fb84382a",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-c-independent.ts",
+      "sha256_without_final_newlines": "8d365ce2f840b43c9afb6717c2d1f5de52331264ee903d5e9a081c28507311b4",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-d-auto-import.ts",
+      "sha256_without_final_newlines": "e8324971af55af5b7cf91d711e5df7fa92b45d9153a215477394b13d270c7456",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/motor-d-auto-import.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/motor-gemini-github-pull.ts",
+      "sha256_without_final_newlines": "a94b7161903e1d34661f16ef8d60ae85f3303852e4439f7b5ab9f70f6343c377",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/motor-gemini-github-pull.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/municipal-index-status.ts",
+      "sha256_without_final_newlines": "c010b5aadde576df502dfe5e72f14f40126c2400c5a285fb64dfa828bde5ae3e",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/municipal-index-status.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/municipal-role-parser.ts",
+      "sha256_without_final_newlines": "acfdd483cfc2950e29f42efb986483c56157085864ecab10d15b661e4bf656fb",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/municipal-role-worker.ts",
+      "sha256_without_final_newlines": "dc6849708c0b0e92ba4eda21a63c99941abb63c392db716280c33b31abd882ba",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/notice-closure.ts",
+      "sha256_without_final_newlines": "cd611c96e64bc04bdefbb9f320a1c90c2ff19edb02f088d13b76ca41693c91dd",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/notification-catalogue.ts",
+      "sha256_without_final_newlines": "6900e397d67cce514ecf55291113832877a11831f6118fa691ea9f2edb509ecc",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/notification-offer-groups.ts",
+      "sha256_without_final_newlines": "33bf42bf3d901a4c1be48344a9a5167b6267641dc55a624ec02d979d95e3fa64",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/offer-retention.ts",
+      "sha256_without_final_newlines": "ac102caa772116b2d3d89a4f8d3c821ef588a0ebb3d9035aa96501fae5a0c974",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/offer-retention.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/owner-authorization.ts",
+      "sha256_without_final_newlines": "8d328ec792eeeb10ac222c63787e43df8fe987035524ec5bb55231859d5a7991",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/priority-rescue-lease.ts",
+      "sha256_without_final_newlines": "d18b26365117acb584ce00c5788897faff1f36617296bdffad0f5e0a155ba85b",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/public-feed-http-cache.ts",
+      "sha256_without_final_newlines": "ba2acd1bf47a019a626f2ec673c89c2e6db3f2b74b840c0d2bcff2e49f0c8322",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/public-feed.ts",
+      "sha256_without_final_newlines": "bbacfcffa98d9d61c76c40bb645b702ba332ce4a192ad892b87aa3fcbdbfc813",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/public-feed.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/public-robots.ts",
+      "sha256_without_final_newlines": "e69357da9f3d0913dfaf3cc4cda90c16b446af9eaf9324e3a1d2171a98a17e43",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/public-source-adapters.ts",
+      "sha256_without_final_newlines": "8f699243f7cad84dfcc5afc7b23e0cebee749fcc3ee0bca424873be8412bb044",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/public-source-adapters.ts"
+      ],
+      "other_copies": [
+        "automation/fixtures/deployed-importer/public-source-adapters.ts"
+      ]
+    },
+    {
+      "path": "backend/public-source-http.ts",
+      "sha256_without_final_newlines": "1217a005214aba4e5a3535dc018537a836d0ad418345e0631d1201fc3fb16651",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/public-source-verifier.ts",
+      "sha256_without_final_newlines": "1e906a8931b3c90eec240ad7c0af3280931ea7051354942e052a012d93c8bdff",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/public-source-verifier.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/radar-admin-verification.ts",
+      "sha256_without_final_newlines": "96f4854dd882a580b681778595138b0dafbddd9cb758be7539d1720e5d3d9411",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/radar-ingestion.ts",
+      "sha256_without_final_newlines": "d411e60ed4574ec94492d236b376c18aca701cdce167d82f7755ea091682cf18",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/radar-review-check.ts",
+      "sha256_without_final_newlines": "dc6caf048a028d96f765fea4314fbd9928cc74542163b7597de05ca435bf81ef",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/radar-review-inbox.ts",
+      "sha256_without_final_newlines": "e66ef26b6b3e33891f15362dda8273276a626f65aca45f5196d1985267c87998",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/radar-review-queue.ts",
+      "sha256_without_final_newlines": "8c9899e5c79d1d6399e84ac40a868a6f6c5fb3dbd6cd72feb729f2a6f5aba259",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/ready-publication-summary.ts",
+      "sha256_without_final_newlines": "69583a902951b57aa7639300127aee06f4e5ac9806cad83c15ad6184d53fdfd3",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/recheck-policy.ts",
+      "sha256_without_final_newlines": "b70c4fb682ca74fb99f6825c5945f2ffed94c1542d86e1d2b1b239369b5d7915",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/recheck-policy.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/rescue-queue-planner.ts",
+      "sha256_without_final_newlines": "7f64e1137f06cf045e32e05664aee631e8ed8769b74a685feaa3b42ba74e61c6",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/reviewed-receiver.ts",
+      "sha256_without_final_newlines": "a6ac9431f84d1ea859e4c2506f38128f092665ed5122e1da7a4131d0a4f528ff",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/security-headers.ts",
+      "sha256_without_final_newlines": "3cc3498a6787535373b2a90be9d5bf5eefe5edd70e83553e5b159cd76bba8c1a",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/security-policy.ts",
+      "sha256_without_final_newlines": "00f899324d60f1acbeca221c8fc9a7183083996a269e5f41c44b92f2f928a12d",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/security-quota.ts",
+      "sha256_without_final_newlines": "dc2a22c3d2281d40a4a1fff50832d750fca19359bba6cdb603f293977fef60e7",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/shadow-pdf.ts",
+      "sha256_without_final_newlines": "d90ce961213ed27860ea901564550d43f4680159ceeca4768d263c9a2422195c",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/shadow-publish.ts",
+      "sha256_without_final_newlines": "7e21167cbd3157647663fc19805719e35014906d29d45d6b87d50b223a3dbc91",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/shadow-radar.ts",
+      "sha256_without_final_newlines": "9a45159cee1682adf0588c542f7024bb54728af55b8797d3aa431c59487f869f",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/sitemap-window.ts",
+      "sha256_without_final_newlines": "da36e54039123d78572d29763cb3df49585eae16049c4564962884840a6aa996",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/social-application.ts",
+      "sha256_without_final_newlines": "8923588aa6bd686110725b6857c28d65240ce44e908be6556ff311b85295f348",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/social-evidence-store.ts",
+      "sha256_without_final_newlines": "4c34101696fd7511d05db704b8771ea4c40093a2bba5bcdd623816b0a601341e",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/social-evidence.ts",
+      "sha256_without_final_newlines": "97ad4c6bc9998ce4f5bfc9c2468d73336536c5c975d1de526f9272fc8b5c953a",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/territorial-source-audit.ts",
+      "sha256_without_final_newlines": "09470a9c1f246e710fdfa8be1e583c6a47d47628f2bf6bda9eff0c274292f48b",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/territory-repair.ts",
+      "sha256_without_final_newlines": "eb8eca29967a81098e8b3b18670522455705ccdd25923590b8e01960d16800e4",
+      "state": "different",
+      "github": [
+        "appdeploy_staging/territory-repair.ts"
+      ],
+      "other_copies": []
+    },
+    {
+      "path": "backend/trabajando-targeted.ts",
+      "sha256_without_final_newlines": "13266ebc9561fee9ec99cf328bfd464641448ae3838805eb8f6824fcfabef315",
+      "state": "missing",
+      "github": [],
+      "other_copies": [
+        "staging/appdeploy/backend/trabajando-targeted.ts"
+      ]
+    },
+    {
+      "path": "backend/verification-schedule.ts",
+      "sha256_without_final_newlines": "c947cc494b8ad256a8df148acf031f84f0db176ae0d81ae6915b74547e37d1ee",
+      "state": "missing",
+      "github": [],
+      "other_copies": []
+    },
+    {
+      "path": "backend/worksite-semantics.ts",
+      "sha256_without_final_newlines": "a605d517965656cf86fe6746a6265e86b1db7947c5065700d8b9ed1346d4caeb",
+      "state": "match",
+      "github": [
+        "appdeploy_staging/worksite-semantics.ts"
+      ],
+      "other_copies": []
+    }
+  ],
+  "support": [
+    {
+      "path": "cron.json",
+      "sha256_without_final_newlines": "b1ca944cc99934baac31182bcb8b1ff1bd34752b9f18c084f134c74a04d6486d"
+    },
+    {
+      "path": "package.json",
+      "sha256_without_final_newlines": "38b6ad212343d688f5b2e221cd61d6d66a368976887050f57d0f7d87c07c96c4"
+    },
+    {
+      "path": "shared/ad-images.ts",
+      "sha256_without_final_newlines": "b58042bf6cc906ad51a2c63757ec4739d9d51f1da65a582edc72650efedee82a"
+    },
+    {
+      "path": "shared/commercial-policy.ts",
+      "sha256_without_final_newlines": "4272250cbe9ffa515203f1018b72e0f0b91d61d12f2c4f33d0ff4f47173a39bd"
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "sha256_without_final_newlines": "b98516c1b46c2cf7c21e3896e37bf5d4933378e250aac984a94ff7bd3ebc387b"
+    },
+    {
+      "path": "shared/house-autonomy.ts",
+      "sha256_without_final_newlines": "22fc591c75d65e067fd106e4237b07664c95051446f2c3ae2de623cc2702de97"
+    },
+    {
+      "path": "shared/listing-links.ts",
+      "sha256_without_final_newlines": "b3f5c44a5c1613ce6e01364e1117a0ffae4edc2c01c9cb1e4efe975b4999e834"
+    },
+    {
+      "path": "shared/offer-public-state.ts",
+      "sha256_without_final_newlines": "7224c94227ad0858161fba68d6ed2a911744b156d8cc1cfb68df4e15589c6605"
+    },
+    {
+      "path": "shared/owned-publication.ts",
+      "sha256_without_final_newlines": "b55249e118e22af62de3769857926bb374112f0d333121f9ee048623c7171e6c"
+    },
+    {
+      "path": "shared/territories.ts",
+      "sha256_without_final_newlines": "b92dd4502be0d85dda694e52d21a08d1ff82dcac86831e87a313dcc0bf5fd6ac"
+    },
+    {
+      "path": "shared/workplace-consistency.ts",
+      "sha256_without_final_newlines": "17d9042215c7d807ae231f38e7d7c7cd68d30157d19c313d0598e8d48de655c0"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256_without_final_newlines": "2c79f6749575ec915166bd09e44a807e9dbac631bf8ba712327c1053d3246727"
+    },
+    {
+      "path": "src/administrator-access.tsx",
+      "sha256_without_final_newlines": "ef50caa48fe0a6b031b1eb85b44b3b26eed891ecf4abba3f4ba3e65ccbc91dea"
+    },
+    {
+      "path": "src/commercial-overview.tsx",
+      "sha256_without_final_newlines": "c18c9db156497bb59960f7e1f43b3be7ff97dd7acef10e701cee9c5789072d53"
+    },
+    {
+      "path": "src/executive-charts.tsx",
+      "sha256_without_final_newlines": "f21954c3db4488aaf952b206e8e24c1ced4b61fb1e4d3421d4a1755155589f9f"
+    },
+    {
+      "path": "src/executive-control-center.tsx",
+      "sha256_without_final_newlines": "e9354f8ab8fb710bc7b5b9f0151a58f622c7ccab48cdac35c7b677f81fd45535"
+    },
+    {
+      "path": "src/executive-metrics.ts",
+      "sha256_without_final_newlines": "10f4db65ddc4a6e92c96516e93cefb9cb4edfdde4be01ea4ac3c8a1c1ea906ce"
+    },
+    {
+      "path": "src/house-advertising.tsx",
+      "sha256_without_final_newlines": "9d6738543414d3efba2a8302745b0a02a4ae6d4c1c187c26b623700bd31f5b76"
+    },
+    {
+      "path": "src/main.tsx",
+      "sha256_without_final_newlines": "d8b968f918c198dbed4bb049e0f0ccf3e68b9adc43b7d490cd43e67ad330ada6"
+    }
+  ]
+}

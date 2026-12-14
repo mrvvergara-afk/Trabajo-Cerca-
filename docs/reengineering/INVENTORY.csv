@@ -1,0 +1,212 @@
+ruta,previsión,condición
+.github/workflows/appdeploy-availability-watch.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/audit-chatgpt-coverage.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/chatgpt-46-catalog-reconciliation.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/chatgpt-independent-publisher-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/chatgpt-public-smoke.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/commercial-carousel-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/engine-telemetry-visual-bi-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/estabilizacion-cierre.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/executive-dashboard-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/house-carousel-photo-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/morning-motor-a-d-watchdog.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/motor-d-cmpc-browser.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/motor-d-coverage-contract.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/motor-d-publication-reconciliation.yml,Sustituir,solo tras probar equivalencia de publicación y conciliación
+.github/workflows/motor-d-reviewed-handoff.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/motor-d-social-access.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/motor-d-territorial-daily.yml,Refactorizar,adaptador con evento por unidad y acuse
+.github/workflows/motor-schedule-watchdog.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/ocr-review-validation.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/postdeploy-browser-smoke.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/postdeploy-public-smoke.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/public-ui-cleanup-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/pwa-resilience-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-a-d-public.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-chiletrabajos-12comunas.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-feed-bc-consolidado.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-mobile-laboratorio.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-motor-d-publication-ledger.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-motor-d-second-pass.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-municipal-feeds.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-municipal-pdf-closeout.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-omil-nacimiento.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-public-ad-coverage.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/qa-readonly-public-contract.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/radar.yml,Refactorizar,adaptador con evento por unidad y acuse
+.github/workflows/rc10-postdeploy-smoke.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc10-pwa-quality.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc7-radar-news-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc8-brand-admin-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc8-commercial-public-probe.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc8-postdeploy-browser.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc8-ui-regression.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc9-mobile-diagnostic.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc9-mobile.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/rc9-postdeploy-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/release-p1-readiness.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/release-runner-ci.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/release-safety-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/sync-public-catalog.yml,Retirar después de migración,solo con consumidores migrados y seguimiento verificado
+.github/workflows/trabajo-cerca-admin-security.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/trabajo-cerca-oidc-connect.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/trabajo-cerca-qa-catalogo.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/trabajo-cerca-radar-diario.yml,Refactorizar,adaptador con evento por unidad y acuse
+.github/workflows/trabajo-cerca-release-poller.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/trabajo-cerca-release.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+.github/workflows/visible-canary-qa.yml,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/apify_existing_results.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/apify_probe.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/apify_run_bounded.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/appdeploy-availability-watch.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/appdeploy-availability-watch.test.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/backfill.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/chiletrabajos_direct.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/generate-pwa-icons.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/motor_a_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/motor_a_handoff.py,Refactorizar,adaptador con evento por unidad y acuse
+scripts/pwa-resilience-candidate.test.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/radar.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/radar_patterns.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/release-runner.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/release-runner.test.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/test_motor_a_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/test_motor_a_pipeline.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/test_motor_a_radar_patterns.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/trabajo-cerca-environments.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/ts_syntax_check.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+scripts/verify_candidates.py,Reutilizar,mantener lector o validación y separar persistencia
+scripts/visible-canary-candidate.test.mjs,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/adaptar_radar_a_motor_d_review.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/audit_chatgpt_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/audit_motor_d_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/chatgpt_extraction_contract.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/check_chatgpt_approved_public.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/fixtures/deployed-importer/chatgpt-direct-import.ts,Sustituir,solo tras probar equivalencia de publicación y conciliación
+automation/fixtures/deployed-importer/public-source-adapters.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/ingest_municipal_pdf_queue.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/morning_motor_watchdog.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_a_handoff.py,Refactorizar,adaptador con evento por unidad y acuse
+automation/motor_d_audit_discovery.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_catalog_probe.py,Sustituir,solo tras probar equivalencia de publicación y conciliación
+automation/motor_d_cmpc_api.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_cmpc_browser.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_employer_portal.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_express.py,Reutilizar,mantener lector o validación y separar persistencia
+automation/motor_d_heartbeat.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_publication_reconciler.py,Sustituir,solo tras probar equivalencia de publicación y conciliación
+automation/motor_d_safco.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_social_access_probe.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_social_browser.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_social_sources.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_source_recovery.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/motor_d_source_registry.py,Reutilizar,mantener lector o validación y separar persistencia
+automation/motor_d_territorial_daily.py,Reutilizar,mantener lector o validación y separar persistencia
+automation/ocr_review_security.py,Reutilizar,mantener lector o validación y separar persistencia
+automation/omil_evidence_gate.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/prepare_motor_d_batch.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/promover_revision_a_motor_d.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_a_d_public.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_candidate_crosscheck_20261111.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_chiletrabajos_12comunas.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_feed_bc_consolidado.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_mobile_experience.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_motor_d_manifest_public.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_motor_d_second_pass.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_municipal_feeds.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_municipal_pdf_closeout.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_omil_nacimiento_posters.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_public_ad_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_public_catalog_integral.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/qa_public_contract.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/reconcile_chatgpt_46_live.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/revisar_ocr.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/schedule_watchdog.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/stage_chatgpt_handoff.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/stage_cmpc_approved_batch.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/stage_motor_d_handoff.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/staging-load-test.js,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/sync_catalog_identities.py,Retirar después de migración,solo con consumidores migrados y seguimiento verificado
+automation/test_appdeploy_staging_preflight.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_audit_chatgpt_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_chatgpt_extraction_contract.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_deepseek_source_inventory.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_ingest_municipal_pdf_queue.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_morning_motor_watchdog.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_a_index_rotation.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_catalog_preflight.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_catalog_probe.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_cmpc_api.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_cmpc_stage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_coverage.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_employer_portal.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_express.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_handoff.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_heartbeat.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_importer.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_publication_reconciler.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_review_adapter.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_review_promotion.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_safco.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_social_sources.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_source_recovery.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_source_registry.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_motor_d_territorial.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_municipal_index_status.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_omil_evidence_gate.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_public_portal_recovery.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_feed_bc_consolidado.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_motor_d_manifest_public.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_motor_d_second_pass.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_municipal_pdf_closeout.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_omil_nacimiento_posters.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_qa_public_catalog_integral.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_rc9_mobile.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_p1.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc2.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc3.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc4.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc5.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc6.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc7.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_release_candidate_rc8.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_schedule_watchdog.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/test_stage_chatgpt_handoff.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/descubrir_ofertas_municipales.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/municipal_feed.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/qa_admin_anon.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/radar_diario.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/test_descubrir_ofertas_municipales.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/test_lector_documental.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/test_municipal_feed.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/test_radar_diario.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+automation/trabajo_cerca/trabajo_cerca_lector_documental.py,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/chatgpt-auto-import.ts,Sustituir,solo tras probar equivalencia de publicación y conciliación
+appdeploy_staging/chatgpt-direct-import.ts,Sustituir,solo tras probar equivalencia de publicación y conciliación
+appdeploy_staging/chatgpt-url-identity.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/db-resilience.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/engine-metrics-contract.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/engine-source-audit.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/engine-telemetry.ts,Refactorizar,adaptador con evento por unidad y acuse
+appdeploy_staging/fast-bc-html.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/fast-bc-pipeline.ts,Refactorizar,adaptador con evento por unidad y acuse
+appdeploy_staging/free-public-sources.ts,Refactorizar,adaptador con evento por unidad y acuse
+appdeploy_staging/gemini-verify-scheduler.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/index-rotation.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/index.ts,Refactorizar,adaptador con evento por unidad y acuse
+appdeploy_staging/motor-b-sources.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/motor-d-auto-import.ts,Sustituir,solo tras probar equivalencia de publicación y conciliación
+appdeploy_staging/motor-gemini-github-pull.ts,Refactorizar,adaptador con evento por unidad y acuse
+appdeploy_staging/municipal-index-status.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/offer-retention.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/public-feed.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/public-source-adapters.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/public-source-verifier.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/recheck-policy.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/territory-repair.ts,Retirar después de migración,solo con consumidores migrados y seguimiento verificado
+appdeploy_staging/test_db_resilience.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/test_engine_metrics_contract.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/test_engine_source_audit_contract.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/test_gemini_verify_scheduler.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/test_recheck_policy.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro
+appdeploy_staging/worksite-semantics.ts,Conservar,regresión y revisión de dependencias antes de cualquier retiro

@@ -1,1 +1,11 @@
-{"base":"ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8","previous":"fc935a1","lab":["P0","P1","P2","P3","P4","P5","P6","P7","P8","P26"],"next":"P26.6-runtime","status":"NO-GO"}
+{
+  "branch":"reengineering/core-v2",
+  "base":"ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
+  "last_verified_code":"9cb3ee60c669e33c2d267871292f98348125f9a7",
+  "status":"NO-GO",
+  "completed_local":["P0","P1","P2","P3-copies","P4-replay","P5-contract","P6-lab","P7-snapshot","P8-local-restore","P26-lab"],
+  "remaining":["P26.6-runtime","P3-live","P4-review","P5-real","P7-continuous","P8-production","P20-seven-days"],
+  "next":"P26.6-runtime",
+  "observations":434,"identities":311,"pending":300,"expired_at_replay":11,
+  "public_visibility":null,"conversion":null,"production_changed":false
+}

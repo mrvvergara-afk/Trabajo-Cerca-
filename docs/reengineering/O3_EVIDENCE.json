@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "image": "54cf8dca31bcb48b64aac2d89decb84385e401da2841a14cdf4382de8dccd5f4",
+  "scope": "isolated",
+  "trials": [
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-calidad-victoria-temporada-3946561",
+      "town": "Victoria",
+      "title": "Analista de Calidad Victoria (Temporada)",
+      "employer": "Empresas Agrotop",
+      "portal_town": "Temuco",
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:53:23-03:00",
+      "origin_hash": "a108a253287611d7eed6194695b848bc1e55060fe689281e4196e2e5af1b89f4",
+      "worksite_method": "title_and_explicit_worksite"
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "town": "Victoria",
+      "title": "Auxiliar de Producción - Victoria (Temporada)",
+      "employer": "Empresas Agrotop",
+      "portal_town": null,
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:11:27-03:00",
+      "origin_hash": "4f0889d5fb0640ae34ddf39d8f2669af7aefed774aef3fe53b1ea4b518f914ed",
+      "worksite_method": "title_and_explicit_worksite"
+    }
+  ],
+  "shadow": {
+    "accepted": 16,
+    "B": 14,
+    "C": 2,
+    "documents": 14,
+    "ready": 2,
+    "dispatches": 0,
+    "visible": null,
+    "conversion": null,
+    "peak_sampled_rss_KiB": 138364,
+    "concurrent_tesseract_max": 1,
+    "hard_limit_2gb_verified": false
+  },
+  "history": {
+    "employer unverified": 11,
+    "applications_closed": 12,
+    "no_unique_structured_match": 160,
+    "receipt_required": 28,
+    "incomplete": 11,
+    "expired": 11,
+    "source_410": 5,
+    "source_robots_301": 19,
+    "territory conflict": 22,
+    "season_2025_26": 4,
+    "source_301": 8,
+    "amendment": 2,
+    "open_until_filled_not_verified": 1,
+    "source_size": 1,
+    "remote worksite review": 3,
+    "current_opening_unproven": 10,
+    "source_404": 1,
+    "year_unknown": 1,
+    "dated_2024": 1
+  },
+  "tests": [
+    37,
+    35,
+    2,
+    20
+  ],
+  "ts_diagnostics": {
+    "baseline": 166,
+    "overlay": 170
+  },
+  "official_connected": false
+}

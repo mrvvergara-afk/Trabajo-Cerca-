@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+Host aún no autorizado, DNS y alertas, emisores reales, token de Gemini, salida ChatGPT, recibos D, SDK completo, aprobaciones y telemetría privada. NO-GO para producción.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 Faltan emisión vigente de los seis productores, acceso privado a recibos y métricas, contrato de edición/baja y autorización de infraestructura y migración. La validación del SDK opcional ya no bloquea Core.

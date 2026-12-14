@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+GO instalación de sombra tras autorización. NO-GO activación oficial.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 Vigente la matriz de ORDER2.md. La prueba de autonomía de siete días sigue pendiente.

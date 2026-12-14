@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+Piloto independiente verificado localmente. El plan de 2 GB es provisional.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 GO local aislado. NO-GO para producción. La continuidad se rige por la Orden 2.

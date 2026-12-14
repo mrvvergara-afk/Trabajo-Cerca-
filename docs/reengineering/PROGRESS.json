@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "03fbfaebf2c87c74226cb511eec7bce583e059a7",
+  "last_verified_code": "bd3f6e1566cc17b85b3056adf6cd98a74b9dc4a1",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -17,7 +17,12 @@
     "O2-service",
     "O2-inputs-replay",
     "O2-loopback",
-    "O2-history-classification"
+    "O2-history-classification",
+    "O3-clean-build",
+    "O3-TLS",
+    "O3-restored-volume",
+    "O3-Victoria",
+    "O3-BC-document-recovery"
   ],
   "remaining": [
     "P26.6-runtime",
@@ -28,7 +33,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "O2 validar emisores reales, prueba de comuna principal, recibos, bajas y perfiles privados en entorno autorizado. No activar producción.",
+  "next": "O3 host autorizado, conexión de productores y siete días de sombra. No activar publicación.",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -57,7 +62,7 @@
     "probe": "SDK_ISOLATED.md",
     "continuation": "CONTINUATION_45ccb27.md",
     "sdk_test": "local_double_only",
-    "local_tests": 90,
+    "local_tests": 94,
     "report_available": false,
     "producer_bindings_live": false,
     "integration": "INTEGRATION.md",
@@ -76,5 +81,18 @@
     "isolated_complementary_cases": 2,
     "runbook": "ORDER2.md",
     "evidence": "O2_EVIDENCE.json"
+  },
+  "order3": {
+    "base": "b8110fb98e30cbe603df631adfe79d74314ceaf7",
+    "guide": "ORDER3.md",
+    "evidence": "O3_EVIDENCE.json",
+    "shadow": "local verified",
+    "production": "NO-GO",
+    "seven_days": false,
+    "live_producers_verified": 0,
+    "verified_towns": [
+      "Victoria"
+    ],
+    "tests": 94
   }
 }

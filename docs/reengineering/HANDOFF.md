@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+Continuar desde bd3f6e1566cc17b85b3056adf6cd98a74b9dc4a1 y el cierre documental. Instalador offline, restauración y TLS locales verificados. Usar volumen nuevo de sombra. No reabrir auditoría ni recuperar v99.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 Reanudar desde 03fbfae y el registro de cierre de O2. Usar deploy/verify.sh. Conservar SQLite único, sombra sin envío y 92 retenciones. No volver a descargar v99. Próximo hito: emisor autorizado y oferta principal con recibo y detalle.

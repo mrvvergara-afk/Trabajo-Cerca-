@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+94 regresiones aprobadas, prueba adicional del contrato de cambios. Se procesaron 14 PDF y dos fichas de Victoria. Restauración confirmada. El chequeo TypeScript global no pasa. El reporte corregido acredita dos preparaciones y cero eventos sent. Ver O3_EVIDENCE.json.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 90 aprobadas (33 + 35 Python, 2 + 20 Node). Dos casos complementarios en loopback y prueba de reinicio de los seis canales. Evidencia agregada en O2_EVIDENCE.json. Sin certificación de producción.

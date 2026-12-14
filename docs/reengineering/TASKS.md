@@ -1,3 +1,9 @@
+## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
+
+Validar límites físicos, entrega de productores y cortes privados. Pendientes 11 comunas sin ciclo integral y las dos semanas de observación diferenciadas por la migración.
+
+Antecedentes previos
+
 ## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
 
 Hecho en local: servicio, seis canales, lectura OMIL, revisión de 311, catálogo de ensayo y dos vistas. Pendiente probar entradas en vivo, comuna principal, puente oficial, cortes de BI y siete días.

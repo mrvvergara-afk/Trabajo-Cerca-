@@ -1,7 +1,11 @@
 # Trabajo Cerca Core V2 · Informe de ingeniería
 **NO-GO para migración y despliegue controlado.** El paquete local pasó su verificación. La condición 26.6 requiere contrastar el sistema desplegado con sus eventos y el catálogo público. El laboratorio no proporciona esa prueba.
 
-## Alcance y continuidad
+## Actualización P26.6-runtime
+
+[RUNTIME.md](RUNTIME.md) prevalece sobre el estado previo de acceso. El corte 81d24ba recuperó v99 y añadió el diario. 1857189 incorporó las lecturas, ensamblaje, proyección, comprobación de recibos y sombra incremental. La base local retiene 300 pendientes. La prueba A/D de 225 observaciones es un subconjunto aislado y no se suma al inventario. [Solicitud consolidada](APPDEPLOY_REQUEST.md) y [manifiesto](V99_MANIFEST.json).
+
+## Alcance y continuidad histórica
 Git y GitHub no encontraron reengineering/core-v2 ni continuidad en main. Se creó la rama sobre ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8 y se reutilizó la auditoría 80be805. Los commits 80683ed, 7d4d7ea, fc935a1 y 9cb3ee6 registran continuidad, núcleo, copias y aceptación integrada de laboratorio respectivamente. FILES.txt enumera los archivos de esos paquetes. INVENTORY.csv clasifica 211 rutas por destino propuesto. Ningún workflow activo se retiró.
 
 ## Qué cambia

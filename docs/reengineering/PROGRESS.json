@@ -1,11 +1,54 @@
 {
-  "branch":"reengineering/core-v2",
-  "base":"ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code":"9cb3ee60c669e33c2d267871292f98348125f9a7",
-  "status":"NO-GO",
-  "completed_local":["P0","P1","P2","P3-copies","P4-replay","P5-contract","P6-lab","P7-snapshot","P8-local-restore","P26-lab"],
-  "remaining":["P26.6-runtime","P3-live","P4-review","P5-real","P7-continuous","P8-production","P20-seven-days"],
-  "next":"P26.6-runtime",
-  "observations":434,"identities":311,"pending":300,"expired_at_replay":11,
-  "public_visibility":null,"conversion":null,"production_changed":false
+  "branch": "reengineering/core-v2",
+  "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
+  "last_verified_code": "1857189124aa0591fd676557846aaa9bc38d6f11",
+  "status": "NO-GO",
+  "completed_local": [
+    "P0",
+    "P1",
+    "P2",
+    "P3-copies",
+    "P4-replay",
+    "P5-contract",
+    "P6-lab",
+    "P7-snapshot",
+    "P8-local-restore",
+    "P26-lab"
+  ],
+  "remaining": [
+    "P26.6-runtime",
+    "P3-live",
+    "P4-review",
+    "P5-real",
+    "P7-continuous",
+    "P8-production",
+    "P20-seven-days"
+  ],
+  "next": "P26.6-runtime / contrastar contrato efectivo y cohorte privada",
+  "observations": 434,
+  "identities": 311,
+  "pending": 300,
+  "expired_at_replay": 11,
+  "public_visibility": null,
+  "conversion": null,
+  "production_changed": false,
+  "runtime": {
+    "snapshot": "1797036931742",
+    "version": "v99",
+    "backend": 73,
+    "missing": 50,
+    "different": 15,
+    "matching": 8,
+    "feeds": 15,
+    "live_contract_verified": false,
+    "continuous_service_started": false,
+    "incremental_AD": {
+      "observations": 225,
+      "identities": 211,
+      "expired": 3,
+      "pending": 208,
+      "prior_holds": 24
+    },
+    "evidence_request": "APPDEPLOY_REQUEST.md"
+  }
 }

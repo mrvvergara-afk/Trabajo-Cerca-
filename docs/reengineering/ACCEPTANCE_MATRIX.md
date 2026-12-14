@@ -16,3 +16,5 @@
 |Autonomía|Siete días reales posteriores a migración|Pendiente|
 
 Objetivos iniciales sujetos a medición de carga. Registrar el 100% del inventario con resultado, las 12 comunas con evidencia útil por día y las restricciones separadas. Alertar a los 15 minutos sin acuse, dos horas sin inicio para trabajo ejecutable y una hora sin confirmación para aprobadas vigentes. Se toman como referencia el antiguo ciclo horario de A y el cotejo semihorario. Medir percentiles y entradas por hora. Exigir salida sostenible mayor que entrada y cero pérdidas, dobles entregas o discrepancias cerradas sin prueba. Ninguna cuota mínima de ofertas.
+
+P26.6-runtime · contratos parciales en 1857189. Diario y proyección local, API de laboratorio y dos vistas comprobadas en navegador. Ensamblaje v99 comprobado en copia privada. Catálogo y recibos con datos de prueba. La correlación de seis capas con evidencia operativa real sigue bloqueada. NO-GO.

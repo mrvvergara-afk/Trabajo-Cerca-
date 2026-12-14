@@ -16,3 +16,18 @@ NODE_PATH="$WORK/node_modules" bash core_v2/verify.sh "$WORK/input.json"
 ~~~
 
 La ejecución verificada empleó las herramientas disponibles y dependencias temporales externas. Resultado en verification.txt. Se corrigieron fallos iniciales de dependencias, repetición idéntica frente a observación adicional, identidad nativa, confirmación sin review explícito y reenvío de lotes históricos. Se validaron 20 pruebas V2, 35 pruebas de compatibilidad, dos pruebas Node de políticas, el contrato ejecutivo anterior, las dos rutas con dependencias simuladas, tipos de las vistas nuevas y compilación sintáctica de los cuatro puntos de integración. La prueba de Chromium monta CoreMetrics en sus dos vistas sobre la base restaurada, sin suplantar autenticación de AppDeploy. No se ejecutó la aplicación oficial.
+
+## P26.6-runtime · 1857189
+
+Con NODE_PATH apuntando a node_modules y las dependencias de laboratorio, ejecutar desde la raíz.
+
+~~~bash
+bash core_v2/runtime/check.sh "$COPIA_PRIVADA_V99"
+bash core_v2/verify.sh "$GEMINI_HISTORICO"
+~~~
+
+check.sh requiere los 186 archivos del manifiesto y sdk.d.ts de referencia. Se verificaron los hashes y se empaquetaron backend y UI con dependencias externas. Se comprobó tipado estricto de los módulos de runtime contra esa referencia. No equivale a compilar dentro de AppDeploy. Pasaron 8 pruebas Node de runtime, las verificaciones de parseMulchenRoles, adaptEngine y usefulFromAudits de la copia, proyección de seis hechos de prueba, aislamiento y ambas vistas en Chromium. La API privada de v99 no se ejecutó en el servicio.
+
+verify.sh pasó 24 pruebas Python del núcleo, 35 de compatibilidad y 2 Node, gateway, contratos previos, TypeScript de panel, Chromium en cinco ventanas y restauración lógica. Copia completa con 434 observaciones, 311 identidades, 300 pendientes, 11 vencidas y 59/205 lecturas útiles. Visibilidad y conversión sin dato. Las pruebas con recibos construidos y catálogo de prueba no son resultados de publicación.
+
+Se corrigieron tres incidencias en la verificación. Faltaba el JSON referenciado por house-autonomy, se recuperó la versión exacta. La vía incremental omitía revisar los lotes anteriores y dejaba 24 listos, ahora retiene los 24. Al cambiar de histórico a operativo podía verse un dato viejo, ahora se exige coincidencia de perfil y ventana y el navegador espera la respuesta seleccionada. Un ensayo de orden inverso con el mismo cargo y empleador activó la protección de duplicados, se distinguieron los empleadores para comprobar dos ofertas independientes. Resultado incremental final de A y D con 225 observaciones, 211 identidades, 208 retenidas, 3 vencidas y cero envíos. Segunda pasada sin nuevos lotes.

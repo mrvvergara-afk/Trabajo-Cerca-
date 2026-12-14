@@ -11,7 +11,7 @@
 |P7-snapshot|Comparación de entradas históricas y espejo|shadow.py, ninguna escritura remota|
 |P8-local-restore|Comparación lógica completa tras restaurar|backup.py y verify.sh|
 |P26-lab|Consulta SQL, API y dos vistas React con cinco ventanas|browser.cjs|
-|P26.6-runtime|Pendiente|Confirmar paridad de versión y seis capas, incluidos datos reales administrativos y comerciales|
+|P26.6-runtime|Parcial 1857189|Ensamblaje v99 y 15 fuentes. Falta correspondencia real de seis capas, perfil SDK y costo|
 |P3-live|Pendiente|Cada motor debe registrar intentos, evidencia y acuses por fuente en entorno autorizado|
 |P4-review|Pendiente|Resolver cada espera con original o recibo. Sin inferencias de cierre|
 |P5-real|Pendiente|Confirmar idempotencia de destino, identidad, filtros y detalle|

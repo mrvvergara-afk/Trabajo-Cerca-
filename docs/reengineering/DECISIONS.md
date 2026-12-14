@@ -5,3 +5,5 @@ AppDeploy muestra transacciones en chatgpt-direct-import.ts 318–320 y condicio
 - D03 · Las 26 fichas con evidencia suficiente tenían lote histórico. Requerir acuse antes de permitir recuperación evita notificarlas o publicarlas nuevamente.
 - D04 · V1 se mantiene identificada por separado. Las cifras de pruebas y tiempos de replay quedan excluidos de productividad, autonomía, latencia y conversión reales.
 - D05 · Las vistas usan datos de SQL y exponen evidencia. Los eventos comerciales, navegación y notificaciones requieren un origen autorizado y clave de evento. No conservar identidades de usuarios.
+
+P26.6-runtime. Priorizar AppDeploy nativo condicionado a contrato efectivo y capacidad. Mantener el diario desacoplado y el motor SQLite aislado. Separar mediciones del backend anterior de cohortes V2. No equiparar suscriptores con usuarios ni recibos con visibilidad. Detalles en RUNTIME.md.

@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+GO local aislado. NO-GO para producción. La continuidad se rige por la Orden 2.
+
+Lo que sigue es antecedente histórico.
+
 # Trabajo Cerca Core V2 · Informe de ingeniería
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

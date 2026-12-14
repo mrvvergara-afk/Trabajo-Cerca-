@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+Reanudar desde 03fbfae y el registro de cierre de O2. Usar deploy/verify.sh. Conservar SQLite único, sombra sin envío y 92 retenciones. No volver a descargar v99. Próximo hito: emisor autorizado y oferta principal con recibo y detalle.
+
+Lo que sigue es antecedente histórico.
+
 # Reanudación
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

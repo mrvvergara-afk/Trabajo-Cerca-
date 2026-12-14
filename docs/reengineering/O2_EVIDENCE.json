@@ -1,0 +1,65 @@
+{
+  "history": {
+    "n": 311,
+    "causes": {
+      "employer unverified": 11,
+      "document_useful_review": 14,
+      "no_unique_structured_match": 160,
+      "receipt_required": 28,
+      "incomplete": 11,
+      "expired": 11,
+      "source_410": 5,
+      "source_robots_301": 19,
+      "territory conflict": 22,
+      "municipal_roles_review": 17,
+      "source_301": 8,
+      "source_size": 1,
+      "remote worksite review": 3,
+      "source_404": 1
+    },
+    "previous": 92,
+    "pdf_match": {
+      "None": 11,
+      "True": 3
+    },
+    "http": {
+      "200": 266,
+      "410": 5,
+      "robots_301": 19,
+      "301": 8,
+      "size": 1,
+      "404": 1
+    }
+  },
+  "shadow": {
+    "scope": "offline replay",
+    "urls": 286,
+    "useful": 109,
+    "bytes": 49645642,
+    "http": {
+      "200": 252,
+      "0": 20,
+      "410": 5,
+      "301": 8,
+      "404": 1
+    },
+    "errors": {},
+    "states": {
+      "evidence": 93,
+      "expired": 11,
+      "ocr": 14
+    },
+    "observations": 118,
+    "metrics": {
+      "unique": 118,
+      "visible": null,
+      "conversion": null,
+      "latency": null
+    },
+    "elapsed": 30.860762253999837,
+    "rss_kib": 53268,
+    "storage": 5090856
+  },
+  "official_visibility": null,
+  "municipal_role_hints": 26
+}

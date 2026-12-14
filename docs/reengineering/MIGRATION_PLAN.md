@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+Migración suspendida. Aplicar el procedimiento de ORDER2.md con un solo publicador.
+
+Lo que sigue es antecedente histórico.
+
 # Migración futura
 1. Registrar SHA, versión oficial, esquemas, inventario de escritores, marca de agua y hashes. Probar copia y restauración del destino sin tráfico. Confirmar que el almacenamiento elegido permite exclusión y transacciones. SQLite de laboratorio no implica soporte de AppDeploy.
 2. Mantener histórico separado. Importar con claves estables, preservar recibos desconocidos como pendientes y comprobar sumas por fuente. Validar roles, expiración, tamaño del informe y ventana de frescura. Evitar duplicar eventos entre V1 y V2.

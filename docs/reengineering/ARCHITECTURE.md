@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+SQLite independiente como autoridad única. AppDeploy conserva interfaz y catálogo. GitHub solo conserva código y evidencia autorizada.
+
+Lo que sigue es antecedente histórico.
+
 Un coordinador local, transacciones SQLite con WAL y un escritor a la vez, eventos, entregas y conciliación independiente. Solo laboratorio.
 
 ## Contratos

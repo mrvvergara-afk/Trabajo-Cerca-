@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+Hecho en local: servicio, seis canales, lectura OMIL, revisión de 311, catálogo de ensayo y dos vistas. Pendiente probar entradas en vivo, comuna principal, puente oficial, cortes de BI y siete días.
+
+Lo que sigue es antecedente histórico.
+
 # Estado por actividad
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

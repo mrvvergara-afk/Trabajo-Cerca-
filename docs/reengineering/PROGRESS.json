@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "99f263975330001f0603d890ba6cb0e77349b2a9",
+  "last_verified_code": "03fbfaebf2c87c74226cb511eec7bce583e059a7",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -13,7 +13,11 @@
     "P6-lab",
     "P7-snapshot",
     "P8-local-restore",
-    "P26-lab"
+    "P26-lab",
+    "O2-service",
+    "O2-inputs-replay",
+    "O2-loopback",
+    "O2-history-classification"
   ],
   "remaining": [
     "P26.6-runtime",
@@ -24,7 +28,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "P26.6-runtime / evidencia privada, emisor confirmado, atestación del host y precio antes de autorización",
+  "next": "O2 validar emisores reales, prueba de comuna principal, recibos, bajas y perfiles privados en entorno autorizado. No activar producción.",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -53,12 +57,24 @@
     "probe": "SDK_ISOLATED.md",
     "continuation": "CONTINUATION_45ccb27.md",
     "sdk_test": "local_double_only",
-    "local_tests": 85,
+    "local_tests": 90,
     "report_available": false,
     "producer_bindings_live": false,
     "integration": "INTEGRATION.md",
     "private_report_received": false,
     "real_sdk_run": false,
     "projection_rotation": "UTC day + 30 days, linked archive"
+  },
+  "order2": {
+    "date": "2026-12-14",
+    "base": "e97b39af9a18bce2011249a71432f8f938c17b9d",
+    "authority": "SQLite",
+    "sdk_required": false,
+    "tests": 90,
+    "official_publish": false,
+    "live_producers_certified": 0,
+    "isolated_complementary_cases": 2,
+    "runbook": "ORDER2.md",
+    "evidence": "O2_EVIDENCE.json"
   }
 }

@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+90 aprobadas (33 + 35 Python, 2 + 20 Node). Dos casos complementarios en loopback y prueba de reinicio de los seis canales. Evidencia agregada en O2_EVIDENCE.json. Sin certificación de producción.
+
+Lo que sigue es antecedente histórico.
+
 # Pruebas reproducibles
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

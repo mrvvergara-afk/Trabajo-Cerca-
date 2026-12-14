@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+Vigente la matriz de ORDER2.md. La prueba de autonomía de siete días sigue pendiente.
+
+Lo que sigue es antecedente histórico.
+
 # Matriz de aceptación
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

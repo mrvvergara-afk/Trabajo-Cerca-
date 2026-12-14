@@ -1,3 +1,9 @@
+## Orden 2 · 2026-12-14 · [Registro vigente](ORDER2.md)
+
+Faltan emisión vigente de los seis productores, acceso privado a recibos y métricas, contrato de edición/baja y autorización de infraestructura y migración. La validación del SDK opcional ya no bloquea Core.
+
+Lo que sigue es antecedente histórico.
+
 # Dependencias pendientes
 
 > Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.

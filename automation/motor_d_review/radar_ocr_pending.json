@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-13T09:40:15.472422+00:00",
-  "items_total": 32,
-  "pending_total": 32,
+  "updated_at": "2026-12-14T01:06:10.324732+00:00",
+  "items_total": 33,
+  "pending_total": 33,
   "publication_enabled": false,
   "items": [
     {
@@ -22,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "35069a29dd998f940bedc5d96a8723c8d59d8e3230f5a64e0d81d771d468603b",
+      "document_sha256": "5bdce6b154ab1afe24d8a27d26aa31a78ccf6560d6564481a0d235ddb50cbcc2",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-12",
+      "date_discovered": "2026-12-13",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "review_signature": null
     },
     {
@@ -621,10 +621,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "39ddba10d0ac703aae533fa79baee485080365776de93ca2e0022e7a4f2c7b23",
+      "document_sha256": "8783032807f5f0a388ec930db8d0d4afa331ee94fdd614f7ddc294c2b316776a",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-12",
+      "date_discovered": "2026-12-13",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -633,7 +633,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "review_signature": null
     },
     {
@@ -953,6 +953,37 @@
       "first_discovered": "2026-12-10",
       "last_seen": "2026-12-13",
       "text_excerpt": null
+    },
+    {
+      "review_id": "ocr_7f24f1a31c25f4813b5c39e0",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/encargado-calidad-para-aif-angol-3915738",
+      "url": "https://chiletrabajos.cl/trabajo/encargado-calidad-para-aif-angol-3915738",
+      "source": "TC-012",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "15b81db8ff0787e35c7cff800ab5812c5e2c3fbf82f612d15ade52ee8c747551",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-13",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-13",
+      "last_seen": "2026-12-14"
     }
   ]
 }

@@ -25,6 +25,12 @@ check(){
 }
 case "${1:-}" in
  init) prepare ;;
+ offline)
+ [[ $TC_IMAGE == tc-core:pilot3 ]]
+ echo '32127da4e3b3e1ea54f311f3a7624cecc404ced4c299c9bd9fd81cdb8455938e  tc-core-pilot3.tar.gz' | sha256sum -c -
+ if ! docker image inspect "$TC_IMAGE" >/dev/null 2>&1; then docker image load -i tc-core-pilot3.tar.gz; fi
+ [[ $(docker image inspect "$TC_IMAGE" --format '{{.Id}}') == sha256:54cf8dca31bcb48b64aac2d89decb84385e401da2841a14cdf4382de8dccd5f4 ]]
+ exec bash deploy/pilot.sh start ;;
  build) docker build --no-cache -t "$TC_IMAGE" -f deploy/Dockerfile . ;;
  install|start)
  prepare
@@ -102,5 +108,5 @@ if not r or time.time()-r[0]>180 or r[1]:sys.exit("TC alarm or stale telemetry")
  install -m 644 deploy/watch.timer /etc/systemd/system/tc-watch.timer
  systemctl daemon-reload
  systemctl enable --now tc-watch.timer ;;
- *) echo "init build install start check backup stop restore tls watch timer report export";exit 2;;
+ *) echo "init offline build install start check backup stop restore tls watch timer report export";exit 2;;
 esac

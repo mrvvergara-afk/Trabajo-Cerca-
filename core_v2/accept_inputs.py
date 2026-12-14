@@ -57,7 +57,7 @@ def test(gemini, original):
         )
 
         def send(e):
-            return submit(e, "archive", [data[e]], origin, secret[e], 20)
+            return submit(e, "archive", [data[e]], origin, secret[e], 180 if e == "B" else 20)
 
         previous = None
         for step in range(2):

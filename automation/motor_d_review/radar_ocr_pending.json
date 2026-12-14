@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-14T05:44:58.690490+00:00",
-  "items_total": 33,
-  "pending_total": 33,
+  "updated_at": "2026-12-14T09:59:21.716669+00:00",
+  "items_total": 35,
+  "pending_total": 35,
   "publication_enabled": false,
   "items": [
     {
@@ -983,6 +983,69 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-13",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "review_id": "ocr_8e10d10d8dedf4b7e3b9c10d",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "source": "TC-001",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "842f6d4fd9cc55179420553281e6dbbe4b37308de49884548697fd406652054e",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-14",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "review_id": "ocr_f8c638c4c0a09a8a98798479",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",
+      "url": "https://chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",
+      "source": "TC-013",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol",
+        "Collipulli"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "bc79173c3e024299cc908bc41d4e0a6298f87bb4e9aa21d3517348ff20b91c96",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-14",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-14",
       "last_seen": "2026-12-14"
     }
   ]

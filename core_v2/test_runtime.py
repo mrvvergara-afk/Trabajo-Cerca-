@@ -159,3 +159,39 @@ class Receipts(unittest.TestCase):
                     receipt_map(engine, raw + b" ", receipt)
                 with self.assertRaises(ValueError):
                     receipt_map(engine, raw, dict(receipt, results=[]))
+
+
+class Cursor(unittest.TestCase):
+    def test_completed_files_are_not_reread(self):
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            box = Path(tmp)
+            s = Store(box / "shadow.db")
+            p = box / "one.json"
+            p.write_text(
+                json.dumps(dict(at="2025-01-01T00:00:00Z", engine="A", items=[]))
+            )
+            self.assertEqual(poll(s, box)["files"], 1)
+            with patch(
+                "hashlib.file_digest", side_effect=AssertionError("already processed")
+            ):
+                self.assertEqual(poll(Store(box / "shadow.db"), box)["files"], 0)
+            p.write_text("broken")
+            self.assertEqual(poll(s, box)["errors"], 1)
+
+    def test_checkpoint_rollback(self):
+        from .runtime.projection import project
+
+        with tempfile.TemporaryDirectory() as tmp:
+            s = Store(Path(tmp) / "ledger.db")
+            s.sql("create table tc_v2_events(kind text,event text,receipt text)")
+            s.sql("insert into tc_v2_events values('measurement','{}','{}')")
+            with self.assertRaises(KeyError):
+                project(s)
+            self.assertFalse(s.sql("select 1 from facts").fetchone())
+            self.assertFalse(
+                s.sql(
+                    "select 1 from sqlite_master where name='metric_offsets'"
+                ).fetchone()
+            )

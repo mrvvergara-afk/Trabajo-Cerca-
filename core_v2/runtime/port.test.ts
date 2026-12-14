@@ -241,3 +241,380 @@ test("journal to Python read model, isolated historical facts", async () => {
   );
   local.close();
 });
+
+import { hash } from "./port";
+import { queue, apply } from "./kernel";
+import { advance, projected, type Delta } from "./incremental";
+import { recovery } from "./incidents";
+import { probe } from "./probe";
+async function workflow(j: Journal) {
+  const id = hash("canonical"),
+    proof = hash("proof");
+  let at = 100,
+    revision = 0;
+  const log: unknown[] = [];
+  async function step(op: any) {
+    const command = { ...op, id, at, revision, request: "r" + revision };
+    assert.equal(await apply(j, command), "committed");
+    assert.equal(await apply(j, command), "replayed");
+    const q = await queue(j, id, at);
+    assert.equal(q.revision, ++revision);
+    log.push(q.job);
+    at++;
+    return q.job.lease?.token;
+  }
+  await step({ op: "admit", proof, expires: 1000, prior: false });
+  const first = await step({ op: "claim", owner: "a" });
+  await assert.rejects(step({ op: "claim", owner: "b" }), /busy/);
+  at += 60;
+  let token = await step({ op: "claim", owner: "b" });
+  await assert.rejects(step({ op: "approve", token: first, proof }), /lease/);
+  await step({ op: "retry", token });
+  assert.deepEqual((await queue(j, id, at)).due, []);
+  at += 60;
+  assert.deepEqual((await queue(j, id, at)).due, [id]);
+  token = await step({ op: "claim", owner: "c" });
+  await step({ op: "approve", proof, token });
+  token = await step({ op: "claim", owner: "c" });
+  await step({ op: "dispatch", token });
+  token = await step({ op: "claim", owner: "d" });
+  await assert.rejects(step({ op: "dispatch", token }), /dispatch/);
+  await step({
+    op: "ack",
+    token,
+    receipt: hash("test-receipt"),
+    publicId: "p",
+  });
+  await assert.rejects(
+    step({ op: "check", publicId: "q", proof, confirmed: true }),
+    /catalog/,
+  );
+  await step({ op: "check", publicId: "p", proof, confirmed: true });
+  assert.equal((await queue(j, id, at)).job.stage, "visible");
+  await step({ op: "check", publicId: "p", proof, confirmed: false });
+  assert.equal((await queue(j, id, at)).job.stage, "withdrawn");
+  return log;
+}
+test("SQLite and SDK double produce identical leases, deliveries and withdrawals", async () => {
+  assert.deepEqual(
+    await workflow(localJournal(new DatabaseSync(":memory:"))),
+    await workflow(fixture().j),
+  );
+});
+test("concurrent claim, restart, prior delivery and expiry", async () => {
+  for (const j of [fixture().j, localJournal(new DatabaseSync(":memory:"))]) {
+    const id = hash("x1"),
+      proof = hash("e");
+    const c = {
+      id,
+      at: 1,
+      proof,
+      expires: 50,
+      prior: false,
+      op: "admit" as const,
+      revision: 0,
+      request: "x",
+    };
+    await apply(j, c);
+    const results = await Promise.all(
+      ["a", "b"].map((owner) =>
+        apply(j, {
+          id,
+          op: "claim",
+          at: 2,
+          revision: 1,
+          request: owner,
+          owner,
+        }),
+      ),
+    );
+    assert.deepEqual(results.sort(), ["committed", "conflict"]);
+    assert.equal(
+      await apply(j, { id, op: "expire", at: 51, revision: 2, request: "exp" }),
+      "committed",
+    );
+    assert.equal((await queue(j, id, 52)).job.stage, "expired");
+    const held = hash("prior");
+    await apply(j, { ...c, id: held, prior: true, request: "prior" });
+    await assert.rejects(
+      apply(j, {
+        op: "refresh",
+        id: held,
+        at: 3,
+        proof: hash("new"),
+        revision: 1,
+        request: "new",
+      }),
+      /review/,
+    );
+  }
+});
+test("bridge regressions are not confirmations", async () => {
+  const { db } = fixture();
+  for (const [table, state, httpStatus, reason] of [
+    ["motor_d_bridge_status", "bridge_error", undefined, "retry_read"],
+    ["motor_d_bridge_status", "partial_batch", undefined, "review"],
+    ["motor_d_bridge_status", "receipt_offer_mismatch", undefined, "review"],
+    ["gemini_github_pull_status", "github_http_error", 401, "pause_auth"],
+    [
+      "chatgpt_bridge_latest",
+      "no_unprocessed_chatgpt_batches",
+      undefined,
+      "idle",
+    ],
+    [
+      "chatgpt_bridge_latest",
+      "producer_stale_no_new_batches",
+      undefined,
+      "producer_check",
+    ],
+  ] as const) {
+    db.get = async () => [{ at: "2026-01-01T00:00:00Z", state, httpStatus }];
+    const rows = await collect(db, table, 1800000000);
+    assert.equal(recovery(rows[0].engine, state, 1, httpStatus).reason, reason);
+    assert.equal(
+      rows.find((r) => r.metric === "last_report_error")?.value,
+      Number(reason !== "idle"),
+    );
+    assert.ok(!rows.some((r) => r.metric === "visible"));
+  }
+  assert.equal(recovery("D", "bridge_error", 5).reason, "quarantine");
+  assert.equal(recovery("GEMINI", "github_http_error", 1, 401).delay, null);
+});
+test("ordered projection, replay, failures and stale source without listing", async () => {
+  const { db, j } = fixture();
+  db.list = async () => {
+    throw Error("scan prohibited");
+  };
+  const d: Delta = {
+    source: "growth_campaigns",
+    seq: 1,
+    at: 1000,
+    ok: true,
+    rows: [
+      {
+        key: hash("test"),
+        metric: "campaigns",
+        engine: "commercial",
+        value: 3,
+        at: 999,
+        source: "growth_campaigns",
+      },
+    ],
+  };
+  assert.equal(await advance(j, d), "committed");
+  assert.equal(await advance(j, d), "replayed");
+  await assert.rejects(advance(j, { ...d, seq: 3 }), /gap/);
+  const report = async (at: number) =>
+    nativeReport(await projected(db, at), "all");
+  assert.equal((await report(1010)).metrics.campaigns.value, 3);
+  assert.equal((await report(5000)).metrics.campaigns.value, null);
+  await assert.rejects(
+    advance(j, { ...d, seq: 2, rows: [{ ...d.rows[0], value: 4 }] }),
+    /changed/,
+  );
+  await advance(j, { ...d, seq: 2, ok: false, rows: [] });
+  assert.equal((await report(1020)).metrics.campaigns.value, null);
+});
+test("probe rejects production and missing authorization before I/O", async () => {
+  const { sdk, db } = fixture();
+  db.get = async () => {
+    throw Error("unexpected read");
+  };
+  await assert.rejects(probe(sdk, "production", "", "disabled"), /disabled/);
+  assert.equal(db.calls, 0);
+});
+test("receipt and public id reservations roll back across partitions", async () => {
+  for (const j of [fixture().j, localJournal(new DatabaseSync(":memory:"))]) {
+    assert.equal(await j.append({ ...cmd, unique: ["r1", "p1"] }), "committed");
+    const second = { ...cmd, stream: "second", request: "second" };
+    assert.equal(
+      await j.append({ ...second, unique: ["r2", "p1"] }),
+      "conflict",
+    );
+    assert.equal(await j.read("second"), null);
+    assert.equal(
+      await j.append({ ...second, unique: ["r2", "p2"] }),
+      "committed",
+    );
+  }
+});
+import { consume } from "./incremental";
+test("native source row to projection with no raw identifiers", async () => {
+  const { j, db, records } = fixture();
+  const now = Date.parse("2026-12-10T01:00:00Z") / 1000;
+  const item = {
+    id: "secret_row",
+    at: "2026-12-10T00:59:00Z",
+    state: "github_http_error",
+    httpStatus: 401,
+  };
+  await consume(j, "gemini_github_pull_status", 1, now, [item]);
+  await assert.rejects(
+    consume(j, "notification_preferences", 1, now, []),
+    /partial/,
+  );
+  const report = nativeReport(await projected(db, now), "24h");
+  assert.equal(report.metrics.GEMINI_last_auth_blocked.value, 1);
+  assert.equal(report.metrics.GEMINI_last_report_error.updated, now - 60);
+  assert.equal(report.metrics.conversion.value, null);
+  assert.ok(!JSON.stringify([...records]).includes("secret_row"));
+});
+import { scanPartition } from "./kernel";
+test("partition resumes through five transient failures and reviews fresh proof", async () => {
+  const file = new DatabaseSync(":memory:"),
+    j = localJournal(file);
+  const id = hash("retry"),
+    bucket = parseInt(id.slice(0, 2), 16);
+  let revision = 0,
+    at = 10;
+  async function run(op: any) {
+    const r = await apply(j, {
+      ...op,
+      id,
+      revision,
+      at,
+      request: "attempt-" + revision,
+    });
+    assert.equal(r, "committed");
+    revision++;
+  }
+  await run({
+    op: "admit",
+    expires: null,
+    prior: false,
+    proof: hash("initial"),
+  });
+  for (let n = 1; n <= 5; n++) {
+    const snapshot = await scanPartition(localJournal(file), bucket, at);
+    assert.equal(snapshot.due[0].id, id);
+    await run({ op: "claim", owner: "worker" });
+    const q = await queue(j, id, at);
+    await run({ op: "retry", token: q.job.lease?.token });
+    at += 15 * 2 ** n;
+  }
+  assert.equal((await queue(j, id, at)).job.stage, "quarantine");
+  await run({ op: "refresh", proof: hash("changed") });
+  assert.equal((await queue(j, id, at)).job.stage, "extract");
+});
+if (process.env.SHADOW_PARITY)
+  test("cross-check every historical hold against Python Store", async () => {
+    const s = new DatabaseSync(process.env.SHADOW_PARITY!, { readOnly: true });
+    const all = s
+      .prepare(
+        "select j.id,j.found,j.expires,j.item,j.state,exists(select 1 from observations o where o.id=j.id and json_extract(o.evidence,'$.prior_delivery')=1) as prior from jobs j where historical=1 order by found,id",
+      )
+      .all();
+    assert.ok(all.length > 0);
+    for (const journal of [
+      localJournal(new DatabaseSync(":memory:")),
+      fixture().j,
+    ]) {
+      for (const row of all) {
+        const id = String(row.id),
+          at = Number(row.found),
+          input = JSON.parse(String(row.item));
+        let revision = (await queue(journal, id, at)).revision;
+        async function send(op: any) {
+          const status = await apply(journal, {
+            ...op,
+            id,
+            at,
+            revision,
+            request: hash([id, revision]),
+          });
+          assert.equal(status, "committed");
+          revision++;
+        }
+        await send({
+          op: "admit",
+          expires: row.expires,
+          proof: hash(input),
+          prior: !!row.prior,
+          reader: input.ocr
+            ? "ocr"
+            : input.restricted
+              ? "restricted"
+              : undefined,
+        });
+        if ((await queue(journal, id, at)).job.stage === "extract") {
+          // At this boundary the Python reader has only supplied a hold, never an approval.
+          await send({ op: "claim", owner: "isolated" });
+          await send({
+            op: "hold",
+            token: (await queue(journal, id, at)).job.lease?.token,
+          });
+        }
+        assert.equal((await queue(journal, id, at)).job.stage, row.state);
+      }
+    }
+    console.log("Historical holds checked on both adapters:", all.length);
+    s.close();
+  });
+test("incremental blocks reuse immutable data and publish only a complete head", async () => {
+  const { db, j } = fixture();
+  let gets = 0;
+  const get = db.get;
+  db.get = async (...args: any[]) => {
+    gets++;
+    return get(...args);
+  };
+  const rows = Array.from({ length: 1000 }, (_, i) => ({
+    key: hash(i),
+    source: "notification_dispatch_log" as const,
+    engine: "notifications",
+    metric: "notifications",
+    value: 1,
+    at: 1000,
+  }));
+  const d: Delta = {
+    source: "notification_dispatch_log",
+    at: 1001,
+    seq: 1,
+    ok: true,
+    rows,
+  };
+  await advance(j, d);
+  assert.equal(
+    nativeReport(await projected(db, 1002), "all").metrics.notifications.value,
+    1000,
+  );
+  gets = 0;
+  await projected(db, 1003);
+  assert.equal(gets, 2);
+  db.fail = "before";
+  const next = { ...d, seq: 2, rows: [{ ...rows[0], key: hash("extra") }] };
+  assert.equal(await advance(j, next), "uncertain");
+  assert.equal(
+    nativeReport(await projected(db, 1004), "all").metrics.notifications.value,
+    1000,
+  );
+  db.fail = undefined;
+  await advance(j, next);
+  gets = 0;
+  assert.equal(
+    nativeReport(await projected(db, 1005), "all").metrics.notifications.value,
+    1001,
+  );
+  assert.equal(gets, 3);
+});
+
+import { readGate } from "./incremental";
+test("persist recovery gate without counting a repeated report as a new failure", async () => {
+  const file = new DatabaseSync(":memory:");
+  const source = "motor_d_bridge_status";
+  const now = 1800000000;
+  const record = (seq: number, t: number, state: string) =>
+    consume(localJournal(file), source, seq, t, [
+      { at: new Date(t * 1000).toISOString(), state },
+    ]);
+  await record(1, now, "bridge_error");
+  await record(2, now, "bridge_error");
+  const gate = (t: number) => readGate(localJournal(file), source, t);
+  assert.equal((await gate(now + 29)).retryRead, false);
+  assert.equal((await gate(now + 30)).retryRead, true);
+  for (let i = 3; i <= 6; i++) await record(i, now + i * 300, "bridge_error");
+  assert.equal((await gate(now + 1801)).reason, "quarantine");
+  await record(7, now + 1802, "no_unprocessed_batches_producer_confirmed");
+  assert.equal((await gate(now + 1802)).reason, "observed");
+});

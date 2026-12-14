@@ -7,10 +7,13 @@ export type Request = {
   request: string;
   kind: string;
   at: number;
+  unique?: string[];
   payload: Record<string, unknown>;
 };
 export type Outcome = "committed" | "replayed" | "conflict" | "uncertain";
+export type StoredEvent = ReturnType<typeof encode>["event"];
 export interface Journal {
+  event(stream: string, revision: number): Promise<StoredEvent | null>;
   read(stream: string): Promise<{ revision: number; kind: string } | null>;
   append(command: Request): Promise<Outcome>;
 }
@@ -29,7 +32,11 @@ export function encode(c: Request) {
   const stream = hash(c.stream),
     id = hash(c.request),
     revision = c.revision + 1;
+  const guards = (c.unique ?? []).map((k) => hash(["unique", k]));
+  if (guards.length > 2 || new Set(guards).size !== guards.length)
+    throw Error("guards");
   const event = {
+    ...(guards.length ? { guards } : {}),
     id: hash([stream, revision]),
     stream,
     revision,
@@ -40,7 +47,7 @@ export function encode(c: Request) {
   if (Buffer.byteLength(JSON.stringify(event)) > 180000)
     throw Error("event too large");
   const receipt = { id, stream, revision, fingerprint: hash(event) };
-  return { event, receipt };
+  return { event, receipt, guards };
 }
 export function replay(
   expected: ReturnType<typeof encode>["receipt"],
@@ -103,9 +110,11 @@ export function nativeJournal(sdk: Runtime, approvedBundle: string): Journal {
     }
   }
   return {
+    event: (stream, revision) =>
+      one<StoredEvent>("tc_v2_events", hash([hash(stream), revision])),
     read: (stream) => one("tc_v2_heads", hash(stream)),
     async append(command) {
-      const { event, receipt } = encode(command);
+      const { event, receipt, guards } = encode(command);
       const prior = () =>
         one<Record<string, unknown>>("tc_v2_receipts", receipt.id);
       const existing = await prior();
@@ -126,12 +135,20 @@ export function nativeJournal(sdk: Runtime, approvedBundle: string): Journal {
                 ],
                 { patch: true },
               );
-        const [a, b, c] = await db.transact([
+        const [a, b, c, ...reserved] = await db.transact([
           write,
           db.tx.add("tc_v2_events", [event]),
           db.tx.add("tc_v2_receipts", [receipt]),
+          ...guards.map((id) =>
+            db.tx.add("tc_v2_unique", [{ id, event: event.id }]),
+          ),
         ]);
-        if (a[0] && b[0] === event.id && c[0] === receipt.id)
+        if (
+          guards.every((id, i) => reserved[i]?.[0] === id) &&
+          a[0] === (command.revision === 0 ? event.stream : true) &&
+          b[0] === event.id &&
+          c[0] === receipt.id
+        )
           return "committed";
       } catch (e) {
         if (!isAppDatabaseError(e)) throw e;

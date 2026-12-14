@@ -123,7 +123,11 @@ export function nativeReport(
       value > 0
     )
       critical++;
-    const ad = ["clicks", "impressions"].includes(key);
+    const ad = rows.some(
+      (r) =>
+        r.source === "growth_commercial_events" ||
+        r.source === "growth_house_events",
+    );
     const incomplete =
       ad &&
       failed.some(

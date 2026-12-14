@@ -152,6 +152,12 @@ def poll(s, inbox):
     s.sql(
         "create table if not exists shadow_batches(hash text primary key,at real,errors integer)"
     )
+    s.sql(
+        "create table if not exists shadow_files(stamp text primary key, hash text not null)"
+    )
+    s.sql(
+        "create table if not exists shadow_rejections(hash text, position integer, primary key(hash,position))"
+    )
     result = dict(files=0, errors=0, deferred=0)
     held = prior_batches(Path("automation"))
     s.expire()
@@ -159,8 +165,18 @@ def poll(s, inbox):
     for p in sorted(inbox.glob("*.json")):
         if p.is_symlink() or not p.is_file():
             continue
+        st = p.stat()
+        stamp_key = digest(
+            [p.name, st.st_dev, st.st_ino, st.st_size, st.st_ctime_ns, st.st_mtime_ns]
+        )
+        if s.sql(
+            "select 1 from shadow_files join shadow_batches using(hash) where stamp=?",
+            (stamp_key,),
+        ).fetchone():
+            continue
         with p.open("rb") as f:
             token = hashlib.file_digest(f, "sha256").hexdigest()
+        s.sql("insert or ignore into shadow_files values(?,?)", (stamp_key, token))
         if s.sql("select 1 from shadow_batches where hash=?", (token,)).fetchone():
             continue
         errors = 0
@@ -197,7 +213,11 @@ def poll(s, inbox):
                 ):
                     errors += 1
                     with s.tx():
-                        s._event(None, "quarantine", "shadow record", [token, i])
+                        if s.sql(
+                            "insert or ignore into shadow_rejections values(?,?)",
+                            (token, i),
+                        ).rowcount:
+                            s._event(None, "quarantine", "shadow record", [token, i])
             drain(s)
         except (KeyError, TypeError, ValueError, AttributeError, RecursionError):
             errors += 1

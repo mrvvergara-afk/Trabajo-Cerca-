@@ -16,7 +16,7 @@ for f in manifest["backend"] + manifest["support"]:
 target.mkdir(mode=0o700)
 for folder in ["backend", "shared", "src", "marketing"]:
     shutil.copytree(root / folder, target / folder)
-for name in ("port", "v99", "view"):
+for name in ("port", "v99", "view", "kernel", "incremental", "incidents"):
     shutil.copy("core_v2/runtime/" + name + ".ts", target / "backend")
 shutil.copy("appdeploy_staging_ui/src/core-v2-metrics.tsx", target / "src")
 
@@ -31,7 +31,7 @@ def adapt(path, imports, needle, change):
 
 adapt(
     "backend/index.ts",
-    "import {nativeFrame,nativeReport} from './view';",
+    "import {nativeReport} from './view'; import {projected} from './incremental';",
     "const applicationRouter = router({",
     """
   'GET /api/admin/core-v2/metrics': [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS), async ({query})=>{
@@ -39,7 +39,7 @@ adapt(
     if(!['24h','48h','7d','30d','all'].includes(window))return error('Período inválido',400);
     if(query.history==='1')return error('Archivo V2 no conectado al perfil nativo',503);
     try{
-      const result=json(nativeReport(await nativeFrame(db,Date.now()/1000),window));
+      const result=json(nativeReport(await projected(db,Date.now()/1000),window));
       result.headers={...result.headers,'Cache-Control':'private, no-store','Vary':'Authorization'};
       return result;
     }catch{return error('Indicadores nativos no disponibles',503)}

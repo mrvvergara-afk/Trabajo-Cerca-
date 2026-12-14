@@ -8,8 +8,12 @@ from ..metrics import COUNTERS, GAUGES, ENGINES
 def project(s):
     n = 0
     with s.tx():
-        for raw, receipt in s.sql(
-            "select event,receipt from tc_v2_events where kind='measurement'"
+        s.sql(
+            "create table if not exists metric_offsets(name text primary key, pos integer not null)"
+        )
+        s.sql("insert or ignore into metric_offsets values('facts',0)")
+        for pos, raw, receipt in s.sql(
+            "select rowid,event,receipt from tc_v2_events where rowid>(select pos from metric_offsets where name='facts') and kind='measurement' order by rowid limit 500"
         ):
             e = json.loads(raw)
             r = json.loads(receipt)
@@ -49,6 +53,7 @@ def project(s):
                 raise ValueError("conflicting fact")
             n += s.sql("insert or ignore into facts values(?,?,?,?,?,?)", row).rowcount
             s.sql("insert or ignore into inputs values(?,1)", (key,))
+            s.sql("update metric_offsets set pos=? where name='facts'", (pos,))
     return n
 
 

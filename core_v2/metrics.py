@@ -22,6 +22,7 @@ GAUGES.update(
     for e, fields in BRIDGE_FIELDS.items()
     for f in (fields + " report_error").split()
 )
+GAUGES.update({"GEMINI_last_auth_blocked", "CHATGPT_last_no_new_batch"})
 COUNTERS = {
     "form_started",
     "registration_completed",

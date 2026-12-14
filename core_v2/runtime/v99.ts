@@ -1,3 +1,4 @@
+import { policy } from "./incidents";
 import type { db as SDK } from "@appdeploy/sdk";
 import { hash, type Journal, type Request } from "./port";
 type DB = Pick<typeof SDK, "get" | "list">;
@@ -92,6 +93,12 @@ export async function collect(
     const [r] = await db.get<Row>(table, ["current"], { consistent: true });
     if (!r) throw Error("missing status");
     const at = time(r.at);
+    if (!Number.isFinite(at) || at > now) throw Error("bridge time");
+    if (
+      ["GEMINI", "CHATGPT", "D"].includes(bridge) &&
+      typeof r.state !== "string"
+    )
+      throw Error("missing bridge status");
     if (Array.isArray(r.errors))
       emit(bridge, String(at), "last_read_errors", r.errors.length, at);
     for (const field of [
@@ -114,12 +121,29 @@ export async function collect(
       if (r[field] != null)
         emit(bridge, String(at), "last_" + field, r[field], at);
     }
+    const action = policy(bridge, String(r.state ?? ""), r.httpStatus);
+    if (bridge === "GEMINI" && typeof r.httpStatus === "number")
+      emit(
+        bridge,
+        String(at),
+        "last_auth_blocked",
+        Number(action === "pause_auth"),
+        at,
+      );
+    if (bridge === "CHATGPT" && typeof r.state === "string")
+      emit(
+        bridge,
+        String(at),
+        "last_no_new_batch",
+        Number(action === "idle" || action === "producer_check"),
+        at,
+      );
     if (typeof r.state === "string")
       emit(
         bridge,
         String(at),
         "last_report_error",
-        Number(/error|invalid|missing|failed|stale|unavailable/.test(r.state)),
+        Number(!["idle", "observed"].includes(action)),
         at,
       );
     return out;

@@ -16,10 +16,15 @@ core_v2/panel.tsx
 core_v2/requirements-test.txt
 core_v2/runtime/catalog.py
 core_v2/runtime/check.sh
+core_v2/runtime/incidents.ts
+core_v2/runtime/incremental.ts
 core_v2/runtime/inventory.py
+core_v2/runtime/kernel.ts
 core_v2/runtime/overlay.py
 core_v2/runtime/port.test.ts
 core_v2/runtime/port.ts
+core_v2/runtime/probe.local.cjs
+core_v2/runtime/probe.ts
 core_v2/runtime/projection.py
 core_v2/runtime/replay.py
 core_v2/runtime/shadow_worker.py
@@ -35,8 +40,10 @@ core_v2/test_readers.py
 core_v2/test_runtime.py
 core_v2/verify.sh
 docs/reengineering/ACCEPTANCE_MATRIX.md
+docs/reengineering/APPDEPLOY_REQUEST.md
 docs/reengineering/ARCHITECTURE.md
 docs/reengineering/BLOCKERS.md
+docs/reengineering/CONTINUATION_45ccb27.md
 docs/reengineering/DECISIONS.md
 docs/reengineering/FILES.txt
 docs/reengineering/HANDOFF.md
@@ -47,8 +54,8 @@ docs/reengineering/PROGRESS.json
 docs/reengineering/REPORT.md
 docs/reengineering/ROLLBACK_PLAN.md
 docs/reengineering/RUNTIME.md
+docs/reengineering/SDK_ISOLATED.md
 docs/reengineering/TASKS.md
 docs/reengineering/TEST_RESULTS.md
 docs/reengineering/V99_MANIFEST.json
 docs/reengineering/verification.txt
-docs/reengineering/APPDEPLOY_REQUEST.md

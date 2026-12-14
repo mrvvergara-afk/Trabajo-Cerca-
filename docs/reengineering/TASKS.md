@@ -1,4 +1,7 @@
 # Estado por actividad
+
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
 |ID|Cierre de laboratorio|Evidencia o dependencia|
 |---|---|---|
 |P0|Base y rama independientes, continuidad versionada|80683ed|

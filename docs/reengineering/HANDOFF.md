@@ -1,4 +1,7 @@
 # Reanudación
+
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
 Leer PROGRESS.json y TASKS.md. Verificar HEAD contra la rama remota. El último commit de código probado está en last_verified_code. Los commits documentales posteriores no invalidan la evidencia. No reauditar ni recalcular las 434 observaciones salvo cambio de datos o código.
 
 P26.6-runtime sigue abierta. Leer RUNTIME.md y APPDEPLOY_REQUEST.md. Ya se contrastaron fuentes v99, se ensamblaron las dos vistas y se probaron diario, lecturas, proyección, trabajador local y contratos de conciliación. No reiniciar auditoría ni repetir la recuperación salvo pérdida de la copia privada. Los fuentes privados y el SDK de referencia no están en Git. La copia temporal de esta sesión está en /tmp/tcruntime y puede caducar.

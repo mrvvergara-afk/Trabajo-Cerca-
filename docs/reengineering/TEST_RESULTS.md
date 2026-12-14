@@ -1,5 +1,8 @@
 # Pruebas reproducibles
 
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
+
 Desde la raíz del checkout. Python 3.12 con requirements-test.txt, Node 24, Chromium, pdftotext, Tesseract con inglés y DejaVu Sans. El archivo Gemini es una copia histórica externa. No incluirlo ni subir bases al repositorio.
 
 ~~~bash

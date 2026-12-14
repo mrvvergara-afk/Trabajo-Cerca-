@@ -1,4 +1,7 @@
 # Matriz de aceptación
+
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
 |Escenarios de la orden|Evidencia de laboratorio|Resultado|
 |---|---|---|
 |1–2|test_01_02_identity, test_native_alias_and_ambiguous_portal y test_review_conflicts|Pasan|

@@ -1,4 +1,7 @@
 # P26.6-runtime · corte v99
+
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
 Aplicación trabajo-cerca-laboratorio-3ojgro. AppDeploy get_app_status informó ready y snapshot_version 1797036931742. get_app_versions identificó v99, 2026-12-12 00:55:31.742 UTC. Se recuperaron por src_glob y src_read con versión explícita los 73 TS de backend, nueve shared, cron.json, package.json , 101 archivos de src y marketing/bank/carousel-squares.json. El manifiesto compara con 7d7f3a7, por nombre en directorios de backend y SHA-256 del texto sin saltos finales. Las copias privadas no se publican. El estado missing se refiere al backend, no a archivos de prueba o clientes.
 
 En sdk_trace de esa versión se recibieron 42 entradas entre 1797036976955 y 1797036980626. Se observaron 9 db.get ok, 12 db.list ok, 1 db.transact ok con dos resultados, 1 db.tx.update ok y 1 db.tx.add ok. Se vio consistent=true en lecturas. Esta ventana de segundos puede incluir QA. No permite acreditar frecuencia, condiciones de carrera, ni commits de todos los crons. Solo se conservaron agregados.

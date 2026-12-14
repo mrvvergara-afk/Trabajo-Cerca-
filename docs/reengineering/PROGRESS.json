@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "1857189124aa0591fd676557846aaa9bc38d6f11",
+  "last_verified_code": "ae2488700c2aba996868061c7b2f9fcf4a2076e2",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -24,7 +24,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "P26.6-runtime / contrastar contrato efectivo y cohorte privada",
+  "next": "P26.6-runtime / contraste privado, integración de productores y prueba aislada condicionada a autorización",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -49,6 +49,12 @@
       "pending": 208,
       "prior_holds": 24
     },
-    "evidence_request": "APPDEPLOY_REQUEST.md"
+    "evidence_request": "APPDEPLOY_REQUEST.md",
+    "probe": "SDK_ISOLATED.md",
+    "continuation": "CONTINUATION_45ccb27.md",
+    "sdk_test": "local_double_only",
+    "local_tests": 82,
+    "report_available": false,
+    "producer_bindings_live": false
   }
 }

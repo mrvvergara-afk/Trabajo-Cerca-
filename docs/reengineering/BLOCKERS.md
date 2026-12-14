@@ -1,5 +1,8 @@
 # Dependencias pendientes
 
+> Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
+
+
 1. Recuperado el código v99. Faltan contrato SDK del bundle y copia sanitaria verificable de datos, recibos y capturas con versión común. Ver APPDEPLOY_REQUEST.md.
 2. No se aprovisionó un host persistente ni un enlace TLS privado. Faltan eventos operativos de los seis motores, en particular C, recibos privados, mediciones de disponibilidad, costos, usuarios, publicidad y notificaciones. Existen contratos, sin datos operativos conectados para certificar esos indicadores.
 3. El espejo de identidades tiene 243 empleos. No incluye todos los campos del protocolo de confirmación ni acredita navegación y detalle. Las coincidencias son diagnósticas. Sin acceso al original no resolver automáticamente conflictos territoriales o cargos colectivos.

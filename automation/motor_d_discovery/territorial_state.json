@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-14T00:44:56.616593-03:00",
+  "last_run": "2026-12-14T14:38:29.943310-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14142,6 +14142,30 @@
       "first_seen": "2026-12-13T12:30:37.383518-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ordenadores-de-carros-para-supermercado-en-concepcion-turnos-continuos-turnos-continuos-3095449.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "eb4d37d4e145dec7d87a": {
+      "first_seen": "2026-12-14T14:38:29.943310-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-4x4-3096229.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "f13bb30a06622d5cace2": {
+      "first_seen": "2026-12-14T14:38:29.943310-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-talcahuano-4x4-570000-3096224.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6999dc5bad3b0709916d": {
+      "first_seen": "2026-12-14T14:38:29.943310-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-a-multifuncional-part-time-comida-rapida-30-horas-y-20-horas-kfc-vivo-chillan-3096223.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3293b32a5e10f160ed9b": {
+      "first_seen": "2026-12-14T14:38:29.943310-03:00",
+      "url": "https://www.malleco7.cl/cerca-de-300-puestos-de-trabajo-ofrecera-feria-laboral-organizada-por-cmpc-en-mininco/",
+      "source": "Inventario P04",
       "commune": null
     }
   }

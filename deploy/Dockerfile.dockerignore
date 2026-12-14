@@ -1,0 +1,6 @@
+**
+!automation/motor_d_express.py
+!core_v2/**
+!deploy/sources.json
+**/__pycache__/
+!deploy/holds.json

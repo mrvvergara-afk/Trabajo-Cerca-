@@ -12,9 +12,9 @@ async function main() {
   const db = new DatabaseSync(path);
   if (
     !db
-      .prepare("select 1 from sqlite_master where name='shadow_batches'")
+      .prepare("select 1 from sqlite_master where name in ('shadow_batches','authority')")
       .get() ||
-    db.prepare("select 1 from jobs where historical=0").get()
+    (!db.prepare("select 1 from sqlite_master where name='authority'").get() && db.prepare("select 1 from jobs where historical=0").get())
   )
     throw Error("shadow only");
   const journal = localJournal(db);

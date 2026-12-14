@@ -69,7 +69,7 @@ def scan(s, run, engine, at, registry, results):
             )
 
 
-def postings(html, url):
+def postings(html, url, towns=COMMUNES):
     """Individual structured vacancies. Never infer a worksite from a publisher name."""
     import re
 
@@ -114,7 +114,7 @@ def postings(html, url):
                     "coigue": "Negrete",
                 }.get(normalize(town), town)
                 town = next(
-                    (t for t in COMMUNES if normalize(t) == normalize(town)), None
+                    (t for t in towns if normalize(t) == normalize(town)), None
                 )
             if isinstance(address, dict) and address.get(
                 "addressCountry", "CL"
@@ -138,7 +138,7 @@ def postings(html, url):
             yield dict(
                 url=url,
                 unit=str(identifier) if identifier else None,
-                town=town if town in COMMUNES else None,
+                town=town if town in towns else None,
                 title=row.get("title"),
                 employer=org.get("name") if isinstance(org, dict) else None,
                 published=pub,

@@ -5,7 +5,7 @@ from ..store import Store
 from ..metrics import COUNTERS, GAUGES, ENGINES
 
 
-def project(s):
+def project(s, historical=True):
     n = 0
     with s.tx():
         s.sql(
@@ -58,7 +58,7 @@ def project(s):
             if old and tuple(old) != row:
                 raise ValueError("conflicting fact")
             n += s.sql("insert or ignore into facts values(?,?,?,?,?,?)", row).rowcount
-            s.sql("insert or ignore into inputs values(?,1)", (key,))
+            s.sql("insert or ignore into inputs values(?,?)", (key,int(historical)))
             s.sql("update metric_offsets set pos=? where name='facts'", (pos,))
     return n
 

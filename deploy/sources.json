@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "9eb06f834f2e4adb79ad",
+    "url": "https://www.chiletrabajos.cl/ciudad/angol.html",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "6a1f646aeeab2be90424",
+    "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+    "engine": "A",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "28327d44089be10ba34b",
+    "url": "https://www.mipleo.cl/ofertas-de-trabajo/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3a02d3421c0d16a30001",
+    "url": "https://www.chiletrabajos.cl/ciudad/victoria.html",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "dfbe33e06f26311a43f0",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Victoria",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "41e0a5dff9a5b638abcf",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Angol",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "12c6492363d98c60befd",
+    "url": "https://portal.chiletrabajos.cl/empresa/serfonac/ofertas",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "e5fb4ef87ce4699daafc",
+    "url": "https://jobs.arauco.com/Chile/search/",
+    "engine": "D",
+    "towns": [
+      "Collipulli",
+      "Angol",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3a3eb7eb64acee2642cf",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Nacimiento",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "de374c8bc3709ebbe9fd",
+    "url": "https://www.chiletrabajos.cl/ciudad/nacimiento.html",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "e1af377a9587e71b2740",
+    "url": "https://fashionspark.hiringroom.com/jobs",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "60e9908e28a47ea37567",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Pur%C3%A9n",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "9cc3b07e02db270defe5",
+    "url": "https://www.chiletrabajos.cl/ciudad/puren.html",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "969b55f5567c29d5114e",
+    "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2d5d4c42877c5ccbd055",
+    "url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+    "engine": "A",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0cd1ca16048f3045f1a8",
+    "url": "https://www.chiletrabajos.cl/ciudad/traiguen.html",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "2e5d13719312865d3636",
+    "url": "https://www.chiletrabajos.cl/trabajo/mecanico-a-soldador-a-de-maquinaria-nacimiento-3923358",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "5971ff87f0f8b7a6facc",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mulch%C3%A9n",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "68f16982ca1ee26fc2aa",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Negrete",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "6dd07a2f9ea43f7d8cb6",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Collipulli",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "728743fa1bc6044fab11",
+    "url": "https://www.chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "8e10d10d8dedf4b7e3b9",
+    "url": "https://www.chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "ad791baa0556cf59d931",
+    "url": "https://www.chiletrabajos.cl/trabajo/part-time-para-traiguen-en-la-araucania-3924463",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "b6caef3934b1a72e45f4",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Traigu%C3%A9n",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "bb529b9dc298f44c9a1e",
+    "url": "https://www.chiletrabajos.cl/ciudad/negrete.html",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "bbea1f2b18a9ea228d7a",
+    "url": "https://www.chiletrabajos.cl/ciudad/collipulli.html",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "bef43ecfd4d8417f1770",
+    "url": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "cef819523cbc1a437bdc",
+    "url": "https://www.chiletrabajos.cl/ciudad/mulchen.html",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "eedd8d86097d3012ce0b",
+    "url": "https://www.chiletrabajos.cl/trabajo/reponedor-part-time-mulchen-3927989",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "f9ee7667017b8ca2ac0a",
+    "url": "https://lasnoticiasdemalleco.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2d2cdd6d550b935a76e3",
+    "url": "https://www.radionativa.cl/",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0498caaf3c5b9515a3f0",
+    "url": "https://traiguencity.cl/noticias/traiguen/laboral-traiguen/",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3fabd600daebba97ee77",
+    "url": "https://www.conaf.cl/quienes-somos/concursos-laborales/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "d6c4796675a80157891f",
+    "url": "https://victoriachile.cl/category/omil/",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3f7bbca9fa6e8a9d0aea",
+    "url": "https://cmpc.trabajando.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "4cf0f73e71c2a0f40fc4",
+    "url": "https://www.angolnoticiasnew.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "592e1cad29013cf26f6a",
+    "url": "https://radioviaducto.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a5a2c2615ce8cc9d7e0f",
+    "url": "https://serfocol.trabajando.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "f6edb3d86d25e4950688",
+    "url": "https://victoriachile.cl/home-nature-v1/documentos-bases/",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "e1ac49d0990a460d16fc",
+    "url": "https://sence.gob.cl/personas/omil",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0cdc7471834cdbd4ddf5",
+    "url": "https://traiguencity.cl/noticias/traiguen/general/",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "27fed46e9b32f3c4cb19",
+    "url": "https://www.muninegrete.cl/",
+    "engine": "A",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "49d044dc0dcd8bced4ea",
+    "url": "https://mtraiguen.cl/category/bolsa-de-empleo-o-concurso/",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c3c12649099b265a786e",
+    "url": "https://munilumaco.cl/index.php/sala-de-prensa/694-lumaco-trabajo-apoyo-laboral",
+    "engine": "A",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "cfac632ed26fb3f387da",
+    "url": "https://www.munilumaco.cl/index.php/sala-de-prensa/98-concursos-publicos-municipalidad-de-lumaco",
+    "engine": "A",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "dbe6090c408686f56434",
+    "url": "https://victoriachile.cl/departamentos-y-direcciones/udel/omil/",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0e6e60449c91453344aa",
+    "url": "https://portal.chiletrabajos.cl/empresa/brayben/ofertas",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "0385920d1f37dc9bb72f",
+    "url": "https://www.trabajando.cl/trabajo-empleo/ercilla",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "09cd2807a0a7ce2fdca1",
+    "url": "https://www.trabajando.cl/trabajo-empleo/los-sauces",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "38b119e164952b461158",
+    "url": "https://www.trabajando.cl/trabajo-empleo/negrete",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "661cab163fadeae1fb08",
+    "url": "https://www.trabajando.cl/trabajo-empleo/traiguen",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "66b4a02d72b2a190779b",
+    "url": "https://www.trabajando.cl/trabajo-empleo/renaico",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "98d0b9304a09e4439fcd",
+    "url": "https://www.trabajando.cl/trabajo-empleo/puren",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a7db00c46e1c8bc479c9",
+    "url": "https://www.trabajando.cl/trabajo-empleo/nacimiento",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "b09aead05c26f45987db",
+    "url": "https://www.trabajando.cl/trabajo-empleo/mulchen",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c6077c98ea8752ba7f0b",
+    "url": "https://www.trabajando.cl/trabajo-empleo/victoria",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "d18367384f6cdf1d1def",
+    "url": "https://mtraiguen.cl/municipalidad/bases-para-llamado-a-concurso-publico-de-3-cargos/",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "d5aa735194bbe50e4778",
+    "url": "https://www.trabajando.cl/trabajo-empleo/angol",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "db158a1af86d29925cbd",
+    "url": "https://www.trabajando.cl/trabajo-empleo/lumaco",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "e37faa7ae2b9e54ab26c",
+    "url": "https://www.trabajando.cl/trabajo-empleo/collipulli",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "57486d0f6b5ff6d11e2f",
+    "url": "https://hospitalangol.cl/concursos/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "90ed7065a3d5398edd54",
+    "url": "https://hospitalangol.cl/estado/postulacion/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2db7cead27ca4db9aa82",
+    "url": "https://portal.chiletrabajos.cl/empresa/brayben/rss.xml",
+    "engine": "D",
+    "towns": [
+      "Nacimiento",
+      "Mulchén",
+      "Collipulli"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "385cb9eb9fab3364da2b",
+    "url": "https://mtraiguen.cl/direccion-de-fomento-productivo/",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "5dc53070ec5f8b7a9826",
+    "url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "681f8bb436ebf943a015",
+    "url": "https://www.nacimiento.cl/noticias",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "6f71bc1d1b3efd77d466",
+    "url": "https://www.munilossauces.cl/noticias",
+    "engine": "A",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "72ba1768ba0e8e28c55f",
+    "url": "https://www.munimulchen.cl/oferta-laboral-personal-temporada-agricola-packing-y-cosecha-de-arandanos/",
+    "engine": "A",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "804147d121803488cbfa",
+    "url": "https://www.munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos/",
+    "engine": "A",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "8580d62d6989b7b337db",
+    "url": "https://www.malleco7.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "f68df055314320136640",
+    "url": "https://munilumaco.cl/",
+    "engine": "A",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a466489ec227da98b77c",
+    "url": "https://safcoltda.cl/",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "383130ce370384b94123",
+    "url": "https://www.chiletrabajos.cl/trabajo/personal-toma-de-inventario-victoria-traiqguen-3925455",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "f915fab77a162d120d84",
+    "url": "https://www.chiletrabajos.cl/trabajo/director-a-cc-lae-angol-3930443",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "fcefed72ec34486ee425",
+    "url": "https://www.chiletrabajos.cl/trabajo/conductor-de-transporte-de-carga-y-personal-nacimiento-3923758",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "1b576fbc459bbda31b91",
+    "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+    "engine": "A",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "50d1c3bc02db21fd8d4c",
+    "url": "https://munilossauces.cl/",
+    "engine": "A",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "607021e362a78da89873",
+    "url": "https://municipalidadrenaico.cl/concursos-publicos/",
+    "engine": "A",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "6dabc9c775cb2dba670c",
+    "url": "https://www.muninegrete.cl/oficina-municipal-de-intermediacion-laboral-omil/",
+    "engine": "A",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "79c4e793ff21a83ca42d",
+    "url": "https://nacimiento.cl/",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "9a7d35f6ba6d07048790",
+    "url": "https://unimarc.trabajando.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2c349ab327d03b2c8a2e",
+    "url": "https://hospitalangol.cl/enlaces/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "326af39aa59118f206f9",
+    "url": "https://www.chiletrabajos.cl/ciudad/lumaco.html",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "3a5a7427c4a116524e8c",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Lumaco",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "4d9a3e1095177c5bcc87",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "4dd1552844736b17749b",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Los%20Sauces",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "627185e3d62e02c3c284",
+    "url": "https://www.chiletrabajos.cl/ciudad/renaico.html",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "75efe0264a6c167781ee",
+    "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Ercilla",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "7876d3f708badceaa2f2",
+    "url": "https://muniercilla.cl/",
+    "engine": "A",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "8e2d5c31225502c51b10",
+    "url": "https://www.chiletrabajos.cl/ciudad/los-sauces.html",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "f23105f4f1dfcf4ae43d",
+    "url": "https://www.chiletrabajos.cl/ciudad/ercilla.html",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "/trabajo/[^/]+-\\d{5,12}"
+  },
+  {
+    "id": "dca878e82d4f38a16ca8",
+    "url": "https://municipalidadcollipulli.cl/",
+    "engine": "A",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "4b89b1f6f2118cfc8d72",
+    "url": "https://munipuren.cl/llamados-a-concurso-2026/",
+    "engine": "A",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "104cb21f3b8a03626048",
+    "url": "https://www.kitempleo.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a87550200bb6f3ad394d",
+    "url": "https://munipuren.cl/",
+    "engine": "A",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "11eb2852413642b2bdbf",
+    "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "169bfe2a48756cccda19",
+    "url": "https://www.laborum.cl/empleos-busqueda-renaico.html",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "18e59f401f833786ae3a",
+    "url": "https://www.laborum.cl/empleos-busqueda-lumaco.html",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2d58b7c0a4b425f727fc",
+    "url": "https://www.laborum.cl/empleos-busqueda-puren.html",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "5066930b67f5b9754e5b",
+    "url": "https://www.laborum.cl/empleos-busqueda-ercilla.html",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "5a9d7a7233312a0b57eb",
+    "url": "https://www.laborum.cl/empleos-busqueda-angol.html",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "7c3ced6f9152142d321c",
+    "url": "https://www.laborum.cl/empleos-busqueda-victoria.html",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "8dd5b76aab354d921fa6",
+    "url": "https://www.laborum.cl/empleos-busqueda-mulchen.html",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "98540d51b21fff2e130f",
+    "url": "https://www.laborum.cl/empleos-busqueda-los-sauces.html",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "cc430cb5fd7ee56bd76b",
+    "url": "https://www.laborum.cl/empleos-busqueda-negrete.html",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "e07b3a1162041c168bac",
+    "url": "https://www.laborum.cl/empleos-busqueda-traiguen.html",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "e9278af95ace458b395b",
+    "url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "00a5c7f9f6e6458a4663",
+    "url": "https://www.opcionempleo.cl/empleo-en-ercilla.html",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0ccdc04534e34659b53f",
+    "url": "https://www.opcionempleo.cl/empleo-en-los-sauces.html",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "23d0575e2faa0b8c43bb",
+    "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2cbbe7ca7223df025954",
+    "url": "https://www.opcionempleo.cl/empleo-en-victoria.html",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "54398eb96578576d4e71",
+    "url": "https://www.opcionempleo.cl/empleo-en-negrete.html",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "5db36981a4a1e8b04fe0",
+    "url": "https://www.opcionempleo.cl/empleo-en-mulchen.html",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "78903755478202667606",
+    "url": "https://www.opcionempleo.cl/empleo-en-lumaco.html",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "822684b14691c862dc3c",
+    "url": "https://www.opcionempleo.cl/empleo-en-renaico.html",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a129d685b363c7a0330a",
+    "url": "https://www.opcionempleo.cl/empleo-en-traiguen.html",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "af025b403ad9c22727cc",
+    "url": "https://www.opcionempleo.cl/empleo-en-nacimiento.html",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c3432bfa8cab9e20b714",
+    "url": "https://www.opcionempleo.cl/empleo-en-puren.html",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "db426597e7d84996a388",
+    "url": "https://www.opcionempleo.cl/empleo-en-collipulli.html",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "33d40f93bf9432db64cd",
+    "url": "https://noticias.angol.cl/index.php/noticias",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "01f5350f441449243077",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-puren",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "05dbd3607c711f4fe4e7",
+    "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "0fbef24a3cc0ec102516",
+    "url": "https://cl.computrabajo.com/empleos-en-biobio-en-nacimiento",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "1430d94eac78ad7b000c",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-traiguen",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "1b71005b2557bbd8ee6b",
+    "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "26e7f4c16c97f94e0cb9",
+    "url": "https://www.empleospublicos.cl/pub/convocatorias/avisopizarronficha.aspx?i=125294",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "28c71964159b8244044d",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-victoria",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "28ea0a5d13c7382bc94c",
+    "url": "https://cl.indeed.com/jobs?q=&l=Victoria&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2a24f767d030043e3156",
+    "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2aec70c69b6e1b874215",
+    "url": "https://cl.indeed.com/jobs?q=&l=Victoria&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Victoria"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2b03169ba1a8ac3691e8",
+    "url": "https://www.bne.gob.cl/ofertas",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "2dfd8bef9b01c2f661cb",
+    "url": "https://cl.indeed.com/jobs?q=&l=Traigu%C3%A9n&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "375379167ee7acd0c24d",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3b5e0214179f4ae19c10",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-lumaco",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "3e4bb7fa09a77a39b9c1",
+    "url": "https://cl.computrabajo.com/hualpen/empleos",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "4330eac222635c780d2a",
+    "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
+    "engine": "D",
+    "towns": [
+      "Nacimiento",
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "4ec25f624ef74fcbd31f",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "56da5248c45bbbf4e03e",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "6766cdb95330253539e2",
+    "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "7c35eb7862b140c0a72c",
+    "url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "7f4d310769ba768fc42b",
+    "url": "https://cl.indeed.com/jobs?q=&l=Nacimiento&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "8116faf5be99996dde3b",
+    "url": "https://empleospublicos.cl/pub/convocatorias/avisotrabajoficha.aspx?i=143787",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "89a55a8d5c2ed3809f7e",
+    "url": "https://cl.indeed.com/jobs?q=&l=Negrete&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "91215d24d327420145d0",
+    "url": "https://cl.indeed.com/jobs?q=&l=Los%20Sauces&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "95f01d37f09e114060d5",
+    "url": "https://cl.computrabajo.com/empleos-en-biobio-en-mulchen",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "9b131d4354a4da4df94a",
+    "url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Mulchén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "9c4369f7f4149e984b7a",
+    "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "9fd97237a00aa52d0469",
+    "url": "https://cl.indeed.com/jobs?q=&l=Angol&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "a44b7e6bb56349159931",
+    "url": "https://muevete.falabella.com/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "ab5034bdfb49cc59003b",
+    "url": "https://cl.indeed.com/jobs?q=&l=Lumaco&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Lumaco"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "af66edf3a4ba2dac9dfe",
+    "url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "b66879b74ce0cb911414",
+    "url": "https://cl.indeed.com/jobs?q=&l=Traigu%C3%A9n&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Traiguén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "beefd46917752c7ffae0",
+    "url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Ercilla"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c02028ca2aad1c18b389",
+    "url": "https://noticias.angol.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c05b2d111aa2c3f8c36f",
+    "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c3e0446cea95778d5ae2",
+    "url": "https://cl.indeed.com/jobs?q=&l=Angol&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c89b769001d2f9ee82f0",
+    "url": "https://cl.indeed.com/jobs?q=&l=Los%20Sauces&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "c9d18e59303e73558651",
+    "url": "https://cl.indeed.com/jobs?q=&l=Pur%C3%A9n&fromage=45",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "d46d82c93ef68a1f2cd9",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-los-sauces",
+    "engine": "D",
+    "towns": [
+      "Los Sauces"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "e502e3002a0875c1fb63",
+    "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Collipulli"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "eb45d0c6f6c5a151cf4e",
+    "url": "https://cl.indeed.com/jobs?q=&l=Negrete&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "f7e028d24a09c2eea07c",
+    "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-conductores-profesionales-bus-residencia-en-angol-y-alrededores-en-angol-70D0C388EE0D8A6261373E686DCF3405",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "f932e3cd5d99eab9f5fa",
+    "url": "https://cl.computrabajo.com/empleos-en-biobio-en-negrete",
+    "engine": "D",
+    "towns": [
+      "Negrete"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "fba1fadb20dfebd6a0eb",
+    "url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  },
+  {
+    "id": "fcf5be35f83c6938d301",
+    "url": "https://cl.indeed.com/jobs?q=&l=Pur%C3%A9n&fromage=2",
+    "engine": "D",
+    "towns": [
+      "Purén"
+    ],
+    "links": "(?i)/[^?#]*(?:oferta|vacante|concurso|empleo|trabajo|job|postul|\\.pdf)[^?#]*"
+  }
+]

@@ -269,7 +269,7 @@ class Store:
             ]
             if not dated:
                 missing.append("published")
-            if x.get("town") not in COMMUNES:
+            if x.get("town") not in COMMUNES and not (x.get("area")=="complementary" and x.get("town") in {"Temuco","Los Ángeles"}):
                 missing.append("worksite")
             if x.get("hold"):
                 missing.append(x["hold"])

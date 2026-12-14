@@ -146,7 +146,7 @@ def enrich(s, row):
     return deferred
 
 
-def document(s, row, folder):
+def document(s, row, folder, historical=True):
     if (
         row.get("authorized") is not True
         or row.get("status") != 200
@@ -186,7 +186,8 @@ def document(s, row, folder):
         raise ValueError("checksum")
     matches = []
     for job in s.sql(
-        "select id,item from jobs where historical=1 and state in ('ocr','evidence')"
+        "select id,item from jobs where historical=? and state in ('ocr','evidence')",
+        (historical,),
     ):
         item = json.loads(job["item"])
         if canonical_url(item["url"]) == url:

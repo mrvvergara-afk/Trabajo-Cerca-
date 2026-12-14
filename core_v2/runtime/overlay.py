@@ -16,8 +16,28 @@ for f in manifest["backend"] + manifest["support"]:
 target.mkdir(mode=0o700)
 for folder in ["backend", "shared", "src", "marketing"]:
     shutil.copytree(root / folder, target / folder)
-for name in ("port", "v99", "view", "kernel", "incremental", "incidents"):
-    shutil.copy("core_v2/runtime/" + name + ".ts", target / "backend")
+shutil.copy("deploy/core-link.ts", target / "backend")
+direct = target / "backend/chatgpt-direct-import.ts"
+text = direct.read_text()
+for old, new in [
+    (
+        "function directChatGPTImport(body:unknown)",
+        "function directChatGPTImport(body:unknown, core?:{id:string;fingerprint:string;receipt:string;expiresAt:string})",
+    ),
+    (
+        "let savedRows:Array<string|null>;",
+        """if(core)Object.assign(rec,{sourceProducer:'core_v2',expiresAt:core.expiresAt,discoveredBy:'core_v2',verificationMethod:'core_v2',verificationReason:'Core V2'});
+    let savedRows:Array<string|null>;""",
+    ),
+    (
+        "db.tx.add('radar_jobs',[rec]),",
+        "db.tx.add('radar_jobs',[rec]),\n        ...(core?[db.tx.add('tc_core_receipts',[{...core,public_id:id}])]:[]),",
+    ),
+]:
+    if text.count(old) != 1:
+        raise ValueError("importer drift")
+    text = text.replace(old, new)
+direct.write_text(text)
 shutil.copy("appdeploy_staging_ui/src/core-v2-metrics.tsx", target / "src")
 
 
@@ -31,19 +51,15 @@ def adapt(path, imports, needle, change):
 
 adapt(
     "backend/index.ts",
-    "import {nativeReport} from './view'; import {projected} from './incremental';",
+    "import {coreMetrics,link} from './core-link';",
     "const applicationRouter = router({",
     """
-  'GET /api/admin/core-v2/metrics': [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS), async ({query})=>{
-    const window=String(query.window??'24h');
-    if(!['24h','48h','7d','30d','all'].includes(window))return error('Período inválido',400);
-    if(query.history==='1')return error('Archivo V2 no conectado al perfil nativo',503);
-    try{
-      const result=json(nativeReport(await projected(db,Date.now()/1000,window),window));
-      result.headers={...result.headers,'Cache-Control':'private, no-store','Vary':'Authorization'};
-      return result;
-    }catch{return error('Indicadores nativos no disponibles',503)}
-  }],""",
+  'GET /api/admin/core-v2/metrics': [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS), coreMetrics],
+  'POST /v2/offers/:id':[link('POST','/v2/offers/')],
+  'GET /v2/receipts/:id':[link('GET','/v2/receipts/')],
+  'GET /v2/catalog':[link('GET','/v2/catalog')],
+  'GET /v2/version':[link('GET','/v2/version')],
+  'GET /listings/:id':[link('GET','/listings/')],""",
 )
 for file, needle, label in [
     ("administrator-access", "<h3>Resumen</h3>", "Administración"),

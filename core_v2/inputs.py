@@ -69,7 +69,7 @@ def scan(s, run, engine, at, registry, results):
             )
 
 
-def postings(html, url, towns=COMMUNES):
+def postings(html, url, towns=COMMUNES, descriptions=False):
     """Individual structured vacancies. Never infer a worksite from a publisher name."""
     import re
 
@@ -113,9 +113,7 @@ def postings(html, url, towns=COMMUNES):
                     "coihue": "Negrete",
                     "coigue": "Negrete",
                 }.get(normalize(town), town)
-                town = next(
-                    (t for t in towns if normalize(t) == normalize(town)), None
-                )
+                town = next((t for t in towns if normalize(t) == normalize(town)), None)
             if isinstance(address, dict) and address.get(
                 "addressCountry", "CL"
             ) not in ("CL", "Chile"):
@@ -145,6 +143,7 @@ def postings(html, url, towns=COMMUNES):
                 deadline=row.get("validThrough"),
                 application=row.get("directApply") is True,
                 evidence=digest(row),
+                **({"description": row.get("description")} if descriptions else {}),
             )
 
 

@@ -17,6 +17,7 @@ services:
       TC_KEYS: /run/secrets/core_keys
       TC_READS: ${TC_READS:-off}
       TC_MODE: shadow
+      TC_BIND: 0.0.0.0
     secrets: [core_keys]
     volumes:
       - state:/data

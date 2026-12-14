@@ -1,4 +1,4 @@
-"""Project local journal receipts into the historical metrics partition only."""
+"""Project verified journal receipts into the selected volume partition."""
 
 import hashlib, json, re, math, sys
 from ..store import Store

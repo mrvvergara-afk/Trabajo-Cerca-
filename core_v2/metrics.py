@@ -90,15 +90,24 @@ def snapshot(s, window="24h", history=False):
                 (history, start, now),
             )
         }
+
+        def cohort(query, order=""):
+            return s.sql(
+                query
+                + " where id in (select id from jobs where historical=? and found between ? and ?) "
+                + order,
+                (history, start, now),
+            )
+
         events = defaultdict(list)
-        for r in s.sql("select * from events order by seq"):
+        for r in cohort("select id,state,reason,manual,at from events", "order by seq"):
             if r["id"] in jobs:
                 events[r["id"]].append(dict(r))
         checks = {
-            r["id"]: dict(r) for r in s.sql("select * from checks order by rowid")
+            r["id"]: dict(r) for r in cohort("select * from checks", "order by rowid")
         }
-        deliveries = {r["id"]: dict(r) for r in s.sql("select * from delivery")}
-        observations = list(s.sql("select id,engine,source,key from observations"))
+        deliveries = {r["id"]: dict(r) for r in cohort("select * from delivery")}
+        observations = list(cohort("select id,engine,source,key from observations"))
         scans = list(
             s.sql(
                 "select * from scans where at between ? and ? and (run in (select key from inputs where historical=1))=?",
@@ -110,6 +119,27 @@ def snapshot(s, window="24h", history=False):
                 "select * from facts where at between ? and ? and (key in (select key from inputs where historical=1))=? order by at",
                 (start, now, history),
             )
+        )
+        if (
+            not history
+            and s.sql("select 1 from sqlite_master where name='authority'").fetchone()
+        ):
+            for r in s.sql("select entry from sources where due<1e30"):
+                x = json.loads(r[0])
+                for town in x["towns"] or [""]:
+                    scans.append(
+                        dict(
+                            run="registry",
+                            engine=x["engine"],
+                            source=x["id"],
+                            town=town,
+                            at=None,
+                            status="unattempted",
+                        )
+                    )
+        shadow = bool(
+            s.sql("select 1 from sqlite_master where name='authority'").fetchone()
+            and s.sql("select 1 from authority where mode='shadow'").fetchone()
         )
         last_catalog = s.sql(
             "select state from events where state in ('catalog_error','catalog_ok') order by seq desc limit 1"
@@ -151,6 +181,9 @@ def snapshot(s, window="24h", history=False):
         if visible:
             latency.append(marks["visible"] - j["found"])
         flags = dict(
+            documents_read=int("document_read" in marks),
+            ocr_pending=int(state == "ocr" and "document_read" not in marks),
+            evidence_pending=int(state == "evidence"),
             sufficient=int("sufficient" in marks),
             unique=1,
             eligible=int(approved),
@@ -236,6 +269,9 @@ def snapshot(s, window="24h", history=False):
     for key in (
         "unique",
         "sufficient",
+        "documents_read",
+        "ocr_pending",
+        "evidence_pending",
         "eligible",
         "ready",
         "sent",
@@ -256,7 +292,7 @@ def snapshot(s, window="24h", history=False):
             "conteo de cohorte · " + key,
             source="jobs + events + delivery + checks",
         )
-    if history:
+    if history or shadow:
         # Historical queue admission is not a new public-delivery experiment.
         for name in ("visible", "received", "sent", "discrepancy", "territory_error"):
             measures[name]["value"] = None
@@ -273,7 +309,7 @@ def snapshot(s, window="24h", history=False):
             ),
             totals.get("registered") if key == "coverage" else None,
             "scans",
-            max((r["at"] for r in scans), default=None),
+            max((r["at"] for r in scans if r["at"] is not None), default=None),
         )
     for name, a, b in [
         ("conversion", "visible", "eligible"),
@@ -347,6 +383,11 @@ def snapshot(s, window="24h", history=False):
         if legacy:
             groups["paired/D"]["legacy_" + legacy] += 1
             groups["paired/D"]["v2_" + j["state"]] += 1
+    if shadow:
+        measures["conversion"]["value"] = None
+        measures["conversion"]["formula"] += " · sombra sin publicación"
+        for row in details:
+            row["visible"] = None
     if history:
         for key in (
             "conversion",

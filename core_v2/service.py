@@ -39,7 +39,10 @@ def service(database, token):
             return result("400 Bad Request", {})
         s = Store(database, readonly=True)
         try:
-            return result("200 OK", snapshot(s, w, h == "1"))
+            data = snapshot(s, w, h == "1")
+            if s.sql("select 1 from sqlite_master where name='authority'").fetchone():
+                data["environment"] = s.sql("select mode from authority").fetchone()[0]
+            return result("200 OK", data)
         finally:
             s.db.close()
 

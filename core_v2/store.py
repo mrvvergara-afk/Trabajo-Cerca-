@@ -108,6 +108,11 @@ class Store:
           key TEXT PRIMARY KEY, historical INTEGER NOT NULL);
         CREATE TABLE IF NOT EXISTS facts(
           key TEXT PRIMARY KEY, at REAL, engine TEXT, metric TEXT, value REAL, proof TEXT);
+        CREATE INDEX IF NOT EXISTS cohort ON jobs(historical,found,id);
+        CREATE INDEX IF NOT EXISTS queue_due ON jobs(state,next,until);
+        CREATE INDEX IF NOT EXISTS job_observation ON observations(id);
+        CREATE INDEX IF NOT EXISTS scan_time ON scans(at);
+        CREATE INDEX IF NOT EXISTS fact_time ON facts(at);
         """)
 
     @contextmanager
@@ -269,7 +274,10 @@ class Store:
             ]
             if not dated:
                 missing.append("published")
-            if x.get("town") not in COMMUNES and not (x.get("area")=="complementary" and x.get("town") in {"Temuco","Los Ángeles"}):
+            if x.get("town") not in COMMUNES and not (
+                x.get("area") == "complementary"
+                and x.get("town") in {"Temuco", "Los Ángeles"}
+            ):
                 missing.append("worksite")
             if x.get("hold"):
                 missing.append(x["hold"])

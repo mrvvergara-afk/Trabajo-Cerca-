@@ -18,7 +18,9 @@ const assert = require("node:assert/strict");
       headless: true,
     });
     const page = await browser.newPage();
-    const endpoint = "/api/admin/core-v2/metrics?window=all&history=1";
+    const current = process.env.TC_CURRENT === "1";
+    const profile = current ? "0" : "1";
+    const endpoint = "/api/admin/core-v2/metrics?window=all&history=" + profile;
     assert.equal(
       (await page.request.get(new URL(endpoint, url).href)).status(),
       403,
@@ -32,6 +34,17 @@ const assert = require("node:assert/strict");
     assert.equal(data.metrics.unique.value, data.details.length);
     for (const view of ["Administración", "Ejecutivo"]) {
       const panel = page.locator('[data-core="' + view + '"]');
+      if (current) {
+        const resp = page.waitForResponse((r) =>
+          r.url().endsWith("window=all&history=0"),
+        );
+        await panel.locator("input").uncheck();
+        await resp;
+        await panel
+          .locator("[data-metric=unique]")
+          .filter({ hasText: /[0-9]/ })
+          .waitFor();
+      }
       for (const key of [
         "unique",
         "received",
@@ -52,11 +65,20 @@ const assert = require("node:assert/strict");
       }
       for (const win of ["24h", "48h", "7d", "30d", "all"]) {
         const resp = page.waitForResponse((r) =>
-          r.url().includes("window=" + win + "&history=1"),
+          r.url().includes("window=" + win + "&history=" + profile),
         );
         await panel.locator("select").first().selectOption(win);
         assert.equal((await (await resp).json()).window, win);
         await panel.locator("[data-metric=unique]").waitFor();
+      }
+      if (current) {
+        console.log(
+          view,
+          "current cohort",
+          data.details.length,
+          "5 windows OK",
+        );
+        continue;
       }
       const live = page.waitForResponse((r) =>
         r.url().includes("window=all&history=0"),

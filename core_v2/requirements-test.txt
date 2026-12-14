@@ -1,3 +1,4 @@
 requests
 Pillow
 reportlab
+beautifulsoup4==4.14.3

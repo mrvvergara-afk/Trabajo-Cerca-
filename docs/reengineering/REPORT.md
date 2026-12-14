@@ -1,5 +1,7 @@
 # Trabajo Cerca Core V2 · Informe de ingeniería
 
+> Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.
+
 > Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
 
 **NO-GO para migración y despliegue controlado.** El paquete local pasó su verificación. La condición 26.6 requiere contrastar el sistema desplegado con sus eventos y el catálogo público. El laboratorio no proporciona esa prueba.

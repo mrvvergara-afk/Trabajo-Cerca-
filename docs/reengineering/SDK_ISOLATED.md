@@ -1,5 +1,7 @@
 # P26.6 · intervención única propuesta para el SDK
 
+> Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.
+
 **Deshabilitada. Sin autorización de despliegue ni gasto.** Solo core_v2/runtime/probe.ts y port.ts forman la prueba. No cargar la aplicación v99, sus tablas, automatizaciones, usuarios o secretos. probe.local.cjs y port.test.ts son pruebas locales y se excluyen de la ejecución real.
 
 ## Recursos y límites

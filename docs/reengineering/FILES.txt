@@ -16,8 +16,10 @@ core_v2/panel.tsx
 core_v2/requirements-test.txt
 core_v2/runtime/catalog.py
 core_v2/runtime/check.sh
+core_v2/runtime/inbox.ts
 core_v2/runtime/incidents.ts
 core_v2/runtime/incremental.ts
+core_v2/runtime/integration.sh
 core_v2/runtime/inventory.py
 core_v2/runtime/kernel.ts
 core_v2/runtime/overlay.py
@@ -27,6 +29,7 @@ core_v2/runtime/probe.local.cjs
 core_v2/runtime/probe.ts
 core_v2/runtime/projection.py
 core_v2/runtime/replay.py
+core_v2/runtime/run.sh
 core_v2/runtime/shadow_worker.py
 core_v2/runtime/sqlite.ts
 core_v2/runtime/v99.ts
@@ -47,6 +50,7 @@ docs/reengineering/CONTINUATION_45ccb27.md
 docs/reengineering/DECISIONS.md
 docs/reengineering/FILES.txt
 docs/reengineering/HANDOFF.md
+docs/reengineering/INTEGRATION.md
 docs/reengineering/INVENTORY.csv
 docs/reengineering/MASTER_PLAN.md
 docs/reengineering/MIGRATION_PLAN.md

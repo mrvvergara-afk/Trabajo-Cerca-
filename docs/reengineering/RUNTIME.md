@@ -1,5 +1,7 @@
 # P26.6-runtime · corte v99
 
+> Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.
+
 > Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
 
 Aplicación trabajo-cerca-laboratorio-3ojgro. AppDeploy get_app_status informó ready y snapshot_version 1797036931742. get_app_versions identificó v99, 2026-12-12 00:55:31.742 UTC. Se recuperaron por src_glob y src_read con versión explícita los 73 TS de backend, nueve shared, cron.json, package.json , 101 archivos de src y marketing/bank/carousel-squares.json. El manifiesto compara con 7d7f3a7, por nombre en directorios de backend y SHA-256 del texto sin saltos finales. Las copias privadas no se publican. El estado missing se refiere al backend, no a archivos de prueba o clientes.

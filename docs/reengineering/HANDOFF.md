@@ -1,5 +1,7 @@
 # Reanudación
 
+> Corte 99f2639 · [Integración ejecutable y condiciones actuales](INTEGRATION.md). Este documento prevalece sobre las instrucciones de ejecución y límites anteriores. NO-GO.
+
 > Actualización ae24887 · NO-GO. Prevalecen [resultados y límites](CONTINUATION_45ccb27.md) y [prueba aislada deshabilitada](SDK_ISOLATED.md). La API ensamblada lee la proyección incremental. No se certificó el SDK desplegado.
 
 Leer PROGRESS.json y TASKS.md. Verificar HEAD contra la rama remota. El último commit de código probado está en last_verified_code. Los commits documentales posteriores no invalidan la evidencia. No reauditar ni recalcular las 434 observaciones salvo cambio de datos o código.

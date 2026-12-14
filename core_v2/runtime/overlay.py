@@ -26,7 +26,7 @@ for old, new in [
     ),
     (
         "let savedRows:Array<string|null>;",
-        """if(core)Object.assign(rec,{sourceProducer:'core_v2',expiresAt:core.expiresAt,discoveredBy:'core_v2',verificationMethod:'core_v2',verificationReason:'Core V2'});
+        """if(core)Object.assign(rec,{coreRevision:0,coreIdentity:core.id,sourceProducer:'core_v2',expiresAt:core.expiresAt,discoveredBy:'core_v2',verificationMethod:'core_v2',verificationReason:'Core V2'});
     let savedRows:Array<string|null>;""",
     ),
     (
@@ -37,7 +37,9 @@ for old, new in [
     if text.count(old) != 1:
         raise ValueError("importer drift")
     text = text.replace(old, new)
-direct.write_text(text)
+direct.write_text(
+    text.replace("function parse(value:unknown", "export function parse(value:unknown")
+)
 shutil.copy("appdeploy_staging_ui/src/core-v2-metrics.tsx", target / "src")
 
 
@@ -56,6 +58,7 @@ adapt(
     """
   'GET /api/admin/core-v2/metrics': [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS), coreMetrics],
   'POST /v2/offers/:id':[link('POST','/v2/offers/')],
+  'POST /v2/changes/:id':[link('POST','/v2/changes/')],
   'GET /v2/receipts/:id':[link('GET','/v2/receipts/')],
   'GET /v2/catalog':[link('GET','/v2/catalog')],
   'GET /v2/version':[link('GET','/v2/version')],
@@ -75,3 +78,104 @@ for file, needle, label in [
         needle,
         '\n<CoreMetrics nativeOnly load={loadNative} view="' + label + '"/>',
     )
+
+# Only the private, integrity-checked copy is patched. No effect on the existing producer workflows.
+shutil.copy("deploy/change.ts", target / "backend")
+shutil.copy("deploy/forward.ts", target / "backend")
+
+
+def hook(file, edits):
+    path = target / "backend" / (file + ".ts")
+    source = path.read_text()
+    for needle, patch in edits:
+        if source.count(needle) != 1:
+            raise ValueError(file + " drift: " + needle)
+        source = source.replace(needle, patch)
+    path.write_text("import {shadow} from './forward';\n" + source)
+
+
+hook(
+    "free-public-sources",
+    [
+        (
+            "const handoffRecord=",
+            "await shadow('A',bcHandoff.map(x=>({url:x.url,source:'free-public-sources'})));\n const handoffRecord=",
+        )
+    ],
+)
+hook(
+    "motor-b-independent",
+    [
+        (
+            "const document=await extractBDocument(url,bytes,mime);",
+            "await shadow('B',[{url}],bytes);\n const document=await extractBDocument(url,bytes,mime);",
+        ),
+        (
+            "const candidate=analyze(job.url,job.source,body,now);",
+            "const candidate=analyze(job.url,job.source,body,now);await shadow('B',[{url:job.url,source:job.source,html:body,status:200}]);",
+        ),
+    ],
+)
+hook(
+    "motor-c-independent",
+    [
+        (
+            "const page=(await detail.text()).slice(0,140000);",
+            "const page=(await detail.text()).slice(0,140000);await shadow('C',[{url,html:page,status:200,source:name}]);",
+        )
+    ],
+)
+hook(
+    "motor-gemini-github-pull",
+    [
+        (
+            "const normalized=records.map",
+            "await shadow('GEMINI',records.map((r:any)=>({url_directa:r?.url_directa||r?.url,cargo:r?.cargo,empresa:r?.empresa,comuna_real:r?.comuna_real,fecha_publicacion:r?.fecha_publicacion})));\n const normalized=records.map",
+        )
+    ],
+)
+gem = target / "backend/motor-gemini-github-pull.ts"
+gem.write_text(
+    gem.read_text().replace("MOTOR_C_GITHUB_READ_TOKEN", "TC_GEMINI_CONTENTS_READ")
+)
+hook(
+    "chatgpt-auto-import",
+    [
+        (
+            "const output=await directChatGPTImport",
+            "await shadow('CHATGPT',offers.map(x=>({url_original:x.url_original,empresa:x.empresa,cargo:x.cargo,comunas:x.comunas,fecha_publicacion:x.fecha_publicacion})));\n const output=await directChatGPTImport",
+        )
+    ],
+)
+hook(
+    "motor-d-auto-import",
+    [
+        (
+            "import { directChatGPTImport }",
+            "import { directChatGPTImport, parse as parseCoreBatch }",
+        ),
+        (
+            "let quarantinedCount=0;",
+            "const invalid:string[]=[];let quarantinedCount=0;",
+        ),
+        (
+            "const output=current.length ?",
+            """await shadow('D',current.map(x=>({url:x.url_original,title:x.cargo,employer:x.empresa,work_commune:Array.isArray(x.comunas)?x.comunas[0]:null,date_source:x.fecha_publicacion,deadline:x.fecha_cierre})));
+      if(current.length&&!parseCoreBatch(current,false)){
+        invalid.push(batchId);quarantinedCount++;console.warn('D_INVALID_BATCH',batchId);continue;
+      }
+      const output=current.length ?""",
+        ),
+        (
+            "// A quiet index",
+            "if(invalid.length)return recordStatus('import_error',{invalid,quarantinedCount,reason:'preflight'});\n    // A quiet index",
+        ),
+    ],
+)
+# v99 schedules fastBCPipelineHandler. The independent exports are not the scheduled workers.
+hook("shadow-pdf",[
+    ("offset+=chunk.length;}","offset+=chunk.length;}\n          if(bytes[0]===37||bytes[0]===137||bytes[0]===255)await shadow('B',[{url}],bytes);")
+])
+hook("fast-bc-html",[
+    ("const page=await fetchPublicPage(url,url);","const page=await fetchPublicPage(url,url);\n  if(!page.error && page.status===200 && page.url===url)await shadow('C',[{url,html:page.raw.slice(0,350000),status:200}]);")
+])

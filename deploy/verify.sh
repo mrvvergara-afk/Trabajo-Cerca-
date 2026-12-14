@@ -8,3 +8,7 @@ bash core_v2/runtime/integration.sh
 if command -v docker >/dev/null; then
   docker compose --env-file deploy/example.env -f deploy/compose.yaml config -q
 fi
+out=$(mktemp -d)
+"$NODE_PATH/.bin/esbuild" deploy/change.ts --platform=node --bundle --outfile="$out/change.cjs"
+node deploy/change.test.cjs "$out/change.cjs"
+python -m unittest core_v2.test_pilot

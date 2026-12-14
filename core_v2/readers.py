@@ -180,16 +180,39 @@ def read_jobs(url, body, now):
                 x[field] = ""
             x[field] = html.unescape(x[field]).strip()
         title = " " + normalize(x["title"]) + " "
-        if any(
-            " " + normalize(t) + " " in title and t != x.get("town")
-            for t in COMMUNES | {"Los Ángeles", "Temuco"}
-        ):
-            x["hold"] = "territory conflict"
         description = normalize(
             BeautifulSoup(
                 str(x.pop("description", None) or ""), "html.parser"
             ).get_text(" ", strip=True)
         )
+        # An explicit worksite in the employer text and title outweighs a portal search area.
+        places = COMMUNES | {"Los Ángeles", "Temuco"}
+        exact = [
+            t
+            for t in COMMUNES
+            if " " + normalize(t) + " " in title
+            and re.search(
+                r"\bequipo de trabajo en (?:el sector de )?" + normalize(t) + r"\b",
+                description,
+            )
+        ]
+        if (
+            native
+            and len(exact) == 1
+            and not any(
+                " " + normalize(t) + " " in " " + description + " "
+                for t in places - {exact[0]}
+            )
+        ):
+            x["portal_town"] = x["town"]
+            x["town"] = exact[0]
+            x["worksite_method"] = "title_and_explicit_worksite"
+            x.pop("area", None)
+        if any(
+            " " + normalize(t) + " " in title and t != x.get("town")
+            for t in COMMUNES | {"Los Ángeles", "Temuco"}
+        ):
+            x["hold"] = "territory conflict"
         if re.search(
             r"\b(?:online|on line|remoto|teletrabajo)\b", title + " " + description
         ):

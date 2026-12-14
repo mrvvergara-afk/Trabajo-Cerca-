@@ -23,6 +23,9 @@ GAUGES.update(
     for f in (fields + " report_error").split()
 )
 GAUGES.update({"GEMINI_last_auth_blocked", "CHATGPT_last_no_new_batch"})
+GAUGES.update(
+    "cpu_pct memory_bytes memory_peak_bytes network_bytes storage_pct backup_age_hours service_restarts monthly_estimate_usd service_up resource_alarm".split()
+)
 COUNTERS = {
     "form_started",
     "registration_completed",
@@ -357,7 +360,7 @@ def snapshot(s, window="24h", history=False):
         1
         for k, v in measures.items()
         if (
-            k in {"notification_failures", "run_errors"}
+            k in {"notification_failures", "run_errors", "resource_alarm"}
             or k.endswith(("_last_report_error", "_last_read_errors"))
         )
         and v["value"]

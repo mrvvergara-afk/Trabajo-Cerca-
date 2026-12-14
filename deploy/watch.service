@@ -1,0 +1,7 @@
+[Unit]
+Description=Trabajo Cerca shadow health and resource alarms
+After=docker.service
+[Service]
+Type=oneshot
+ExecStart=TC_ROOT/deploy/pilot.sh watch
+TimeoutStartSec=4min

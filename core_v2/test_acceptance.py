@@ -93,6 +93,8 @@ class Acceptance(unittest.TestCase):
     def test_private_api(self):
         import json
         from .service import service
+        import time
+        self.t = time.time()  # Private API reads a rolling 24h window on the host clock.
 
         self.prepare()
         key = "k" * 32

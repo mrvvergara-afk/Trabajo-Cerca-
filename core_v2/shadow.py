@@ -17,7 +17,19 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
+import threading, os, time
+
+_ocr_lock = threading.Lock()
+
+
 def extract(status, body, kind="html", authorized=False):
+    if kind in ("image", "pdf"):
+        with _ocr_lock:
+            return _extract(status, body, kind, authorized)
+    return _extract(status, body, kind, authorized)
+
+
+def _extract(status, body, kind="html", authorized=False):
     if status in (401, 403) or (kind == "social" and not authorized):
         return "restricted", ""
     if status != 200:
@@ -26,7 +38,7 @@ def extract(status, body, kind="html", authorized=False):
         command = (
             ["pdftotext", "-", "-"]
             if kind == "pdf"
-            else ["tesseract", "stdin", "stdout"]
+            else ["tesseract", "stdin", "stdout", "-l", os.getenv("TC_OCR_LANG", "eng")]
         )
         try:
             text = subprocess.run(
@@ -35,28 +47,46 @@ def extract(status, body, kind="html", authorized=False):
         except (subprocess.SubprocessError, OSError, UnicodeError):
             return "ocr", ""
         if kind == "pdf" and not text.strip() and body.startswith(b"%PDF"):
-            # Bounded first-page fallback. OCR is evidence for review only.
             try:
-                image = subprocess.run(
-                    [
-                        "pdftoppm",
-                        "-f",
-                        "1",
-                        "-l",
-                        "1",
-                        "-scale-to",
-                        "2000",
-                        "-singlefile",
-                        "-png",
-                        "-",
-                    ],
+                info = subprocess.run(
+                    ["pdfinfo", "-"],
                     input=body,
                     capture_output=True,
                     check=True,
-                    timeout=20,
+                    timeout=5,
                 ).stdout
-                return extract(200, image, "image")
-            except (OSError, subprocess.SubprocessError):
+                count = int(re.search(rb"Pages:\s+(\d+)", info)[1])
+                if count > 15:
+                    return "ocr", ""
+                pages = []
+                start = time.monotonic()
+                for n in range(1, count + 1):
+                    if time.monotonic() - start > 100:
+                        return "ocr", ""
+                    image = subprocess.run(
+                        [
+                            "pdftoppm",
+                            "-f",
+                            str(n),
+                            "-l",
+                            str(n),
+                            "-scale-to",
+                            "1800",
+                            "-singlefile",
+                            "-png",
+                            "-",
+                        ],
+                        input=body,
+                        capture_output=True,
+                        check=True,
+                        timeout=15,
+                    ).stdout
+                    state, content = _extract(200, image, "image")
+                    if state == "ocr":
+                        return "ocr", ""
+                    pages.append(content)
+                text = "\n".join(pages)
+            except (TypeError, ValueError, OSError, subprocess.SubprocessError):
                 return "ocr", ""
         if not text.strip():
             return "ocr", ""

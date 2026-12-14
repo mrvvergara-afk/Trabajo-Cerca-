@@ -4,3 +4,7 @@
 !deploy/sources.json
 **/__pycache__/
 !deploy/holds.json
+
+**/node_modules/
+**/*.db*
+**/.env*

@@ -1,3 +1,4 @@
+import { change } from "./change";
 import { db, secrets, json, error } from "@appdeploy/sdk";
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { directChatGPTImport } from "./chatgpt-direct-import";
@@ -140,6 +141,10 @@ export const link = (method: string, route: string) => async (ctx: any) => {
     const lookup = async () =>
       (await db.get<any>("tc_core_receipts", [id], { consistent: true }))[0];
     const prior = await lookup();
+    if (route === "/v2/changes/") {
+      const saved = await change(db, prior, id, fp, ctx.body);
+      return saved ? privateJSON(saved) : error("conflict", 409);
+    }
     if (prior)
       return method === "GET" || prior.fingerprint === fp
         ? privateJSON(prior)

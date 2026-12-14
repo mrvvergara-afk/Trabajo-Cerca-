@@ -10,6 +10,7 @@ from .readers import Reader, visit, admit, scan, datetime, ZONE, drain
 from .backup import copy
 from .service import service
 from .bridge import Client
+from .pilot import upload, sample
 from .metrics import ENGINES
 
 ROOT = Path(os.getenv("TC_ROOT", "/data"))
@@ -98,9 +99,10 @@ def receive(s, engine, run, data):
         )
 
 
-def process(s):
+def process(s, documents=None):
     for r in s.sql(
-        "select * from inbox where state='queued' order by updated limit 20"
+        "select * from inbox where state='queued' and (? is null or (engine='B')=?) order by updated limit ?",
+        (documents, documents, 1 if documents else 20),
     ).fetchall():
         errors = 0
         outcomes = []
@@ -128,6 +130,8 @@ def process(s):
                         x["ocr"] = True
                     ids.add(admit(s, x, r["engine"], source))
                 drain(s)
+                if item.get("document_sha256") and r["engine"] != "B":
+                    raise ValueError("B required")
                 if item.get("document_sha256") and document(
                     s, item, ROOT / "documents", historical=False
                 ):
@@ -212,7 +216,15 @@ def crawl(s, fetcher=None, limit=6):
 def healthy(s):
     return all(
         0 <= s.now() - last(s, key) < 180
-        for key in ("worker", "publisher", "crawler", "backup", "metrics", "reconcile")
+        for key in (
+            "worker",
+            "documents",
+            "publisher",
+            "crawler",
+            "backup",
+            "metrics",
+            "reconcile",
+        )
     )
 
 
@@ -239,6 +251,60 @@ def api(db, token, keys):
             try:
                 ok = healthy(s)
                 return reply("200 OK" if ok else "503 Unavailable", dict(ready=ok))
+            finally:
+                s.db.close()
+        if path.startswith("/v2/document/"):
+            if "B" not in keys or not hmac.compare_digest(
+                env.get("HTTP_AUTHORIZATION", "").encode(),
+                ("Bearer " + keys["B"]).encode(),
+            ):
+                return reply("403 Forbidden", {})
+            if env["REQUEST_METHOD"] != "PUT":
+                return reply("405 Invalid", {})
+            try:
+                return reply(
+                    "200 OK",
+                    upload(
+                        ROOT / "documents",
+                        path.split("/")[-1],
+                        env["wsgi.input"],
+                        int(env.get("CONTENT_LENGTH", "0")),
+                    ),
+                )
+            except (ValueError, TypeError):
+                return reply("400 Invalid", {})
+        if path.startswith("/v2/status/"):
+            from urllib.parse import parse_qs
+
+            engine = path.split("/")[-1]
+            if engine not in keys or not hmac.compare_digest(
+                env.get("HTTP_AUTHORIZATION", "").encode(),
+                ("Bearer " + keys[engine]).encode(),
+            ):
+                return reply("403 Forbidden", {})
+            if env["REQUEST_METHOD"] != "GET":
+                return reply("405 Invalid", {})
+            run = parse_qs(env.get("QUERY_STRING", "")).get("run", [""])[0]
+            s = Store(db, readonly=True)
+            try:
+                row = s.sql(
+                    "select state,fingerprint from inbox where engine=? and run=?",
+                    (engine, run),
+                ).fetchone()
+                if not row:
+                    return reply("404 Missing", {})
+                result = s.sql(
+                    "select result from runs where run=?", (digest([engine, run]),)
+                ).fetchone()
+                return reply(
+                    "200 OK",
+                    dict(
+                        engine=engine,
+                        run=run,
+                        **dict(row),
+                        result=json.loads(result[0]) if result else None
+                    ),
+                )
             finally:
                 s.db.close()
         if not path.startswith("/v2/input/"):
@@ -272,6 +338,8 @@ def periodic(name, action, delay):
     try:
         while not stop.is_set():
             try:
+                if name == "monitor" and not last(s, name):
+                    stop.wait(10)
                 action(s)
                 tick(s, name)
             except Exception as err:
@@ -342,7 +410,10 @@ def main():
     )
     holds = json.loads(Path(os.getenv("TC_HOLDS", "deploy/holds.json")).read_text())
     s = initialize(DB, mode, config, holds)
-    s.sql("update ticks set at=0 where name!='copied'")
+    s.sql("update ticks set at=0 where name not in ('copied','starts')")
+    s.sql(
+        "insert into ticks values('starts',1) on conflict(name) do update set at=at+1"
+    )
     s.db.close()
     client = (
         Client(os.environ["TC_DESTINATION"], os.environ["TC_BRIDGE_KEY"])
@@ -353,7 +424,7 @@ def main():
     def worker(s):
         s.expire()
         drain(s)
-        process(s)
+        process(s, False)
 
     def publisher(s):
         if client:
@@ -364,13 +435,20 @@ def main():
             raise RuntimeError("catalog")
 
     enabled = os.getenv("TC_READS", "off") == "exclusive"
+
+    def monitor(s):
+        if sample(s, ROOT, Path(os.environ["TC_BACKUP"]), healthy(s))["resource_alarm"]:
+            logging.error("resource_alarm")
+
     tasks = [
         ("worker", worker, 3),
+        ("documents", lambda s: process(s, True), 1),
         ("crawler", lambda s: crawl(s) if enabled else None, 30),
         ("publisher", publisher, 10),
         ("reconcile", reconcile, 30),
         ("backup", backup, 60),
         ("metrics", project_files, 60),
+        ("monitor", monitor, 60),
     ]
     threads = [
         threading.Thread(target=periodic, args=task, daemon=True) for task in tasks

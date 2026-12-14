@@ -122,3 +122,12 @@ class Service(unittest.TestCase):
             ).encode()
             (x,) = read_jobs("https://example.org/role", body, self.s.now())
             self.assertEqual(x["hold"], reason)
+
+    def test_omil_no_assumed_worksite(self):
+        from .readers import municipal
+
+        raw = b"<article><h3>03 CUPOS OPERARIOS DE MANTENCION</h3><li>Jornada 7x7 (3 cupos)</li><p>Personal de otra comuna</p></article>"
+        (x,) = municipal("https://www.munimulchen.cl/oferta-laboral-mantencion/", raw)
+        self.assertIsNone(x["town"])
+        self.assertFalse(x["application"])
+        self.assertTrue(x["hold"])

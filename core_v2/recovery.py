@@ -50,13 +50,22 @@ def review(s, cache, out):
                 cause = "document_" + status + "_review"
             else:
                 try:
+                    from .readers import municipal
+
+                    hints = list(municipal(url, body))
+                    if hints:
+                        row["municipal_roles"] = len(hints)
                     roles = [
                         x
                         for x in read_jobs(url, body, time.time())
                         if identity(x) == r["id"]
                     ]
                     if len(roles) != 1:
-                        cause = "no_unique_structured_match"
+                        cause = (
+                            "municipal_roles_review"
+                            if hints
+                            else "no_unique_structured_match"
+                        )
                     else:
                         x = roles[0]
                         if x.get("hold"):

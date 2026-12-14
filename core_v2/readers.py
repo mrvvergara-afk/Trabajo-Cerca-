@@ -100,8 +100,55 @@ def chile_date(raw, day):
     return dt.date().isoformat() if day else dt.isoformat()
 
 
+def municipal(url, body):
+    parsed = urlsplit(url)
+    if parsed.hostname != "www.munimulchen.cl" or not parsed.path.startswith(
+        "/oferta-laboral-"
+    ):
+        return
+    soup = BeautifulSoup(body, "html.parser")
+    section = soup.select_one("article, .parte-blanca.imagenes-mision")
+    if not section:
+        return
+    text = " ".join(section.stripped_strings)
+    if not re.search(
+        r"\b(?:cupos?|vacantes?|contratar|postulantes?)\b", normalize(text)
+    ):
+        return
+    titles = []
+    for tag in section.select("h2,h3,li,p,strong"):
+        label = " ".join(tag.stripped_strings).strip(" .:")
+        match = re.fullmatch(
+            r"(?:\(?\d{1,3} cupos?\)?\s+(.{4,80})|(.{4,80}?)\s*\(\d{1,3} cupos?\))",
+            label,
+            re.I,
+        )
+        if match:
+            title = match[1] or match[2]
+            if normalize(title).startswith(("jornada ", "turno ", "horario ")):
+                continue
+            title = title.split(":")[0].strip()
+            if title not in titles:
+                titles.append(title)
+    if not titles or len(titles) > 20:
+        return
+    for title in titles:
+        yield dict(
+            url=url,
+            title=title,
+            unit=digest(normalize(title)),
+            town=None,
+            employer=None,
+            application=False,
+            hold="municipal worksite and validity review",
+            evidence=digest(text),
+            origin_hash=hashlib.sha256(body).hexdigest(),
+        )
+
+
 def read_jobs(url, body, now):
     if b"JobPosting" not in body:
+        yield from municipal(url, body)
         return
     soup = BeautifulSoup(body, "html.parser")
     raw = str(soup)

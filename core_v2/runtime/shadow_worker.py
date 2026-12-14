@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from automation.motor_d_express import classify, job_source_identity, normalize
 from ..store import Store, digest, identity, ZONE
 from ..inputs import postings
-from ..shadow import drain
+from ..shadow import drain, extract
 
 
 def candidate(engine, row, stamp):
@@ -146,6 +146,76 @@ def enrich(s, row):
     return deferred
 
 
+def document(s, row, folder):
+    if (
+        row.get("authorized") is not True
+        or row.get("status") != 200
+        or row["kind"] not in ("image", "pdf")
+    ):
+        raise ValueError("permission")
+    from ..store import canonical_url
+
+    url = canonical_url(row["url"])
+    if not url:
+        raise ValueError("url")
+    token = row["document_sha256"]
+    import re
+
+    if not re.fullmatch("[0-9a-f]{64}", token):
+        raise ValueError("digest")
+    s.sql(
+        "create table if not exists document_reviews(digest text,source text,status text,text_hash text,primary key(digest,source))"
+    )
+    source = digest(url)
+    if s.sql(
+        "select 1 from document_reviews where digest=? and source=?", (token, source)
+    ).fetchone():
+        return False
+    path = folder / token
+    if not path.exists():
+        return True
+    if (
+        folder.is_symlink()
+        or path.is_symlink()
+        or not path.is_file()
+        or path.stat().st_size > 8388608
+    ):
+        raise ValueError("file")
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != token:
+        raise ValueError("checksum")
+    matches = []
+    for job in s.sql(
+        "select id,item from jobs where historical=1 and state in ('ocr','evidence')"
+    ):
+        item = json.loads(job["item"])
+        if canonical_url(item["url"]) == url:
+            matches.append(job["id"])
+    if not matches:
+        return True
+    status, text = extract(200, data, row["kind"])
+    if status == "ocr":
+        status = "manual_review"
+    if text.strip():
+        out = folder.parent / "review"
+        if out.is_symlink():
+            raise ValueError("review directory")
+        out.mkdir(mode=0o700, exist_ok=True)
+        import os, tempfile
+
+        with tempfile.NamedTemporaryFile(mode="w", dir=out, delete=False) as review:
+            review.write(text)
+        os.replace(review.name, out / (token + ".txt"))
+    with s.tx():
+        s.sql(
+            "insert into document_reviews values(?,?,?,?)",
+            (token, source, status, digest(text)),
+        )
+        for k in matches:
+            s._event(k, "document_read", status, [token, digest(text)])
+    return False
+
+
 def poll(s, inbox):
     if s.sql("select 1 from jobs where historical=0 limit 1").fetchone():
         raise ValueError("shadow database only")
@@ -198,7 +268,12 @@ def poll(s, inbox):
             engine = batch["engine"]
             for i, row in enumerate(batch["items"]):
                 try:
-                    if engine == "HTML":
+                    if engine == "DOCUMENT":
+                        drain(s)
+                        deferred = (
+                            document(s, row, inbox.parent / "documents") or deferred
+                        )
+                    elif engine == "HTML":
                         drain(s)
                         deferred = enrich(s, row) or deferred
                     else:
@@ -209,6 +284,7 @@ def poll(s, inbox):
                     ValueError,
                     IndexError,
                     AttributeError,
+                    OSError,
                     OverflowError,
                 ):
                     errors += 1
@@ -245,7 +321,8 @@ if __name__ == "__main__":
         cli.error("missing inbox")
     s = Store(args.db)
     while True:
-        print(json.dumps(poll(s, args.inbox)), flush=True)
+        report = poll(s, args.inbox)
+        print(json.dumps(report), flush=True)
         if args.once:
-            break
+            raise SystemExit(2 if report["errors"] else 0)
         time.sleep(60)

@@ -20,6 +20,7 @@ type Mark = {
   fingerprint: string;
 };
 type Frame = {
+  archive?: string;
   marks: Partial<Record<Feed, Mark>>;
   parts: Record<string, string>;
 };
@@ -128,19 +129,18 @@ export async function advance(j: Journal, d: Delta) {
       ].includes(engine)
     )
       throw Error("bad sample");
-    const bucket = String(parseInt(key.slice(0, 2), 16) % 64);
+    const bucket = Math.floor(time / 86400) + "." + key[0];
     if (!changes.has(bucket)) changes.set(bucket, []);
     changes.get(bucket)!.push({ engine, key, metric, value, at: time, source });
   }
+  const cold: Record<string, string> = {};
+  const cutoff = Math.floor(Math.max(at, prev?.at ?? 0) / 86400) - 30;
   for (const [bucket, updates] of changes) {
-    const previous = parts[bucket];
-    const oldRows = previous
-      ? await unpack(
-          { marks: {}, parts: { [bucket]: previous } },
-          async (k) =>
-            (await j.event(part(k), 1))?.payload.rows as Measurement[],
-        )
-      : [];
+    const keys = Object.keys(parts).filter((k) => k.startsWith(bucket + "."));
+    const oldRows = await unpack(
+      { marks: {}, parts: Object.fromEntries(keys.map((k) => [k, parts[k]])) },
+      async (k) => (await j.event(part(k), 1))?.payload.rows as Measurement[],
+    );
     const byId = new Map(oldRows.map((r) => [r.key, r]));
     for (const raw of updates) {
       const existing = byId.get(raw.key);
@@ -148,10 +148,12 @@ export async function advance(j: Journal, d: Delta) {
         throw Error("changed observation");
       byId.set(raw.key, raw);
     }
-    const rows = [...byId.values()],
-      key = hash(rows.map(fields));
-    if (rows.length > 400) throw Error("projection capacity");
-    if (previous !== key) {
+    const all = [...byId.values()];
+    for (let offset = 0; offset < all.length; offset += 400) {
+      const rows = all.slice(offset, offset + 400),
+        key = hash(rows.map(fields)),
+        name = bucket + "." + offset;
+      if (parts[name] === key) continue;
       const r = await j.append({
         stream: part(key),
         request: part(key),
@@ -161,8 +163,31 @@ export async function advance(j: Journal, d: Delta) {
         payload: { rows },
       });
       if (r !== "committed" && r !== "replayed") return r;
+      parts[name] = key;
     }
-    parts[bucket] = key;
+  }
+  for (const [name, key] of Object.entries(parts)) {
+    if (!name.includes(".") || Number(name.split(".")[0]) < cutoff) {
+      cold[name] = key;
+      delete parts[name];
+    }
+  }
+  let archive = frame.archive;
+  const entries = Object.entries(cold);
+  for (let i = 0; i < entries.length; i += 500) {
+    const links = entries.slice(i, i + 500),
+      parent = archive ?? null;
+    const ref = hash([parent, links]);
+    const result = await j.append({
+      stream: "archive." + ref,
+      request: "archive." + ref,
+      at: 0,
+      revision: 0,
+      kind: "archive",
+      payload: { parent, links },
+    });
+    if (result !== "committed" && result !== "replayed") return result;
+    archive = ref;
   }
   const revision = prev?.revision ?? 0;
   const marks = {
@@ -175,11 +200,11 @@ export async function advance(j: Journal, d: Delta) {
     at: Math.max(prev?.at ?? 0, at),
     request: hash([stream, fingerprint, revision]),
     kind: "projection",
-    payload: { parts, marks },
+    payload: { parts, marks, ...(archive ? { archive } : {}) },
   });
 }
 const blocks = new WeakMap<Reader, Map<string, Measurement[]>>();
-export async function projected(db: Reader, now: number) {
+export async function projected(db: Reader, now: number, period = "all") {
   if (!Number.isFinite(now)) throw Error("bad clock");
   async function one<T>(table: string, key: string) {
     const rows = await db.get<T>(table, [key], { consistent: true });
@@ -196,12 +221,44 @@ export async function projected(db: Reader, now: number) {
   const frame = (await event(stream, head.revision)) as Frame;
   const memo = blocks.get(db) ?? new Map<string, Measurement[]>();
   const keep = new Map<string, Measurement[]>();
-  const samples = await unpack(frame, async (k) => {
-    const rows =
-      memo.get(k) ?? ((await event(part(k), 1)).rows as Measurement[]);
-    keep.set(k, rows);
-    return rows;
-  });
+  const window = (
+    { "24h": 1, "48h": 2, "7d": 7, "30d": 30, all: Infinity } as Record<
+      string,
+      number
+    >
+  )[period];
+  if (typeof window !== "number") throw Error("window");
+  const first = Math.floor(now / 86400) - window;
+  const selected = Object.entries(frame.parts)
+    .filter(
+      ([name]) => !name.includes(".") || Number(name.split(".")[0]) >= first,
+    )
+    .map(([, key]) => key);
+  let ref = period === "all" ? frame.archive : undefined;
+  const seen = new Set<string>();
+  while (ref) {
+    if (seen.has(ref)) throw Error("cycle");
+    seen.add(ref);
+    const { links, parent } = (await event("archive." + ref, 1)) as {
+      links: [string, string][];
+      parent: string | null;
+    };
+    if (hash([parent, links]) !== ref) throw Error("archive integrity");
+    for (const [, key] of links) selected.push(key);
+    ref = parent ?? undefined;
+  }
+  const samples = await unpack(
+    {
+      marks: frame.marks,
+      parts: Object.fromEntries(selected.map((k) => [k, k])),
+    },
+    async (k) => {
+      const rows =
+        memo.get(k) ?? ((await event(part(k), 1)).rows as Measurement[]);
+      if (keep.size < 1024) keep.set(k, rows);
+      return rows;
+    },
+  );
   blocks.set(db, keep);
   const failed = feeds.filter((f) => {
     const m = frame.marks[f];
@@ -210,7 +267,7 @@ export async function projected(db: Reader, now: number) {
   return { at: now, failed, samples };
 }
 
-import { collect } from "./v99";
+import { collect, archive } from "./v99";
 // A trusted producer calls this after committing its source rows. Mutable stocks
 // require a complete cut. A delta of preferences must never become a total.
 export async function consume(
@@ -220,6 +277,7 @@ export async function consume(
   at: number,
   records: Record<string, unknown>[],
   completeStock = false,
+  mirrorLocal = false,
 ) {
   if (
     [
@@ -242,7 +300,17 @@ export async function consume(
   const incident = bridge
     ? policy(bridge.engine, String(records[0].state), records[0].httpStatus)
     : undefined;
-  return advance(j, { source, seq, at, rows, ok: true, incident });
+  const status = await advance(j, {
+    source,
+    seq,
+    at,
+    rows,
+    ok: true,
+    incident,
+  });
+  if (mirrorLocal && ["committed", "replayed"].includes(status))
+    await archive(j, rows);
+  return status;
 }
 export async function readGate(j: Journal, source: Feed, now: number) {
   const mark = (await latest<Frame>(j, stream))?.state.marks[source];

@@ -31,7 +31,13 @@ def project(s):
             if e["stream"] != stream or r["stream"] != stream or r["id"] != stream:
                 raise ValueError("journal identity")
             engine = m["engine"]
-            if engine not in (*ENGINES, "commercial", "house", "notifications"):
+            if engine not in (
+                *ENGINES,
+                "audience",
+                "commercial",
+                "house",
+                "notifications",
+            ):
                 raise ValueError("engine")
             metric = m["metric"]
             if metric.startswith("last_"):

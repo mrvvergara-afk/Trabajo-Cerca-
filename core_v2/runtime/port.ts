@@ -65,7 +65,7 @@ type Runtime = Pick<
   typeof SDK,
   "db" | "databaseContract" | "isAppDatabaseError"
 >;
-// Approval is a fingerprint of the reviewed bundle, never inferred from method names.
+// This fingerprint covers the declared database contract only. See probe.ts for artifact verification.
 export function inspect(sdk: Partial<Runtime>) {
   const d = sdk.db,
     contract = sdk.databaseContract;
@@ -85,8 +85,8 @@ export function inspect(sdk: Partial<Runtime>) {
     return null;
   return hash([contract.revision, [...contract.capabilities].sort()]);
 }
-export function nativeJournal(sdk: Runtime, approvedBundle: string): Journal {
-  if (!approvedBundle || inspect(sdk) !== approvedBundle)
+export function nativeJournal(sdk: Runtime, approvedContract: string): Journal {
+  if (!approvedContract || inspect(sdk) !== approvedContract)
     throw Error("unverified SDK");
   const { db, isAppDatabaseError } = sdk;
   async function one<T>(table: string, key: string) {

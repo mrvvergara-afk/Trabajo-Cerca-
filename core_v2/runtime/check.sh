@@ -11,10 +11,7 @@ work,node,root=map(Path,sys.argv[1:])
 PY
 "$bin/tsc" -p "$work/tsconfig.json"
 "$bin/esbuild" core_v2/runtime/port.test.ts --bundle --platform=node --outfile="$work/test.cjs"
-cp core_v2/runtime/port.ts "$work/"
-sed 's/"DISABLED"/"tcv2-isolated-localtest"/' core_v2/runtime/probe.ts > "$work/probe.ts"
-"$bin/esbuild" "$work/probe.ts" --bundle --platform=node --outfile="$work/probe.cjs"
-node core_v2/runtime/probe.local.cjs "$work/probe.cjs"
+node core_v2/runtime/probe.local.cjs "$work"
 if [[ -n "${2:-}" ]]; then
   python -m core_v2.shadow "$work/parity.db" --gemini "$2" > "$work/parity.txt"
   export SHADOW_PARITY="$work/parity.db"

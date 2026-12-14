@@ -421,7 +421,7 @@ test("probe rejects production and missing authorization before I/O", async () =
   db.get = async () => {
     throw Error("unexpected read");
   };
-  await assert.rejects(probe(sdk, "production", "", "disabled"), /disabled/);
+  await assert.rejects(probe(sdk, {} as never), /disabled/);
   assert.equal(db.calls, 0);
 });
 test("receipt and public id reservations roll back across partitions", async () => {
@@ -617,4 +617,35 @@ test("persist recovery gate without counting a repeated report as a new failure"
   assert.equal((await gate(now + 1801)).reason, "quarantine");
   await record(7, now + 1802, "no_unprocessed_batches_producer_confirmed");
   assert.equal((await gate(now + 1802)).reason, "observed");
+});
+test("day rotation, overflow, delayed input and historical reconstruction", async () => {
+  const { j, db } = fixture();
+  const rows = Array.from({ length: 901 }, (_, i) => ({
+    engine: "notifications",
+    key: "b" + hash(i).slice(1),
+    at: 100,
+    metric: "notifications",
+    value: 1,
+    source: "notification_dispatch_log" as const,
+  }));
+  const d: Delta = { source: rows[0].source, at: 101, seq: 1, ok: true, rows };
+  await advance(j, d);
+  const now = 34 * 86400;
+  await advance(j, {
+    ...d,
+    seq: 2,
+    at: now,
+    rows: [{ ...rows[0], key: hash("new"), at: now }],
+  });
+  await advance(j, {
+    ...d,
+    seq: 3,
+    at: now,
+    rows: [{ ...rows[0], key: hash("late") }],
+  });
+  assert.equal((await projected(db, now, "30d")).samples.length, 1);
+  assert.equal(
+    nativeReport(await projected(db, now), "all").metrics.notifications.value,
+    903,
+  );
 });

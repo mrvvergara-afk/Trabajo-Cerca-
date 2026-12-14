@@ -82,8 +82,32 @@ class Catalog(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             s = Store(Path(tmp) / "shadow.db", clock=lambda: 1800000000)
             url = "https://www.chiletrabajos.cl/trabajo/oferta-123456"
-            k = s.add(item(unit="chiletrabajos:123456", url=url), "D", "original", True)
-            s.process(s.claim())
+            box = Path(tmp)
+            role = {
+                "@type": "JobPosting",
+                "identifier": "123456",
+                "title": "Cargo",
+                "hiringOrganization": {"name": "Empresa"},
+                "jobLocation": {"address": {"addressLocality": "Angol"}},
+                "datePosted": "2026-12-01",
+                "directApply": True,
+            }
+            html = (
+                '<script type="application/ld+json">' + json.dumps(role) + "</script>"
+            )
+            for i, (engine, row) in enumerate(
+                [
+                    ("A", dict(url=url, title_hint="Cargo")),
+                    ("HTML", dict(url=url, html=html, status=200)),
+                ]
+            ):
+                (box / f"{i}.json").write_text(
+                    json.dumps(
+                        dict(engine=engine, at="2026-12-05T00:00:00Z", items=[row])
+                    )
+                )
+            self.assertEqual(poll(s, box)["errors"], 0)
+            k = s.sql("select id from jobs where state='ready'").fetchone()[0]
 
             def importer(k, x):
                 return ack(k, x)

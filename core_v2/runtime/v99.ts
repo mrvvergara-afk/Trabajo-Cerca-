@@ -240,7 +240,10 @@ export async function collect(
     );
   return out;
 }
-export function command(m: Measurement): Request {
+type Archived = Omit<Measurement, "source"> & {
+  source: Feed | "authorized_audience";
+};
+export function command(m: Archived): Request {
   return {
     stream: m.key,
     revision: 0,
@@ -250,7 +253,7 @@ export function command(m: Measurement): Request {
     payload: { ...m },
   };
 }
-export async function archive(j: Journal, measurements: Measurement[]) {
+export async function archive(j: Journal, measurements: Archived[]) {
   for (const m of measurements) {
     const status = await j.append(command(m));
     if (status !== "committed" && status !== "replayed") throw Error(status);

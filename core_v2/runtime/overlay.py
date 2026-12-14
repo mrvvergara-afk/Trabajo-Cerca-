@@ -39,7 +39,7 @@ adapt(
     if(!['24h','48h','7d','30d','all'].includes(window))return error('Período inválido',400);
     if(query.history==='1')return error('Archivo V2 no conectado al perfil nativo',503);
     try{
-      const result=json(nativeReport(await projected(db,Date.now()/1000),window));
+      const result=json(nativeReport(await projected(db,Date.now()/1000,window),window));
       result.headers={...result.headers,'Cache-Control':'private, no-store','Vary':'Authorization'};
       return result;
     }catch{return error('Indicadores nativos no disponibles',503)}

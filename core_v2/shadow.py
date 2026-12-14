@@ -34,6 +34,30 @@ def extract(status, body, kind="html", authorized=False):
             ).stdout.decode("utf8")
         except (subprocess.SubprocessError, OSError, UnicodeError):
             return "ocr", ""
+        if kind == "pdf" and not text.strip() and body.startswith(b"%PDF"):
+            # Bounded first-page fallback. OCR is evidence for review only.
+            try:
+                image = subprocess.run(
+                    [
+                        "pdftoppm",
+                        "-f",
+                        "1",
+                        "-l",
+                        "1",
+                        "-scale-to",
+                        "2000",
+                        "-singlefile",
+                        "-png",
+                        "-",
+                    ],
+                    input=body,
+                    capture_output=True,
+                    check=True,
+                    timeout=20,
+                ).stdout
+                return extract(200, image, "image")
+            except (OSError, subprocess.SubprocessError):
+                return "ocr", ""
         if not text.strip():
             return "ocr", ""
     else:

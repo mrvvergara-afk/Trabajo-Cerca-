@@ -1,5 +1,25 @@
 // Run only the isolated test build against an in-memory SDK double.
-const { probe, inspectOnly, approvedSandbox } = require(process.argv[2]);
+const { generateKeyPairSync, sign } = require("node:crypto");
+const fs = require("node:fs");
+const keys = [generateKeyPairSync("ed25519"), generateKeyPairSync("ed25519")];
+const pub = (i) =>
+  keys[i].publicKey.export({ type: "spki", format: "der" }).toString("base64");
+const outfile = process.argv[2] + "/probe.cjs";
+require("esbuild").buildSync({
+  stdin: {
+    contents: fs
+      .readFileSync(__dirname + "/probe.ts", "utf8")
+      .replace("OWNER_DISABLED", pub(0))
+      .replace("PLATFORM_DISABLED", pub(1))
+      .replace('"DISABLED"', '"tcv2-isolated-localtest"'),
+    loader: "ts",
+    resolveDir: __dirname,
+  },
+  bundle: true,
+  platform: "node",
+  outfile,
+});
+const { probe, inspectOnly, approvedSandbox, bundleDigest } = require(outfile);
 const assert = require("node:assert/strict");
 const rows = new Map();
 let reads = 0,
@@ -51,13 +71,57 @@ const sdk = {
   },
 };
 (async () => {
-  const run = () =>
-    probe(sdk, approvedSandbox, inspectOnly(sdk).fingerprint, "local_test_001");
+  const bytes = Buffer.from("test-only bundle"),
+    issued = Math.floor(Date.now() / 1000);
+  function context(extra = {}) {
+    const statement = JSON.stringify({
+      app: approvedSandbox,
+      partition: approvedSandbox,
+      run: "local_test_001",
+      issued,
+      expires: issued + 60,
+      invocation: "local",
+      contract: inspectOnly(sdk).fingerprint,
+      bundle: bundleDigest(bytes),
+      table: "tcv2_probe_v1",
+      isolated: true,
+      privateOnly: true,
+      credits: 0,
+      usd: 0,
+      quote: "a".repeat(64),
+      ...extra,
+    });
+    const sig = (i) =>
+      sign(null, Buffer.from(statement), keys[i].privateKey).toString("base64");
+    return {
+      statement,
+      owner: sig(0),
+      platform: sig(1),
+      bytes,
+      invocation: "local",
+      stop: new AbortController().signal,
+    };
+  }
+  for (const bad of [
+    { ...context(), owner: "bad" },
+    context({ credits: 2 }),
+    context({ partition: "official" }),
+    context({ expires: issued }),
+    { ...context(), stop: AbortSignal.abort() },
+    { ...context(), bytes: Buffer.from("changed") },
+  ]) {
+    await assert.rejects(probe(sdk, bad));
+  }
+  assert.equal(reads, 0);
+  const run = () => probe(sdk, context());
   assert.equal((await run()).verified.length, 6);
   assert.equal(rows.size, 1);
   assert.equal(transactions, 4);
   assert.equal(reads, 3);
-  await assert.rejects(run(), /consumed/);
+  await assert.rejects(
+    probe(sdk, context({ run: "different_0001" })),
+    /consumed/,
+  );
   assert.equal(transactions, 4);
   console.log("Probe local double only: OK");
 })().catch((e) => {

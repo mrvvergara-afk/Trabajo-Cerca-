@@ -164,3 +164,80 @@ test("six engines, push, commercial, private aggregates, replay", async () => {
   db.list = async () => ({ items: [], nextToken: "loop" });
   await assert.rejects(collect(db, "growth_campaigns", 100), /cursor cycle/);
 });
+
+import { nativeFrame, nativeReport } from "./view";
+test("same cut for panels, missing evidence and failed source", async () => {
+  const { db } = fixture();
+  let calls = 0;
+  db.list = async (table: string) => {
+    calls++;
+    if (table === "growth_house_events") throw Error("offline");
+    return {
+      items:
+        table === "bc_stage_execution_receipts_v1"
+          ? [
+              {
+                id: "r",
+                engine: "B",
+                status: "completed",
+                finishedAt: "2026-01-01T00:00:00Z",
+                processed: 4,
+              },
+            ]
+          : [],
+    };
+  };
+  const now = Date.parse("2026-01-02T04:00:00Z") / 1000;
+  const [a, b] = await Promise.all([
+    nativeFrame(db, now),
+    nativeFrame(db, now + 1),
+  ]);
+  assert.equal(a, b);
+  const n = calls;
+  const x = nativeReport(a, "48h");
+  assert.equal(x.status, "CRITICAL");
+  assert.equal(x.groups["engine/B"].stage_processed, 4);
+  assert.equal(x.metrics.visible.value, null);
+  assert.equal(x.metrics.active_subscribers.value, 0);
+  assert.equal(nativeReport(b, "24h").groups["engine/B"], undefined);
+  await nativeFrame(db, now + 121);
+  assert.equal(calls, 2 * n);
+});
+test("journal to Python read model, isolated historical facts", async () => {
+  const { db } = fixture();
+  const now = "2025-04-10T12:00:00Z";
+  db.list = async (table: string) => ({
+    items: [
+      {
+        id: "1",
+        event: "click",
+        createdAt: now,
+        active: true,
+        userId: "test",
+        engine: "C",
+        finishedAt: now,
+        status: "completed",
+        processed: 4,
+        sent: 2,
+        failed: 0,
+        checkedAt: now,
+      },
+    ],
+  });
+  const path = process.env.TEST_JOURNAL;
+  const local = new DatabaseSync(path ?? ":memory:");
+  for (const table of [
+    "growth_commercial_events",
+    "notification_dispatch_log",
+    "notification_preferences",
+    "bc_stage_execution_receipts_v1",
+  ] as const) {
+    const rows = await collect(db, table, Date.parse(now) / 1000);
+    await archive(localJournal(local), rows);
+  }
+  assert.equal(
+    local.prepare("select count(*) n from tc_v2_events").get()?.n,
+    6,
+  );
+  local.close();
+});

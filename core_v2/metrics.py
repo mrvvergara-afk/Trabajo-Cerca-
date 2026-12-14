@@ -9,8 +9,34 @@ from .store import ZONE, FINAL, COMMUNES, digest
 
 WINDOWS = {"24h": 86400, "48h": 172800, "7d": 604800, "30d": 2592000, "all": None}
 ENGINES = ("A", "B", "C", "D", "CHATGPT", "GEMINI")
-GAUGES = {"campaigns", "requests", "users"}
+GAUGES = {"campaigns", "requests", "users", "active_subscribers"}
+BRIDGE_FIELDS = {
+    "B": "visited ready reviews queueLength read_errors",
+    "C": "visited identified queued submitted rejected read_errors",
+    "D": "received inserted duplicates newCount indexedBatches producerSourcesChecked producerSourcesAccessible",
+    "CHATGPT": "received inserted duplicates newCount indexedBatches producerSourcesChecked producerSourcesAccessible",
+    "GEMINI": "received queued inserted duplicates newCount indexedBatches producerSourcesChecked producerSourcesAccessible",
+}
+GAUGES.update(
+    e + "_last_" + f
+    for e, fields in BRIDGE_FIELDS.items()
+    for f in (fields + " report_error").split()
+)
 COUNTERS = {
+    "form_started",
+    "registration_completed",
+    "profile_published",
+    "employer_added",
+    "advertiser_captured",
+    "trial_activated",
+    "paid_conversion",
+    "reviewed",
+    "run_errors",
+    "stage_processed",
+    "batch_receipts",
+    "receipt_items",
+    "notification_failures",
+    "matched_user_occurrences",
     "clicks",
     "impressions",
     "navigation",
@@ -290,6 +316,15 @@ def snapshot(s, window="24h", history=False):
             "facts",
             f[-1]["at"] if f else None,
         )
+    critical += sum(
+        1
+        for k, v in measures.items()
+        if (
+            k in {"notification_failures", "run_errors"}
+            or k.endswith(("_last_report_error", "_last_read_errors"))
+        )
+        and v["value"]
+    )
     for name, a, b in [
         ("availability", "uptime_seconds", "observed_seconds"),
         ("cost_per_visible", "cost_usd", "visible"),
@@ -328,6 +363,15 @@ def snapshot(s, window="24h", history=False):
             counters.pop("expired_before", None)
             counters.pop("autonomous", None)
     for r in facts:
+        if r["metric"] in GAUGES | COUNTERS:
+            for group in (
+                "engine/" + r["engine"],
+                "day/" + datetime.fromtimestamp(r["at"], ZONE).date().isoformat(),
+            ):
+                if r["metric"] in GAUGES:
+                    groups[group][r["metric"]] = r["value"]
+                else:
+                    groups[group][r["metric"]] += r["value"]
         if r["metric"].startswith(("legacy_", "mirror_")):
             groups["comparison/" + r["engine"]][r["metric"]] += r["value"]
     for d in details:

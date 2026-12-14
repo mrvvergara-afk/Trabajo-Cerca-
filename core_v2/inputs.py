@@ -3,7 +3,7 @@
 import json
 from datetime import datetime
 from .metrics import observe, ENGINES
-from .store import digest, canonical_url, COMMUNES
+from .store import digest, canonical_url, COMMUNES, normalize, job_source_identity, ZONE
 
 
 def summary(s, payload):
@@ -76,7 +76,7 @@ def postings(html, url):
     if not canonical_url(url):
         raise ValueError("invalid original")
     for raw in re.findall(
-        r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>(.*?)</script>""",
+        r"""<script\b[^>]*type\s*=\s*["']application/ld\+json["'][^>]*>(.*?)</script>""",
         html,
         re.I | re.S,
     ):
@@ -92,22 +92,56 @@ def postings(html, url):
             if not isinstance(row, dict):
                 continue
             stack.append(row.get("@graph"))
-            if row.get("@type") != "JobPosting":
+            types = row.get("@type")
+            if types != "JobPosting" and not (
+                isinstance(types, list) and "JobPosting" in types
+            ):
                 continue
             org = row.get("hiringOrganization")
             loc = row.get("jobLocation")
+            if isinstance(loc, list):
+                if len(loc) != 1:
+                    continue
+                loc = loc[0]
             address = loc.get("address") if isinstance(loc, dict) else None
             town = address.get("addressLocality") if isinstance(address, dict) else None
+            if not isinstance(town, str):
+                town = None
+            if isinstance(town, str):
+                town = {
+                    "mininco": "Collipulli",
+                    "coihue": "Negrete",
+                    "coigue": "Negrete",
+                }.get(normalize(town), town)
+                town = next(
+                    (t for t in COMMUNES if normalize(t) == normalize(town)), None
+                )
+            if isinstance(address, dict) and address.get(
+                "addressCountry", "CL"
+            ) not in ("CL", "Chile"):
+                town = None
+            pub = row.get("datePosted")
+            if isinstance(pub, str) and "T" in pub:
+                try:
+                    dt = datetime.fromisoformat(pub)
+                    pub = dt.astimezone(ZONE).date().isoformat() if dt.tzinfo else None
+                except ValueError:
+                    pub = None
             identifier = row.get("identifier")
             if isinstance(identifier, dict):
                 identifier = identifier.get("value")
+            native = job_source_identity(url)
+            if native and str(identifier) == native.split(":")[-1]:
+                identifier = native
+            if type(identifier) not in (str, int):
+                identifier = None
             yield dict(
                 url=url,
                 unit=str(identifier) if identifier else None,
                 town=town if town in COMMUNES else None,
                 title=row.get("title"),
                 employer=org.get("name") if isinstance(org, dict) else None,
-                published=row.get("datePosted"),
+                published=pub,
                 deadline=row.get("validThrough"),
                 application=row.get("directApply") is True,
                 evidence=digest(row),

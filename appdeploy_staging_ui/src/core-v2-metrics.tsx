@@ -22,6 +22,14 @@ type Report = {
   reasons: Record<string, number>;
 };
 const labels: Record<string, string> = {
+  stage_processed: "Procesamientos B/C",
+  run_errors: "Ejecuciones fallidas",
+  batch_receipts: "Recibos de lote",
+  receipt_items: "Elementos con recibo",
+  active_subscribers: "Suscriptores activos",
+  notification_failures: "Envíos fallidos",
+  matched_user_occurrences: "Coincidencias de usuarios por envío",
+  reviewed: "Avisos revisados",
   sufficient: "Evidencia suficiente",
   unique: "Candidatos únicos",
   eligible: "Elegibles",
@@ -81,10 +89,12 @@ export function CoreMetrics({
   load,
   view,
   archive = false,
+  nativeOnly = false,
 }: {
   load: (path: string) => Promise<unknown>;
   view: string;
   archive?: boolean;
+  nativeOnly?: boolean;
 }) {
   const [windowKey, select] = useState(archive ? "all" : "24h"),
     [history, setHistory] = useState(archive);
@@ -140,14 +150,16 @@ export function CoreMetrics({
           ))}
         </select>
       </label>
-      <label>
-        <input
-          type="checkbox"
-          checked={history}
-          onChange={(e) => setHistory(e.target.checked)}
-        />{" "}
-        Copias históricas en sombra
-      </label>
+      {!nativeOnly && (
+        <label>
+          <input
+            type="checkbox"
+            checked={history}
+            onChange={(e) => setHistory(e.target.checked)}
+          />{" "}
+          Copias históricas en sombra
+        </label>
+      )}
       <button type="button" onClick={() => refresh((n) => n + 1)}>
         Actualizar
       </button>
@@ -155,7 +167,9 @@ export function CoreMetrics({
         <p role="alert">
           Indicadores desconectados. Verificar servicio y permisos.
         </p>
-      ) : !report ? (
+      ) : !report ||
+        report.history !== history ||
+        report.window !== windowKey ? (
         <p>Consultando…</p>
       ) : (
         <>

@@ -44,6 +44,13 @@ def midnight(day):
 
 
 def deadline(day):
+    if day is not None and not isinstance(day, str):
+        raise ValueError("invalid deadline")
+    if day and "T" in day:
+        dt = datetime.fromisoformat(day)
+        if not dt.tzinfo:
+            raise ValueError("offset required")
+        return dt.timestamp()
     return (midnight(day) + timedelta(days=1)).timestamp() if day else None
 
 

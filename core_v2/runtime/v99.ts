@@ -3,6 +3,8 @@ import { hash, type Journal, type Request } from "./port";
 type DB = Pick<typeof SDK, "get" | "list">;
 type Row = Record<string, unknown>;
 export const feeds = [
+  "motor_b_latest",
+  "motor_c_local_latest",
   "free_public_source_runs",
   "bc_stage_execution_receipts_v1",
   "motor_d_import_receipts",
@@ -27,6 +29,8 @@ export type Measurement = {
   source: Feed;
 };
 const bridges: Partial<Record<Feed, string>> = {
+  motor_b_latest: "B",
+  motor_c_local_latest: "C",
   gemini_github_pull_status: "GEMINI",
   motor_d_bridge_status: "D",
   chatgpt_bridge_latest: "CHATGPT",
@@ -88,7 +92,16 @@ export async function collect(
     const [r] = await db.get<Row>(table, ["current"], { consistent: true });
     if (!r) throw Error("missing status");
     const at = time(r.at);
+    if (Array.isArray(r.errors))
+      emit(bridge, String(at), "last_read_errors", r.errors.length, at);
     for (const field of [
+      "visited",
+      "ready",
+      "reviews",
+      "queueLength",
+      "identified",
+      "submitted",
+      "rejected",
       "received",
       "queued",
       "inserted",

@@ -32,7 +32,16 @@ const assert = require("node:assert/strict");
     assert.equal(data.metrics.unique.value, data.details.length);
     for (const view of ["Administración", "Ejecutivo"]) {
       const panel = page.locator('[data-core="' + view + '"]');
-      for (const key of ["unique", "received", "visible", "pending"]) {
+      for (const key of [
+        "unique",
+        "received",
+        "visible",
+        "pending",
+        "clicks",
+        "notifications",
+        "stage_processed",
+        "active_subscribers",
+      ]) {
         const el = panel.locator('[data-metric="' + key + '"]');
         assert.equal(
           await el.textContent(),
@@ -49,8 +58,15 @@ const assert = require("node:assert/strict");
         assert.equal((await (await resp).json()).window, win);
         await panel.locator("[data-metric=unique]").waitFor();
       }
+      const live = page.waitForResponse((r) =>
+        r.url().includes("window=all&history=0"),
+      );
       await panel.locator("input").uncheck();
-      await panel.getByText("Sin datos", { exact: true }).first().waitFor();
+      assert.equal((await (await live).json()).history, false);
+      await panel
+        .locator("[data-metric=unique]")
+        .filter({ hasText: /^Sin datos$/ })
+        .waitFor({ timeout: 5000 });
       await panel.locator("[data-metric=unique]").waitFor();
       assert.equal(
         await panel.locator("[data-metric=unique]").textContent(),

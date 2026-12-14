@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-13T16:33:56+00:00",
+  "generated_at": "2026-12-14T00:52:52+00:00",
   "complete": true,
   "totalItemsReported": 245,
   "jobIdentityCount": 243,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 107,
   "outside12CommuneScopeCount": 136,
   "pagesChecked": 13,
-  "fingerprint": "add1478f1551194e20ef24dfe71f1c416b25af8dc4ef8acc3966770935c1b326",
+  "fingerprint": "4265a1db62bbacda531e1159e914c832d9b68981032664d94daf08932d9061b8",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -1191,17 +1191,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -2667,6 +2656,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

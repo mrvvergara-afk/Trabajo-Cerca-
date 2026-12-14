@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T02:00:24.017656+00:00",
-  "local_discovery_at": "2026-12-14T02:00:12.964022+00:00",
+  "checked_at": "2026-12-14T03:49:36.169331+00:00",
+  "local_discovery_at": "2026-12-14T03:45:47.712948+00:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -48,11 +48,11 @@
   "municipalities_unreadable": [],
   "local_sources_expected": 17,
   "local_sources_attempted": 17,
-  "local_candidates": 89,
+  "local_candidates": 32,
   "chiletrabajos_queries_attempted": 15,
-  "chiletrabajos_candidates": 133,
-  "job_details_checked": 60,
-  "ready_for_d_review": 22,
+  "chiletrabajos_candidates": 0,
+  "job_details_checked": 0,
+  "ready_for_d_review": 0,
   "publication_confirmed": false,
   "coverage_complete": false,
   "source_failures": [
@@ -66,14 +66,14 @@
     {
       "source": "SERFONAC ofertas",
       "commune": "regional",
-      "pages_scanned": 35,
+      "pages_scanned": 1,
       "status": "partial",
       "errors": 1
     },
     {
       "source": "Brayben ofertas",
       "commune": "regional",
-      "pages_scanned": 2,
+      "pages_scanned": 1,
       "status": "partial",
       "errors": 1
     }

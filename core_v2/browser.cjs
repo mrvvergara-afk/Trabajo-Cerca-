@@ -47,6 +47,11 @@ const assert = require("node:assert/strict");
       }
       for (const key of [
         "unique",
+        "current_evidence",
+        "enabled_apply",
+        "recheck_due",
+        "technical_hold",
+        "ready_sources",
         "today",
         "portal_valid",
         "review_shortlist",

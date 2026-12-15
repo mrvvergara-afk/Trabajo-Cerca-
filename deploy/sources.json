@@ -2009,5 +2009,33 @@
     ],
     "engine": "D",
     "links": "/trabajo/\\d+"
+  },
+  {
+    "id": "45107eb6288c79b3631e",
+    "url": "https://municipalidadrenaico.cl/postulaciones-a-cargos-publicos/",
+    "engine": "A",
+    "towns": [
+      "Renaico"
+    ],
+    "links": "(?i)/[^?#]+\\.pdf"
+  },
+  {
+    "id": "1431f46b19be416e04dd",
+    "url": "https://cl.computrabajo.com/talentfinder/empleos",
+    "engine": "D",
+    "towns": [],
+    "links": "/ofertas-de-trabajo/[^/]+-[A-F0-9]{32}"
+  },
+  {
+    "id": "8d4c56dda930484f7506",
+    "url": "https://ryq.trabajando.cl/trabajo-empleo",
+    "engine": "D",
+    "towns": []
+  },
+  {
+    "id": "9a7d78c9a2a2f56b0c50",
+    "url": "https://abc.trabajando.cl/trabajo-empleo",
+    "engine": "D",
+    "towns": []
   }
 ]

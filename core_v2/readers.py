@@ -102,6 +102,41 @@ def chile_date(raw, day):
 
 def municipal(url, body):
     parsed = urlsplit(url)
+    if parsed.hostname == "www.muninegrete.cl" and parsed.path.startswith(
+        "/concurso-publico-"
+    ):
+        soup = BeautifulSoup(body, "html.parser")
+        article = soup.select_one("article")
+        published = soup.select_one('meta[property="article:published_time"]')
+        if not article or not published:
+            return
+        text = " ".join(article.stripped_strings)
+        role = re.search(r"proveer el cargo de ([^,]{4,86}),", text, re.I)
+        span = re.search(
+            r"plazo de postulacion desde el (\d+) de noviembre hasta el (\d+) de diciembre de (20\d{2}) a las (\d+) (\d+) horas",
+            normalize(text),
+        )
+        if role and span and "municipalidad de negrete" in normalize(text):
+            y = int(span[3])
+            end = datetime(
+                y, 12, int(span[2]), int(span[4]), int(span[5]), tzinfo=ZONE
+            ).isoformat()
+            yield dict(
+                url=url,
+                unit=digest(normalize(role[1])),
+                title=role[1],
+                town="Negrete",
+                employer="Municipalidad de Negrete",
+                opening=str(date(y, 11, int(span[1]))),
+                deadline=end,
+                employer_deadline=end,
+                published=chile_date(published.get("content"), True),
+                application=False,
+                hold="verify municipal bases",
+                origin_hash=hashlib.sha256(body).hexdigest(),
+                evidence=digest(text),
+            )
+        return
     if parsed.hostname not in {
         "www.munimulchen.cl",
         "municipalidadrenaico.cl",
@@ -213,6 +248,34 @@ def cards(soup, url):
         )
 
 
+def prlac_amendment(url, text):
+    if urlsplit(url).hostname != "victoriachile.cl" or not re.search(
+        r"DA-modifica-fechas-concurso-bases-PRLAC\.pdf$", url, re.I
+    ):
+        return
+    m = re.search(
+        r"etapa de postulacion la recepcion de antecedentes sera en (.{2,120}?) desde (\d+) de noviembre al (\d+) de noviembre de (20\d{2}) desde las (\d+) (\d+) hasta las (\d+) (\d+) horas",
+        normalize(text),
+    )
+    if not m:
+        return
+    try:
+        a, b = [
+            datetime(int(m[4]), 11, int(m[i]), int(m[j]), int(m[j + 1]), tzinfo=ZONE)
+            for i, j in [(2, 5), (3, 7)]
+        ]
+    except ValueError:
+        return
+    if a <= b:
+        return dict(
+            url=url,
+            opens=a.isoformat(),
+            deadline=b.isoformat(),
+            method=m[1],
+            evidence=digest(text),
+        )
+
+
 def municipal_roles(url, text):
     """Keep application windows separate from interviews and decree dates."""
     p = urlsplit(url)
@@ -248,6 +311,8 @@ def municipal_roles(url, text):
         "PRLAC" in p.path.upper() or "BASES-GESTOR-COMUNITARIO" in p.path.upper()
     ):
         t = normalize(text)
+        if "MODIFICA" in p.path.upper():
+            return
         match = re.search(
             r"desde (?:el dia )?(\d+) de noviembre al (\d+) de noviembre de (\d{4})", t
         )
@@ -318,7 +383,7 @@ def indeed(page):
             employer=company.get_text(" ", strip=True) if company else None,
             application=False,
             evidence=digest(list(li.stripped_strings)),
-            hold="Indeed: original and deadline required",
+            hold="Indeed: original required",
         )
 
 
@@ -332,6 +397,93 @@ def technical_expiry(x):
         ).days == 60
     except (TypeError, KeyError, ValueError):
         return False
+
+
+def enabled(a):
+    return not any(
+        t.has_attr("disabled")
+        or t.has_attr("hidden")
+        or t.get("aria-disabled") == "true"
+        or t.get("aria-hidden") == "true"
+        or "disabled" in t.get("class", [])
+        or re.search(r"display:\s*none|visibility:\s*hidden", t.get("style", ""), re.I)
+        for t in [a, *a.parents]
+        if hasattr(t, "get")
+    )
+
+
+def assess(x, prior=None):
+    """Observation TTL never substitutes for an employer deadline."""
+    from .store import deadline
+
+    at = x["checked"]
+    x.update(
+        application_state=(
+            "closed"
+            if x.get("hold") == "closed"
+            else "enabled" if x.get("application") else "unknown"
+        ),
+        confidence="insufficient",
+        employer_deadline=x.get("employer_deadline"),
+        valid_until=None,
+    )
+    if x.get("hold") and x["hold"] != "recheck required":
+        return x
+    if not all(
+        x.get(k)
+        for k in (
+            "unit",
+            "title",
+            "town",
+            "employer",
+            "published",
+            "origin_hash",
+            "evidence",
+            "application",
+        )
+    ):
+        x["hold"] = "incomplete original"
+        return x
+    try:
+        age = (
+            datetime.fromtimestamp(at, ZONE).date()
+            - date.fromisoformat(x["published"][:10])
+        ).days
+        if age < 0 or (x.get("published_at") or 0) > at:
+            raise ValueError()
+        end = deadline(x.get("deadline"))
+        portal = deadline(x.get("portal_expiry"))
+    except (ValueError, TypeError):
+        x["hold"] = "invalid date"
+        return x
+    if (end and end <= at) or (portal and portal <= at):
+        x["hold"] = "elapsed window review"
+        return x
+    if (
+        prior
+        and prior.get("application_state") == "enabled"
+        and prior.get("origin_hash")
+        and 300 <= at - prior.get("checked", 0) <= 86400
+    ):
+        if any(
+            normalize(prior.get(k) or "") != normalize(x.get(k) or "")
+            for k in ("url", "unit", "town", "title", "employer", "published")
+        ):
+            x["hold"] = "changed identity"
+            return x
+        if prior.get("hold") in (None, "recheck required"):
+            x.update(
+                previous_checked=prior["checked"], previous_hash=prior["origin_hash"]
+            )
+    if not x.get("previous_checked") and not end and age > 1:
+        x["hold"] = "recheck required"
+        return x
+    x.pop("hold", None)
+    x.update(
+        confidence="corroborated" if x.get("previous_checked") else "observed",
+        valid_until=min(t for t in (end, portal, at + 3600) if t),
+    )
+    return x
 
 
 def read_jobs(url, body, now):
@@ -369,7 +521,7 @@ def read_jobs(url, body, now):
                 )
             ]
     if not roles and host == "cl.indeed.com":
-        roles = list(indeed(soup))
+        roles = list(indeed(soup)) if urlsplit(url).path != "/viewjob" else []
     if not roles and host.endswith(".trabajando.cl"):
         roles = list(cards(soup, url))
     if host == "cl.computrabajo.com" and "/ofertas-de-trabajo/" in url:
@@ -402,6 +554,11 @@ def read_jobs(url, body, now):
                     urlsplit(a["data-href-offer-apply"]).hostname
                     == "candidato.cl.computrabajo.com"
                     and urlsplit(a["data-href-offer-apply"]).scheme == "https"
+                    and enabled(a)
+                    and (
+                        normalize(a.text) in ("postularme", "postular")
+                        or not x.get("published")
+                    )
                     and parse_qs(urlsplit(a["data-href-offer-apply"]).query).get("oi")
                     == [uid]
                     for a in soup.select("a[data-href-offer-apply]")
@@ -464,6 +621,25 @@ def read_jobs(url, body, now):
         for field in ("published", "deadline"):
             if not isinstance(x.get(field), str):
                 x[field] = None
+        if host == "cl.indeed.com" and urlsplit(url).path == "/viewjob":
+            key = parse_qs(urlsplit(url).query).get("jk", [""])[0]
+            canonical = soup.select_one('link[rel="canonical"]')
+            if (
+                len(roles) != 1
+                or not re.fullmatch("[a-f0-9]{16}", key)
+                or not canonical
+                or canonical.get("href", "").replace("http://", "https://", 1) != url
+            ):
+                x["hold"] = "Indeed identity conflict"
+            else:
+                x["unit"] = key
+                x["application"] = any(
+                    enabled(a)
+                    and normalize(a.text).startswith(("postular", "solicitar"))
+                    for a in soup.select(
+                        'button[data-testid="viewjob-apply"],a[data-testid="viewjob-indeed-apply"][href]'
+                    )
+                )
         if native:
             if len(roles) != 1:
                 continue
@@ -481,6 +657,7 @@ def read_jobs(url, body, now):
             target = "/trabajo/postular/" + native.split(":")[1]
             x["application"] = any(
                 urljoin(url, a["href"]) == "https://www.chiletrabajos.cl" + target
+                and enabled(a)
                 and normalize(a.text) == "postular"
                 for a in soup.select("a[href]")
             )
@@ -498,6 +675,42 @@ def read_jobs(url, body, now):
                 str(x.pop("description", None) or ""), "html.parser"
             ).get_text(" ", strip=True)
         )
+        # Only a labelled employer application deadline, never an interview date.
+        explicit = re.findall(
+            r"\b(?:cierre de postulaciones|postular hasta|plazo de postulacion hasta) (?:el )?(\d{1,2}) (\d{1,2}) (20\d{2})\b",
+            description,
+        )
+        if len(set(explicit)) == 1:
+            d, m, y = map(int, explicit[0])
+            try:
+                x["employer_deadline"] = date(y, m, d).isoformat()
+            except ValueError:
+                x["hold"] = "invalid closing date"
+        elif explicit:
+            x["hold"] = "conflicting deadlines"
+        if (
+            host == "portal.chiletrabajos.cl"
+            and native
+            and url.startswith(
+                "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/"
+            )
+            and normalize(x["employer"]) == "serfonac"
+        ):
+            target = url.replace("/trabajo/", "/trabajo/postular/")
+            x["application"] = any(
+                enabled(a)
+                and normalize(a.text) == "postular"
+                and a.get("onclick") == "location.href='" + target + "';"
+                for a in soup.select("button.postular")
+            )
+            if re.search(
+                r"\b(?:con base en|practica presencial en|lugar) nacimiento\b",
+                description,
+            ):
+                x["town"] = "Nacimiento"
+                x["worksite_method"] = "employer_explicit_base"
+                if x.get("hold") == "employer portal: verify worksite and deadline":
+                    x.pop("hold")
         if host == "cl.computrabajo.com":
             content = soup.select_one("p.mbB")
             if content and len(normalize(content.text)) >= 150:
@@ -561,6 +774,8 @@ def read_jobs(url, body, now):
                 description,
             ):
                 x["hold"] = "territory conflict"
+        if re.search(r"\b(?:quillon|bulnes|cabrero|canete|nueva imperial)\b", title):
+            x["hold"] = "multiple worksites"
         if " perquenco " in title:
             x["hold"] = "territory conflict"
         if not normalize(x["employer"]) or normalize(x["employer"]) in {
@@ -578,20 +793,19 @@ def read_jobs(url, body, now):
             x["hold"] = "employer unverified"
         if host in {"bebee.com", "cl.jooble.org"}:
             x["hold"] = x.get("hold") or "confirm employer original"
-        if technical_expiry(x):
-            x["portal_expiry"] = x.pop("deadline")
-            x["hold"] = (
-                x.get("hold") or "technical expiry, independent closing date required"
-            )
-        if not x.get("deadline") and not x.get("hold"):
-            x["hold"] = "validity unproven"
+        if x.get("deadline"):
+            x["portal_expiry"] = x["deadline"]
+            if technical_expiry(x) or host == "cl.indeed.com":
+                x.pop("deadline")
+        if x.get("employer_deadline"):
+            x["deadline"] = x["employer_deadline"]
         if re.search(
-            "oferta (?:ya )?(?:finalizada|cerrada|expirada)|ya no acepta postulaciones",
+            "oferta (?:ya )?(?:finalizada|cerrada|expirada)|ya no acepta postulaciones|esta oferta (?:ha caducado|ya no esta disponible)|este empleo ha caducado",
             soup.get_text(" ", strip=True),
             re.I,
         ):
             x["hold"] = "closed"
-        yield x
+        yield assess(x)
 
 
 def admit(s, x, engine, source):
@@ -613,12 +827,20 @@ def admit(s, x, engine, source):
         except (ValueError, TypeError):
             x["hold"] = "invalid date"
     old = s.job(k)
+    if old and x.get("confidence"):
+        prior = json.loads(old["item"])
+        if prior.get("checked", 0) > x["checked"]:
+            return k
+        assess(x, prior)
     if old and old["state"] == "ready" and x.get("origin_hash"):
         prev = json.loads(old["item"])
+        if technical_expiry(prev):
+            prev["portal_expiry"] = prev.pop("deadline")
         if x.get("hold") or any(
             prev.get(key) != x.get(key)
             for key in (
                 "town",
+                "portal_expiry",
                 "deadline",
                 "employer",
                 "published",
@@ -629,8 +851,20 @@ def admit(s, x, engine, source):
             with s.tx():
                 if s.job(k)["state"] == "ready":
                     s._move(k, "quarantine", "source changed before dispatch", x)
+        elif x.get("valid_until") and x["checked"] > prev.get("checked", 0):
+            with s.tx():
+                from .store import deadline
+
+                if s.sql(
+                    "update jobs set item=?,expires=? where id=? and state='ready' and item=?",
+                    (json.dumps(x), deadline(x.get("deadline")), k, old["item"]),
+                ).rowcount:
+                    s._event(k, "rechecked", "same original", x)
+            return k
     if (
         old
+        and not x.get("valid_until")
+        and x.get("hold") != "recheck required"
         and x.get("origin_hash")
         and json.loads(old["item"]).get("origin_hash") == x["origin_hash"]
         and old["engine"] == engine
@@ -639,7 +873,7 @@ def admit(s, x, engine, source):
     if (
         old
         and old["state"] in ("evidence", "ocr", "restricted")
-        and not x.get("hold")
+        and (not x.get("hold") or x.get("hold") == "recheck required")
         and x.get("evidence")
         and all(
             x.get(f)
@@ -647,6 +881,13 @@ def admit(s, x, engine, source):
         )
     ):
         prior = json.loads(old["item"])
+        if (
+            x.get("hold") == "recheck required"
+            and prior.get("application_state") == "enabled"
+            and prior.get("hold") in (None, "recheck required")
+            and 0 <= x["checked"] - prior.get("checked", 0) < 86400
+        ):
+            return k
         if not prior.get("prior_delivery") and all(
             not prior.get(f) or normalize(prior[f]) == normalize(x[f])
             for f in ("title", "town", "employer")
@@ -723,6 +964,10 @@ def visit(s, entry, reader):
                     employer="Municipalidad de Collipulli",
                     hold="OCR check publication and deadline",
                 )
+        amendment = prlac_amendment(url, text)
+        if amendment:
+            item.update(amendment, hold="amendment only: reconcile with original roles")
+            result["amendment"] = amendment["deadline"]
         roles = list(municipal_roles(url, text)) if state == "useful" else []
         for role in roles:
             role["origin_hash"] = token
@@ -746,7 +991,31 @@ def visit(s, entry, reader):
     for x in read_jobs(url, body, s.now()):
         if x.get("town"):
             matched.add(x["town"])
-        admit(s, x, engine, name)
+        key = admit(s, x, engine, name)
+        if x.get("confidence") and x.get("hold") in (None, "recheck required"):
+            result["recheck"] = (
+                900 if not json.loads(s.job(key)["item"]).get("valid_until") else 3000
+            )
+        if (
+            urlsplit(url).hostname == "cl.indeed.com"
+            and x["url"] != url
+            and x["url"].startswith("https://cl.indeed.com/viewjob?jk=")
+        ):
+            s.sql(
+                "insert or ignore into sources values(?,?,?,0)",
+                (
+                    canonical_url(x["url"]),
+                    json.dumps(
+                        dict(
+                            id=digest(x["url"]),
+                            engine=engine,
+                            towns=[x["town"]],
+                            url=x["url"],
+                        )
+                    ),
+                    s.now(),
+                ),
+            )
         result["candidates"] += 1
     if entry.get("links"):
         links = set()
@@ -773,6 +1042,15 @@ def visit(s, entry, reader):
             u = urljoin(url, a.get("href") or a.get("src") or "").split("#")[0]
             path = urlsplit(u).path
             doc = re.search(r"(?i)\.(pdf|png|jpe?g)$", path)
+            if urlsplit(url).path == "/talentfinder/empleos":
+                article = a.find_parent("article")
+                parts = article.select("p") if article else []
+                if (
+                    len(parts) < 2
+                    or locality(parts[1].get_text(" ", strip=True).split(",")[0])
+                    not in COMMUNES
+                ):
+                    continue
             if job_source_identity(u):
                 u = u.split("?")[0]
             special = council and (

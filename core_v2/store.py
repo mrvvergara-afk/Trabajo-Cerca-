@@ -24,7 +24,7 @@ EDGES = {
     "extract": {"validate", "ocr", "restricted", "evidence", "duplicate"},
     "validate": {"approved", "evidence", "rejected", "duplicate"},
     "approved": {"ready"},
-    "ready": {"sent"},
+    "ready": {"sent", "evidence"},
     "sent": {"received"},
     "received": {"visible"},
     "visible": set(),
@@ -321,7 +321,8 @@ class Store:
                         return
             self._move(k, "approved", "complete", x)
             self.sql(
-                "insert into delivery(id,batch) values(?,?)", (k, x.get("batch") or k)
+                "insert into delivery(id,batch) values(?,?) on conflict(id) do nothing",
+                (k, x.get("batch") or k),
             )
             self._move(k, "ready", "outbox", x)
 
@@ -335,11 +336,20 @@ class Store:
             if self.job(k)["state"] == "ready":
                 from .readers import technical_expiry
 
-                if technical_expiry(json.loads(self.job(k)["item"])):
+                candidate = json.loads(self.job(k)["item"])
+                if (
+                    technical_expiry(candidate)
+                    and candidate.get("employer_deadline") != candidate.get("deadline")
+                ) or (
+                    candidate.get("confidence")
+                    and not candidate.get("checked", 0)
+                    <= self.now()
+                    < (candidate.get("valid_until") or 0)
+                ):
                     self._move(
                         k,
-                        "quarantine",
-                        "technical expiry requires independent close",
+                        "evidence",
+                        "reverify original before dispatch",
                         k,
                     )
                     return
@@ -505,7 +515,14 @@ class Store:
             if prior.get("published") and prior["published"] != x.get("published"):
                 raise ValueError("publication conflict")
             end = deadline(x.get("deadline"))
-            if old["expires"] and end != old["expires"]:
+            from .readers import technical_expiry
+
+            legacy = (
+                technical_expiry(prior)
+                and prior.get("deadline") == x.get("portal_expiry")
+                and not prior.get("employer_deadline")
+            )
+            if old["expires"] and end != old["expires"] and not legacy:
                 raise ValueError("deadline conflict")
             self.sql(
                 "update jobs set item=?,town=?,expires=? where id=?",
@@ -522,7 +539,7 @@ class Store:
                     json.dumps(x),
                 ),
             )
-            self._move(k, "extract", "fresh evidence", x, True)
+            self._move(k, "extract", "fresh evidence", x, not bool(x.get("confidence")))
 
     def resolve(self, k, decision, proof):
         if not proof or decision not in ("withdrawn", "rejected", "failed", "extract"):

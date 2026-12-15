@@ -197,6 +197,20 @@ def snapshot(s, window="24h", history=False):
         stamp = original.get("published_at")
         age = now - stamp if type(stamp) in (int, float) and 0 <= stamp <= now else None
         flags = dict(
+            assessed=int(bool(original.get("application_state"))),
+            enabled_apply=int(original.get("application_state") == "enabled"),
+            current_evidence=int(bool((original.get("valid_until") or 0) > now)),
+            recheck_due=int(
+                original.get("hold") == "recheck required"
+                or bool(
+                    original.get("valid_until")
+                    and original["valid_until"] <= now
+                    and pending
+                )
+            ),
+            technical_hold=int(
+                bool(str(original.get("hold", "")).startswith("technical expiry"))
+            ),
             timed=int(age is not None),
             recent24=int(age is not None and age <= 86400),
             recent48=int(age is not None and age <= 172800),
@@ -323,6 +337,27 @@ def snapshot(s, window="24h", history=False):
             "conteo de cohorte · " + key,
             source="jobs + events + delivery + checks",
         )
+    for name, formula in {
+        "enabled_apply": "control habilitado en última ficha",
+        "current_evidence": "evidencia positiva aún dentro de su plazo",
+        "recheck_due": "pendientes de nueva lectura o prueba caducada",
+        "technical_hold": "retención exclusiva por plazo técnico heredado",
+    }.items():
+        put(
+            name,
+            totals[name] if totals["assessed"] or totals[name] else None,
+            formula,
+            totals["assessed"] or None,
+        )
+    put(
+        "ready_sources",
+        (
+            len({j["source"] for j in jobs.values() if j["state"] == "ready"})
+            if jobs
+            else None
+        ),
+        "fuentes distintas con al menos una oferta en cola lista",
+    )
     if history or shadow:
         # Historical queue admission is not a new public-delivery experiment.
         for name in ("visible", "received", "sent", "discrepancy", "territory_error"):
@@ -361,7 +396,7 @@ def snapshot(s, window="24h", history=False):
         f["metric"]: f["value"] for f in facts if cut and f["proof"] == cut["proof"]
     }
     for name, label in {
-        "portal_valid": "fichas con plazo y postulación verificados en el corte",
+        "portal_valid": "fichas con postulación y vigencia verificadas al corte",
         "review_shortlist": "fichas sin coincidencia en el espejo y lotes, pendientes de catálogo actual",
         "technical_expiry": "plazo técnico uniforme",
         "catalog_review": "coincidencias exactas o posibles en el espejo",
@@ -546,7 +581,7 @@ def snapshot(s, window="24h", history=False):
         window=window,
         history=history,
         generated=now,
-        method="v2.3",
+        method="v2.4",
         status="CRITICAL" if critical or issues else "UNVERIFIED",
         critical=critical + issues,
         metrics=measures,

@@ -1,6 +1,6 @@
 """Consume immutable, authorized local exports only. No transport or delivery."""
 
-import argparse, json, time, hashlib
+import re, argparse, json, time, hashlib
 from pathlib import Path
 from datetime import datetime
 from urllib.parse import urlsplit
@@ -21,6 +21,12 @@ def candidate(engine, row, stamp):
         evidence=digest(row),
         hold="original required",
     )
+    portal = re.fullmatch(
+        r"https://(?:cl\.indeed\.com/viewjob\?jk=([a-f0-9]{16})|cl\.computrabajo\.com/ofertas-de-trabajo/[^/?#]+-([A-F0-9]{32}))",
+        url,
+    )
+    if portal:
+        x["unit"] = portal[1] or portal[2]
     if engine == "A":
         x.update(
             title=row.get("title_hint"),

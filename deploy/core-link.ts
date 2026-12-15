@@ -1,4 +1,4 @@
-import { technicalClose } from "./portal-evidence";
+import { technicalClose, evidenceWindow, importOffer } from "./portal-evidence";
 import { change } from "./change";
 import { db, secrets, json, error } from "@appdeploy/sdk";
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
@@ -158,9 +158,11 @@ export const link = (method: string, route: string) => async (ctx: any) => {
       !x.application ||
       x.hold ||
       !x.published ||
-      !x.deadline ||
+      !evidenceWindow(x) ||
       !x.unit ||
-      technicalClose(x.url, x.published, x.deadline) ||
+      (x.deadline &&
+        technicalClose(x.url, x.published, x.deadline) &&
+        x.employer_deadline !== x.deadline) ||
       !x.evidence ||
       !/^([a-f0-9]{64})$/.test(x.origin_hash) ||
       !(
@@ -168,11 +170,17 @@ export const link = (method: string, route: string) => async (ctx: any) => {
         (/^https:\/\/cl\.computrabajo\.com\/ofertas-de-trabajo\/[^/?#]+-[A-F0-9]{32}$/.test(
           x.url,
         ) &&
-          x.url.slice(-32) === x.unit)
+          x.url.slice(-32) === x.unit) ||
+        (/^https:\/\/portal\.chiletrabajos\.cl\/empresa\/serfonac\/trabajo\/[^/?#]+-\d+$/.test(
+          x.url,
+        ) &&
+          x.unit === "chiletrabajos:" + x.url.split("-").pop()) ||
+        (/^https:\/\/cl\.indeed\.com\/viewjob\?jk=[a-f0-9]{16}$/.test(x.url) &&
+          x.url.slice(-16) === x.unit)
       )
     )
       return error("review", 422);
-    let expires = x.deadline;
+    let expires = x.deadline || new Date(x.valid_until * 1000).toISOString();
     if (/^\d{4}-\d{2}-\d{2}$/.test(expires)) {
       const day = new Intl.DateTimeFormat("sv-SE", {
         timeZone: "America/Santiago",
@@ -200,19 +208,7 @@ export const link = (method: string, route: string) => async (ctx: any) => {
       {
         producer: "motor_d_territorial",
         commit: true,
-        offers: [
-          {
-            id_fuente: id,
-            cargo: x.title,
-            empresa: x.employer,
-            comunas: [x.town],
-            ubicacion_trabajo: x.town,
-            url_original: x.url,
-            fecha_publicacion: x.published,
-            fecha_cierre: x.deadline.slice(0, 10),
-            justificacion: "Core V2",
-          },
-        ],
+        offers: [importOffer(id, x)],
       },
       { id, fingerprint: fp, receipt: sha(id + fp), expiresAt: expires },
     );

@@ -6,7 +6,7 @@ from pathlib import Path
 from difflib import SequenceMatcher
 from urllib.parse import urlsplit
 from .store import normalize, canonical_url, job_source_identity, digest
-from .readers import locality, read_jobs, technical_expiry
+from .readers import locality, read_jobs, technical_expiry, assess
 
 
 def source_key(url):
@@ -114,14 +114,14 @@ def matches(x, rows):
             )
 
 
-def review(x, body, at, catalog, batches):
+def review(x, body, at, catalog, batches, prior=None):
     original = list(read_jobs(x["url"], body, at)) if body else []
     confirmed = False
     flags = []
     if len(original) != 1:
         flags.append("original_missing_or_ambiguous")
     else:
-        fresh = original[0]
+        fresh = assess(original[0], prior)
         if any(
             normalize(x.get(k)) != normalize(fresh.get(k))
             for k in ("employer", "town", "title", "published")
@@ -131,13 +131,10 @@ def review(x, body, at, catalog, batches):
             flags.append(fresh["hold"])
         if not fresh.get("application"):
             flags.append("application_missing")
-        if not fresh.get("deadline") or fresh["deadline"] != x.get("deadline"):
-            flags.append("closing_not_confirmed")
-        elif (
-            datetime.fromisoformat(fresh["deadline"]).tzinfo is None
-            or datetime.fromisoformat(fresh["deadline"]).timestamp() <= at
-        ):
-            flags.append("expired_or_zone_unknown")
+        if not fresh.get("valid_until") or fresh["valid_until"] <= at:
+            flags.append("recheck_required")
+        if x.get("deadline") and fresh.get("portal_expiry") != x["deadline"]:
+            flags.append("window_changed")
         confirmed = not flags
     a = list(matches(x, catalog))
     b = list(matches(x, batches))
@@ -147,6 +144,7 @@ def review(x, body, at, catalog, batches):
         sha256=hashlib.sha256(body).hexdigest() if body else None,
         portal_60=technical_expiry(x),
         portal_active=confirmed,
+        observation=fresh if confirmed else None,
         holds=flags,
         catalog=a,
         batches=b,
@@ -154,7 +152,7 @@ def review(x, body, at, catalog, batches):
     )
 
 
-def evaluate(field, mirror, archive, cache):
+def evaluate(field, mirror, archive, cache, prior_cache=None):
     cat = catalogue(mirror)
     batches = list(previous(archive))
     offers = field["isolated"]
@@ -180,7 +178,14 @@ def evaluate(field, mirror, archive, cache):
         body = path.read_bytes() if meta["status"] == 200 else b""
         if meta.get("sha256") and meta["sha256"] != hashlib.sha256(body).hexdigest():
             raise ValueError("body mismatch")
-        result = review(x, body, meta["at"], cat, batches)
+        prior = None
+        if prior_cache:
+            from .recheck import capture
+
+            earlier = capture(prior_cache, x["url"])
+            if earlier and len(earlier[1]) == 1:
+                prior = earlier[1][0]
+        result = review(x, body, meta["at"], cat, batches, prior)
         result.update(
             index=i,
             http=meta["status"],
@@ -190,7 +195,11 @@ def evaluate(field, mirror, archive, cache):
             result["candidate_for_final_check"] = False
         if result["candidate_for_final_check"]:
             shortlist.append(
-                dict(x, sha256=result["sha256"], checked=result["checked"])
+                dict(
+                    result["observation"],
+                    sha256=result["sha256"],
+                    checked=result["checked"],
+                )
             )
         checks.append(result)
     return dict(
@@ -224,7 +233,8 @@ def fresh_comparison(report, current, now):
     for x in report["shortlist"]:
         if (
             not 0 <= now - x["checked"] <= 3600
-            or datetime.fromisoformat(x["deadline"]).timestamp() <= now
+            or not x.get("valid_until")
+            or x["valid_until"] <= now
         ):
             continue
         if list(matches(x, rows)):
@@ -269,9 +279,9 @@ def record(s, report):
             from .store import identity
 
             for row in report["fresh"]["candidates"]:
-                if not job_source_identity(row["url"]):
+                if not row.get("unit") or (row.get("valid_until") or 0) <= s.now():
                     continue
-                k = identity(dict(url=row["url"]))
+                k = identity(row)
                 current = s.job(k)
                 if not current or current["state"] != "ready":
                     continue

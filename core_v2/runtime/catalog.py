@@ -59,6 +59,10 @@ def pages(s, capture):
                 r"https://cl[.]computrabajo[.]com/ofertas-de-trabajo/[^/?]+-([A-F0-9]{32})",
                 url,
             )
+            if not match:
+                match = re.fullmatch(
+                    r"https://cl[.]indeed[.]com/viewjob\?jk=([a-f0-9]{16})", url
+                )
             if match:
                 row["identity"] = identity(dict(url=url, unit=match[1]))
             if pid not in expected:

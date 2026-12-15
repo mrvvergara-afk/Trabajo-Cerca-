@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-15T12:05:26.069170+00:00",
-  "items_total": 35,
-  "pending_total": 35,
+  "updated_at": "2026-12-15T16:02:02.438209+00:00",
+  "items_total": 36,
+  "pending_total": 36,
   "publication_enabled": false,
   "items": [
     {
@@ -47,6 +47,7 @@
         "Traiguén"
       ],
       "possible_communes": [
+        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -54,10 +55,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "c1ae2dba8126da472576741cbb2b1026beb6d9693b6f9bb9bc8b8812c2ac5a2f",
+      "document_sha256": "d73b6d4bf71f296f11fe54590925a8612dfe242a759560fc5cd1b7de418e84ba",
       "original_classification": null,
       "date_source": "2026-10-18",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -66,7 +67,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -86,10 +87,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "e5d6dc052a50ac6bfd2b7b62844756b44e8a6101c88e9e3a9b067dd7745f1b12",
+      "document_sha256": "0315643017072328f9e171f999ca739afdf935ec289050fe69cd0b3d823713d6",
       "original_classification": null,
       "date_source": "2026-09-14",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -98,7 +99,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -142,6 +143,7 @@
         "Traiguén"
       ],
       "possible_communes": [
+        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -149,10 +151,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "b30e0fe4ece08e0aedbe8fa301473e662d89d9610dc516102535d04484f74a4c",
+      "document_sha256": "b260eb7e78bffa9a43e9f7743ec3e3c20b482c04dffdcbf6caa91c178d67b16f",
       "original_classification": null,
       "date_source": "2026-08-20",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -161,7 +163,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -184,7 +186,7 @@
       "document_sha256": "a1a889d657913e233cb2ba50aa44e6bd55b42dc1e669078f0bee00693d19318f",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -193,7 +195,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-15"
     },
     {
       "review_id": "ocr_76cd72bb547dc17ab5549e27",
@@ -215,7 +217,7 @@
       "document_sha256": "d316f49c88e5488f2c14f38114e77514bb5800d4e886715933bf4eb56bba72f2",
       "original_classification": "sin_evidencia_suficiente",
       "date_source": null,
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -224,7 +226,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-15"
     },
     {
       "review_id": "ocr_97e8413102668b765208abc5",
@@ -339,10 +341,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "c5a51b8a942a8489ea6b4f93ad957de1621162415cc06a3a0145415d138cf0ef",
+      "document_sha256": "9f85e3d0ec171819f85277f23f1d258a2010bc878f78d6a76afef079130815fc",
       "original_classification": null,
       "date_source": "2026-10-01",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -351,7 +353,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -364,6 +366,7 @@
         "Traiguén"
       ],
       "possible_communes": [
+        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -371,10 +374,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "b3260d201c11db4ca9b145d977b44dea9ed83550acce7441ad7246b82c2b00ed",
+      "document_sha256": "2d9d2c6a99cb0ab0d9e006aa2936da12cea4feb6bfb5da989f99402848189f94",
       "original_classification": null,
       "date_source": "2026-10-23",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -383,7 +386,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -406,7 +409,7 @@
       "document_sha256": "0e89aac045e8bbfdcc21adc5efa287d98f03f41df0db9fbf0e315034d7f4ad1a",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -415,7 +418,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-15"
     },
     {
       "review_id": "ocr_ef6727c7fda5d3729f4bf6db",
@@ -467,10 +470,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "cb306a388ed69ff54c70fe67bcfd0237556f280b39ee138b88ed82f2c2750952",
+      "document_sha256": "06a8ef6272da2e9db62b7601f47e30442af18da9ece85a5f93b9beb9ba65aeed",
       "original_classification": null,
       "date_source": "2026-08-24",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -479,7 +482,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -492,6 +495,7 @@
         "Traiguén"
       ],
       "possible_communes": [
+        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -499,10 +503,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "2b5e84d806937a2a9397241ff94c13ac8d027bd871d82cca7e9b6d9f761088e5",
+      "document_sha256": "3156e8bb2a89077faeb259eba49669d3674de15d07cc75eda8af4d48b9f8255e",
       "original_classification": null,
       "date_source": "2026-10-22",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": "2026-10-26",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -511,7 +515,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-12",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -552,7 +556,7 @@
       "review_reason": "documento_parcial_revision_obligatoria",
       "document_sha256": "5494c1a01f41f0af7d58fd6c34358a6c6419fbadc2735f3d0fbb188b2834590e",
       "date_source": "2026-11-12",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "publication_date_confirmed": false,
       "work_location_verified": false,
       "employer_verified": false,
@@ -582,6 +586,7 @@
         "Traiguén"
       ],
       "possible_communes": [
+        "Los Sauces",
         "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
@@ -589,10 +594,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "8b46a219ac3638845fec69dc0303304c163dc2250ddb3f66a659b1627a71c3ea",
+      "document_sha256": "62a7ae7a0d03a7a4a18403090818598a1552a50dc51960cde66dc65c84fb36a8",
       "original_classification": null,
       "date_source": "2026-11-04",
-      "date_discovered": "2026-12-06",
+      "date_discovered": "2026-12-15",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -601,7 +606,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-28",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-15",
       "review_signature": null
     },
     {
@@ -1049,6 +1054,37 @@
       "first_discovered": "2026-12-14",
       "last_seen": "2026-12-15",
       "review_signature": null
+    },
+    {
+      "review_id": "ocr_fa8500cb8828effe2ca61b66",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
+      "url": "https://chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
+      "source": "TC-008",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "c350f99eb73b31dae5e09dc01405bbd5dbca0f9ea8e8d74687536b5d7148c70a",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-15",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-15",
+      "last_seen": "2026-12-15"
     }
   ]
 }

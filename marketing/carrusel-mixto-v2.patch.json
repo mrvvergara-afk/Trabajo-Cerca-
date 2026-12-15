@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "baseSnapshot": "1797352128993",
+  "release": false,
+  "status": "prepared_not_deployed",
+  "notes": [
+    "Anclas comprobadas en snapshot oficial; compilación e integración no realizadas.",
+    "Mantiene schema 1 y activos IA existentes. Antes de desplegar: incorporar cuatro slots con fotografías/capturas aptas; completar licencia y créditos enlazables, pruebas de CSS y recuperación, validar tamaño/huellas y permiso; no activar banco mixto con código v1.",
+    "La preferencia real por slot no impone cuota global si faltan activos; impedir activación editorial hasta verificar cuatro slots reales y máximo dos IA, con fallback gráfico. No cambiar el banco activo hasta que el lector sea compatible."
+  ],
+  "files": [
+    {
+      "filename": "shared/house-autonomy.ts",
+      "diffs": [
+        {
+          "from": "export type BankAsset = {",
+          "to": "export type VisualRights = 'trabajo-cerca-generated' | 'trabajo-cerca-owned' | 'trabajo-cerca-authorized' | 'trabajo-cerca-licensed' | 'trabajo-cerca-screenshot' | 'trabajo-cerca-graphic';\nexport type VisualCredit = { author: string; source: string; license: string; changes: string; location: string; reviewedAt: string; permissionRef?: string };\nconst RIGHTS: VisualRights[] = ['trabajo-cerca-generated','trabajo-cerca-owned','trabajo-cerca-authorized','trabajo-cerca-licensed','trabajo-cerca-screenshot','trabajo-cerca-graphic'];\nconst LICENSES = ['CC BY 2.0','CC BY 3.0','CC BY 4.0','CC BY-SA 3.0','CC BY-SA 4.0','CC0 1.0'];\nconst isReal = (asset: BankAsset) => ['trabajo-cerca-owned','trabajo-cerca-authorized','trabajo-cerca-licensed','trabajo-cerca-screenshot'].includes(asset.rights);\nfunction validCredit(value: unknown, rights: VisualRights): VisualCredit | undefined {\n  if (rights === 'trabajo-cerca-generated') return undefined;\n  const a = asRecord(value);\n  if (!limitedText(a.author, 100) || !limitedText(a.source, 500) || !limitedText(a.license, 100) ||\n    !limitedText(a.changes, 160) || !limitedText(a.location, 120) || typeof a.reviewedAt !== 'string' ||\n    !/^\\d{4}-\\d{2}-\\d{2}$/.test(a.reviewedAt)) throw Error('credito_incompleto');\n  if (rights === 'trabajo-cerca-licensed' && (!LICENSES.includes(a.license) || !/^https:\\/\\//.test(a.source))) throw Error('licencia_no_admitida');\n  if (rights === 'trabajo-cerca-authorized' && !limitedText(a.permissionRef, 150)) throw Error('permiso_faltante');\n  return { author:a.author, source:a.source, license:a.license, changes:a.changes, location:a.location, reviewedAt:a.reviewedAt, ...(typeof a.permissionRef === 'string' ? { permissionRef:a.permissionRef } : {}) };\n}\nexport function visualCredit(asset: BankAsset) {\n  if (asset.rights === 'trabajo-cerca-generated') return 'Ilustración generada con IA.';\n  const c = asset.credit;\n  return c ? [c.author, c.license, c.location, c.changes, c.source].join(' · ') : '';\n}\n\nexport type BankAsset = {"
+        },
+        {
+          "from": "  rights: 'trabajo-cerca-generated';",
+          "to": "  rights: VisualRights;\n  credit?: VisualCredit;"
+        },
+        {
+          "from": "  mobile: string;\n};\nexport type InstitutionalManifest",
+          "to": "  mobile: string;\n  credit?: string;\n};\nexport type InstitutionalManifest"
+        },
+        {
+          "from": "!limitedText(a.alt, 120) || a.rights !== 'trabajo-cerca-generated' ||",
+          "to": "!limitedText(a.alt, 120) || !RIGHTS.includes(a.rights as VisualRights) ||"
+        },
+        {
+          "from": "territories: a.territories as Territory[], alt: a.alt, rights: a.rights,",
+          "to": "territories: a.territories as Territory[], alt: a.alt, rights: a.rights as VisualRights,\n      credit: validCredit(a.credit, a.rights as VisualRights),"
+        },
+        {
+          "from": "    const choices = timely.length ? timely : local.length ? local : ranked;\n    const asset = choices[(Math.floor(period.week / 2) + index) % choices.length];",
+          "to": "    const realLocal = local.filter(isReal);\n    const realTimely = timely.filter(isReal);\n    const graphics = local.filter(a => a.rights === 'trabajo-cerca-graphic');\n    const choices = realTimely.length ? realTimely : realLocal.length ? realLocal : graphics.length ? graphics : timely.length ? timely : local.length ? local : ranked;\n    const asset = choices[(Math.floor(period.week / 2) + index) % choices.length];"
+        },
+        {
+          "from": "!limitedText(s.mobile, 90))",
+          "to": "!limitedText(s.mobile, 90) || (s.credit !== undefined && !limitedText(s.credit, 1100)))"
+        }
+      ]
+    },
+    {
+      "filename": "backend/house-autonomy.ts",
+      "diffs": [
+        {
+          "from": "editorialPeriod, editorialPlan, validateBank, validatePublicManifest,",
+          "to": "editorialPeriod, editorialPlan, validateBank, validatePublicManifest, visualCredit,"
+        },
+        {
+          "from": "alt: asset.alt, title, message, mobile,",
+          "to": "alt: asset.alt, title, message, mobile, credit: visualCredit(asset) || undefined,"
+        },
+        {
+          "from": "caption: p.campaign.title + '. ' + p.campaign.message + '\\n\\nImagen ilustrativa generada con IA.\\n#TrabajoCerca #' + id.replace(/-/g, ''),",
+          "to": "caption: p.campaign.title + '. ' + p.campaign.message + '\\n\\n' + visualCredit(p.campaign.asset) + '\\n#TrabajoCerca #' + id.replace(/-/g, ''),"
+        }
+      ]
+    },
+    {
+      "filename": "src/house-advertising.tsx",
+      "diffs": [
+        {
+          "from": "<span className='tcHouseBenefits'>✓ Presencia local · ✓ Contacto directo</span>",
+          "to": "<span className='tcHouseBenefits'>✓ Presencia local · ✓ Contacto directo</span>\n      {activePhoto?.credit && <details className='tcHousePhotoCredit'><summary>Créditos de imagen</summary><small>{activePhoto.credit}</small></details>}"
+        }
+      ]
+    }
+  ]
+}

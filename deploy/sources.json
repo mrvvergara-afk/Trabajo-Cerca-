@@ -1988,7 +1988,7 @@
       "Victoria"
     ],
     "engine": "D",
-    "links": "/trabajo/\\d+"
+    "links": "/trabajo/\\d+(?:-[^/?#]+)?/?"
   },
   {
     "id": "93d5c44e79bb087d82f1",
@@ -2008,7 +2008,7 @@
       "Victoria"
     ],
     "engine": "D",
-    "links": "/trabajo/\\d+"
+    "links": "/trabajo/\\d+(?:-[^/?#]+)?/?"
   },
   {
     "id": "45107eb6288c79b3631e",
@@ -2030,12 +2030,43 @@
     "id": "8d4c56dda930484f7506",
     "url": "https://ryq.trabajando.cl/trabajo-empleo",
     "engine": "D",
-    "towns": []
+    "towns": [],
+    "links": "/trabajo/\\d+(?:-[^/?#]+)?/?"
   },
   {
     "id": "9a7d78c9a2a2f56b0c50",
     "url": "https://abc.trabajando.cl/trabajo-empleo",
     "engine": "D",
-    "towns": []
+    "towns": [],
+    "links": "/trabajo/\\d+(?:-[^/?#]+)?/?"
+  },
+  {
+    "id": "tc-sanclemente-corporativo",
+    "url": "https://sclem.trabajando.cl/",
+    "engine": "D",
+    "towns": [
+      "Angol"
+    ],
+    "links": "/trabajo/\\d+(?:-[^/?#]+)?/?"
+  },
+  {
+    "id": "tc-bne-buscador-publico",
+    "url": "https://www.bne.cl/buscar-empleo",
+    "engine": "D",
+    "towns": [
+      "Angol",
+      "Collipulli",
+      "Ercilla",
+      "Lumaco",
+      "Los Sauces",
+      "Purén",
+      "Renaico",
+      "Traiguén",
+      "Victoria",
+      "Mulchén",
+      "Negrete",
+      "Nacimiento"
+    ],
+    "links": "/ofertas/\\d+/?|/oferta/\\d{4}-\\d+/?"
   }
 ]

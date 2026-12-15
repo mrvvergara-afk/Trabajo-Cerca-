@@ -1,0 +1,109 @@
+{
+  "app_id": "trabajo-cerca-laboratorio-3ojgro",
+  "base_snapshot": "1797036931742",
+  "release": false,
+  "files": [
+    {
+      "filename": "backend/chatgpt-direct-import.ts",
+      "diffs": [
+        {
+          "from": "function parse(value:unknown,strict=false):Candidate[]|null {",
+          "to": "export function parse(value:unknown,strict=false):Candidate[]|null {"
+        }
+      ]
+    },
+    {
+      "filename": "backend/motor-d-auto-import.ts",
+      "diffs": [
+        {
+          "from": "import { directChatGPTImport } from './chatgpt-direct-import';",
+          "to": "import { directChatGPTImport, parse as preflightD } from './chatgpt-direct-import';"
+        },
+        {
+          "from": "  'motor-d-20261108-50a5c80afe2d3bf4fd',",
+          "to": "  'motor-d-20261108-50a5c80afe2d3bf4fd',\n  // Victoria's Secret, Mallplaza Trébol, outside the twelve communes.\n  'motor-d-20261207-4bbb5a72ab4c9bc9fb',"
+        },
+        {
+          "from": "    let previouslyProcessedCount=0;",
+          "to": "    let previouslyProcessedCount=0;\n    const invalidBatches:string[]=[];"
+        },
+        {
+          "from": "      const expired:Result[]=[];",
+          "to": "      // A malformed batch must not prevent the next approved batch from being considered.\n      // No receipt is created for a batch that did not pass identity preflight.\n      const ids=offers.map(x=>String(x?.id_fuente||''));\n      if(ids.some(id=>!id)||new Set(ids).size!==offers.length){invalidBatches.push(batchId);continue;}\n      const expired:Result[]=[];"
+        },
+        {
+          "from": "      const output=current.length ?",
+          "to": "      const invalid=current.filter(offer=>!preflightD([offer],false));\n      for(const offer of invalid){\n        expired.push({id:String(offer.id_fuente),status:'validation_rejected'});\n        current.splice(current.indexOf(offer),1);\n      }\n      if(current.length&&!preflightD(current,false)){invalidBatches.push(batchId);continue;}\n      const output=current.length ?"
+        },
+        {
+          "from": "      if(output.statusCode!==200)return recordStatus('import_error',{batchId,http:output.statusCode});",
+          "to": "      // v99 direct importer returns HTTP 400 only during pre-write validation.\n      // Never skip a transient/uncertain write outcome (503/exception).\n      if(output.statusCode===400){invalidBatches.push(batchId);continue;}\n      if(output.statusCode!==200)return recordStatus('import_error',{batchId,http:output.statusCode,invalidBatches});"
+        },
+        {
+          "from": "'already_imported_id','expired','review_expired'",
+          "to": "'already_imported_id','expired','review_expired','validation_rejected'"
+        },
+        {
+          "from": "const accepted=results.filter(x=>!['expired','review_expired'].includes(x.status)).length;",
+          "to": "const accepted=results.filter(x=>!['expired','review_expired','validation_rejected'].includes(x.status)).length;"
+        },
+        {
+          "from": "const known=results.length-accepted;",
+          "to": "const known=results.length-accepted-invalid.length;"
+        },
+        {
+          "from": "accepted,known,results,status:accepted?",
+          "to": "accepted,known,rejected:invalid.length,results,status:accepted?"
+        },
+        {
+          "from": "      return recordStatus('imported_waiting_for_feed',{batchId,accepted,known});",
+          "to": "      return recordStatus(accepted?'imported_waiting_for_feed':'processed_without_publication',{batchId,accepted,known,rejected:invalid.length,invalidBatches});"
+        },
+        {
+          "from": "    // A quiet index is not evidence",
+          "to": "    if(invalidBatches.length)return recordStatus('validation_blocked_batches',{invalidBatches,quarantinedCount,previouslyProcessedCount});\n    // A quiet index is not evidence"
+        },
+        {
+          "from": "if(item.status==='expired'||item.status==='review_expired')continue;",
+          "to": "if(['expired','review_expired','validation_rejected'].includes(item.status))continue;"
+        },
+        {
+          "from": "filter(x=>!['expired','review_expired'].includes(x.status)).length;",
+          "to": "filter(x=>!['expired','review_expired','validation_rejected'].includes(x.status)).length;"
+        }
+      ]
+    },
+    {
+      "filename": "backend/motor-gemini-github-pull.ts",
+      "diffs": [
+        {
+          "from": "    if(!names.includes('MOTOR_C_GITHUB_READ_TOKEN'))return save({state:'missing_github_read_token'});\n    const token=await secrets.readSecret('MOTOR_C_GITHUB_READ_TOKEN');",
+          "to": "    // Prefer least-privilege read access to the private Gemini repository.\n    // Preserve the shared token for other motors; never expose secret values.\n    const tokenName=names.includes('TC_GEMINI_CONTENTS_READ')?'TC_GEMINI_CONTENTS_READ':'MOTOR_C_GITHUB_READ_TOKEN';\n    if(!names.includes(tokenName))return save({state:'missing_github_read_token'});\n    const token=await secrets.readSecret(tokenName);"
+        }
+      ]
+    },
+    {
+      "filename": "backend/trabajando-targeted.ts",
+      "diffs": [
+        {
+          "from": "const errors:string[]=[];let sitemapReads=0,links=0,details=0,verified=0,stored=0,visible=0;",
+          "to": "const errors:string[]=[];const decisions:Record<string,number>={};let sitemapReads=0,links=0,details=0,verified=0,stored=0,visible=0;"
+        },
+        {
+          "from": "   const result=evaluatePublicJob(url,page.raw,page.url,page.status,Date.now());",
+          "to": "   const result=evaluatePublicJob(url,page.raw,page.url,page.status,Date.now());\n   const decision=result.status+':'+result.reason;decisions[decision]=(decisions[decision]||0)+1;"
+        },
+        {
+          "from": "pendingLinks:queue.size,errors,durationMs",
+          "to": "pendingLinks:queue.size,decisions,errors,durationMs"
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "anchor_matches": "all unique on live snapshot",
+    "runtime_test": "pending",
+    "production": "unchanged",
+    "scope": "native Motor D, Gemini credential selection, Trabajando outcome diagnostics; no Core V2 external runtime required"
+  }
+}

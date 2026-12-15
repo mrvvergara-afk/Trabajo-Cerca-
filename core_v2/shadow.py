@@ -38,7 +38,22 @@ def _extract(status, body, kind="html", authorized=False):
         command = (
             ["pdftotext", "-", "-"]
             if kind == "pdf"
-            else ["tesseract", "stdin", "stdout", "-l", os.getenv("TC_OCR_LANG", "eng")]
+            else [
+                "tesseract",
+                "stdin",
+                "stdout",
+                "-l",
+                os.getenv(
+                    "TC_OCR_LANG",
+                    (
+                        "spa"
+                        if Path(
+                            "/usr/share/tesseract-ocr/5/tessdata/spa.traineddata"
+                        ).exists()
+                        else "eng"
+                    ),
+                ),
+            ]
         )
         try:
             text = subprocess.run(
@@ -71,7 +86,7 @@ def _extract(status, body, kind="html", authorized=False):
                             "-l",
                             str(n),
                             "-scale-to",
-                            "1800",
+                            "2300" if count <= 5 else "1800",
                             "-singlefile",
                             "-png",
                             "-",
@@ -81,7 +96,17 @@ def _extract(status, body, kind="html", authorized=False):
                         check=True,
                         timeout=15,
                     ).stdout
-                    state, content = _extract(200, image, "image")
+                    if count <= 5 and os.getenv("TC_OCR_LANG") == "spa":
+                        content = subprocess.run(
+                            ["tesseract", "stdin", "stdout", "-l", "spa", "--psm", "6"],
+                            input=image,
+                            capture_output=True,
+                            check=True,
+                            timeout=20,
+                        ).stdout.decode()
+                        state = "useful" if content.strip() else "ocr"
+                    else:
+                        state, content = _extract(200, image, "image")
                     if state == "ocr":
                         return "ocr", ""
                     pages.append(content)

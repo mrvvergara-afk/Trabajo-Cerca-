@@ -130,9 +130,12 @@ def postings(html, url, towns=COMMUNES, descriptions=False):
             ) not in ("CL", "Chile"):
                 town = None
             pub = row.get("datePosted")
+            published_at = None
             if isinstance(pub, str) and "T" in pub:
                 try:
                     dt = datetime.fromisoformat(pub)
+                    if dt.tzinfo and "T" in pub:
+                        published_at = dt.timestamp()
                     pub = (
                         dt.astimezone(ZONE).date().isoformat()
                         if dt.tzinfo
@@ -159,6 +162,7 @@ def postings(html, url, towns=COMMUNES, descriptions=False):
                 title=row.get("title"),
                 employer=org.get("name") if isinstance(org, dict) else None,
                 published=pub,
+                **({"published_at": published_at} if published_at is not None else {}),
                 deadline=row.get("validThrough"),
                 application=row.get("directApply") is True,
                 evidence=digest(row),

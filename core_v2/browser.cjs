@@ -48,6 +48,13 @@ const assert = require("node:assert/strict");
       for (const key of [
         "unique",
         "today",
+        "portal_valid",
+        "review_shortlist",
+        "technical_expiry",
+        "import_ready",
+        "seeds_pending",
+        "recent24",
+        "recent48",
         "yesterday",
         "failed",
         "unproven",

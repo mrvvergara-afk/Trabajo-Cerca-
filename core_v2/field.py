@@ -1,6 +1,6 @@
 """Replay original bytes through the normal scheduler. Local destination only."""
 
-import json, hashlib, sys
+import json, hashlib, sys, time
 from pathlib import Path
 from collections import Counter
 from .daemon import initialize, crawl
@@ -195,7 +195,12 @@ def capture(folder, host, limit):
                 file.write_bytes(b)
             file.with_suffix(".json").write_text(
                 json.dumps(
-                    dict(url=u, status=status, sha256=hashlib.sha256(b).hexdigest())
+                    dict(
+                        url=u,
+                        status=status,
+                        at=time.time(),
+                        sha256=hashlib.sha256(b).hexdigest(),
+                    )
                 )
             )
             self.seen.clear()

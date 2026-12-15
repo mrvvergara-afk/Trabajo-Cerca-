@@ -333,6 +333,16 @@ class Store:
             if self.job(k)["historical"] and not getattr(importer, "isolated", False):
                 raise ValueError("historical transport disabled")
             if self.job(k)["state"] == "ready":
+                from .readers import technical_expiry
+
+                if technical_expiry(json.loads(self.job(k)["item"])):
+                    self._move(
+                        k,
+                        "quarantine",
+                        "technical expiry requires independent close",
+                        k,
+                    )
+                    return
                 self._move(k, "sent", "dispatch", k)
                 self.sql(
                     "update jobs set lease=?,until=?,attempts=? where id=?",

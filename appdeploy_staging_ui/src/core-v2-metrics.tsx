@@ -66,6 +66,16 @@ const labels: Record<string, string> = {
   territory_error: "Errores territoriales",
   discrepancy: "Discrepancias",
   registered: "Registradas",
+  seeds_pending: "Fuentes iniciales sin consultar",
+  reader_yield: "Lecturas útiles por fuente consultada",
+  portal_valid: "Vigencia acreditada al corte",
+  technical_expiry: "Plazo técnico sin corroborar",
+  review_shortlist: "Preselección por contrastar",
+  catalog_review: "Similitudes en el espejo",
+  absent_live: "Ausentes del catálogo actual",
+  import_ready: "Listas tras conciliación oficial",
+  recent24: "Origen con hora · últimas 24 h",
+  recent48: "Origen con hora · últimas 48 h",
   attempted: "Intentadas",
   useful: "Lecturas útiles",
   blocked: "Bloqueadas",
@@ -97,6 +107,7 @@ function fmt(v: number | null | undefined, key = "") {
     style: [
       "conversion",
       "coverage",
+      "reader_yield",
       "autonomy",
       "extraction",
       "availability",
@@ -252,7 +263,9 @@ export function CoreMetrics({
                 {r.unique != null && (
                   <meter min={0} max={max} value={r.unique} />
                 )}{" "}
-                {fmt(r.unique)} · cobertura {fmt(r.coverage, "coverage")}
+                {fmt(r.unique)} · cobertura {fmt(r.coverage, "coverage")} ·
+                efectividad {fmt(r.reader_yield, "reader_yield")} · sin
+                consultar {fmt(r.unvisited)}
               </summary>
               {Object.entries(r).map(([key, n]) => (
                 <p key={key}>

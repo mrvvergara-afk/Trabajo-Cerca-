@@ -17,6 +17,15 @@ target.mkdir(mode=0o700)
 for folder in ["backend", "shared", "src", "marketing"]:
     shutil.copytree(root / folder, target / folder)
 shutil.copy("deploy/core-link.ts", target / "backend")
+shutil.copy("deploy/portal-evidence.ts",target/"backend")
+verifier=target/"backend/public-source-verifier.ts"
+raw=verifier.read_text()
+marker="  const all = postings(raw);"
+place_marker="obras? en ejecuci"
+if raw.count(place_marker)!=1:raise ValueError("worksite drift")
+raw=raw.replace(place_marker,"integrarse a (?:su|nuestro) equipo de trabajo en|"+place_marker)
+if raw.count(marker)!=1:raise ValueError("public verifier drift")
+verifier.write_text("import {ctReview} from './portal-evidence';\n"+raw.replace(marker,"  const ct=ctReview(finalUrl,raw);if(ct)return ct;\n"+marker))
 direct = target / "backend/chatgpt-direct-import.ts"
 text = direct.read_text()
 for old, new in [

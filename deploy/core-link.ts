@@ -1,3 +1,4 @@
+import { technicalClose } from "./portal-evidence";
 import { change } from "./change";
 import { db, secrets, json, error } from "@appdeploy/sdk";
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
@@ -159,6 +160,7 @@ export const link = (method: string, route: string) => async (ctx: any) => {
       !x.published ||
       !x.deadline ||
       !x.unit ||
+      technicalClose(x.url, x.published, x.deadline) ||
       !x.evidence ||
       !/^([a-f0-9]{64})$/.test(x.origin_hash) ||
       !(

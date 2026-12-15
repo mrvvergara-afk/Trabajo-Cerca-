@@ -84,6 +84,7 @@ def snapshot(s, window="24h", history=False):
     duration = WINDOWS[window]
     now = s.now()
     start = now - duration if duration else 0
+    seed_ids = set()
     with s.db:
         s.sql("BEGIN")
         jobs = {
@@ -129,6 +130,8 @@ def snapshot(s, window="24h", history=False):
         ):
             for r in s.sql("select entry from sources where due<1e30"):
                 x = json.loads(r[0])
+                if x.get("registered"):
+                    seed_ids.add(x["id"])
                 for town in x["towns"] or [""]:
                     scans.append(
                         dict(
@@ -191,7 +194,12 @@ def snapshot(s, window="24h", history=False):
             ).days
         except (KeyError, TypeError, ValueError):
             day_age = None
+        stamp = original.get("published_at")
+        age = now - stamp if type(stamp) in (int, float) and 0 <= stamp <= now else None
         flags = dict(
+            timed=int(age is not None),
+            recent24=int(age is not None and age <= 86400),
+            recent48=int(age is not None and age <= 172800),
             dated=int(day_age is not None and day_age >= 0),
             today=int(day_age == 0),
             yesterday=int(day_age == 1),
@@ -272,6 +280,8 @@ def snapshot(s, window="24h", history=False):
         ]:
             target[key] = len(by[key])
         target["coverage"] = ratio(target["useful"], target["registered"])
+        target["reader_yield"] = ratio(target["useful"], target["attempted"])
+        target["unvisited"] = len(by["registered"] - by["attempted"])
     measures = {}
 
     watermark = max((e["at"] for ev in events.values() for e in ev), default=None)
@@ -319,6 +329,78 @@ def snapshot(s, window="24h", history=False):
             measures[name]["value"] = None
             for counters in groups.values():
                 counters.pop(name, None)
+    scanned = {r["source"] for r in scans if r["status"] != "unattempted"}
+    put(
+        "seeds_pending",
+        len(seed_ids - scanned) if seed_ids else None,
+        "registradas activas sin intento en ventana",
+        len(seed_ids) or None,
+        "sources + scans",
+        now,
+    )
+    put(
+        "reader_yield",
+        totals.get("reader_yield"),
+        "fuentes útiles / intentadas",
+        totals.get("attempted"),
+        "scans",
+        now,
+    )
+    for name, hours_exact in (("recent24", 24), ("recent48", 48)):
+        put(
+            name,
+            totals[name] if totals["timed"] else None,
+            f"origen con zona en últimas {hours_exact} h de la cohorte",
+            totals["timed"] or None,
+            "jobs.item.published_at",
+            now,
+        )
+    cuts = [f for f in facts if f["metric"] == "reviewed_sources"]
+    cut = cuts[-1] if cuts else None
+    values = {
+        f["metric"]: f["value"] for f in facts if cut and f["proof"] == cut["proof"]
+    }
+    for name, label in {
+        "portal_valid": "fichas con plazo y postulación verificados en el corte",
+        "review_shortlist": "fichas sin coincidencia en el espejo y lotes, pendientes de catálogo actual",
+        "technical_expiry": "plazo técnico uniforme",
+        "catalog_review": "coincidencias exactas o posibles en el espejo",
+    }.items():
+        put(
+            name,
+            values.get(name),
+            label,
+            values.get("reviewed_sources"),
+            "facts · revisión aislada",
+            cut["at"] if cut else None,
+        )
+    put(
+        "absent_live",
+        values.get("absent_live") if cut and now - cut["at"] <= 900 else None,
+        "preselección vigente sin coincidencias en catálogo actualizado",
+        values.get("review_shortlist"),
+        "facts · contraste actualizado",
+        cut["at"] if cut and "absent_live" in values else None,
+    )
+    admitted = [
+        d
+        for d in details
+        if d["state"] == "ready"
+        and any(
+            e["state"] == "catalog_cleared"
+            and cut
+            and e["reason"] == cut["proof"]
+            and now - e["at"] <= 900
+            for e in d["events"]
+        )
+    ]
+    put(
+        "import_ready",
+        len(admitted) if measures["absent_live"]["value"] is not None else None,
+        "listas con control previo de catálogo y recibos",
+        measures["absent_live"]["value"],
+        "jobs + events + catálogo",
+    )
     for key in ("today", "yesterday"):
         put(
             key,
@@ -338,7 +420,7 @@ def snapshot(s, window="24h", history=False):
     ):
         put(
             key,
-            totals.get(key) if key=="registered" or totals["attempted"] else None,
+            totals.get(key) if key == "registered" or totals["attempted"] else None,
             (
                 "leídas / registradas"
                 if key == "coverage"
@@ -464,7 +546,7 @@ def snapshot(s, window="24h", history=False):
         window=window,
         history=history,
         generated=now,
-        method="v2.2",
+        method="v2.3",
         status="CRITICAL" if critical or issues else "UNVERIFIED",
         critical=critical + issues,
         metrics=measures,

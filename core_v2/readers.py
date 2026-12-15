@@ -1,7 +1,7 @@
 """Bounded public reads. Only operator-registered HTTPS origins and their own links."""
 
 import json, re, hashlib, ipaddress, socket, time, html
-from datetime import datetime
+from datetime import datetime, date
 from urllib.parse import urlsplit, urljoin, parse_qs
 from urllib.robotparser import RobotFileParser
 from pathlib import Path
@@ -102,12 +102,25 @@ def chile_date(raw, day):
 
 def municipal(url, body):
     parsed = urlsplit(url)
-    if parsed.hostname != "www.munimulchen.cl" or not parsed.path.startswith(
-        "/oferta-laboral-"
+    if parsed.hostname not in {
+        "www.munimulchen.cl",
+        "municipalidadrenaico.cl",
+        "municipalidadcollipulli.cl",
+        "www.munilossauces.cl",
+        "muniercilla.cl",
+        "munipuren.cl",
+        "mtraiguen.cl",
+        "victoriachile.cl",
+        "www.muninegrete.cl",
+        "www.nacimiento.cl",
+        "www.angol.cl",
+        "munilumaco.cl",
+    } or not re.search(
+        "oferta-laboral-|vacantes?-|convocatoria-|llamado-a-concurso-", parsed.path
     ):
         return
     soup = BeautifulSoup(body, "html.parser")
-    section = soup.select_one("article, .parte-blanca.imagenes-mision")
+    section = soup.select_one(".entry-content,article, .parte-blanca.imagenes-mision")
     if not section:
         return
     text = " ".join(section.stripped_strings)
@@ -200,6 +213,127 @@ def cards(soup, url):
         )
 
 
+def municipal_roles(url, text):
+    """Keep application windows separate from interviews and decree dates."""
+    p = urlsplit(url)
+    if p.hostname == "municipalidadrenaico.cl":
+        window = re.search(
+            r"recepci.n de los .{1,80}?entre el d.a (\d{2}/\d{2}/\d{4}) al\s+(\d{2}/\d{2}/\d{4}).{0,100}?(?:hasta las |a )(\d{2}:\d{2})",
+            " ".join(text.split()),
+            re.I,
+        )
+        roles = re.findall(r"^\s*1\.\d+\.-\s*([^:\n]{5,90}):", text, re.M)
+        if not window or not roles:
+            return
+        start = datetime.strptime(window[1], "%d/%m/%Y").date()
+        end = datetime.strptime(window[2] + " " + window[3], "%d/%m/%Y %H:%M").replace(
+            tzinfo=ZONE
+        )
+        if start > end.date():
+            return
+        for role in dict.fromkeys(roles):
+            yield dict(
+                url=url,
+                title=role,
+                town="Renaico",
+                employer="Municipalidad de Renaico",
+                unit=digest(normalize(role)),
+                opening=str(start),
+                deadline=end.isoformat(),
+                application=False,
+                hold="verify municipal bases",
+                evidence=digest(text),
+            )
+    if p.hostname == "victoriachile.cl" and (
+        "PRLAC" in p.path.upper() or "BASES-GESTOR-COMUNITARIO" in p.path.upper()
+    ):
+        t = normalize(text)
+        match = re.search(
+            r"desde (?:el dia )?(\d+) de noviembre al (\d+) de noviembre de (\d{4})", t
+        )
+        if not match:
+            return
+        start = date(int(match[3]), 11, int(match[1]))
+        end = date(int(match[3]), 11, int(match[2]))
+        if start > end:
+            return
+        for tag, roles in [
+            (
+                "PROFESIONALES-SSEE",
+                ("kinesiologo", "terapeuta ocupacional", "psicologo"),
+            ),
+            ("ENCARGADO-RED", ("encargado de red",)),
+            ("BASES-GESTOR-COMUNITARIO", ("gestor comunitario",)),
+        ]:
+            if tag not in p.path.upper():
+                continue
+            for role in roles:
+                if role in t:
+                    yield dict(
+                        url=url,
+                        title=role,
+                        town="Victoria",
+                        employer="Municipalidad de Victoria",
+                        unit=digest(role),
+                        opening=str(start),
+                        base_deadline=str(end),
+                        application=False,
+                        hold="verify PRLAC amendments",
+                        evidence=digest(text),
+                    )
+
+
+def next_page(url, page):
+    """Only follow the next numeric page explicitly advertised by the listing."""
+    p = urlsplit(url)
+    if p.hostname != "cl.computrabajo.com" or not p.path.startswith("/empleos-"):
+        return
+    n = int(parse_qs(p.query).get("p", ["1"])[0])
+    if not 1 <= n < 10:
+        return
+    target = p._replace(query="p=" + str(n + 1), fragment="").geturl()
+    for a in page.select("[data-path], a[href]"):
+        if urljoin(url, a.get("data-path") or a.get("href", "")) == target:
+            return target
+
+
+def indeed(page):
+    seen = set()
+    for link in page.select("a[data-jk]"):
+        key = link["data-jk"]
+        li = link.find_parent("li")
+        if not li or not re.fullmatch("[a-f0-9]{16}", key) or key in seen:
+            continue
+        loc = li.select_one('[data-testid="text-location"]')
+        company = li.select_one('[data-testid="company-name"]')
+        town = locality(loc.get_text(strip=True).split(",")[0]) if loc else None
+        if not town:
+            continue
+        seen.add(key)
+        yield dict(
+            url="https://cl.indeed.com/viewjob?jk=" + key,
+            unit=key,
+            title=link.get_text(" ", strip=True),
+            town=town,
+            employer=company.get_text(" ", strip=True) if company else None,
+            application=False,
+            evidence=digest(list(li.stripped_strings)),
+            hold="Indeed: original and deadline required",
+        )
+
+
+def technical_expiry(x):
+    if urlsplit(x.get("url", "")).hostname != "cl.computrabajo.com":
+        return False
+    try:
+        return (
+            date.fromisoformat(x["deadline"][:10])
+            - date.fromisoformat(x["published"][:10])
+        ).days == 60
+    except (TypeError, KeyError, ValueError):
+        return False
+
+
 def read_jobs(url, body, now):
     host = urlsplit(url).hostname or ""
     soup = BeautifulSoup(body, "html.parser")
@@ -213,6 +347,29 @@ def read_jobs(url, body, now):
         if b"JobPosting" in body
         else []
     )
+    if not roles and native and host == "portal.chiletrabajos.cl":
+        title = soup.select_one("h1")
+        company = soup.select_one("h2.h4")
+        calendar = soup.select_one("span i.fa-calendar")
+        desc = soup.select_one("p.lead")
+        if title and company and calendar and desc:
+            day = calendar.parent.get_text(strip=True)
+            text = desc.get_text(" ", strip=True)
+            roles = [
+                dict(
+                    url=url,
+                    title=title.get_text(strip=True),
+                    employer=company.get_text(strip=True),
+                    town=None,
+                    unit=native,
+                    published=day,
+                    description=text,
+                    evidence=digest([text, day]),
+                    hold="employer portal: verify worksite and deadline",
+                )
+            ]
+    if not roles and host == "cl.indeed.com":
+        roles = list(indeed(soup))
     if not roles and host.endswith(".trabajando.cl"):
         roles = list(cards(soup, url))
     if host == "cl.computrabajo.com" and "/ofertas-de-trabajo/" in url:
@@ -421,6 +578,11 @@ def read_jobs(url, body, now):
             x["hold"] = "employer unverified"
         if host in {"bebee.com", "cl.jooble.org"}:
             x["hold"] = x.get("hold") or "confirm employer original"
+        if technical_expiry(x):
+            x["portal_expiry"] = x.pop("deadline")
+            x["hold"] = (
+                x.get("hold") or "technical expiry, independent closing date required"
+            )
         if not x.get("deadline") and not x.get("hold"):
             x["hold"] = "validity unproven"
         if re.search(
@@ -513,6 +675,8 @@ def visit(s, entry, reader):
     if status != 200:
         return result
     if b"Verificando su navegador" in body:
+        if hasattr(reader, "paused"):
+            reader.paused.add(urlsplit(url).hostname)
         result["restricted"] = True
         return result
     result["evidence"] = hashlib.sha256(body).hexdigest()
@@ -559,6 +723,14 @@ def visit(s, entry, reader):
                     employer="Municipalidad de Collipulli",
                     hold="OCR check publication and deadline",
                 )
+        roles = list(municipal_roles(url, text)) if state == "useful" else []
+        for role in roles:
+            role["origin_hash"] = token
+            admit(s, role, engine, name)
+        if roles:
+            result.update(
+                candidates=len(roles), matched=sorted({r["town"] for r in roles})
+            )
         key = s.add(item, engine, name)
         if state == "useful" and s.job(key)["state"] == "ocr":
             s.refresh(key, item)
@@ -579,6 +751,21 @@ def visit(s, entry, reader):
     if entry.get("links"):
         links = set()
         page = BeautifulSoup(body, "html.parser")
+        nxt = next_page(url, page)
+        if nxt:
+            child = dict(
+                id=digest(nxt),
+                engine=engine,
+                towns=entry["towns"],
+                url=nxt,
+                links=entry["links"],
+                pagination=True,
+            )
+            s.sql(
+                "insert or ignore into sources values(?,?,?,0)",
+                (canonical_url(nxt), json.dumps(child), s.now()),
+            )
+            result["next_page"] = digest(nxt)
         council = entry["engine"] == "A" or entry.get("municipal")
         for a in page.select(
             "a[href],article img[src],.entry-content img[src]" if council else "a[href]"

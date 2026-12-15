@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-15T07:04:19.647863+00:00",
+  "updated_at": "2026-12-15T12:05:26.069170+00:00",
   "items_total": 35,
   "pending_total": 35,
   "publication_enabled": false,
@@ -243,7 +243,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "77846e7347933182ed39e70afa4bc550e911d119dedc68a0a29feed5cbb5076d",
+      "document_sha256": "648e64adf0da4deddc30273be860459431b311bc4fc9bf6141a59f35c1cb9a6f",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-15",
@@ -275,7 +275,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "ff1db21934e4c3fb789c2da0cbf9430414798bb7909ac4b5a9ab70836c8fbefe",
+      "document_sha256": "3037f0542c12102b87137bbc74fd0d8954d0b7d2abe8d9eb7e649ddfa95a41e7",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-15",
@@ -435,7 +435,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "b01d8f2b5651d73969fe1eda332a9605fcf860648ef83737448b2dc75b2e4505",
+      "document_sha256": "5df157ddb9f0bd1a1937a7e1e391d64ef801f801b1e3b380c473a67bc06c1ae3",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-15",
@@ -1002,7 +1002,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "4c77f156043b8784df3d80e6727d815b3eb12bab99b911cb537909b9d2500135",
+      "document_sha256": "a0433c0e013b213e58093c8ef3492650d68bb075eea88304732046a5abb7a3ba",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-15",
@@ -1035,7 +1035,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "3e87ce377b7787fad8899d59fedea31334fdf4b502dccf1527102ef97edd926b",
+      "document_sha256": "5f05da64c6bf1bee275778ffda1f7f9e8d38a754008db9c82b8a22a3a23eb43b",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-15",
@@ -1050,6 +1050,5 @@
       "last_seen": "2026-12-15",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

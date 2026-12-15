@@ -1,0 +1,28 @@
+{
+  "status": "source_verified_pending_ingestion",
+  "reviewedAt": "2026-12-15",
+  "assets": [
+    {
+      "id": "angol-plaza-2017",
+      "slot": "explore",
+      "kind": "photo",
+      "author": "Gnzlndrs",
+      "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Angol.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "location": "Angol, fotografía de archivo 12-02-2017",
+      "originalSha1": "37f8a7ebc2f9520a5537d497da6745290893be93",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Plaza_de_Armas_de_Angol.jpg/960px-Plaza_de_Armas_de_Angol.jpg",
+      "changes": "Redimensionado; derivados de banco aún no creados",
+      "social": {
+        "scheduledPostId": 470124395,
+        "scheduledAt": "2026-12-16T12:30:00-03:00"
+      }
+    }
+  ],
+  "next": [
+    "Obtener fotografías/capturas autorizadas para tres slots adicionales; no simular que representan Angol si son referenciales.",
+    "Generar y validar WebP 840x560 y JPG 840x840; SHA256, atribución y créditos visibles; mantener licencia compatible de adaptaciones.",
+    "Probar lector mixto y fallback; activar mediante paquete consolidado."
+  ]
+}

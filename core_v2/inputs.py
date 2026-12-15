@@ -39,7 +39,7 @@ def scan(s, run, engine, at, registry, results):
             status = "unattempted"
             if outcome:
                 http = outcome["http"]
-                if http in (401, 403, 429):
+                if http in (401, 403, 429) or outcome.get("restricted"):
                     status = "blocked"
                 elif http != 200:
                     status = "failed"
@@ -48,7 +48,15 @@ def scan(s, run, engine, at, registry, results):
                 else:
                     status = "unproven"
             for town in set(towns) or {""}:
-                row = (run, engine, source, town, at, status)
+                local = status
+                if (
+                    status == "useful"
+                    and "matched" in outcome
+                    and town
+                    and town not in outcome["matched"]
+                ):
+                    local = "unproven"
+                row = (run, engine, source, town, at, local)
                 previous = s.sql(
                     "select * from scans where run=? and engine=? and source=? and town=?",
                     row[:4],
@@ -110,6 +118,9 @@ def postings(html, url, towns=COMMUNES, descriptions=False):
             if isinstance(town, str):
                 town = {
                     "mininco": "Collipulli",
+                    "tijeral": "Renaico",
+                    "huelehueico": "Renaico",
+                    "capitan pastene": "Lumaco",
                     "coihue": "Negrete",
                     "coigue": "Negrete",
                 }.get(normalize(town), town)
@@ -122,7 +133,15 @@ def postings(html, url, towns=COMMUNES, descriptions=False):
             if isinstance(pub, str) and "T" in pub:
                 try:
                     dt = datetime.fromisoformat(pub)
-                    pub = dt.astimezone(ZONE).date().isoformat() if dt.tzinfo else None
+                    pub = (
+                        dt.astimezone(ZONE).date().isoformat()
+                        if dt.tzinfo
+                        else (
+                            dt.date().isoformat()
+                            if url.startswith("https://cl.jooble.org/jdp/")
+                            else None
+                        )
+                    )
                 except ValueError:
                     pub = None
             identifier = row.get("identifier")

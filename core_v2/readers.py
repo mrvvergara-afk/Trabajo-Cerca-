@@ -2,7 +2,7 @@
 
 import json, re, hashlib, ipaddress, socket, time, html
 from datetime import datetime
-from urllib.parse import urlsplit, urljoin
+from urllib.parse import urlsplit, urljoin, parse_qs
 from urllib.robotparser import RobotFileParser
 from pathlib import Path
 import requests
@@ -58,7 +58,7 @@ class Reader:
             data = bytearray()
             for block in r.iter_content(65536):
                 data.extend(block)
-                if len(data) > 8000000:
+                if len(data) > (24000000 if data.startswith(b"%PDF") else 8000000):
                     return 413, b""
             return 200, bytes(data)
 
@@ -146,25 +146,181 @@ def municipal(url, body):
         )
 
 
-def read_jobs(url, body, now):
-    if b"JobPosting" not in body:
-        yield from municipal(url, body)
-        return
-    soup = BeautifulSoup(body, "html.parser")
-    raw = str(soup)
-    native = job_source_identity(url)
-    roles = list(
-        postings(raw, url, COMMUNES | {"Los Ángeles", "Temuco"}, descriptions=True)
+def locality(value):
+    key = normalize(value)
+    return {
+        "mininco": "Collipulli",
+        "tijeral": "Renaico",
+        "huelehueico": "Renaico",
+        "capitan pastene": "Lumaco",
+        "coihue": "Negrete",
+        "coigue": "Negrete",
+    }.get(key) or next(
+        (t for t in COMMUNES | {"Temuco", "Los Ángeles"} if normalize(t) == key), None
     )
+
+
+def cards(soup, url):
+    tag = soup.select_one("script[data-nuxt-data],script#__NUXT_DATA__")
+    if not tag:
+        return
+    try:
+        data = json.loads(tag.string or "")
+    except ValueError:
+        return
+    if not isinstance(data, list):
+        return
+    seen = set()
+    for r in data:
+        if not isinstance(r, dict) or "nombreCargo" not in r:
+            continue
+
+        def field(name):
+            i = r.get(name)
+            if type(i) == int and 0 <= i < len(data) and type(data[i]) in (int, str):
+                return str(data[i])
+            return ""
+
+        unit = field("idOferta")
+        town = locality(field("ubicacion").split(",")[0])
+        if not town or not unit.isdigit() or unit in seen:
+            continue
+        seen.add(unit)
+        yield dict(
+            url=url,
+            unit="trabajando:" + unit,
+            verified_reference="trabajando:" + unit,
+            town=town,
+            title=field("nombreCargo"),
+            employer=field("nombreEmpresa"),
+            published=field("fechaPublicacion").split(" ")[0],
+            application=False,
+            evidence=digest([unit, field("ubicacion"), field("nombreCargo")]),
+            hold="detail required",
+        )
+
+
+def read_jobs(url, body, now):
+    host = urlsplit(url).hostname or ""
+    soup = BeautifulSoup(body, "html.parser")
+    native = job_source_identity(url)
+    roles = (
+        list(
+            postings(
+                str(soup), url, COMMUNES | {"Los Ángeles", "Temuco"}, descriptions=True
+            )
+        )
+        if b"JobPosting" in body
+        else []
+    )
+    if not roles and host.endswith(".trabajando.cl"):
+        roles = list(cards(soup, url))
+    if host == "cl.computrabajo.com" and "/ofertas-de-trabajo/" in url:
+        header = soup.select_one("h1 + p")
+        uid = urlsplit(url).path.split("-")[-1]
+        if header and re.fullmatch("[A-F0-9]{32}", uid):
+            company, sep, place = " ".join(header.stripped_strings).rpartition(" - ")
+            town = locality(place.split(",")[0]) if sep else None
+            if not roles and town:
+                roles = [
+                    dict(
+                        url=url,
+                        unit=uid,
+                        title=soup.h1.get_text(strip=True),
+                        town=town,
+                        employer=company,
+                        evidence=digest([uid, header.text]),
+                        hold="publication date required",
+                    )
+                ]
+            for x in roles:
+                x["unit"] = uid
+                if town and x.get("town") not in (None, town):
+                    x["hold"] = "territory conflict"
+                elif town:
+                    x["town"] = town
+                if normalize(company).startswith("importante empresa"):
+                    x["hold"] = "employer unverified"
+                x["application"] = any(
+                    urlsplit(a["data-href-offer-apply"]).hostname
+                    == "candidato.cl.computrabajo.com"
+                    and urlsplit(a["data-href-offer-apply"]).scheme == "https"
+                    and parse_qs(urlsplit(a["data-href-offer-apply"]).query).get("oi")
+                    == [uid]
+                    for a in soup.select("a[data-href-offer-apply]")
+                )
+    if not roles and host == "jobs.arauco.com" and "/Chile/job/" in url:
+
+        def prop(k):
+            a = soup.select_one('[itemprop="' + k + '"]')
+            return (a.get("content") or a.get_text(" ", strip=True)) if a else ""
+
+        try:
+            pub = (
+                datetime.strptime(prop("datePosted"), "%a %b %d %H:%M:%S UTC %Y")
+                .date()
+                .isoformat()
+            )
+        except ValueError:
+            pub = None
+        if prop("title"):
+            roles = [
+                dict(
+                    url=url,
+                    title=prop("title"),
+                    unit=urlsplit(url).path.strip("/").split("/")[-1],
+                    town=locality(prop("addressLocality")),
+                    employer=prop("hiringOrganization"),
+                    published=pub,
+                    evidence=digest(prop("description")),
+                    application=False,
+                    hold="verify closing date",
+                )
+            ]
+    if host == "www.bne.gob.cl" and not roles:
+        for card in soup.select("article.bne-job-card"):
+            link = card.select_one("a[href]")
+            labels = card.select(".bne-job-card__meta-row")
+            if len(labels) < 2:
+                continue
+            town = locality(labels[-1].get_text(strip=True).split("·")[0].strip())
+            if (
+                not link
+                or not town
+                or not re.fullmatch(r"https://www.bne.gob.cl/ofertas/\d+", link["href"])
+            ):
+                continue
+            roles.append(
+                dict(
+                    url=link["href"],
+                    unit=link["href"].split("/")[-1],
+                    title=link.get("aria-label"),
+                    employer=labels[0].get_text(strip=True),
+                    town=town,
+                    evidence=digest(str(card)),
+                    hold="BNE original required",
+                )
+            )
+    if not roles:
+        yield from municipal(url, body)
     for x in roles:
+        for field in ("published", "deadline"):
+            if not isinstance(x.get(field), str):
+                x[field] = None
         if native:
             if len(roles) != 1:
                 continue
             if x.get("unit") not in (native, None):
                 continue
             x["unit"] = native
-            x["published"] = chile_date(x.get("published"), True)
-            x["deadline"] = chile_date(x.get("deadline"), False)
+            try:
+                x["published"] = chile_date(x.get("published"), True)
+            except (ValueError, OverflowError):
+                x["published"] = None
+            try:
+                x["deadline"] = chile_date(x.get("deadline"), False)
+            except (ValueError, OverflowError):
+                x["deadline"] = None
             target = "/trabajo/postular/" + native.split(":")[1]
             x["application"] = any(
                 urljoin(url, a["href"]) == "https://www.chiletrabajos.cl" + target
@@ -185,6 +341,29 @@ def read_jobs(url, body, now):
                 str(x.pop("description", None) or ""), "html.parser"
             ).get_text(" ", strip=True)
         )
+        if host == "cl.computrabajo.com":
+            content = soup.select_one("p.mbB")
+            if content and len(normalize(content.text)) >= 150:
+                x["body_hash"] = digest(normalize(content.text))
+                description = description + " " + normalize(content.text)
+        # A residence requirement is not a worksite. Route jobs may span several communes.
+        if re.search(r"\bresidencia (?:comprobable )?en\b", title):
+            x["hold"] = "residence is not a worksite"
+        for segment in re.findall(
+            r"\b(?:desempenarse en la zona de|ruta por|cobertura en las comunas de|zona de trabajo) (.{1,90})",
+            description,
+        ):
+            if (
+                len(
+                    {
+                        t
+                        for t in COMMUNES
+                        if re.search(r"\b" + normalize(t) + r"\b", segment)
+                    }
+                )
+                > 1
+            ):
+                x["hold"] = "multiple worksites"
         # An explicit worksite in the employer text and title outweighs a portal search area.
         places = COMMUNES | {"Los Ángeles", "Temuco"}
         exact = [
@@ -240,7 +419,9 @@ def read_jobs(url, body, now):
             "s n",
         }:
             x["hold"] = "employer unverified"
-        if not x.get("deadline"):
+        if host in {"bebee.com", "cl.jooble.org"}:
+            x["hold"] = x.get("hold") or "confirm employer original"
+        if not x.get("deadline") and not x.get("hold"):
             x["hold"] = "validity unproven"
         if re.search(
             "oferta (?:ya )?(?:finalizada|cerrada|expirada)|ya no acepta postulaciones",
@@ -270,6 +451,22 @@ def admit(s, x, engine, source):
         except (ValueError, TypeError):
             x["hold"] = "invalid date"
     old = s.job(k)
+    if old and old["state"] == "ready" and x.get("origin_hash"):
+        prev = json.loads(old["item"])
+        if x.get("hold") or any(
+            prev.get(key) != x.get(key)
+            for key in (
+                "town",
+                "deadline",
+                "employer",
+                "published",
+                "title",
+                "application",
+            )
+        ):
+            with s.tx():
+                if s.job(k)["state"] == "ready":
+                    s._move(k, "quarantine", "source changed before dispatch", x)
     if (
         old
         and x.get("origin_hash")
@@ -292,8 +489,19 @@ def admit(s, x, engine, source):
             not prior.get(f) or normalize(prior[f]) == normalize(x[f])
             for f in ("title", "town", "employer")
         ):
-            s.refresh(k, x)
+            try:
+                s.refresh(k, x)
+            except ValueError:
+                x["hold"] = "evidence conflict"
     return s.add(x, engine, source)
+
+
+def host_is_aggregate(url):
+    return urlsplit(url).hostname in {
+        "jobs.arauco.com",
+        "www.bne.gob.cl",
+        "www.indap.gob.cl",
+    }
 
 
 def visit(s, entry, reader):
@@ -304,44 +512,109 @@ def visit(s, entry, reader):
     result = dict(http=status, useful=False, bytes=len(body), candidates=0)
     if status != 200:
         return result
+    if b"Verificando su navegador" in body:
+        result["restricted"] = True
+        return result
     result["evidence"] = hashlib.sha256(body).hexdigest()
     if body.startswith((b"%PDF", b"\x89PNG", b"\xff\xd8")):
-        state, text = extract(200, body, "pdf" if body.startswith(b"%PDF") else "image")
-        result.update(useful=state == "useful", document=state, candidates=1)
-        key = s.add(
-            dict(
-                url=url, ocr=True, evidence=result["evidence"], text_hash=digest(text)
-            ),
-            engine,
-            name,
+        from .runtime.shadow_worker import save_text
+
+        s.sql(
+            "create table if not exists document_reviews(digest text,source text,status text,text_hash text,primary key(digest,source))"
         )
-        with s.tx():
-            if not s.sql(
-                "select 1 from events where id=? and state='document_read'", (key,)
-            ).fetchone():
-                s._event(
-                    key, "document_read", state, [result["evidence"], digest(text)]
+        token = result["evidence"]
+        source = digest(canonical_url(url))
+        previous = s.sql(
+            "select status from document_reviews where digest=? and source=?",
+            (token, source),
+        ).fetchone()
+        if previous and previous[0] == "useful":
+            result.update(document="unchanged", useful=True, matched=[])
+            return result
+        state, text = extract(200, body, "pdf" if body.startswith(b"%PDF") else "image")
+        filename = s.sql("pragma database_list").fetchone()[2]
+        if filename:
+            save_text(Path(filename).parent, token, text)
+        result.update(
+            useful=state == "useful", document=state, candidates=1, matched=[]
+        )
+        item = dict(
+            url=url,
+            ocr=state != "useful",
+            hold="document fields required" if state == "useful" else None,
+            evidence=token,
+            text_hash=digest(text),
+        )
+        if state == "useful" and urlsplit(url).hostname == "municipalidadcollipulli.cl":
+            role = re.search(
+                r"PARA PROVEER EL CARGO DE\s+(.{6,180}?)(?:\.|\n\s*LA ALCALDIA)",
+                text[:1600],
+                re.S | re.I,
+            )
+            if role and "municipalidad de collipulli" in normalize(text[:1800]):
+                item.update(
+                    unit=digest(canonical_url(url)),
+                    title=" ".join(role[1].split()),
+                    town="Collipulli",
+                    employer="Municipalidad de Collipulli",
+                    hold="OCR check publication and deadline",
                 )
+        key = s.add(item, engine, name)
+        if state == "useful" and s.job(key)["state"] == "ocr":
+            s.refresh(key, item)
+        with s.tx():
+            if not previous or previous[0] != state:
+                s.sql(
+                    "insert or replace into document_reviews values(?,?,?,?)",
+                    (token, source, state, digest(text)),
+                )
+                s._event(key, "document_read", state, [token, digest(text)])
         return result
+    matched = set()
     for x in read_jobs(url, body, s.now()):
+        if x.get("town"):
+            matched.add(x["town"])
         admit(s, x, engine, name)
         result["candidates"] += 1
     if entry.get("links"):
         links = set()
-        for a in BeautifulSoup(body, "html.parser").select("a[href]"):
-            u = urljoin(url, a["href"]).split("#")[0]
+        page = BeautifulSoup(body, "html.parser")
+        council = entry["engine"] == "A" or entry.get("municipal")
+        for a in page.select(
+            "a[href],article img[src],.entry-content img[src]" if council else "a[href]"
+        ):
+            u = urljoin(url, a.get("href") or a.get("src") or "").split("#")[0]
+            path = urlsplit(u).path
+            doc = re.search(r"(?i)\.(pdf|png|jpe?g)$", path)
+            if job_source_identity(u):
+                u = u.split("?")[0]
+            special = council and (
+                doc
+                or re.search(
+                    "omil|concurso|vacante|oferta laboral|postulacion",
+                    normalize(a.get_text(" ", strip=True) + " " + path),
+                )
+            )
             if (
                 not canonical_url(u)
                 or urlsplit(u).hostname != urlsplit(url).hostname
-                or not re.fullmatch(entry["links"], urlsplit(u).path)
+                or not (special or re.fullmatch(entry["links"], path))
             ):
                 continue
             child = dict(
                 id=digest(u),
-                engine="B" if u.lower().endswith((".pdf", ".png", ".jpg")) else "C",
+                engine="B" if doc else "C",
                 towns=entry["towns"],
                 url=u,
             )
+            if council and not doc and entry.get("depth", 0) < 2:
+                child.update(
+                    municipal=True,
+                    depth=entry.get("depth", 0) + 1,
+                    links=entry["links"],
+                )
+            if host_is_aggregate(url) and not doc and not council:
+                child["towns"] = []
             if canonical_url(u) == canonical_url(url):
                 continue
             links.add(canonical_url(u))
@@ -352,5 +625,6 @@ def visit(s, entry, reader):
             if len(links) >= 100:
                 break
         result["links"] = len(links)
+    result["matched"] = sorted(matched)
     result["useful"] = bool(result["candidates"])
     return result

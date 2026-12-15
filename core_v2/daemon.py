@@ -129,6 +129,28 @@ def process(s, documents=None):
                     if item.get("document_sha256"):
                         x["ocr"] = True
                     ids.add(admit(s, x, r["engine"], source))
+                    if r["engine"] in {"GEMINI", "CHATGPT", "D", "A"} and not x.get(
+                        "restricted"
+                    ):
+                        from .store import job_source_identity, COMMUNES
+                        from urllib.parse import urlsplit
+
+                        url = x["url"]
+                        host = urlsplit(url).hostname
+                        if job_source_identity(url) and host in {
+                            "www.chiletrabajos.cl",
+                            "chiletrabajos.cl",
+                        }:
+                            original = dict(
+                                id=digest(url),
+                                url=url,
+                                engine="C",
+                                towns=[x["town"]] if x.get("town") in COMMUNES else [],
+                            )
+                            s.sql(
+                                "insert or ignore into sources values(?,?,?,0)",
+                                (canonical_url(url), json.dumps(original), s.now()),
+                            )
                 drain(s)
                 if item.get("document_sha256") and r["engine"] != "B":
                     raise ValueError("B required")
@@ -196,9 +218,16 @@ def crawl(s, fetcher=None, limit=6):
         count = 0 if result["http"] == 200 else row["attempts"] + 1
         wait = (
             86400
-            if result["http"] in (401, 403, 429, 410, 404)
+            if result.get("restricted")
+            or result["http"] in (401, 403, 429, 410, 404, 413)
             else min(86400, 1800 * 2 ** min(6, count))
         )
+        if (
+            result["http"] == 200
+            and not entry.get("registered")
+            and not result.get("restricted")
+        ):
+            wait = 21600 if result.get("candidates") else 86400
         run = uuid.uuid4().hex
         scan(s, run, engine, at, {entry["id"]: entry["towns"]}, {entry["id"]: result})
         with s.tx():

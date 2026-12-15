@@ -159,13 +159,34 @@ hook(
             "const invalid:string[]=[];let quarantinedCount=0;",
         ),
         (
+            "const expired:Result[]=[];",
+            """if(offers.some(x=>!x||typeof x!=='object'||typeof x.id_fuente!=='string'||!x.id_fuente.trim())||new Set(offers.map(x=>x.id_fuente)).size!==offers.length){invalid.push(batchId);quarantinedCount++;continue;}
+            const expired:Result[]=[];""",
+        ),
+        (
             "const output=current.length ?",
             """await shadow('D',current.map(x=>({url:x.url_original,title:x.cargo,employer:x.empresa,work_commune:Array.isArray(x.comunas)?x.comunas[0]:null,date_source:x.fecha_publicacion,deadline:x.fecha_cierre})));
+      const rejected=current.filter(x=>!parseCoreBatch([x],false));
+      for(const x of rejected){
+        expired.push({id:String(x.id_fuente),status:'validation_rejected'});
+        current.splice(current.indexOf(x),1);
+      }
       if(current.length&&!parseCoreBatch(current,false)){
         invalid.push(batchId);quarantinedCount++;console.warn('D_INVALID_BATCH',batchId);continue;
       }
       const output=current.length ?""",
         ),
+        ("'already_imported_id','expired','review_expired'", "'already_imported_id','expired','review_expired','validation_rejected'"),
+        ("const accepted=results.filter(x=>!['expired','review_expired']", "const accepted=results.filter(x=>!['expired','review_expired','validation_rejected']"),
+        ("const known=results.length-accepted;", "const known=results.length-accepted-rejected.length;"),
+        ("accepted,known,results,status:", "accepted,known,rejected:rejected.length,results,status:"),
+        ("return recordStatus('imported_waiting_for_feed',{batchId,accepted,known});","return recordStatus(rejected.length?'validation_rejected':'imported_waiting_for_feed',{batchId,accepted,known,rejected:rejected.length});"),
+        ("if(item.status==='expired'||item.status==='review_expired')","if(item.status==='expired'||item.status==='review_expired'||item.status==='validation_rejected')"),
+        ("const expected=(batch.results||[]).filter(x=>!['expired','review_expired']", "const expected=(batch.results||[]).filter(x=>!['expired','review_expired','validation_rejected']"),
+        ("if(output.statusCode!==200)return", "if(output.statusCode===400){invalid.push(batchId);quarantinedCount++;continue;}if(output.statusCode!==200)return"),
+        ("for(const entry of batches as Array<Record<string,unknown>>){","batchLoop: for(const entry of batches as Array<Record<string,unknown>>){"),
+        ("return recordStatus('invalid_ocr_authorization',{batchId});","{invalid.push(batchId);quarantinedCount++;continue batchLoop;}"),
+        ("return recordStatus('ocr_document_changed_or_unavailable',{batchId});","{invalid.push(batchId);quarantinedCount++;continue batchLoop;}"),
         (
             "// A quiet index",
             "if(invalid.length)return recordStatus('import_error',{invalid,quarantinedCount,reason:'preflight'});\n    // A quiet index",

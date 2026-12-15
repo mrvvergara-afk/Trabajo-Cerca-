@@ -296,7 +296,7 @@ class Store:
                 "select key from observations where id=? and json_extract(evidence,'$.prior_delivery')=1 limit 1",
                 (k,),
             ).fetchone()
-            if r["historical"] and prior_batch:
+            if prior_batch:
                 self._move(k, "evidence", "prior receipt required", prior_batch["key"])
                 return
             if not x.get("verified_reference"):
@@ -306,9 +306,16 @@ class Store:
                     (x["town"],),
                 ):
                     prior = json.loads(other["item"])
-                    if prior["url"] != x["url"] and all(
-                        normalize(prior[a]) == normalize(x[a])
-                        for a in ("title", "employer")
+                    if (
+                        prior["url"] != x["url"]
+                        and normalize(prior["employer"]) == normalize(x["employer"])
+                        and (
+                            normalize(prior["title"]) == normalize(x["title"])
+                            or (
+                                x.get("body_hash")
+                                and prior.get("body_hash") == x["body_hash"]
+                            )
+                        )
                     ):
                         self._move(k, "evidence", "possible cross-portal duplicate", x)
                         return

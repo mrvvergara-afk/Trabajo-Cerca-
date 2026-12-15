@@ -161,12 +161,37 @@ export const link = (method: string, route: string) => async (ctx: any) => {
       !x.unit ||
       !x.evidence ||
       !/^([a-f0-9]{64})$/.test(x.origin_hash) ||
-      !/^https:\/\/www\.chiletrabajos\.cl\/trabajo\//.test(x.url)
+      !(
+        /^https:\/\/www\.chiletrabajos\.cl\/trabajo\//.test(x.url) ||
+        (/^https:\/\/cl\.computrabajo\.com\/ofertas-de-trabajo\/[^/?#]+-[A-F0-9]{32}$/.test(
+          x.url,
+        ) &&
+          x.url.slice(-32) === x.unit)
+      )
     )
       return error("review", 422);
+    let expires = x.deadline;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(expires)) {
+      const day = new Intl.DateTimeFormat("sv-SE", {
+        timeZone: "America/Santiago",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      });
+      const next = [3, 4]
+        .map((hour) => Date.parse(expires + "T0" + hour + ":00:00Z") + 86400000)
+        .find(
+          (t) =>
+            Number.isFinite(t) &&
+            day.format(t - 1) === expires &&
+            day.format(t) !== expires,
+        );
+      if (!next) return error("deadline", 422);
+      expires = new Date(next).toISOString();
+    }
     if (
-      !/T.*(Z|[+-]\d\d:\d\d)$/.test(x.deadline) ||
-      !(Date.parse(x.deadline) > Date.now())
+      !/T.*(Z|[+-]\d\d:\d\d)$/.test(expires) ||
+      !(Date.parse(expires) > Date.now())
     )
       return error("deadline", 422);
     const response = await directChatGPTImport(
@@ -187,7 +212,7 @@ export const link = (method: string, route: string) => async (ctx: any) => {
           },
         ],
       },
-      { id, fingerprint: fp, receipt: sha(id + fp), expiresAt: x.deadline },
+      { id, fingerprint: fp, receipt: sha(id + fp), expiresAt: expires },
     );
     const saved = await lookup();
     if (saved && saved.fingerprint === fp) return privateJSON(saved);

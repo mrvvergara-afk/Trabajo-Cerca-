@@ -197,16 +197,7 @@ def document(s, row, folder, historical=True):
     status, text = extract(200, data, row["kind"])
     if status == "ocr":
         status = "manual_review"
-    if text.strip():
-        out = folder.parent / "review"
-        if out.is_symlink():
-            raise ValueError("review directory")
-        out.mkdir(mode=0o700, exist_ok=True)
-        import os, tempfile
-
-        with tempfile.NamedTemporaryFile(mode="w", dir=out, delete=False) as review:
-            review.write(text)
-        os.replace(review.name, out / (token + ".txt"))
+    save_text(folder.parent, token, text)
     with s.tx():
         s.sql(
             "insert into document_reviews values(?,?,?,?)",
@@ -310,6 +301,19 @@ def poll(s, inbox):
         result["files"] += 1
         result["errors"] += errors
     return result
+
+
+def save_text(root, token, text):
+    if text.strip():
+        out = root / "review"
+        if out.is_symlink():
+            raise ValueError("review directory")
+        out.mkdir(mode=0o700, exist_ok=True)
+        import os, tempfile
+
+        with tempfile.NamedTemporaryFile(mode="w", dir=out, delete=False) as review:
+            review.write(text)
+        os.replace(review.name, out / (token + ".txt"))
 
 
 if __name__ == "__main__":

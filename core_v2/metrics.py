@@ -183,7 +183,18 @@ def snapshot(s, window="24h", history=False):
             ages.append(now - j["found"])
         if visible:
             latency.append(marks["visible"] - j["found"])
+        original = json.loads(j["item"])
+        try:
+            day_age = (
+                datetime.fromtimestamp(now, ZONE).date()
+                - datetime.fromisoformat(original["published"]).date()
+            ).days
+        except (KeyError, TypeError, ValueError):
+            day_age = None
         flags = dict(
+            dated=int(day_age is not None and day_age >= 0),
+            today=int(day_age == 0),
+            yesterday=int(day_age == 1),
             documents_read=int("document_read" in marks),
             ocr_pending=int(state == "ocr" and "document_read" not in marks),
             evidence_pending=int(state == "evidence"),
@@ -251,7 +262,14 @@ def snapshot(s, window="24h", history=False):
             sets[g][r["status"]].add(r["source"])
     for g, by in sets.items():
         target = totals if g == "all" else groups[g]
-        for key in ["registered", "attempted", "useful", "blocked"]:
+        for key in [
+            "registered",
+            "attempted",
+            "useful",
+            "blocked",
+            "failed",
+            "unproven",
+        ]:
             target[key] = len(by[key])
         target["coverage"] = ratio(target["useful"], target["registered"])
     measures = {}
@@ -301,10 +319,26 @@ def snapshot(s, window="24h", history=False):
             measures[name]["value"] = None
             for counters in groups.values():
                 counters.pop(name, None)
-    for key in ("registered", "attempted", "useful", "blocked", "coverage"):
+    for key in ("today", "yesterday"):
         put(
             key,
-            totals.get(key),
+            totals[key] if totals["dated"] else None,
+            "fecha original Chile en cohorte · " + key,
+            totals["dated"] or None,
+            "jobs.item.published",
+        )
+    for key in (
+        "registered",
+        "attempted",
+        "useful",
+        "blocked",
+        "failed",
+        "unproven",
+        "coverage",
+    ):
+        put(
+            key,
+            totals.get(key) if key=="registered" or totals["attempted"] else None,
             (
                 "leídas / registradas"
                 if key == "coverage"
@@ -430,7 +464,7 @@ def snapshot(s, window="24h", history=False):
         window=window,
         history=history,
         generated=now,
-        method="v2.1",
+        method="v2.2",
         status="CRITICAL" if critical or issues else "UNVERIFIED",
         critical=critical + issues,
         metrics=measures,

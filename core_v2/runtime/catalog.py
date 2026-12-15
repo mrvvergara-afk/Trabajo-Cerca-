@@ -54,13 +54,20 @@ def pages(s, capture):
             native = job_source_identity(url)
             if native:
                 row["identity"] = identity(dict(url=url))
+            # The public Computrabajo URL carries its own immutable offer ID.
+            match = re.fullmatch(
+                r"https://cl[.]computrabajo[.]com/ofertas-de-trabajo/[^/?]+-([A-F0-9]{32})",
+                url,
+            )
+            if match:
+                row["identity"] = identity(dict(url=url, unit=match[1]))
             if pid not in expected:
                 continue
             receipt = expected[pid]
             original = json.loads(receipt["item"])
             if (
                 not receipt["receipt"]
-                or not native
+                or not (native or match)
                 or native != job_source_identity(original["url"])
                 or row["identity"] != receipt["id"]
             ):
@@ -138,6 +145,8 @@ def receipt_map(engine, blob, receipt):
     }
     if engine == "CHATGPT":
         allowed.add("territory_reconciled")
+    else:
+        allowed.add("validation_rejected")
     out = {}
     for r in receipt["results"]:
         key = r["id"]
@@ -149,6 +158,8 @@ def receipt_map(engine, blob, receipt):
         public = next(iter(ids), None)
         if public and not re.fullmatch("[a-zA-Z0-9_-]{1,128}", public):
             raise ValueError("invalid id")
+        if r["status"] == "validation_rejected" and public:
+            raise ValueError("rejected receipt")
         if r["status"] in ("expired", "review_expired"):
             public = None
         out[key] = dict(

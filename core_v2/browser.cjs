@@ -47,6 +47,10 @@ const assert = require("node:assert/strict");
       }
       for (const key of [
         "unique",
+        "today",
+        "yesterday",
+        "failed",
+        "unproven",
         "received",
         "visible",
         "pending",

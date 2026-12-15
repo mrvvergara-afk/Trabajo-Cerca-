@@ -21,14 +21,24 @@ const read = (name) =>
 let count = 0,
   rejected = 0,
   invalid = 0,
-  valid = 0;
+  valid = 0,
+  retained = 0;
 for (const b of read("index.json").batches) {
   const { offers } = read(b.file);
   count += offers.length;
   if (!parse(offers)) {
     rejected++;
-    invalid += offers.filter((row) => !parse([row])).length;
+    const rest = offers.filter((row) => parse([row], false));
+    invalid += offers.length - rest.length;
+    if (rest.length) assert(parse(rest, false));
+    retained += rest.length;
   } else valid++;
 }
 assert(valid > 0 && invalid > 0);
-console.log({ count, rejected, invalid, valid });
+console.log({ count, rejected, invalid, valid, retained });
+if (process.argv[3]) {
+  const rows = JSON.parse(fs.readFileSync(process.argv[3]));
+  assert(rows.length);
+  for (const row of rows) assert(parse([row], false), row.id_fuente);
+  console.log("Individual primary offers accepted by parser", rows.length);
+}

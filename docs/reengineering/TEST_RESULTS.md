@@ -1,3 +1,7 @@
+## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
+
+Se verificaron ZIP original, SHA del archivo Docker, manifiesto, imagen AMD64 y los 11 archivos destinados al host. Se rechazaron alteraciones de commit, instalador e imagen. Compose validado sin levantar servicio. Las 12 consultas públicas de Chiletrabajos respondieron 200 y devolvieron 128 enlaces distintos numerados antes de filtrar. No se identificó un detalle nuevo elegible en el filtro territorial. No se acredita cobertura efectiva ni se repitieron pruebas de laboratorio.
+
 ## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
 
 94 regresiones aprobadas, prueba adicional del contrato de cambios. Se procesaron 14 PDF y dos fichas de Victoria. Restauración confirmada. El chequeo TypeScript global no pasa. El reporte corregido acredita dos preparaciones y cero eventos sent. Ver O3_EVIDENCE.json.

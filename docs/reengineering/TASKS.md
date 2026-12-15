@@ -1,3 +1,7 @@
+## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
+
+Instalar tras autorización. Acreditar emisores, respaldo externo y P26. Evaluación sin iniciar.
+
 ## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
 
 Validar límites físicos, entrega de productores y cortes privados. Pendientes 11 comunas sin ciclo integral y las dos semanas de observación diferenciadas por la migración.

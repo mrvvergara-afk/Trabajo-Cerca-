@@ -1,3 +1,7 @@
+## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
+
+Autorización AWS, DNS, custodia externa, permisos de emisores y BI, contrato completo del SDK para el enlace y autorización separada de AppDeploy.
+
 ## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
 
 Host aún no autorizado, DNS y alertas, emisores reales, token de Gemini, salida ChatGPT, recibos D, SDK completo, aprobaciones y telemetría privada. NO-GO para producción.

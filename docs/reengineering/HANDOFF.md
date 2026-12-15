@@ -1,3 +1,7 @@
+## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
+
+Seguir únicamente el procedimiento vigente. Sin servidor contratado, integración oficial ni T0.
+
 ## Orden 3 · [Estado vigente y procedimiento](ORDER3.md)
 
 Continuar desde bd3f6e1566cc17b85b3056adf6cd98a74b9dc4a1 y el cierre documental. Instalador offline, restauración y TLS locales verificados. Usar volumen nuevo de sombra. No reabrir auditoría ni recuperar v99.

@@ -33,7 +33,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "O3 host autorizado, conexión de productores y siete días de sombra. No activar publicación.",
+  "next": "Autorizar, crear e instalar Lightsail en sombra siguiendo PUESTA_EN_MARCHA.md. Mantener T0 vacío hasta acreditar entrada real.",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -94,5 +94,15 @@
       "Victoria"
     ],
     "tests": 94
+  },
+  "launch": {
+    "release": "2c5daeab8efb851b544a2491da0788734ee8edc0",
+    "launcher": "9ab000b788d9cf62bc0b22469693247ee6be6f67",
+    "procedure": "PUESTA_EN_MARCHA.md",
+    "stage": "awaiting_owner_authorization",
+    "aws_created": false,
+    "official_producers_verified": 0,
+    "p26_accepted": false,
+    "shadow_t0": null
   }
 }

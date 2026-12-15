@@ -29,7 +29,7 @@
         },
         {
           "from": "      const expired:Result[]=[];",
-          "to": "      // A malformed batch must not prevent the next approved batch from being considered.\n      // No receipt is created for a batch that did not pass identity preflight.\n      const ids=offers.map(x=>String(x?.id_fuente||''));\n      if(ids.some(id=>!id)||new Set(ids).size!==offers.length){invalidBatches.push(batchId);continue;}\n      const expired:Result[]=[];"
+          "to": "      // A malformed batch must not prevent the next approved batch from being considered.\n      // No receipt is created for a batch that did not pass identity preflight.\n      const ids=offers.map(x=>String(x?.id_fuente||''));\n      if(offers.some(x=>!x||typeof x!=='object'||typeof x.id_fuente!=='string'||!x.id_fuente.trim())||ids.some(id=>!id)||new Set(ids).size!==offers.length){invalidBatches.push(batchId);continue;}\n      const expired:Result[]=[];"
         },
         {
           "from": "      const output=current.length ?",
@@ -70,6 +70,30 @@
         {
           "from": "filter(x=>!['expired','review_expired'].includes(x.status)).length;",
           "to": "filter(x=>!['expired','review_expired','validation_rejected'].includes(x.status)).length;"
+        },
+        {
+          "from": "    for(const entry of batches as Array<Record<string,unknown>>){",
+          "to": "    batchLoop: for(const entry of batches as Array<Record<string,unknown>>){\n      if(!entry||typeof entry!=='object'){invalidBatches.push('malformed_index_entry');continue;}"
+        },
+        {
+          "from": "!relative.endsWith('/'+batchId+'.json'))return recordStatus('invalid_batch_reference',{batchId});",
+          "to": "!relative.endsWith('/'+batchId+'.json')){invalidBatches.push(batchId||'invalid_reference');continue;}"
+        },
+        {
+          "from": "if(!file)return recordStatus('batch_missing',{batchId});",
+          "to": "if(!file){invalidBatches.push(batchId);continue;}"
+        },
+        {
+          "from": "data.offers.length>15)return recordStatus('unapproved_batch',{batchId});",
+          "to": "data.offers.length>15){invalidBatches.push(batchId);continue;}"
+        },
+        {
+          "from": "          return recordStatus('invalid_ocr_authorization',{batchId});",
+          "to": "          {invalidBatches.push(batchId);continue batchLoop;}"
+        },
+        {
+          "from": "          return recordStatus('ocr_document_changed_or_unavailable',{batchId});",
+          "to": "          {invalidBatches.push(batchId);continue batchLoop;}"
         }
       ]
     },
@@ -134,6 +158,11 @@
       "count": 15,
       "result": "passed in local tsc and node using copied new pure functions; stubbed existing dependencies; tested before additional visibleHtml guard",
       "guard": "additional stripping of scripts in Indeed before control scan, full verification pending"
+    },
+    "D_flow_tests": {
+      "passed": 7,
+      "method": "executed patched official D source with explicit TypeScript type stripping, simulated SDK, fetch and importer, before adding six additional malformed-reference/OCR guards",
+      "status": "retest required for final version"
     }
   }
 }

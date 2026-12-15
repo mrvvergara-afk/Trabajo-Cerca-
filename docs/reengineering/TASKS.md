@@ -1,3 +1,9 @@
+## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
+
+Resolver originales retenidos y verificar el corte de catálogo al incorporar. Mantener el aislamiento.
+
+## Historial sin vigencia operativa
+
 ## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
 
 Pendiente comprobar originales en Ercilla, Los Sauces y Renaico, activar fuentes y productores autorizados, comprobar recibos oficiales, OCR restante y P26.

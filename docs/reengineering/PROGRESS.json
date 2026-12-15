@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "fccab778c8254fedbfa00e2b73c14c50f2a723c9",
+  "last_verified_code": "5c93f4c3f7095e098fb7e257dc2369dccfe2177b",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -33,7 +33,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "Autorizar, crear e instalar Lightsail en sombra siguiendo PUESTA_EN_MARCHA.md. Mantener T0 vacío hasta acreditar entrada real.",
+  "next": "Contrastar preselección con catálogo contemporáneo y recibos. Validar productores y P26 con autorización. AWS suspendido.",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -117,5 +117,17 @@
     "p26_accepted": false,
     "aws": "suspended",
     "tests": 98
+  },
+  "closure": {
+    "report": "CIERRE_FUNCIONAL.md",
+    "code": "5c93f4c3f7095e098fb7e257dc2369dccfe2177b",
+    "base": "435b1a2207f35418e2dee9fc6faf995941de63a5",
+    "catalog_mirror": "2026-12-15T06:35:55Z",
+    "portal_technical_expiry": 92,
+    "shortlist": 2,
+    "production_approved": false,
+    "p26_accepted": false,
+    "tests": 103,
+    "live_visibility": null
   }
 }

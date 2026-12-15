@@ -1,3 +1,9 @@
+## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
+
+Continuar desde 5c93f4c3f7095e098fb7e257dc2369dccfe2177b. AWS suspendido. Revalidar catálogo y recibos de la preselección antes de preparar la incorporación. No repetir publicaciones aisladas como si fueran oficiales.
+
+## Historial sin vigencia operativa
+
 ## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
 
 Código fccab778c8254fedbfa00e2b73c14c50f2a723c9. Prioridad funcional, AWS suspendido. Sin migración ni inicio de sombra. Ver FIELD.json y la evidencia de la cohorte local.

@@ -1,0 +1,2026 @@
+{
+  "scope": "isolated",
+  "catalog_generated": "2026-12-15T06:35:55+00:00",
+  "catalog_sha256": "be42d2e4498330d10da5ef6bd0e9237cec10c3f06cf99c43cbf4c40eaec42afb",
+  "catalog_rows": 238,
+  "batch_rows": 115,
+  "checks": [
+    {
+      "identity": "df74ab2f5732cf0fed795ffe5ea08fd08659b9cf217146cf818dca32e5ff28e9",
+      "checked": 1797302631.6705709,
+      "sha256": "22607aeb8cb7a0e3e415d94449095781fbf02b8c165639a862624ac4de2c558a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 0,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "680cfb2fd2f1138a83e0e3d298a5197f2d0a6e05e429a775cc18e128c1415103",
+      "checked": 1797302633.5942407,
+      "sha256": "5da0bac53383f608e247ea0ed50b254c43fcacea31fc894facd1b98c4fc7b2da",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 1,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "d92191803e687b388fa1327d98a46a6419f2b68e1ebcb9933b871278bca78f66",
+      "checked": 1797302593.7097945,
+      "sha256": "ba86176237160b3735ffc8a38d433e8a60e0e412a7b12c6c0cca837e2a13d521",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 2,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "df7d35c8e22df78a506f85f61ab5df6999f22e655d95abe8c691000ca7deccbd",
+      "checked": 1797302562.0445576,
+      "sha256": "97d3e9caaab4e532cfe4595ecf2621885f8e5bf6b5110cbbb08b914ffebe689e",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 3,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "266aa5886067fbbc1a3a39fe432fc5bbf561abc90e4b8a322215ac17df6ce012"
+        }
+      ]
+    },
+    {
+      "identity": "db3a6824a4f4d3aeceff34253de5ad864132bf4fef0d2bcc6a9a8f2240e8a2bf",
+      "checked": 1797302659.6215224,
+      "sha256": "7baf723e2027cc8dabd6dd6c65cfb2f3437d72566bbeec31c55356e36e1e464a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 4,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "41ba76f2bbbb4ab0bdfcf01ee4194281723ccab06774348d980cd0bf6c69376c",
+      "checked": 1797302639.5999453,
+      "sha256": "b628a2eb9e29da72af291533a9a14df47c716a0aeb8d8c2d2b03e9d41a0f961e",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 5,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "74a9f136fa3fdc08af5521dc0377b328152c633cc70fecd463a1d6026bcb1be9",
+      "checked": 1797302657.610132,
+      "sha256": "d6b7780fe6d48c7e511bb7b29e3f8d821de6a31943ba6a44b315590d9a9d7f3b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 6,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "a4589043c85fbf232add47778f59eee0c6cc7e7c526d2aa3080456a7a4f6f8fd",
+      "checked": 1797302603.5682106,
+      "sha256": "c5f10015b2795121a6daf4619682f3464edef2e9c02231ee706d6b070a22c016",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 7,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "a4aab3f1f08004e907d2357fafe74cab56359bcb32e23f52e7eb1d3a9c0a2ad3"
+        }
+      ]
+    },
+    {
+      "identity": "820bf2ee85488e3da7e605d8b5172d43b58f7ef019cc0facc01318b2c5d87c51",
+      "checked": 1797302635.7017076,
+      "sha256": "cbe8a88e89fbddaaf70ae3fd8867eca1d7667658bc7710db7ac7e269794fa1a6",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "e533afb4a6caf209afa64331d8fa6affc55b2449c7aada3e9965fe53fd65c9fc"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "d1896595d2d77702a2ca752a423ed366227e6a1098add4c5aa569508f4b42e5f"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 8,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "1e239d81b74c47d81ebd9911fc759741cc4a609abd84d0476c4e9ef743c46e10",
+      "checked": 1797302709.7165878,
+      "sha256": "d1a1f36abd2be45b9011075efd70411ae575e537af2dad19da1269575edae66f",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 9,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "5ffcec1e2c4050160c3fe60c67218976f75d1a0c0dacf976238360ab89451d50",
+      "checked": 1797302563.5912402,
+      "sha256": "ce023cb8572f57d3a91c86a042c9fe90985e69c29c139b3b44b380980760618b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 10,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "038ec2731076bebc5d0714dea870a7bef30bb182c198d9bf05753fe4e68227f5",
+      "checked": 1797302711.6145616,
+      "sha256": "70c150b711d11fc2b77a26bccc7da2cd339a99d0c7776933c0d6629a81804b03",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "efb4c1413543c5f7f39880f05191115fe427526e4653c6058bb4ee0b2e88ef5e"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "fa05465017933ce2cc0ebeecd9d4805af933a5cfac9dfc4e1ad9e222f6201299"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "fa1ccebcd59688fdf7962e8f670312d349c1904eff312aaa5e6f58433bfb3d48"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 11,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "47c9b7d1d05f71e02f511bd00b5b25db2088fa5b4c612e0a91871ab8855f3785",
+      "checked": 1797302605.6687639,
+      "sha256": "0a831697973336d775f3cff8bfb380951f13fc10c49edef09e14e9519588ae2d",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 12,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "2f70118fb5a0c997c9d66f6b393818d97399d7dc477bfcb0d5373bc190466e01",
+      "checked": 1797302565.583901,
+      "sha256": "5da5d7bfad8fab274cc6206b60b0a41deaba3e99cb7e75dab48933deea82baee",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 13,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6e9fe15231ede4e3e294b779ee2438be4cc3a3292b3da55b4bf9c24dd9eae435",
+      "checked": 1797302677.711252,
+      "sha256": "86b411212e9595db8e75f48f6b0f3caaa726877febc2036e00653e0ba7b6956a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 14,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "2df48bc3f2e406edab7efd643d4feb507ad289c37cf15e4e5435c46d989c1f07",
+      "checked": 1797302607.5976264,
+      "sha256": "8ed85c3622e8799df8544414741dd495dc5f73312ea8fdc9dde9c63df73e5d17",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 15,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "2668a92e73843f3af7b248921486e77fea633ef997b95f99c7f0ac5bcbe77620",
+      "checked": 1797302609.6000104,
+      "sha256": "d318b44f5a11a9c468cf690992ac59c5521d9332f0db6fe6bfcc42a5e8f3e55c",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 16,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "4e171838aaa423edf37a0af26a049b5c5cf7f112c856f759a4256a41ca02d93b",
+      "checked": 1797302581.5646245,
+      "sha256": "13efe51c429bfacd6011581e80c3933097644b12caf3007980a552e28c0c70e1",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 17,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "8004c661012f6e8e0521465300a6eebe98aebe7280294994f2be2de2214efa3e",
+      "checked": 1797302725.605694,
+      "sha256": "77e3abbebc763320ec9cb690859f83b9f7d652cf9191fa150961cbe756261035",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "57a297ea12b6ed451c2d97031b811075c1116f41f1a023359bf8e46406c49fa7"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bdd642e9d152b0a490873a96ff611c9a944d97fe47b88059fb71cbc8cfdb0fbc"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 18,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6b9f6a3a3a3888cbb634ac5d84e7ff0537aa91fad83d24749bdc57c83eaae74b",
+      "checked": 1797302641.6997323,
+      "sha256": "fd1bce5fcf21909f3be463cd6bab35b753a59f135f6e0209f74d364ba25d4e4e",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 19,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "9df59c3d4c39c130062ef9655dac0f0c4179a19c69f40b8db0c0d0ff2c0cc11b"
+        }
+      ]
+    },
+    {
+      "identity": "9762bc65bb1de388e18a6e6a225108f8f3064e600bced2a48836ad8d846c5583",
+      "checked": 1797302663.604505,
+      "sha256": "b6bbd2d2d44cf65fef83a610adb905e9acb496bf5efa87f6a83f6d7ea2c8cce5",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "3c445871fb5ff4145c056bb9ad4b9a8e43beed3282b50c4308079ced7e4d2168"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "4543fdcbeb9b76a85eed90f8dccced56e0519905dbd88cc3a224bb25eb10e5a2"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 20,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "3fab471397253eeb6205828b82b281a88725a482c51ea79943fb8799040a6934",
+      "checked": 1797302627.6125748,
+      "sha256": "1f949f077f571dd9337d7db1970383eb343db966808ebe221a3cb7ab1b052933",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 21,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "ddcbaa30a22de3911579f462371fa02c555c64276121a2a04e82b8a506bcdc2a",
+      "checked": 1797302683.6277258,
+      "sha256": "4385a0d79ea18789d62ec408d747fdf61f68964f159ff27d34dab8b263a7836b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 22,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "5defc92d11f38e34facc727521e1d9b596052c3a5e3ba1375fab31609f1edc3a"
+        }
+      ]
+    },
+    {
+      "identity": "ce73bcf5973d1fc7b1c66f87250f2004b867a60743edcc6bcd86499ab599894c",
+      "checked": 1797302583.5679972,
+      "sha256": "0c57b52df89e8d7aeb3128b05074d8e105278fa9b3380ac98ce48f0c3f02ea15",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 23,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "f68c8934e0cf191f240789d04e207e918db246e8c6dbe9ab3633eb67563f82ae",
+      "checked": 1797302643.6719742,
+      "sha256": "636b5982f440eea64d20a157ee2d8214d4f43eda1142c3f299253fc9cdad4449",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 24,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "49f65dc5d4333e3ed1ba4c9bbea03134a985509541efa8a4955542d50dea45f0"
+        }
+      ]
+    },
+    {
+      "identity": "3798d1e38dffd4a518d2735f90c8e5d08660f85fd4f8588640892078b46d1bee",
+      "checked": 1797302572.0147603,
+      "sha256": "25474e2b7094bda75674a00f7d4d2462bdee980a6e9cb182d10eea73224ffaeb",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 25,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6efc800c8a654352ee06dd3177fd4569dc89407765f2879004413aa1c0e50822",
+      "checked": 1797302727.6514251,
+      "sha256": "085858418f6bee50c86fd24b8d2984d31a012ac058cdbaead6575f582db27eed",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "7b4fb103306dc787c286e7e778188b025aa4388a1c4414730916fa8cd30336c2"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "5ab7e16024a29662acb2166fdf22354c4a3e92d083a422d9fd57b3839b05f893"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 26,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "e1be6f7efc926e3b762afeb3263302d7b4efe1f3fca05007bb4ff86754dd5764",
+      "checked": 1797302731.6144679,
+      "sha256": "87cf2947167926f298b215d300fa033cfa7d5faf76abab24e13e8871c89129ed",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 27,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "26ddb30409e67a95a7151109bcb01f3c8e13883409552e609a96b8fdebf08c71",
+      "checked": 1797302685.7003376,
+      "sha256": "1e2591c44f88be6cbad223cf84e1de3b4bcfef6efa4233b94d476207019ce762",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 28,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "b16781f85251cf7a5bab973eb0927776b89a75f8def28c649ae65e01b3db5e28"
+        }
+      ]
+    },
+    {
+      "identity": "798799569037a0b91a637600c66de337e26ed4502722e85f6c794d789b9dd9e4",
+      "checked": 1797302717.5791125,
+      "sha256": "caa9abb7ef13cf8238a10f9af6ed95453aed014727d01ffd0401a8c3c32db2a7",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 29,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "950eb2dca3cc6ff717cb287a822a40deb16514cbf91eaf6c81b9dde679b3764c",
+      "checked": 1797302587.5895245,
+      "sha256": "68f1bb0bf92a839970c396cc59bda20f28fef44178aa2a54b3b73290873523a3",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 30,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "86a92e354f37dde1a9c77ca518b590b80af20e07336f2abc84dbbc402fe34660",
+      "checked": 1797302687.7076912,
+      "sha256": "a47b49a62a4afe866bf96e77040a4981749698fd0892c9c37dc00832c70d7f2a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 31,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "06024be3089840dc57375f951f67e195b31c37b7e819c63a15dcba31e894aa50"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "30f1bada5c16158b8f7ba5c8f0b53a4e49c300fc3bad42d6521378278b0d62f0"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c393fd8dc1b914b0a6d7b77ccfc8a0bb30d22645052bd70b87c7afebf6c2a317"
+        }
+      ]
+    },
+    {
+      "identity": "84fdff3c730fae9115fbcf64943ce4a961a91a5c3b73bb753a691e4b6bb62bfe",
+      "checked": 1797302689.755043,
+      "sha256": "088d95833df0a44926335ec40e640aad790b82b21f8136e68494edd09896ee68",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 32,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "d06074cc1e1fef695019c1bfe724f98a79bc8d7965845f3a5573d4b53ff3c8a7"
+        }
+      ]
+    },
+    {
+      "identity": "1e91ccd36cbe2de22931a5120b42d7d2337869235504ca97c9d283005a21ff84",
+      "checked": 1797302741.601291,
+      "sha256": "3a792ba577542c95d6878dce737b06fa5d846d5a8e179e471bb33e4d3e3ca38e",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 33,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "e7152ab0aac2e5ab895c9e735c33143de85acb0c8900cb28d45734ce6d42977c",
+      "checked": 1797302589.5645027,
+      "sha256": "033f77fdc81fb53c4db426b098a2df29b4eb05780a544428af2b590e97951d81",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 34,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "2eecac45827ede372449b7bd78a82139db639d810ebce98caef91e5d1a2fe422"
+        }
+      ]
+    },
+    {
+      "identity": "3a394b01ebb2ced73ee1bc1e058236a8f73cc1f7ce83322d28b4b546ffc8f51e",
+      "checked": 1797302667.6926937,
+      "sha256": "e3601a00456bed4b7b223506a76bb1bac040d87287e893b547ef449f86340b50",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 35,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "7f8171eb79b9485d73adbca8b4e307b32e41c7ea77ceefc9ffb38d997328513c",
+      "checked": 1797302597.579137,
+      "sha256": "c6b330ca1449b4fe3eb9b2da698039103cbc6d3cf30d09c5fde2a47b5c051636",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 36,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "227e4918add1d7964e1745439f5cf44f3e3aba15de6f570942d418510b022b9d"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "30f1bada5c16158b8f7ba5c8f0b53a4e49c300fc3bad42d6521378278b0d62f0"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c393fd8dc1b914b0a6d7b77ccfc8a0bb30d22645052bd70b87c7afebf6c2a317"
+        }
+      ]
+    },
+    {
+      "identity": "807615a9e26411a759f1817b21237fbbc908c6b321f660eb396974ee58946f2d",
+      "checked": 1797302629.639385,
+      "sha256": "a6a6fbebe7da243cc4f0ab1381bf22ddcd7611d7dd4360bc87a3a4ddbce4c5ad",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 37,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "9eb96d50a50f35ac9dc12ddbb4c310d401e193a0fa4a0c67b9dcf9508359a09a",
+      "checked": 1797302691.6309297,
+      "sha256": "ac9cb09bcf4e43627b42ff2cd7899290e7163ac73fce223ac2bcb23a0ac9f2bb",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 38,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "227e4918add1d7964e1745439f5cf44f3e3aba15de6f570942d418510b022b9d"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "06024be3089840dc57375f951f67e195b31c37b7e819c63a15dcba31e894aa50"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c393fd8dc1b914b0a6d7b77ccfc8a0bb30d22645052bd70b87c7afebf6c2a317"
+        }
+      ]
+    },
+    {
+      "identity": "ca665dc0b22cd828ce1eb3f6fd6e23067dc45001dc7f4743cf62a42c70f0f7be",
+      "checked": 1797302705.7208614,
+      "sha256": "2466cb27e6389c3e28b3754129515d642eb20b4762e3b29cd4fde3624bd6d31b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 39,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "813cdf303040d6ecfe9bf4f497c0ad545643f8f770c94610335e44cad219ee0f",
+      "checked": 1797302693.6295285,
+      "sha256": "f192ab297ee44e253b16da52adbdc4f1e9dc49664e37f54be3f70d28dfec9187",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 40,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "ca30de1c42bd3e0fdbeb7fb612cbf42e8e757b6948b7a51a67827df28b65107b"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "d41be9ad11f483bd49cf05e5624e93b769de2b603a77185630c6427f8cc5cb3c"
+        }
+      ]
+    },
+    {
+      "identity": "fad6206b57ec2a6c30e67aa8bc32cd47dd2bfeb1ebf7220384ae88c110a626f9",
+      "checked": 1797302695.6184638,
+      "sha256": "c218c4ec20be85aaee405ecc5eb0c1e0d8745ad955e14165635e4efafbc231ab",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 41,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "d06074cc1e1fef695019c1bfe724f98a79bc8d7965845f3a5573d4b53ff3c8a7"
+        }
+      ]
+    },
+    {
+      "identity": "773ed243811d6cbb2d1d6c512845a8764b1e8195b43272f56935a4dc4fea2101",
+      "checked": 1797302697.7239532,
+      "sha256": "b63bba01fa59df799689d082d53aaa8f95f773f7937ee58eb97c5e861cad58e6",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "exact",
+          "territory_review": false,
+          "reference": "312cd088a1ae22da7b0870e2200a253daf0ae4e0a62f2e97db55ea80d7f719ce"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "exact",
+          "territory_review": false,
+          "reference": "d746930981541c6939fcef0f635442701b63fc1885f44cec86a0a16f299ccbae"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 42,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "c7341212d6a9a2098f45ca4ce5e5207ea92c906b308a024b6e1af5cf42b093b9",
+      "checked": 1797302599.5601597,
+      "sha256": "f8547cdf9ea55cdb415da979e5540ba4d8009cd7043eddd3e0a5ebc3f8fe6bba",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 43,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "227e4918add1d7964e1745439f5cf44f3e3aba15de6f570942d418510b022b9d"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "06024be3089840dc57375f951f67e195b31c37b7e819c63a15dcba31e894aa50"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "30f1bada5c16158b8f7ba5c8f0b53a4e49c300fc3bad42d6521378278b0d62f0"
+        }
+      ]
+    },
+    {
+      "identity": "7ea55c42476da6f2ba3799b9a2e66c02570c1e06b4a80fd4afe2f6ef23105bfc",
+      "checked": 1797302619.6928978,
+      "sha256": "6c8109e338430cc93283938a3710f48a8c7d35c7a9f65d7dae42f72cfe009322",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 44,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6b0524f359c66b46445d03de1f19c2f5c872a6873a881b12e686c6954042a7f8",
+      "checked": 1797302573.6493366,
+      "sha256": "134c6d1ed05c95deed2bc0580aada6f84bfda23d6464790770a508fda8410d63",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 45,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "772b814564dc952353b817a0863a75910dfa47c8ce907e9cc67466acf07eca1a"
+        }
+      ]
+    },
+    {
+      "identity": "d57d66c33fafc09c37bee1f566efd8f1c53ce44785b57cdd4eff1e41763b7e93",
+      "checked": 1797302575.5779514,
+      "sha256": "d449032fc7b938a4e304f215ecc42747ed1f3ab45069383bbccc58bfc8bbd08a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 46,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "4e63e9072c9bf970e2c43c89b0392190aa8bfc79399f936fb6917c0cad5be726",
+      "checked": 1797302653.5859258,
+      "sha256": "ef505307cab8d9e30c4581a084f03dd1a6f8948e23ba0ff82941c8979510a599",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 47,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "0862109977347df73bc65b67649e5f056a790ea7645f41801f5f68018c72f017",
+      "checked": 1797302669.5891466,
+      "sha256": "55bd00be065ebb214f62297e7438b40392fbca54e07f1a2ad9c96767ce91b536",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 48,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "42cd2070f633910ced4c09250db138fa53f7e20fd420c4c31b4029dca1e3c78c",
+      "checked": 1797302673.5872855,
+      "sha256": "63db5b9858742f5756f4c9b5fc4a8c9e7167caf55f16ae116db71eeb6aaef522",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 49,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "cbcd9698d03ac23ae2df4dba640a87323aedf673e11d5d0b84947f06a1ccdd29",
+      "checked": 1797302721.6488,
+      "sha256": "7ac6e03ede20f688c46e487b956302bfdd0b264788949d42a179aaf208e636fc",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 50,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "f55d7b18f13df77892215dd4b5867552a88b036ab3f0f4a329f28c39f7e9142a",
+      "checked": 1797302577.6726656,
+      "sha256": "988ccc77e95dcd5922103b958b9662ba087b689e6ebeeef55c83fcfbfc9a606c",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 51,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "a11f56515f6f3724e59a6d1e17302f7caf527cb8dfe1238008a95797185fd8ec",
+      "checked": 1797302681.6225817,
+      "sha256": "cda8e82bfc176b847f045d3ba26ba51d41f4e4c8230d807c6e8c7261279ead06",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 52,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "649102bfc25fe0a99b06a777fbc1f73b0e89564fe103384d33d294199ea18bf0",
+      "checked": 1797302665.6016579,
+      "sha256": "ca3dcfacf534399417c151f53d2537e3703baf44140ea78698f0faad9b578111",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 53,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "46d6fde429d027f0fe5b69a75b29a6a6023a6416fa27ec19208714386773f9f1",
+      "checked": 1797302579.5737789,
+      "sha256": "0a06e09f2090cb077d98b88480a14f5e0d868a0dda0cb3957e81a3c7590fe940",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 54,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "1b4e9fd692543ad5e841901b71519a1372019ec0ce19429e8a1318f4df1ce537",
+      "checked": 1797302729.7037401,
+      "sha256": "b88bae81e4d968c3b3f070036b108df76a974ce4f77f27856cab039b23936c1b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 55,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "9f37b01c067eef3f014462db4f8e02f2859656fb234fa02e200af3aa4aaae934",
+      "checked": 1797302656.2734187,
+      "sha256": "cdacfa02718730dc05b57cb4372c899bb1992db1aa69dc307d96d80e1cbbed60",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 56,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "77bb79d47147bda5a96d825dfd49fcbee989d2ac76577c535ec229e128b51e71",
+      "checked": 1797302733.6270945,
+      "sha256": "03a0ae91d5cc6459daf6b70ec874fe75506975e1035f0ddfb07d76e893741d00",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 57,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "373ef5bc38732c9f1f5486c7c4e42784f8bdf535007492c1c60de6b59d8f7f1e",
+      "checked": 1797302743.5923312,
+      "sha256": "46662714a5c5e134ee0756dd0d8be4bb7ff83eff8fc883da4e09add2bb38a3e2",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 58,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "69fc8459dc8f9e8d56e74e4978e478b482c6ebe184965edddf2948dc22615d99",
+      "checked": 1797302707.6313682,
+      "sha256": "b91379af1d8af0cd3386fed2a52e4f7626c92bd49095c4649afee8b054536fa4",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 59,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "5e68d8e648117a423785d76d46556c94469e7fe12eade6a8f479346fe6a7a801",
+      "checked": 1797302671.715438,
+      "sha256": "dfabeec02a2d514e9c687f8cc4ee80e97ddb16e8e5eafab9a13546e5d933fe34",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 60,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "6d344e2afcdf5d5898942ccf3099ee2817ceb676e89c88c071bcca5586b6465a"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c8d8f2e29fb181ffb8e4d234ede6633fb9529c69b8ef280605002e44764be39c"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "506b63d9bd8dda24f43959945504e2269792f9f7cada9caf977fa7b99355a6fe"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bbfe62b956805288c96e1d94b6899589274bb5c71fb698abe831d2c0f128bea4"
+        }
+      ]
+    },
+    {
+      "identity": "54603dbcb13e863437c32c3d9d38929d25ae7eb3e9bf7313e96115aca6ee3a87",
+      "checked": 1797302601.6367404,
+      "sha256": "789dbf9646896bfc4a3a01236eb3a6b17501087fcdc33bc92bb0fc3d7b180279",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 61,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "68fec0473e988a1ef1c13c4f9b9a15cc67de203de8be796ce82ae4fd7b158e64"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c8d8f2e29fb181ffb8e4d234ede6633fb9529c69b8ef280605002e44764be39c"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "506b63d9bd8dda24f43959945504e2269792f9f7cada9caf977fa7b99355a6fe"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bbfe62b956805288c96e1d94b6899589274bb5c71fb698abe831d2c0f128bea4"
+        }
+      ]
+    },
+    {
+      "identity": "87f293e074a6b2880a65b93cd75e53e81267839d73be2266c1c625d22d8a3eaf",
+      "checked": 1797302615.6070862,
+      "sha256": "5496f7f3fb27987d3128e82895a1b1fc29ac9632181460220416e43a91ba22d3",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 62,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "68fec0473e988a1ef1c13c4f9b9a15cc67de203de8be796ce82ae4fd7b158e64"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "6d344e2afcdf5d5898942ccf3099ee2817ceb676e89c88c071bcca5586b6465a"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "506b63d9bd8dda24f43959945504e2269792f9f7cada9caf977fa7b99355a6fe"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bbfe62b956805288c96e1d94b6899589274bb5c71fb698abe831d2c0f128bea4"
+        }
+      ]
+    },
+    {
+      "identity": "4e08b7fcbb7eede2237f63325ebe4d3345540f82c460fea55301c88667440344",
+      "checked": 1797302595.5612302,
+      "sha256": "d684e0b4b6f8a75d9ca5b1016a4152b5db46f044d508fdcc77b59a6cbb920ad4",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 63,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "68fec0473e988a1ef1c13c4f9b9a15cc67de203de8be796ce82ae4fd7b158e64"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "6d344e2afcdf5d5898942ccf3099ee2817ceb676e89c88c071bcca5586b6465a"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c8d8f2e29fb181ffb8e4d234ede6633fb9529c69b8ef280605002e44764be39c"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bbfe62b956805288c96e1d94b6899589274bb5c71fb698abe831d2c0f128bea4"
+        }
+      ]
+    },
+    {
+      "identity": "964552d10ef6b0af031bfcd4574a95ca71cc2a7017d409bb0862b7c1e4e6f3fb",
+      "checked": 1797302661.647882,
+      "sha256": "44069bcd7094e989fad4f808ee4bceacfd5d1b3fe172ca8426812809713dc45c",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 64,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "68fec0473e988a1ef1c13c4f9b9a15cc67de203de8be796ce82ae4fd7b158e64"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "6d344e2afcdf5d5898942ccf3099ee2817ceb676e89c88c071bcca5586b6465a"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c8d8f2e29fb181ffb8e4d234ede6633fb9529c69b8ef280605002e44764be39c"
+        },
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "506b63d9bd8dda24f43959945504e2269792f9f7cada9caf977fa7b99355a6fe"
+        }
+      ]
+    },
+    {
+      "identity": "f27aea86ac81bdabd0e392173da36dae766e2521c713797e957eb6d347f03884",
+      "checked": 1797302569.6428838,
+      "sha256": "674246041a580ab874c7ccad18534832b07422ec4627dd53b28eb1db4a078186",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 65,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "fd66cabbbd474a99329d74289787c19c9608d29d91251c9a087faa3c91ee2126",
+      "checked": 1797302651.5993264,
+      "sha256": "775ccffccf4bc40eb2f4ccb4d4c1cee78bbd0d4776e1d865a24975bb1c2f9fa6",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 66,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "6bdea40ac8424f8b4d04558a8e59cc746185e0c159c091e47a1b3330abda4f73"
+        }
+      ]
+    },
+    {
+      "identity": "96b2cd01383f25f6399543e6606182d82f780931d6035eadcf7e22bea384c587",
+      "checked": 1797302719.5831637,
+      "sha256": "9a86b7e4fa502f14b465a0531ce937e7e6155376d88bbcf9e3b8f31c6acbc1a6",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 67,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6d5c56fba09367dc668f54426aec80ec01bc7c8eeae5c3d887a84b8af7c5bc37",
+      "checked": 1797302699.7179527,
+      "sha256": "c9232932c73c1eb17e67d69ca0246eda5cf737f2d4bdacc159e2733f3137feda",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 68,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "12b8c0944c94778c6c9884cafe1f8a143f12c6daf2f4e4a19a9dc1e97df882c3"
+        }
+      ]
+    },
+    {
+      "identity": "81815f2ea2d85407a5ffc477e6416ddcd918480c09d5d27547a296c86aec9703",
+      "checked": 1797302591.6200726,
+      "sha256": "4fdd3be25d18d4a67acae5437cb61da5a0e126c20ed510c83bd300eca53c2f5b",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 69,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "926b4b12eec58d05ee9e0784fff8957d1edac6347da3ca42d1d4f88b2e9df40a",
+      "checked": 1797302701.6472652,
+      "sha256": "4db4e06f2117b7242926df8f230bbfd6c7be8aa790f58ad542866d08c9859a54",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 70,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "c82332fe580332019afc38ca20d5e388102aa7a1442e9d9837bd51eeef0fd6de"
+        }
+      ]
+    },
+    {
+      "identity": "b42b2630f86d64bd3ca7ea4ddb49db0fa3e1094a299812372851a971eb8d90b1",
+      "checked": 1797302735.590184,
+      "sha256": "e490aefaee01a32676cd736e34773f6494cb3fced9e56414c2252688abecaaf2",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 71,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "74830fe1d8c4dd638980ac9a599e33a3c3fa7f2dd5620741f479a1c7e268eb26",
+      "checked": 1797302617.6028557,
+      "sha256": "724680a2b32724dc42b529da66dbbbee2f3da34d84707a857a0a8beedb4c29da",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 72,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "0d4520308a10c727a0059d064b74bcd4e327c1c82f58acfd6b25aff006e4f3f1",
+      "checked": 1797302611.5901597,
+      "sha256": "df516c6591ef231e1321c8118eada28219db7f4ed7825bf63f1fb0ce88133699",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 73,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "73b3d0fa89e59987c46d44baf4b9548c8f75c03eb982501fcf87a7f8eede906a",
+      "checked": 1797302645.6334696,
+      "sha256": "ed20efbc904d12d2bdb2b38a8ffd4190ebf6b485abace68dfa0bef0ca6115a54",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 74,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "af37a2e6dfb5c301bc0402bb93b09d4ffd9275a12d95bf4b6130a820196a0359"
+        }
+      ]
+    },
+    {
+      "identity": "a138547587f0d560f875d9427fe96464e7bbd2e60d1f223a88ee3ba1c642fb4f",
+      "checked": 1797302625.6012588,
+      "sha256": "e429c4487e5e715014546e42b84b9af186474ab55a627c9a08e128827b65fef9",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 75,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "895b57228a87762d4c6ceea67d017d54e7289d9e1d85d1b89ffba10c1a775670"
+        }
+      ]
+    },
+    {
+      "identity": "f4a6146b110e34d6724112088b14666b8e7232a933c5d4d4c30488f2d868c6d7",
+      "checked": 1797302679.5965204,
+      "sha256": "8ac73481f097ee4393ced66fb3919e537143a2f24b71c3f5d52cfd648808d170",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 76,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "8e97dc6cc8f28719a77ccd17bfd16f9e4cd73de87d17be313189762de889ed8c",
+      "checked": 1797302647.6570227,
+      "sha256": "a738929c11b0a58649ae1dad9ae7efeb0541fe80dd6be96eeab5c05280194dc2",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 77,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "15fb47d9f846707376d85d72e0329c2c7decde975b36481215135a08cb3ad595"
+        }
+      ]
+    },
+    {
+      "identity": "2d945a41a8ead9a3f5db624331886c317167731ad5f57b278effb368d02ccaa6",
+      "checked": 1797345036.0501585,
+      "sha256": "63b7e3fb48ff26727254360f918377bf37b7b2967132fbc276d5f369cbb75fc6",
+      "portal_60": false,
+      "portal_active": true,
+      "holds": [],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": true,
+      "index": 78,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "6bfcbbf68c57ca13f20f41886b116c437a9c54954cb47aa801a69743ea01ba7a",
+      "checked": 1797302621.7007074,
+      "sha256": "732a3e2cd88cfc439c07ddcf4c3076f0ac9c0033d2c426b860faa3e40c82d060",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 79,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "454d8cdeb9b1b44b1dd074fd52fe2aa74db0e171bf542dd7515761846eb68cd9",
+      "checked": 1797345038.0011964,
+      "sha256": "c0844c8ad3ee76a86be2789d66308cd6e26b36154118234f788ea640ce96c6fd",
+      "portal_60": false,
+      "portal_active": true,
+      "holds": [],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": true,
+      "index": 80,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "fa326ebfa9e0dea6157eaa5a050d08058f142b860c3bf6ed2912f363c5a6e462",
+      "checked": 1797302723.66295,
+      "sha256": "c3762f1847ab1f05960c9cd96be9b3abcc37444c1527411b0d83aa229b859a35",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 81,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "bfbe67b8b7ad8739a4312b923b4f871616459e73225bdeb3aa75bb67a534d25f",
+      "checked": 1797302568.3052065,
+      "sha256": "328c2f584cc64636a839c54065deecb79f424dfd4c06870d874fb987e598fbf1",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 82,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "3f154e7c30b4c6e8f53403823ce6ec7b8ad3a5610707c714dc780c12cd800d41",
+      "checked": 1797302623.9039693,
+      "sha256": "f20ca37d7f89723727847e24de5922d4e800a3a2f48530d8cad343dbb0e20a65",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 83,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "dfff24769b1b892eb215c5ac7b227a1ec55be2004c70f18edd0b787acc46c04d"
+        }
+      ]
+    },
+    {
+      "identity": "58eccdcab75368dbd097c7d2b6bce9011f467898076d1cba7951139c7de90b07",
+      "checked": 1797302585.7053077,
+      "sha256": "7e011ee104841b7bea173e4586018cafde5756d216b7bee70ffbfeb01a84a592",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 84,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "821c1b8a5eee414642006f599d73bf35acf422f50087a45bca5d5587f04bae80"
+        }
+      ]
+    },
+    {
+      "identity": "297f4c1534c2ea85575e592909d5918bd7aa29c0e93d3aaae87e98768a64c6bb",
+      "checked": 1797302675.6148856,
+      "sha256": "f8c0a53da5bc86065172c277cf779e173302f9a12ff86096cf97f85906cc300a",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 85,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "bf6851affc08517fff77b736c1b9c4504a14e7207b73d44eaf8a5d1c1326ae0a"
+        }
+      ]
+    },
+    {
+      "identity": "4e3e19552949dc3f313d2771daab05ddb667ce1de0c6d889c4cf60622a0b8a68",
+      "checked": 1797302637.5983503,
+      "sha256": "904fddc2373a71ad04794adf36612673b2f5e95d2f6271d34e71cfad44f2fc0e",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 86,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "e0ff603725f3c079c69c2248005f2ad77da09e35655150510329bd19def00ccc",
+      "checked": 1797302737.6234012,
+      "sha256": "e6ce892855069acb54fd7f4447511e2135cdb231ea2d1efcf3491672d049b1fa",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 87,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "340fcdaaf07c1fb0bc10061580d57fc8bd7a681f65211d09040296c0a56c5097"
+        }
+      ]
+    },
+    {
+      "identity": "1c05d25659de5215e4f9bde1bfd6b0717c89bae79ad3085cc88c9b261f2ea84c",
+      "checked": 1797302713.6276906,
+      "sha256": "da68dc036df4498d825577ef7cb7da3c22bc52584d6741a2d76ed1b24e6eb987",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 88,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "4d231049a895fe6ccb92cac773d7c76dfe7934209ca8de35548ec7a7f523fb2c"
+        }
+      ]
+    },
+    {
+      "identity": "eb83d67aef4070b98988ebf05743999474087bd9c880f74c7231804086c2530e",
+      "checked": 1797302613.5787413,
+      "sha256": "5c9d00e474732e1aad23a2bdbada8db841ad139c72dd38dcd619e634bfd12941",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 89,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "007c88e8ca78686f2dae29efc73be76a9622123af5ec911d992a1161587416ce",
+      "checked": 1797302739.6235888,
+      "sha256": "42d71d8d1a34e4102cec6588c9cd8ad93755ad269cd165753beb41905bbc1a1d",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 90,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "8dc82c267a3497d6cdbdf433eff43c4348043cd6465f3aeb2ae3dd8605cc1c70",
+      "checked": 1797302649.5705936,
+      "sha256": "b37fb7cb9293e1d3ec8f65fafb2acc21a96bc93047ae8d476aa9513db5a5fe56",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 91,
+      "http": 200,
+      "within": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "aa1973b691760aaca9de516669eed4b0ad122479abf1d4822c88ab59bd0d0acb"
+        }
+      ]
+    },
+    {
+      "identity": "afe00e43a2b9e4f105da0ab6e678ba8446fa3e2bc8bcbbdc1fa9faa94ca5b99d",
+      "checked": 1797302703.6942284,
+      "sha256": "710075592c9926242c370285a74c4f93977ccdfecd3b4a488371856f04ecffbf",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [],
+      "batches": [],
+      "candidate_for_final_check": false,
+      "index": 92,
+      "http": 200,
+      "within": []
+    },
+    {
+      "identity": "2a0fa0502c07150cff252b2459d4c018e09b914efbfd687ac85a968f41068cab",
+      "checked": 1797302715.6128356,
+      "sha256": "d09d619bace59949244c4e4057bb9b33ec8574ac56318e95038afc79661fb7d4",
+      "portal_60": true,
+      "portal_active": false,
+      "holds": [
+        "technical expiry, independent closing date required",
+        "closing_not_confirmed"
+      ],
+      "catalog": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "4b20ebf336cc905aa1a6709e825c642c78b38e82d54021e2fe9c67f137a3395d"
+        }
+      ],
+      "batches": [
+        {
+          "reason": "possible",
+          "territory_review": false,
+          "reference": "4ffec3b53d01d4a216491b270f4f2d4443afe011447d7a5da67fe408bd9d40ff"
+        }
+      ],
+      "candidate_for_final_check": false,
+      "index": 93,
+      "http": 200,
+      "within": []
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-calidad-victoria-temporada-3946561",
+      "sha256": "63b7e3fb48ff26727254360f918377bf37b7b2967132fbc276d5f369cbb75fc6",
+      "town": "Victoria",
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:53:23-03:00",
+      "employer": "Empresas Agrotop",
+      "title": "Analista de Calidad Victoria (Temporada)",
+      "checked": 1797345036.0501585
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "sha256": "c0844c8ad3ee76a86be2789d66308cd6e26b36154118234f788ea640ce96c6fd",
+      "town": "Victoria",
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:11:27-03:00",
+      "employer": "Empresas Agrotop",
+      "title": "Auxiliar de Producción - Victoria (Temporada)",
+      "checked": 1797345038.0011964
+    }
+  ],
+  "release": false,
+  "required": "live identity and receipt recheck before import"
+}

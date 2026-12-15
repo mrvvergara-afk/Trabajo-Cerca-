@@ -1,3 +1,9 @@
+## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
+
+Pendientes catálogo actual, permisos de origen y productores, P26 y autorización de despliegue. Sin contratación.
+
+## Historial sin vigencia operativa
+
 ## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
 
 Dependencias externas consolidadas en FUNCTIONAL.md. Sin permisos de publicación, consumo de AppDeploy ni infraestructura. El 401 oficial no está resuelto.

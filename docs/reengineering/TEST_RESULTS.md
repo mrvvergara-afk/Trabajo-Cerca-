@@ -1,3 +1,9 @@
+## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
+
+103 casos aprobados, dos fichas visibles únicamente en aislamiento. Ver evidencias por cohorte.
+
+## Historial sin vigencia operativa
+
 ## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
 
 98 pruebas aprobadas. 128 de 128 fichas Computrabajo recuperadas. 94 recibos y visibilidades locales en nueve comunas. P26 verificado solo en laboratorio.

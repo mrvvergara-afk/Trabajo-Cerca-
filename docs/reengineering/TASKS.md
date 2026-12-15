@@ -1,3 +1,9 @@
+## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
+
+Pendiente comprobar originales en Ercilla, Los Sauces y Renaico, activar fuentes y productores autorizados, comprobar recibos oficiales, OCR restante y P26.
+
+Antecedentes anteriores a esta orden
+
 ## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
 
 Instalar tras autorización. Acreditar emisores, respaldo externo y P26. Evaluación sin iniciar.

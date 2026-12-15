@@ -1,3 +1,9 @@
+## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
+
+Código fccab778c8254fedbfa00e2b73c14c50f2a723c9. Prioridad funcional, AWS suspendido. Sin migración ni inicio de sombra. Ver FIELD.json y la evidencia de la cohorte local.
+
+Antecedentes anteriores a esta orden
+
 ## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
 
 Seguir únicamente el procedimiento vigente. Sin servidor contratado, integración oficial ni T0.

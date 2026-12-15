@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "bd3f6e1566cc17b85b3056adf6cd98a74b9dc4a1",
+  "last_verified_code": "fccab778c8254fedbfa00e2b73c14c50f2a723c9",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -99,10 +99,23 @@
     "release": "2c5daeab8efb851b544a2491da0788734ee8edc0",
     "launcher": "9ab000b788d9cf62bc0b22469693247ee6be6f67",
     "procedure": "PUESTA_EN_MARCHA.md",
-    "stage": "awaiting_owner_authorization",
+    "stage": "suspended",
     "aws_created": false,
     "official_producers_verified": 0,
     "p26_accepted": false,
     "shadow_t0": null
+  },
+  "functional": {
+    "base": "cf99d4e44c82dabd22cf4a41a6931ba5645d3f8a",
+    "code": "fccab778c8254fedbfa00e2b73c14c50f2a723c9",
+    "report": "FUNCTIONAL.md",
+    "candidate_ids": 256,
+    "local_visible": 94,
+    "official_writes": 0,
+    "local_towns": 9,
+    "continuous_producers_verified": 0,
+    "p26_accepted": false,
+    "aws": "suspended",
+    "tests": 98
   }
 }

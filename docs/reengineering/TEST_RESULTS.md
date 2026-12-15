@@ -1,3 +1,9 @@
+## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
+
+98 pruebas aprobadas. 128 de 128 fichas Computrabajo recuperadas. 94 recibos y visibilidades locales en nueve comunas. P26 verificado solo en laboratorio.
+
+Antecedentes anteriores a esta orden
+
 ## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
 
 Se verificaron ZIP original, SHA del archivo Docker, manifiesto, imagen AMD64 y los 11 archivos destinados al host. Se rechazaron alteraciones de commit, instalador e imagen. Compose validado sin levantar servicio. Las 12 consultas públicas de Chiletrabajos respondieron 200 y devolvieron 128 enlaces distintos numerados antes de filtrar. No se identificó un detalle nuevo elegible en el filtro territorial. No se acredita cobertura efectiva ni se repitieron pruebas de laboratorio.

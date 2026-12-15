@@ -1,0 +1,2805 @@
+{
+  "scope": "local HTTP loopback only",
+  "date_chile": "2026-12-14",
+  "method": "v2.2",
+  "towns": {
+    "Angol": {
+      "candidates": 46,
+      "isolated_visible": 15
+    },
+    "Collipulli": {
+      "candidates": 31,
+      "isolated_visible": 15
+    },
+    "Ercilla": {
+      "candidates": 6,
+      "isolated_visible": 0
+    },
+    "Los Sauces": {
+      "candidates": 2,
+      "isolated_visible": 0
+    },
+    "Lumaco": {
+      "candidates": 1,
+      "isolated_visible": 1
+    },
+    "Mulchén": {
+      "candidates": 23,
+      "isolated_visible": 15
+    },
+    "Nacimiento": {
+      "candidates": 25,
+      "isolated_visible": 11
+    },
+    "Negrete": {
+      "candidates": 7,
+      "isolated_visible": 3
+    },
+    "Purén": {
+      "candidates": 11,
+      "isolated_visible": 6
+    },
+    "Renaico": {
+      "candidates": 4,
+      "isolated_visible": 0
+    },
+    "Traiguén": {
+      "candidates": 16,
+      "isolated_visible": 12
+    },
+    "Victoria": {
+      "candidates": 27,
+      "isolated_visible": 16
+    }
+  },
+  "isolated": [
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-repartidor-20hrs-en-moto-local-angol-en-angol-0B3AC7DD74E0B54E61373E686DCF3405",
+      "sha256": "3ef4a6d1ac39f625857813693b15f258c85f3e7bdb8eea57581d0c02fd4f2415",
+      "town": "Angol",
+      "published": "2026-11-27",
+      "deadline": "2027-01-26",
+      "employer": "Papa Johns",
+      "title": "Repartidor 20hrs en moto / Local Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-iimpulsa-ventas-y-fideliza-clientes-sucursal-angol-telecomunicaciones-en-angol-96D273AE3291E76861373E686DCF3405",
+      "sha256": "0c194b7c6c1953ba52b7ba240af15a64db5bd3c4ce2b8ce0bdfd4dcd90061b4c",
+      "town": "Angol",
+      "published": "2026-11-27",
+      "deadline": "2027-01-26",
+      "employer": "Atento Chile SA",
+      "title": "IImpulsa Ventas y Fideliza Clientes Sucursal Angol - Telecomunicaciones"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-part-time-araucania-en-angol-35ACE7A5580867B261373E686DCF3405",
+      "sha256": "91cae016334d24f74dd2da134701961afdbfe2385e114731fcf193f65ddecff9",
+      "town": "Angol",
+      "published": "2026-12-06",
+      "deadline": "2027-02-04",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad  Part Time - Araucania"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarios-de-bodega-dianoche-supermercado-angol-en-angol-12DF87397686D5A661373E686DCF3405",
+      "sha256": "48603916d26ea3ff2d820df4f86a19d8c78f32cd37cb610d56eca0a61e9d4883",
+      "town": "Angol",
+      "published": "2026-12-14",
+      "deadline": "2027-02-12",
+      "employer": "Wall partners Spa",
+      "title": "Operarios de Bodega Dia/Noche Supermercado Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivoa-ventas-y-atencion-sucursal-angol-telecomunicaciones-telecomunicaciones-en-angol-CED0EB6A4F3149D361373E686DCF3405",
+      "sha256": "1613c80af4f0a42c717c4826b2d76fcb671222b4e4418a79efc50f949091ecdc",
+      "town": "Angol",
+      "published": "2026-11-18",
+      "deadline": "2027-01-17",
+      "employer": "Atento Chile SA",
+      "title": "Ejecutivo/a ventas y atención sucursal Angol Telecomunicaciones - Telecomunicaciones"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-promotor-de-tecnologia-peak-time-angol-en-angol-1001DF6ADDBA5D4361373E686DCF3405",
+      "sha256": "0f5441bb4df58263c36f1412b5d5b00601336ca9d369cb58b58e1afacb0e8d4c",
+      "town": "Angol",
+      "published": "2026-11-26",
+      "deadline": "2027-01-25",
+      "employer": "Salesland",
+      "title": "Promotor de tecnología Peak time - Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-turno-angol-en-angol-6280AB88B10E733461373E686DCF3405",
+      "sha256": "6981df05e770aacdacca228c193e5bb29fa54d95d476f5273a2c0b98c52eacf2",
+      "town": "Angol",
+      "published": "2026-11-19",
+      "deadline": "2027-01-18",
+      "employer": "Sodexo Chile SA",
+      "title": "Jefe(a) de Turno - Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarios-de-bodega-nocturno-supermercado-angol-en-angol-0E3B66AF71B3F77C61373E686DCF3405",
+      "sha256": "c854d6d84156f928d5f85dd254a23acdd69197ab91e39921b6e0e5ea7cb1c430",
+      "town": "Angol",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "Wall partners Spa",
+      "title": "Operarios de Bodega Nocturno Supermercado Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedora-en-terreno-angol-sin-experiencia-comisiones-sin-tope-en-angol-AC7EEA0D2570639661373E686DCF3405",
+      "sha256": "4b281d3f0302d922331aefee7aa6188cefc101a9e66c46d052749a24bc5410d2",
+      "town": "Angol",
+      "published": "2026-11-27",
+      "deadline": "2027-01-26",
+      "employer": "Verisure",
+      "title": "Vendedor/a en Terreno – Angol ¡Sin experiencia + Comisiones Sin Tope!"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedora-terreno-vacacionista-angol-en-angol-407603E93A48553B61373E686DCF3405",
+      "sha256": "745ab0c20b7440bfadb39319c811c0e6d99a31230cb9532d518ff5f1c2d61fcb",
+      "town": "Angol",
+      "published": "2026-11-02",
+      "deadline": "2027-01-01",
+      "employer": "Dimak",
+      "title": "Vendedor/a Terreno Vacacionista, Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-construccion-en-angol-843BCD99DBD7D9FC61373E686DCF3405",
+      "sha256": "80a6e362aefe69b8c905feabc8915c66234c02a9056f64aee2433196f57f6829",
+      "town": "Angol",
+      "published": "2026-12-14",
+      "deadline": "2027-02-12",
+      "employer": "Axion Inversiones SpA",
+      "title": "Tecnico en Construccion"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-subgerente-de-local-full-time-papajohns-angol-en-angol-2E236265EC29904161373E686DCF3405",
+      "sha256": "97d1f76124b736619fb31bb5c64c284119713507819dc5885d686a7b948555c6",
+      "town": "Angol",
+      "published": "2026-11-02",
+      "deadline": "2027-01-01",
+      "employer": "Papa Johns",
+      "title": "Subgerente de Local Full Time PapaJohns Angol"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativo-de-servicios-malleco-en-angol-0FEAB98D3BC0650961373E686DCF3405",
+      "sha256": "f37e0c89ce7560b2eb9fe499093fca6231add83815688570e2cfac77388f5aac",
+      "town": "Angol",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "Grupo Integra",
+      "title": "Administrativo de Servicios - Malleco"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-trabajadora-social-en-angol-BB57210AA7AD33CE61373E686DCF3405",
+      "sha256": "634cae0c2bb72f0f935ab2691018c854efa03e66154d77eed18e2b98d4bbbfb3",
+      "town": "Angol",
+      "published": "2026-12-14",
+      "deadline": "2027-02-12",
+      "employer": "Consultora Progreso SpA",
+      "title": "Trabajador/a Social"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrador-de-sucursal-en-angol-C50B543EA290614661373E686DCF3405",
+      "sha256": "e0848576aa9720134c4b3dc2f63573a56333b1bdeb33a2932d5d5fafe2ff3905",
+      "town": "Angol",
+      "published": "2026-11-11",
+      "deadline": "2027-01-10",
+      "employer": "MONTE CARLO ACADEMY SPA",
+      "title": "Administrador - De sucursal"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeros-a-externos-collipulli-en-collipulli-65304A3CB4EB119961373E686DCF3405",
+      "sha256": "137bc27c096724189f207a3fea5ec7c1b18bba93e1bb3baf9bad8ef515aeddd2",
+      "town": "Collipulli",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "workforce staffing est SPA",
+      "title": "Cajeros A externos - Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-bancario-collipulli-en-collipulli-AF1179CA0858621361373E686DCF3405",
+      "sha256": "b57a73c66c1a8e5a7f9807d32aab208766c16f5c7752ff3d0c6d1b5dee09b2d9",
+      "town": "Collipulli",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "Progestion Chile",
+      "title": "Cajero Bancario / Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-enfermeria-en-collipulli-A33B2A53CE5A5B5D61373E686DCF3405",
+      "sha256": "176c33cd70537d87be22173e0479b6b775389c5f65d66886e9e1bfd041119654",
+      "town": "Collipulli",
+      "published": "2026-12-09",
+      "deadline": "2027-02-07",
+      "employer": "Davita Chile SA",
+      "title": "Técnico en Enfermería"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-venta-pt-18hrs-collipulli-en-collipulli-E037F793AD4537E861373E686DCF3405",
+      "sha256": "98748e5e6b6ee142e3615b699043955c4089afaf023f93f961a633faf5f273b0",
+      "town": "Collipulli",
+      "published": "2026-10-21",
+      "deadline": "2026-12-20",
+      "employer": "abc S.A.",
+      "title": "Jefe de Venta PT 18hrs Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarioa-de-bodega-full-time-supermercado-564000-liquidos-collipulli-en-collipulli-452EE448B4501C8A61373E686DCF3405",
+      "sha256": "634f6bff00299b5a23398e94b05fb7c1965214134d80f146f45bd018c6cc1a5a",
+      "town": "Collipulli",
+      "published": "2026-11-25",
+      "deadline": "2027-01-24",
+      "employer": "Wall partners Spa",
+      "title": "Operario(a) de Bodega Full Time  Supermercado  $564.000 líquidos Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-expertoa-en-prevencion-de-riesgos-rubro-celulosa-collipulli-en-collipulli-96CF66474F01AB9E61373E686DCF3405",
+      "sha256": "b8c3320e86bbfc11ccba3199e8d6f19c4e29cb9b5c55d83caced84005b331b94",
+      "town": "Collipulli",
+      "published": "2026-11-17",
+      "deadline": "2027-01-16",
+      "employer": "Grafton Latam",
+      "title": "Experto/a en Prevención de Riesgos – Rubro Celulosa (Collipulli)"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-tienda-de-supermercado-en-collipulli-turnos-continuos-horario-rotativos-am-pm-en-collipulli-BD48F2848AEE648361373E686DCF3405",
+      "sha256": "7fd8970d2974ae737818027ed09846303403bbaf8bab6f2b7d08b857fe0dae87",
+      "town": "Collipulli",
+      "published": "2026-11-29",
+      "deadline": "2027-01-28",
+      "employer": "ACTIVOS CHILE",
+      "title": "Operador Tienda de Supermercado en Collipulli - Turnos continuos. Horario Rotativos AM PM"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-responsable-de-oficina-tecnica-obra-san-andres-collipulli-en-collipulli-E77D03252928C9D461373E686DCF3405",
+      "sha256": "6cedab8a7db660ff473b196c1ca227d400b35f5660ab2756c5e4a4ec2ecdfbf2",
+      "town": "Collipulli",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "GYO empresas",
+      "title": "Responsable de Oficina técnica - Obra San Andrés, Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-asesor-de-sala-part-time-y-full-time-en-collipulli-669E8A83B9F3C20D61373E686DCF3405",
+      "sha256": "d04f969ec05c8e698e9c08e1ad76e97bd0f2c7b9b944fc7bc190bb0861a7dba5",
+      "town": "Collipulli",
+      "published": "2026-12-09",
+      "deadline": "2027-02-07",
+      "employer": "Adecco Chile",
+      "title": "Vendedor Asesor de sala - Part time y Full time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedora-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-en-collipulli-D53A215C21EC968561373E686DCF3405",
+      "sha256": "9bc8a072cc6c85b948003e77df6525cada577dee849c8d9c96f2581c8c278bd5",
+      "town": "Collipulli",
+      "published": "2026-11-25",
+      "deadline": "2027-01-24",
+      "employer": "Wall partners Spa",
+      "title": "Reponedor(a) de Supermercado Turno Noche Full Time  $564.000 líquidos Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-medico-especialidad-en-dialisis-en-collipulli-989FA959E40F19FE61373E686DCF3405",
+      "sha256": "b6b3391bcd7779f1bce4ebc1d25f0726457712da03499d99346f3c61ebf2e75c",
+      "town": "Collipulli",
+      "published": "2026-12-11",
+      "deadline": "2027-02-09",
+      "employer": "Davita Chile SA",
+      "title": "Médico - Especialidad en Diálisis"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-visual-merchandising-collipulli-en-collipulli-24C64C76834C2F5A61373E686DCF3405",
+      "sha256": "c52873be096d5870fcf5aeda28d0b4ee74065cf00e014773f7d415c75a53efab",
+      "town": "Collipulli",
+      "published": "2026-10-21",
+      "deadline": "2026-12-20",
+      "employer": "abc S.A.",
+      "title": "Coordinador Visual Merchandising Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-enfermeroa-en-collipulli-4D21F7E990DDF31761373E686DCF3405",
+      "sha256": "642ae3029457194448e32f465386abe88e73995a8c5d2f58c8a5f309a76276e3",
+      "town": "Collipulli",
+      "published": "2026-10-19",
+      "deadline": "2026-12-18",
+      "employer": "Davita Chile SA",
+      "title": "Enfermero(a)"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-residente-de-contrato-obra-san-andres-collipulli-en-collipulli-10CE9AF69B40D3F761373E686DCF3405",
+      "sha256": "ed7ffabfbc24063abcda50d3f72881f98ba511fb60b2825a3a9d1a95e84e2e42",
+      "town": "Collipulli",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "GYO empresas",
+      "title": "Residente de contrato - Obra San Andrés, Collipulli"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroa-de-servicios-con-experiencia-en-collipulli-F3993AF060A11E3361373E686DCF3405",
+      "sha256": "23acb8eb8a3d36adc8656c8f61b3c0c9e6867ee9103d6eec11800a53aef40395",
+      "town": "Collipulli",
+      "published": "2026-10-27",
+      "deadline": "2026-12-26",
+      "employer": "MVS Group",
+      "title": "Cajero/a de Servicios con experiencia"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-externo-a-lumaco-en-lumaco-23C1AAB469D359C961373E686DCF3405",
+      "sha256": "1baef4d0489c00c8f5cdba19ce6c72a2612707c120a69e8ab08542b157c35ddb",
+      "town": "Lumaco",
+      "published": "2026-12-07",
+      "deadline": "2027-02-05",
+      "employer": "workforce staffing est SPA",
+      "title": "Cajero externo A - Lumaco"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-de-tienda-part-time-temporada-navidad-abc-mulchen-part-time-pm-en-mulchen-05F4C725AB1BD37761373E686DCF3405",
+      "sha256": "a39ed43b1017385ef5419ac7f50f1a328c8bd00079a665b4ba570af297167a52",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "Adecco Chile",
+      "title": "Apoyo de Tienda Part Time Temporada Navidad - ABC Mulchén Part time PM"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-cargador-frontal-con-garra-vacaciones-mulchen-en-mulchen-F61DD6BE38FA1FB661373E686DCF3405",
+      "sha256": "62e8a9ad9b9a7c9660653b9a243225081f1572a33122f43d00a40de5fafea4e1",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "SERFOCOL S.A.",
+      "title": "Operador/a Cargador Frontal con Garra (Vacaciones) - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-guardia-de-seguridad-supermercado-en-mulchen-6100004x4turnos-extrasos10-vigente-en-mulchen-25BEF8ABA50D08D761373E686DCF3405",
+      "sha256": "eb021ae381263db0c8750e9d3e0159830e7333f687273d8ba57319de6fe10d92",
+      "town": "Mulchén",
+      "published": "2026-10-16",
+      "deadline": "2026-12-15",
+      "employer": "Alianza Seguridad",
+      "title": "Guardia de seguridad Supermercado en Mulchén - $610.000/4x4/Turnos extras/OS10 vigente"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-supermercado-mulchen-42-hrs-full-time-reemplazo-en-mulchen-B50E1BE86C801DE561373E686DCF3405",
+      "sha256": "b1fe2ae2e57aacb4d73fd177f048bcde0944c7f6fae9cd70c72c1707baa61205",
+      "town": "Mulchén",
+      "published": "2026-12-07",
+      "deadline": "2027-02-05",
+      "employer": "Adecco Chile",
+      "title": "Reponedor supermercado/ Mulchen - 42 hrs full time Reemplazo"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-urgente-operario-de-carniceria-supermercado-unico-mulchen-turno-30-horas-semanales-en-mulchen-64B37796B22ACA2F61373E686DCF3405",
+      "sha256": "fa4c4971dbc95e1d11cb84cb50d67f582647d0112e4db3bd2d0df6dbda8afde7",
+      "town": "Mulchén",
+      "published": "2026-11-16",
+      "deadline": "2027-01-15",
+      "employer": "Manpower Chile",
+      "title": "Urgente! Operario de Carnicería / Supermercado Único Mulchén - Turno 30 horas semanales"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-part-time-mulchen-en-mulchen-2B90E3EB97760BED61373E686DCF3405",
+      "sha256": "02e3aba3f0be459c9b95fc86386d2b680ab9f83bf486d23abb7bb04f1afb58d5",
+      "town": "Mulchén",
+      "published": "2026-12-05",
+      "deadline": "2027-02-03",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad  Part Time - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadores-de-tienda-con-experiencia-en-caja-lider-o-acuenta-en-mulchen-ingreso-inmediato-en-mulchen-ABEA40FB05D05AB461373E686DCF3405",
+      "sha256": "c6749772e67a48e0ed566a43baf73e059eb5de6865873cb230da70c954a0ffac",
+      "town": "Mulchén",
+      "published": "2026-11-29",
+      "deadline": "2027-01-28",
+      "employer": "Manpower Chile",
+      "title": "Operadores de Tienda con Experiencia en Caja Lider o Acuenta En Mulchén - Ingreso Inmediato"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-de-tienda-part-time-temporada-navidad-abc-mulchen-part-time-en-mulchen-3774E43531E985F561373E686DCF3405",
+      "sha256": "9f479d98c59b06d42d059246774ebaba2b72f8a16ab703e8f52ba41b5f827264",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "Adecco Chile",
+      "title": "Apoyo de Tienda Part Time Temporada Navidad - ABC Mulchén Part time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-comercial-de-ventas-telecomunicaciones-mulchen-en-mulchen-BF5F4504BE9013E261373E686DCF3405",
+      "sha256": "b928c06369b0d7babfa545281978cc954650bf57dbada89fbcc594117fff0635",
+      "town": "Mulchén",
+      "published": "2026-11-06",
+      "deadline": "2027-01-05",
+      "employer": "Manpower Chile",
+      "title": "Ejecutivo Comercial de Ventas (Telecomunicaciones) - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-cargador-frontal-con-horquilla-vacaciones-mulchen-en-mulchen-F0A261C3C2B9ADAC61373E686DCF3405",
+      "sha256": "fcf1d43809f7b6c63713f4d4125ed3c37350da300ab90feed54dc3d4e1d12150",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "SERFOCOL S.A.",
+      "title": "Operador/a Cargador Frontal con Horquilla (Vacaciones) - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-de-grua-horquilla-vacaciones-mulchen-en-mulchen-802AEC8939698F4961373E686DCF3405",
+      "sha256": "23bd7b425a828edb68980d5b8f8f89501aa7b058cbe8d1a5612f247196b67b9e",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "SERFOCOL S.A.",
+      "title": "Operador/a de Grua Horquilla (Vacaciones) - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-cancha-teclero-vacaciones-mulchen-en-mulchen-7C139EDCB6361D9061373E686DCF3405",
+      "sha256": "b9fbaf65a57ebb33bff930d3fd418742184625b75d1dad4bb1c7b7c99a340b57",
+      "town": "Mulchén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "SERFOCOL S.A.",
+      "title": "Ayudante de Cancha/ Teclero (Vacaciones) - Mulchén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-ventas-mulchen-en-mulchen-BC14FB57A19B9B5861373E686DCF3405",
+      "sha256": "330d3df9462d15320e1d8c5f08d0cb61fc3ddcf3ce3e1fb8ee27bb65a8065385",
+      "town": "Mulchén",
+      "published": "2026-12-05",
+      "deadline": "2027-02-03",
+      "employer": "Adecco Chile",
+      "title": "apoyo navidad ventas. mulchen"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-multifuncional-tienda-abc-part-time-semana-25-hrs-mulchen-bio-bio-en-mulchen-8A2EEBEFF9EEA8C561373E686DCF3405",
+      "sha256": "79f760e99417868e888c8fe1ee90317d3ec1606076d052ba2f5751e146cd9694",
+      "town": "Mulchén",
+      "published": "2026-12-02",
+      "deadline": "2027-01-31",
+      "employer": "Adecco Chile",
+      "title": "Asesor Multifuncional tienda ABC - Part time semana 25 hrs, Mulchen Bio Bio"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-supermercado-mulchen-20-hrs-part-time-reemplazo-en-mulchen-F1016C2A45BD3FB461373E686DCF3405",
+      "sha256": "e7585f7f981811562820278228ce1a3e630251c6f92c9d881d021f7309b85715",
+      "town": "Mulchén",
+      "published": "2026-12-11",
+      "deadline": "2027-02-09",
+      "employer": "Adecco Chile",
+      "title": "Reponedor supermercado/ Mulchen - 20 hrs part time Reemplazo"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedora-nocturno-para-supermercado-en-nacimiento-viii-region-en-nacimiento-B0011FE8507E820961373E686DCF3405",
+      "sha256": "63c7da947fbad6ce3514c0b5718d3be15e3b6e7e831df0ab2043918a6a05e59f",
+      "town": "Nacimiento",
+      "published": "2026-12-11",
+      "deadline": "2027-02-09",
+      "employer": "ACTIVOS CHILE",
+      "title": "Reponedor/a  Nocturno para Supermercado en Nacimiento, VIII Región."
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-inspector-de-muestreo-sector-quillon-bulnes-nacimiento-o-cabrero-reemplazo-en-nacimiento-94E999E33D9B2A7E61373E686DCF3405",
+      "sha256": "c3e12698015b40ecb174c983a4b4f4ddb2442167883d74d4c001d6b1a74f17d4",
+      "town": "Nacimiento",
+      "published": "2026-11-20",
+      "deadline": "2027-01-19",
+      "employer": "Team-Work",
+      "title": "Inspector de Muestreo / Sector Quillón, Bulnes, Nacimiento o Cabrero / Reemplazo"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-terreno-nacimiento-en-nacimiento-27057DBE8672713161373E686DCF3405",
+      "sha256": "61ca65ffa3d0aad8de8c7d1e50c6aee82316e9b11fc2f349b151dbad7c3f9679",
+      "town": "Nacimiento",
+      "published": "2026-11-16",
+      "deadline": "2027-01-15",
+      "employer": "Grupo Integra",
+      "title": "Operador Terreno - Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadores-de-tienda-en-nacimiento-con-experiencia-en-caja-lider-o-acuenta-en-nacimiento-905FD2E3B1D5DECB61373E686DCF3405",
+      "sha256": "2757aa1c8d378ed9ed3b8c513977cbbb986e0048e5e4b43463bd8897c80d9781",
+      "town": "Nacimiento",
+      "published": "2026-11-14",
+      "deadline": "2027-01-13",
+      "employer": "Manpower Chile",
+      "title": "Operadores de Tienda En Nacimiento - Con Experiencia en caja Lider o Acuenta"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-maestro-obras-menores-nacimiento-en-nacimiento-1C3CB8F6B7F6B0AF61373E686DCF3405",
+      "sha256": "a14f8213b9afce463c1d364eb1189aebf38bd1c0acc2473a0fb49d40e67461ad",
+      "town": "Nacimiento",
+      "published": "2026-10-23",
+      "deadline": "2026-12-22",
+      "employer": "ISS CHILE",
+      "title": "Ayudante de maestro obras menores - Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-agua-potable-y-aguas-servidasreemplazo-de-vacaciones-nacimiento-en-nacimiento-4F8489D80F73160161373E686DCF3405",
+      "sha256": "1115a6a01c4bd272eb4bdff58dec415d0ad9dd1b7a96dc146e471963d1284a43",
+      "town": "Nacimiento",
+      "published": "2026-12-10",
+      "deadline": "2027-02-08",
+      "employer": "Team-Work",
+      "title": "Operador de Agua potable y Aguas Servidas/Reemplazo de vacaciones Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-con-experiencia-en-supermercados-part-time-lun-mie-y-vie-medio-dia-216000-liquido-aprox-mensual-nacimiento-en-nacimiento-CB21F5408407D9D361373E686DCF3405",
+      "sha256": "954c4787b45b9f41368d81385c52537ea3ada836943a8f05302bc9d9fc2447d1",
+      "town": "Nacimiento",
+      "published": "2026-11-10",
+      "deadline": "2027-01-09",
+      "employer": "Alternattiva",
+      "title": "Reponedor con Experiencia en Supermercados / Part Time Lun, Mie y Vie medio día - $216.000 Líquido Aprox. Mensual / Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-quimico-farmaceutico-nacimiento-en-nacimiento-3012133B7EB3E3E761373E686DCF3405",
+      "sha256": "3c60de5db884caf4faf5bfb54dec352c88274635f4059941f7b63c746d4f4ce5",
+      "town": "Nacimiento",
+      "published": "2026-11-17",
+      "deadline": "2027-01-16",
+      "employer": "FARMACIAS DE SIMILARES",
+      "title": "Químico Farmacéutico Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-mecanico-maq-pesada-nacimiento-en-nacimiento-644543711BD7CCDE61373E686DCF3405",
+      "sha256": "b3b1eb25cbf615c10162b18230e764c6f0a092c8f0bace90737dac4e95635522",
+      "town": "Nacimiento",
+      "published": "2026-12-10",
+      "deadline": "2027-02-08",
+      "employer": "SERFOCOL S.A.",
+      "title": "Ayudante Mecánico (Maq Pesada) - Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-digitadora-nacimiento-en-nacimiento-C52527AA207B5A2261373E686DCF3405",
+      "sha256": "34792b26674b8812359069f681b85e49c0f3959f56bec425108a99c50b17d075",
+      "town": "Nacimiento",
+      "published": "2026-10-20",
+      "deadline": "2026-12-19",
+      "employer": "SERFOCOL S.A.",
+      "title": "Digitador/a - Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-capacitacion-para-operador-de-tienda-caja-para-supermercado-nacimiento-en-nacimiento-FF666F7D8B5F1AAA61373E686DCF3405",
+      "sha256": "25fc493c8a421d04d62049d0f6f32112c04537bf5452e679eac269e563169876",
+      "town": "Nacimiento",
+      "published": "2026-11-20",
+      "deadline": "2027-01-19",
+      "employer": "Manpower Chile",
+      "title": "Capacitación para Operador de Tienda Caja para Supermercado - Nacimiento"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vulcanizador-empresa-de-transporte-forestal-en-negrete-51B2C21B613CC1D361373E686DCF3405",
+      "sha256": "829507669f1a17c1275a58a0ea464dc413ae3b1628e6f26e628b65012024baf5",
+      "town": "Negrete",
+      "published": "2026-10-19",
+      "deadline": "2026-12-18",
+      "employer": "Grupo JCS",
+      "title": "Vulcanizador - Empresa de Transporte Forestal"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-taller-transporte-forestal-en-negrete-8C1B067D24C67C8D61373E686DCF3405",
+      "sha256": "29592160de567e14913d16953258e208bdf9c45e260374aa404cbd0c4126f707",
+      "town": "Negrete",
+      "published": "2026-10-16",
+      "deadline": "2026-12-15",
+      "employer": "Grupo JCS",
+      "title": "Jefe de Taller - Transporte Forestal"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargadoa-participacion-ciudadana-servicio-sanitario-coigue-negrete-en-negrete-006338AD1D5CBCD061373E686DCF3405",
+      "sha256": "95f66aad746ad55a276fc482ee66b57902917c970430ee51a675c7918a404730",
+      "town": "Negrete",
+      "published": "2026-11-05",
+      "deadline": "2027-01-04",
+      "employer": "Ecobell Ltda.",
+      "title": "Encargado/a participación ciudadana - Servicio Sanitario  Coigue Negrete"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-abc-puren-part-time-turno-25-horas-pm-en-puren-B8B1BADA65B9200061373E686DCF3405",
+      "sha256": "555d5c29cc3d8980d6ad28c44b1e8381a0e5ef52c99c547a2ee01e1183893a9e",
+      "town": "Purén",
+      "published": "2026-11-16",
+      "deadline": "2027-01-15",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad ABC Púren Part Time - Turno 25 Horas Pm"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-ventas-navidad-puren-part-time-en-puren-1D1571EAE0A7C51D61373E686DCF3405",
+      "sha256": "a6a6452960daea5466c1b585065b9d2dab893716805a024482ce6a9d0425d158",
+      "town": "Purén",
+      "published": "2026-12-05",
+      "deadline": "2027-02-03",
+      "employer": "Adecco Chile",
+      "title": "apoyo ventas navidad, puren, - part time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-part-time-ampm-puren-en-puren-ADBC71B0FA935E0861373E686DCF3405",
+      "sha256": "a2f66c007300939763832520c3c40e966e1db69cb389c93083d27cddb123bee5",
+      "town": "Purén",
+      "published": "2026-12-03",
+      "deadline": "2027-02-01",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad Part Time AM/PM - Purén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-part-time-puren-en-puren-57CB69BB9AEDDECD61373E686DCF3405",
+      "sha256": "a3d444be20999f228a630939f57689515d2244150e0d730216924a5a1ad6f006",
+      "town": "Purén",
+      "published": "2026-12-06",
+      "deadline": "2027-02-04",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad  Part Time - Purén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-abc-puren-part-time-turno-25-horas-am-en-puren-7B898DDF13C3C27D61373E686DCF3405",
+      "sha256": "3cac5eefde473ccf5c949b65a6dd29a331d1c04fb3de76dc27dca23ad200c6c8",
+      "town": "Purén",
+      "published": "2026-11-18",
+      "deadline": "2027-01-17",
+      "employer": "Adecco Chile",
+      "title": "Apoyo Navidad ABC Purén Part Time - Turno 25 Horas Am"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-puren-ft-42-horas-en-puren-7085BF63CA3DB81761373E686DCF3405",
+      "sha256": "8634d6dd1b9509e6e889044901a9e881159508b02c0bff3ef1eaeb03b807cc8f",
+      "town": "Purén",
+      "published": "2026-12-12",
+      "deadline": "2027-02-10",
+      "employer": "Adecco Chile",
+      "title": "Apoyo navidad Puren - ft 42 horas"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-de-navidad-part-time-25-hrs-en-traiguen-4AED49A16A537ED761373E686DCF3405",
+      "sha256": "80155e84102e7a732dca0f110e687cd8063ca3c6cdfa446190aebcf590ce219d",
+      "town": "Traiguén",
+      "published": "2026-11-21",
+      "deadline": "2027-01-20",
+      "employer": "Adecco Chile",
+      "title": "Apoyo de Navidad - Part Time 25 hrs"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-tienda-con-experiencia-en-cajas-traiguen-en-traiguen-D156AC9A90DFFB4B61373E686DCF3405",
+      "sha256": "2b8a58370690abc9288efaf92f95e953470976ca5b6fb846f2f0febfec11c89a",
+      "town": "Traiguén",
+      "published": "2026-10-27",
+      "deadline": "2026-12-26",
+      "employer": "Randstad",
+      "title": "Operador Tienda con experiencia en Cajas Traiguen"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-traiguen-pt-25hrs-pm-en-traiguen-9B2405DED971E73461373E686DCF3405",
+      "sha256": "adf82643891792f68bf7f8a6fc7b4b5df136d9328814226a0fe7dba3ae469919",
+      "town": "Traiguén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "Adecco Chile",
+      "title": "Apoyo navidad Traiguén - pt 25hrs PM"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroa-con-experiencia-en-bancoes-traiguen-en-traiguen-4B1795FBF40FEFFD61373E686DCF3405",
+      "sha256": "10f53bb01f8c3414acda2df918d5a6592d81fb38b2b1aec4cb6dc8b192b17506",
+      "town": "Traiguén",
+      "published": "2026-12-07",
+      "deadline": "2027-02-05",
+      "employer": "Manpower Chile",
+      "title": "Cajero/a con experiencia en BancoEs - Traiguén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-navidad-traiguen-pt-25hrs-am-en-traiguen-76515E365E0452C661373E686DCF3405",
+      "sha256": "00eacc7fade365b5e711e5ae2422963d6a98e7fd981032518edbb263c8afad2b",
+      "town": "Traiguén",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "Adecco Chile",
+      "title": "Apoyo navidad Traiguén - Pt 25hrs AM"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-nocturno-traiguen-en-traiguen-DA7517B27DB255AF61373E686DCF3405",
+      "sha256": "a8b87737c881407046b0fb2380bc7a55de1c4102bd4521f0acb7997db38d5853",
+      "town": "Traiguén",
+      "published": "2026-10-19",
+      "deadline": "2026-12-18",
+      "employer": "Randstad",
+      "title": "Reponedor Nocturno Traiguen"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-bancario-traiguen-en-traiguen-CEF9F6C89245DF3761373E686DCF3405",
+      "sha256": "b9cf8e78e7e73e778ee7cb7abcf26596609ce2e58f12d6c8dc0e02c2470f2809",
+      "town": "Traiguén",
+      "published": "2026-12-03",
+      "deadline": "2027-02-01",
+      "employer": "HELPBANK EST S.A",
+      "title": "Cajero Bancario / Traiguén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-bancario-con-experiencia-traiguen-en-traiguen-A4C7CB23815D7D3E61373E686DCF3405",
+      "sha256": "1ba7a4bb260e3aadd6a303d7098ebbe6db91d1d49c394ab907c12ba5c796f6c6",
+      "town": "Traiguén",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "Progestion Chile",
+      "title": "Cajero Bancario Con Experiencia / Traiguén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedora-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-en-traiguen-248B146F7A23F61661373E686DCF3405",
+      "sha256": "4e9b860e2d438c26b459748701a2686c9ae66f98e73c33f3cad131303f9590c4",
+      "town": "Traiguén",
+      "published": "2026-11-25",
+      "deadline": "2027-01-24",
+      "employer": "Wall partners Spa",
+      "title": "Reponedor(a) de Supermercado Turno Noche Full Time  $564.000 líquidos Traiguén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-apoyo-de-navidad-en-tienda-part-time-en-traiguen-16D8585B68E8552E61373E686DCF3405",
+      "sha256": "bf2a26d3746977236e7d354cde46c5fa3f0d5c2491c53f30806657071493614b",
+      "town": "Traiguén",
+      "published": "2026-12-01",
+      "deadline": "2027-01-30",
+      "employer": "Adecco Chile",
+      "title": "Apoyo de Navidad en tienda Part Time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-comercial-retail-traiguen-en-traiguen-AAC297F1FB953EEE61373E686DCF3405",
+      "sha256": "edd0135f9494be75ba4560d9a6f48c9c20c1d41ee33c12884189ac4ef732656e",
+      "town": "Traiguén",
+      "published": "2026-11-11",
+      "deadline": "2027-01-10",
+      "employer": "abc S.A.",
+      "title": "Coordinador Comercial Retail Traiguén"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarioa-de-bodega-full-time-supermercado-564000-liquidos-traiguen-en-traiguen-463338638ABB36E761373E686DCF3405",
+      "sha256": "03f86bedf987984b50ac0f72a81aef4bcef8bb3218b76fb47e974411bbea8116",
+      "town": "Traiguén",
+      "published": "2026-11-25",
+      "deadline": "2027-01-24",
+      "employer": "Wall partners Spa",
+      "title": "Operario(a) de Bodega Full Time  Supermercado  $564.000 líquidos Traiguén"
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-calidad-victoria-temporada-3946561",
+      "sha256": "61db6c980400c78bcf0e92f5ee54d6efa966e1976e8fb56ce01552c1fe127b81",
+      "town": "Victoria",
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:53:23-03:00",
+      "employer": "Empresas Agrotop",
+      "title": "Analista de Calidad Victoria (Temporada)"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-tienda-con-experiencia-en-caja-victoria-en-victoria-7D0B81C1C7A1B53461373E686DCF3405",
+      "sha256": "e837f1fcfdcc5d08931607e474afe79d6a9b4f56487c4f707958dae5345e2494",
+      "town": "Victoria",
+      "published": "2026-12-02",
+      "deadline": "2027-01-31",
+      "employer": "Randstad",
+      "title": "Operador Tienda con experiencia en Caja Victoria"
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "sha256": "ee9b90f606ec7dfd6aa910c922d93118802611af1c6dc5fb88cc344c2be4de9e",
+      "town": "Victoria",
+      "published": "2026-12-10",
+      "deadline": "2027-02-23T10:11:27-03:00",
+      "employer": "Empresas Agrotop",
+      "title": "Auxiliar de Producción - Victoria (Temporada)"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-guardia-de-seguridad-con-os10-para-supermercado-ubicado-en-victoria-4x4-en-victoria-FC92C964F108715C61373E686DCF3405",
+      "sha256": "79a3bcd61c41135d6057c387907f413b2117e403e12f839803c81289340ffaa5",
+      "town": "Victoria",
+      "published": "2026-10-22",
+      "deadline": "2026-12-21",
+      "employer": "Alianza Seguridad",
+      "title": "Guardia de seguridad con OS10 para supermercado ubicado en Victoria 4x4"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajera-administrativa-victoria-en-victoria-A0F1FB1EEC82539361373E686DCF3405",
+      "sha256": "4c3b5a998e21336fbc214f9e6fc3bb999d99b9407fa891db6df48a7752400dde",
+      "town": "Victoria",
+      "published": "2026-12-14",
+      "deadline": "2027-02-12",
+      "employer": "Talentfinder",
+      "title": "Cajera Administrativa – Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-nocturno-para-supermercado-en-victoria-turnos-continuos-horario-nocturno-en-victoria-B45662393AFFFCA661373E686DCF3405",
+      "sha256": "247f8f491b14d30c32f2eff102ac59fdb81beafbc8bfe2bf98a97f64764165ee",
+      "town": "Victoria",
+      "published": "2026-12-02",
+      "deadline": "2027-01-31",
+      "employer": "ACTIVOS CHILE",
+      "title": "Reponedor Nocturno para Supermercado  en Victoria. Turnos Continuos - Horario nocturno"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarioa-de-bodega-full-time-supermercado-564000-liquidos-victoria-en-victoria-7A0BFC353EF18FE961373E686DCF3405",
+      "sha256": "e5d41630071ac1bc8f74440a283795dba1c9558ef66d877dddb50c78b2cbbfaa",
+      "town": "Victoria",
+      "published": "2026-12-09",
+      "deadline": "2027-02-07",
+      "employer": "Wall partners Spa",
+      "title": "Operario(a) de Bodega Full Time  Supermercado  $564.000 líquidos Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedor-nocturno-para-supermercado-victoria-horario-rotativo-am-y-pm-turnos-continuos-en-victoria-32038B479C497B3761373E686DCF3405",
+      "sha256": "b477b816fa95680bcdfcc9b7f4e82a6985758c68e7c5de35aa46c194af6c0ea1",
+      "town": "Victoria",
+      "published": "2026-11-12",
+      "deadline": "2027-01-11",
+      "employer": "ACTIVOS CHILE",
+      "title": "Reponedor Nocturno para Supermercado, Victoria - Horario Rotativo Am y Pm/ Turnos Continuos"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-cocina-tienda-pronto-copec-victoria-jornada-full-y-part-time-en-victoria-E1C496631571163861373E686DCF3405",
+      "sha256": "a27ace64a7e792865b04c53d2fb8d94cf974a383eafdde7df7299d755c96a32a",
+      "town": "Victoria",
+      "published": "2026-11-27",
+      "deadline": "2027-01-26",
+      "employer": "Arcoprime, \"El Retail de Copec\"",
+      "title": "Ayudante de cocina Tienda Pronto Copec Victoria - Jornada Full y Part time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajerosas-multifuncionales-temporada-verano-victoria-en-victoria-2A96C4943A6AE50D61373E686DCF3405",
+      "sha256": "fedf65e3d1e3fe3c6cde989a120bc035d6308fd0727027f2e7f4c0997348f53b",
+      "town": "Victoria",
+      "published": "2026-10-19",
+      "deadline": "2026-12-18",
+      "employer": "Upa y Shell",
+      "title": "Cajeros(as) Multifuncionales Temporada Verano / Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajerosas-multifuncionales-full-time-victoria-en-victoria-46010DF3D6A4778C61373E686DCF3405",
+      "sha256": "3f276c97f4dc514cab4874d73fc4b73bc6f56990c4e5237df15a6e4d7bee5b7c",
+      "town": "Victoria",
+      "published": "2026-11-02",
+      "deadline": "2027-01-01",
+      "employer": "Upa y Shell",
+      "title": "Cajeros(as) Multifuncionales Full Time / Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-para-supermercado-en-victoria-full-time-full-time-en-victoria-3432B1CC1931260B61373E686DCF3405",
+      "sha256": "4457a3c25939688194d987326feeaea91e34d336b7ad30dab54043a6df43a654",
+      "town": "Victoria",
+      "published": "2026-12-04",
+      "deadline": "2027-02-02",
+      "employer": "ACTIVOS CHILE",
+      "title": "Cajero para Supermercado en Victoria Full time - Full Time"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-aseo-temporada-de-verano-victoria-en-victoria-2412FB3504CFB28561373E686DCF3405",
+      "sha256": "8c48d793d9da6b20919fabdb2eb436606d84980b3dc72939505a8950e06bf8d0",
+      "town": "Victoria",
+      "published": "2026-10-19",
+      "deadline": "2026-12-18",
+      "employer": "Upa y Shell",
+      "title": "Auxiliar de Aseo Temporada de Verano / Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-reponedora-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-en-victoria-13B34A8D1C5F78DF61373E686DCF3405",
+      "sha256": "cc610bc54547906f6a2313842007f0529a521d8252f92267d5b03085b8dcf83b",
+      "town": "Victoria",
+      "published": "2026-11-25",
+      "deadline": "2027-01-24",
+      "employer": "Wall partners Spa",
+      "title": "Reponedor(a) de Supermercado Turno Noche Full Time  $564.000 líquidos Victoria"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programa-de-entrenamiento-ejecutivo-banca-empresas-region-de-la-araucania-en-victoria-C771E0EA29DF03E561373E686DCF3405",
+      "sha256": "15d554fe79a9f3a2eaa3735fa352c256283bcff7ae577acda65486bc0652045f",
+      "town": "Victoria",
+      "published": "2026-11-09",
+      "deadline": "2027-01-08",
+      "employer": "Banco de Chile",
+      "title": "Programa de Entrenamiento Ejecutivo Banca Empresas, Región de La Araucanía"
+    },
+    {
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisora-de-tienda-victoria-en-victoria-35E6CF85D9E6310561373E686DCF3405",
+      "sha256": "cc6c093272e6efe53387e07f90202606b7f4d2c983897bdb75bb22083f65529b",
+      "town": "Victoria",
+      "published": "2026-11-02",
+      "deadline": "2027-01-01",
+      "employer": "Upa y Shell",
+      "title": "Supervisor/a de Tienda / Victoria"
+    }
+  ],
+  "reads": [
+    {
+      "host": "abc.trabajando.cl",
+      "source": "ba03311a15ca8d14380b7aa5732732ed6fa609787da6b066e22182abf77444bd",
+      "result": "5e4b85990aa4a99ec7d883d39e1a4e49cae6db4300076053ecd5d2085676f8ad"
+    },
+    {
+      "host": "bebee.com",
+      "source": "3d272e1b49e38ee82d6aea43a5b953e62f835904b6affc5c8cd7d54fa44864ca",
+      "result": "96adb0a482dacb10e3ffe752fcb48dc07039cce46bab0538e7864dae5489f2f7"
+    },
+    {
+      "host": "bebee.com",
+      "source": "41ff5dd4011e5c8b28cd957fb75ec9a4124aba1f8a928e234abba23ab6a9c2ec",
+      "result": "ca4773152d2631c730f65c4f00306618ea3f15835b1164f643cf559adea950b8"
+    },
+    {
+      "host": "bebee.com",
+      "source": "329fbe83ff1a8d7fcbac03ab84bacb11519535ee5e03e7c6206e12d5755543aa",
+      "result": "583513082d0b31be53fd49a154705a422c565fc4f502eafeb87d69d9fbd2ba4a"
+    },
+    {
+      "host": "bebee.com",
+      "source": "58b416a685b5e208e780603cbd5294d3dd86b309b9735a8c26fe3f7f68debd1b",
+      "result": "662e18983b9e1fd9d3156f8b85b6e5930e32163215053e0787cc479f1e25b4dd"
+    },
+    {
+      "host": "bebee.com",
+      "source": "cecd0fbed5a7e0f326fea6f3ba2a8492a06e0072ddc51703b14e37913d020e32",
+      "result": "33f84a4189b510e36b0374197561fbf86678fc62ffac6114f42e6be2ba15f8e9"
+    },
+    {
+      "host": "bebee.com",
+      "source": "f036d783d299c866e1f50a17d980e043967d743b92f5c70c6518b2b95d73b3f8",
+      "result": "c8bf70805a0559d7b95949679c7e589ad8d5bcce5aba40ca0fbc8a7a4e378bf6"
+    },
+    {
+      "host": "bebee.com",
+      "source": "a3f1827abb0284d83e195926479975f8093c654b01cbfa33b2a965eb4a67a3ed",
+      "result": "11135cb45438cb3940c986f9826cd80835aea30b00fdead33b075eb41536bb7e"
+    },
+    {
+      "host": "bebee.com",
+      "source": "eb8d5162fd8670a611241a79b58e9a3b211a212d2e2c459114805fe489c75589",
+      "result": "2bfa6eb0ae980eecef5ec7ec05ee10be702aab9e014db5b3a42cd24db0685160"
+    },
+    {
+      "host": "bebee.com",
+      "source": "49bbe7c3e933edeab237560420b6aeb6300e623a08104201a7572c0696fb3014",
+      "result": "d53cc8ed98ea1e7a0c8de91d59e0e7423a1a580316121ddea10a70e2e3940a2e"
+    },
+    {
+      "host": "bebee.com",
+      "source": "29c87edf96a5664f9f24d2d8881fc27001f8ae05b8ef6b139973557907e4e40c",
+      "result": "934a65217c324fd13d7ab7e91e6be17742d0b74cdd0316c4bd52ade51c614c6c"
+    },
+    {
+      "host": "bebee.com",
+      "source": "314a8018ffe83a53b8add4350ee549ca3f5db2d9e9cdc80fc40bca90cce452a8",
+      "result": "28b6c25a06547c2c06f72074e7a3c383f7b70353d7b7900115b49ed815b9e672"
+    },
+    {
+      "host": "bebee.com",
+      "source": "22e65b88ac8268a4c31351d9c65f7f138a4b269504d73e2a5aeb48727e022222",
+      "result": "6cf80132cad960840b82da11bc8b83d4fce8ae759a564ce3a55bdaea165e2ccd"
+    },
+    {
+      "host": "bebee.com",
+      "source": "78cb57cf432fbb6b4f1b9a0ee593ce035b5bdd4f695ad7670d62b8bce4ce44b7",
+      "result": "5cde30bac31018f7cc835cb786bee369d495264d5ad8efa9ca6e8ab9293153b2"
+    },
+    {
+      "host": "bebee.com",
+      "source": "3ca691fee58bfd855617997321179063b2bb22393fb98fe7b52b9a4447b142f8",
+      "result": "d3630432dffe4cd7f7375b77c521b81cd8608429f0172241d6f9a57c2b17b027"
+    },
+    {
+      "host": "bebee.com",
+      "source": "be47373cfd496be0ff2f9c962f7148bf86d49fe8a80d7b6aa6e59129898c5c08",
+      "result": "df5189a12e3917b74baa21caf5ea70ff64354dfbed90f564d1a0ee8cb3d2f857"
+    },
+    {
+      "host": "bebee.com",
+      "source": "babf7d2840f530cd6b144c8ecb349b125515605fbb831a30b7f98f00d5175370",
+      "result": "fd33ec723ba064b773a55f4994d8f0294f52a06632ffcc951f3d434ef7112203"
+    },
+    {
+      "host": "bebee.com",
+      "source": "035b397b440a3b4dc6d1749c0d3c00f6b0fd65e7396e33a666dbdb48321b2eec",
+      "result": "92231f73bcd5a37f4a6af224a6ee2d161429d1913a531442daed00c471143a2b"
+    },
+    {
+      "host": "bebee.com",
+      "source": "ac6f3c44304a64ab4595857b778da7759031665addfd0cf1e08f53ce7a28d166",
+      "result": "695d1ac2a35dd7750a830fe18faf325359ad5d58e7848281592f15995d772aa7"
+    },
+    {
+      "host": "bebee.com",
+      "source": "4bbb40e9ff1865979a270db7be370a039a8ae23968893f7d3e1492fd2f60e79c",
+      "result": "89226a40befa1aa5e24ada4764394536ed5a9dde4b4a05caa91cef1c7283fa32"
+    },
+    {
+      "host": "bebee.com",
+      "source": "19487cc4595421ec12d3c8b6507e5f03292bf1d3aa56fd4c8070cb5a9bff07cd",
+      "result": "e2804f5066131cef1f2fcb73d579cdc0789897b9c63908ddb7551efe6b5ba4e1"
+    },
+    {
+      "host": "bebee.com",
+      "source": "94650d9ec7b28efe6cf2283bb6cf57b3afa35a7973cfaea3c9910039fd459c1c",
+      "result": "124d273bc44f19abffb7e39b47d42c3ec45135c965863b11f8b8e1b7c900d416"
+    },
+    {
+      "host": "bebee.com",
+      "source": "93799f77e75d8cb1ce3058aa207d276ab09f01f741e5e856fe60e82a3f67afaf",
+      "result": "1180871ed1e0e72aa8094973391813a7c4552eea060f0afaa344b54db9f0f7c8"
+    },
+    {
+      "host": "bebee.com",
+      "source": "4582fa37be31e25bf4076c816dcb999617a2cb5415ef23da366ab97ac48d56a8",
+      "result": "19e2bf9be1f100c6c0ca736512d4d5a9b334ec0c283e39a1e65212b94bb09f73"
+    },
+    {
+      "host": "bebee.com",
+      "source": "a17a7f7c6d702d63c111d654398c9d210ff0b3ea67d83d50c6913e3842a5278a",
+      "result": "c3860e2ab0a1e6591caf2759cbcaac2ee0354110394b4c736d8b5f85c9e8f679"
+    },
+    {
+      "host": "bebee.com",
+      "source": "0172d0e141f65a4b42cdee3023e94b3010a43dda6bdaf061f68b86749479229f",
+      "result": "fd4eb2d9411749728bbb993990d92fd1679e7ec6374ffea4b7d1c76b4f11d6a9"
+    },
+    {
+      "host": "bebee.com",
+      "source": "6d7d05dcea3c6bf7de7f7e56b9f5937122d4be3e90751b5ad0aa205d7a3d7af3",
+      "result": "d8401d6151ad2617794a897a0f533e03f52a89165b8bbe1efeadc6084d59f897"
+    },
+    {
+      "host": "bebee.com",
+      "source": "2fbcd778e18294066c62ced67c3b1b11b2c83b12a722025fa0ba299c367fcea4",
+      "result": "3ffffaa75ba52f43dfa8156da1b257205d4a52d8bae452db723d631fd09f740f"
+    },
+    {
+      "host": "bebee.com",
+      "source": "1d73cb7a5efdacd31f99d7802e976406e48ced625d8cb8cf293b66575a4acf57",
+      "result": "301fd56fcba04e719e45026513642c3d43b1bbef22c5e40b71d84101a3e900f3"
+    },
+    {
+      "host": "bebee.com",
+      "source": "a5c3ac6133edc0cd5110cc77a87154b981bcf71311c5d670bddb45bad926a3c8",
+      "result": "f860b5a744594f0326a16b8a42c30608630a4a23289cbd6205b833b88f567042"
+    },
+    {
+      "host": "bebee.com",
+      "source": "a26be8a243ea60fdb70b73130216686204b194648ed2dcb44ff08403f4410f28",
+      "result": "7eff5ee9cf8b52bbe04cf795f270dca8f63549e8a7dafbdc012628c9dda29ba3"
+    },
+    {
+      "host": "bebee.com",
+      "source": "29fa6c7645705cc176f028bcf9c97dc0184f5bab33abe1abbe878df99bbbc4fb",
+      "result": "ddcd4715218a3597ff28f4e5c62ae136b94bb71ffbc5b955299fca95970bf390"
+    },
+    {
+      "host": "bebee.com",
+      "source": "5061fe26970bea431bc5f843071c6f0ba701e38de4e4d0b5428a5dbcfe696ebc",
+      "result": "172e3fee0519a80be2dd67ed881ea1ae1f7a5d6342dc7d5d55da2108575de2ce"
+    },
+    {
+      "host": "bebee.com",
+      "source": "c6a11b8a5f27a4f09277d03b2df50b6b5ceba665d26dcf269083a04fa72138bf",
+      "result": "a9c47f6130ce89630696ec75a32159a6068a4ef954d27022e7bcf77817b11dc6"
+    },
+    {
+      "host": "bebee.com",
+      "source": "6d0633ccd7c1f8e54485de4b47b6fccb3ad4d42406ea5e651138f06c04c5a5c0",
+      "result": "216d556cf83094456203f0de581b3e0e266e32871f8a88b0fc057df385d538cb"
+    },
+    {
+      "host": "bebee.com",
+      "source": "2f161e4a5be7f610e0239d41cc179a3b503f5030987e3a8d9dc1b377c37b3b35",
+      "result": "c4eb2c3898050aa4dcbacc1b39a7d0546351016c5f8aac16c4afee2d9bc81792"
+    },
+    {
+      "host": "bebee.com",
+      "source": "76f78f62864408b4f93b26f7f18f72f3452e8ae4cdf78177347fbdccd66a3ecd",
+      "result": "0bcadb7fa27a9040d544e12a5272903c47daf51339849d6168b73ab2a87f10eb"
+    },
+    {
+      "host": "bebee.com",
+      "source": "9926d990f760ca4b700e5a7c24fa0263a76376d80c229381a5470ccb685da100",
+      "result": "2c046cd7a6110d8f9cc2224d1379bc015996359c806c68bc5d6737b274f45ec5"
+    },
+    {
+      "host": "bebee.com",
+      "source": "816ccc80e9e63013c045af392109d7ddf6c6272825810942a1409ee6a4357050",
+      "result": "59e4b866c2d9def30b35058e1bee8f6c644de11361fa0f34dbdea7c8f5c70220"
+    },
+    {
+      "host": "bebee.com",
+      "source": "12d6d04b985b9230f4a7b28fa63e1acea1f922083eb02f806cc27e9efa0df7cd",
+      "result": "ea06a0b73e2abd411deb1674ab73b1eaba034864531fc182cbe1ddf14040e3f2"
+    },
+    {
+      "host": "bebee.com",
+      "source": "2ca08d8953bdf87db156d3f2ece80fe14598180392d3f62594f34b8996f1d8e1",
+      "result": "6e00c1a78c8028a7cd0d214a9a2ebb0b0b7430cf7e132a13ba129024b4e021ac"
+    },
+    {
+      "host": "bebee.com",
+      "source": "c68a9501ec3de4a07ab16e48f21a82d617a223752464dbbb6e694f788b9f3247",
+      "result": "7ded6a9970b06080e07e102a9cc39a81638d33f800de29993d5acf11a95918b9"
+    },
+    {
+      "host": "bebee.com",
+      "source": "b1a00b61e9b6f9362d69b5ef088d2e6826148803c3a97f55dec37a92cc0d67b2",
+      "result": "3661df1a08768284fe3c00155c25c7572066e3a1a976a6378e65ca1b0146e0c8"
+    },
+    {
+      "host": "bebee.com",
+      "source": "1eaecc5eca1b7e641580441060ed8fd94feb5036bff659bf8c69cb28912f18aa",
+      "result": "542bb4cd079c4e87277e1f9ef088fd7197222172bf24570bb8af594b6efbe00d"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "fba1fadb20dfebd6a0ebaa5364fb1303325cd0f289e588186caec99a3d464d47",
+      "result": "1a36eae958f396ea5c36ddc9816c918347ce6b7fe5ad09637a6aac9f02fe4ef8"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "375379167ee7acd0c24dfe614a87dcdead1f31b5af1dca49f7152066dfcbd8ca",
+      "result": "f82651b1e79f093b40885de66ae7ae15eb67cd18dbf1446ba3380a9a83ad5ac1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "4ec25f624ef74fcbd31fef1c8bad0f3ff70e6c52601741f4937d603a0a824b6a",
+      "result": "c1604533add79593724742a052cdff3c7b64d2ea6b596c69b1271cf6e59a3d03"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "d46d82c93ef68a1f2cd97c752c7dee4e8a322a7bfec453644226381fcdccaacd",
+      "result": "80bacc7465c9faa5f74224d7502ef4fbaff26113044b6f8c06ae231c594cfc99"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "3b5e0214179f4ae19c10b44434f44d853a0ec2aec4b6b6b8f5d903da248be5d7",
+      "result": "cddb687db5eb78e3eba4c2c3d97a1d8fa004014721877d6b0c36bce354a5ce92"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "01f5350f441449243077d3aa4256424bbb1612d319a7e56d4f9959c560ba532e",
+      "result": "0e5e1ae7ba234fb649da135b9ad57565713cb3f78553fb24039f49135deb21d8"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "56da5248c45bbbf4e03ee5987ef0751e433fbe484ecd985d70626ab066777236",
+      "result": "ddb22cf8d41b25dbccc718c5537e8fca62e3b467db67cd70865eb3ec5aa5b88d"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "1430d94eac78ad7b000c4891fcb55c036b9ee97eaea59af37ec71a5447fa0fb7",
+      "result": "da1ad842966c9ce49d5c2553bd9beb518ee3bf1b1e7aabb340dcf70aa4eac3eb"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "28c71964159b8244044d0b258369c9a8e7207c9c2d403ff23a9b1dc242d089b6",
+      "result": "1e1b4d7cfb3630fdcead5cd6eb1501ca31590d7789f3545a5a312ed2d4a808d0"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "95f01d37f09e114060d56167eba3fefb3ed4f50e97fd6ab5de25924a91df1578",
+      "result": "e6b5c79c3d5ee70e84b4bec9bbcaac4f4fecc10956078ce5789cc36505dbe160"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0fbef24a3cc0ec102516e5bce80866feb2c8eee89450fedce73fd3b105672d77",
+      "result": "d042908cdbf81d0e4b5572f1435b3a099b26e1c2f6f1b1468b73fc091f4503db"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f932e3cd5d99eab9f5fa8d8bb3f386701c5186495a312900746ee21e68291e0e",
+      "result": "433ebf3f1a837f89560264c3d8a9d6c9f8703ea0a4c9b4177d19e2f22449f8d2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5b04aa5e731075e8f187680fff47695bd6999dd43bae24e39251109b5ef59351",
+      "result": "e0848576aa9720134c4b3dc2f63573a56333b1bdeb33a2932d5d5fafe2ff3905"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "067b005d788ba19ffb7ba2c9e2705a85cb7894e24f4881233ef8047acae7c945",
+      "result": "f37e0c89ce7560b2eb9fe499093fca6231add83815688570e2cfac77388f5aac"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "315bc96743e7ab885b06f4adcf46edb144246bd36624735f0be150f37b7c6b58",
+      "result": "bf2a26d3746977236e7d354cde46c5fa3f0d5c2491c53f30806657071493614b"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "1cf36cbb28080ffa8d389a6494cecfbfdadf91cad2e57a278271234467f0ecd9",
+      "result": "80155e84102e7a732dca0f110e687cd8063ca3c6cdfa446190aebcf590ce219d"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "8cd933b7f653d3059d11f86ff54457e1aca6c6f50438cb1eaed0efa4c4cb7375",
+      "result": "9f479d98c59b06d42d059246774ebaba2b72f8a16ab703e8f52ba41b5f827264"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "197db1f4ee7ac021537df6b7d099d3dba8df6f5d5927074ae4129ae8c3a25b63",
+      "result": "a39ed43b1017385ef5419ac7f50f1a328c8bd00079a665b4ba570af297167a52"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "3ce55454e1cbb000bf06878004bd9041e167adeb092ed90852ce93748379e960",
+      "result": "3cac5eefde473ccf5c949b65a6dd29a331d1c04fb3de76dc27dca23ad200c6c8"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "e54a8dc5f687ba28acea1b8810b489c3c64965bb8b4a156ca813894d9c4b841d",
+      "result": "2d133c0db22f5806809579f805d4277afcb4a9775f3cc96e2f084a64dac6f2e1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "4fb4aeb3fd5280fc8684244e1c742e9b2fb95f241dab184aa2c8d05d39e051a2",
+      "result": "3ddd27c39d2c49df31e9724d26b60ba22334139feab155aad3ce98d668b42db7"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "395d1166bce56b7c7a8c8a96b9203b7f3e2307c700d9124f5590d01928ce95f7",
+      "result": "636391b557e2630d1b86e37d5a774c10c4687b68df16c6c73241f4821d4ab7f1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "bfcc64538397f9f4707105b6e239c060e284df470fecc31f3bf0a4b5f79e1580",
+      "result": "555d5c29cc3d8980d6ad28c44b1e8381a0e5ef52c99c547a2ee01e1183893a9e"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "216709a910caec2a88be9fcc48cb40667cfe4951a3ed1b620830291e0600ed29",
+      "result": "a2f66c007300939763832520c3c40e966e1db69cb389c93083d27cddb123bee5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9429cca38043bd1bd83483a034db6e9a26ea35715b28e1247fef9f095ebbe614",
+      "result": "91cae016334d24f74dd2da134701961afdbfe2385e114731fcf193f65ddecff9"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "97b17f4ad456fc1e42d0c77c8447d880847142c9c330aad249f1472ed8244dd0",
+      "result": "02e3aba3f0be459c9b95fc86386d2b680ab9f83bf486d23abb7bb04f1afb58d5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f2ac8c94033db038c0d7ebff2df8ca1ed801e0c277c2dfabfcc0a38c446e03f2",
+      "result": "a3d444be20999f228a630939f57689515d2244150e0d730216924a5a1ad6f006"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "2870942e7bc466e6630f4cd8b62762d229ddf69c4e06d95196f0c64209124a7b",
+      "result": "8634d6dd1b9509e6e889044901a9e881159508b02c0bff3ef1eaeb03b807cc8f"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "8f4cd4c49ac77fda386e82f369560bda8a389e7f0e158a2df4a5f09961b91efd",
+      "result": "00eacc7fade365b5e711e5ae2422963d6a98e7fd981032518edbb263c8afad2b"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "63e412ee1561c3663e850742d84b8b2bba00a90a708088041d536060beb0836a",
+      "result": "adf82643891792f68bf7f8a6fc7b4b5df136d9328814226a0fe7dba3ae469919"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "6c601f3b3c5f9761df0a381b608d97ba2b1e79ac32f1c3b89cc60c5c43c4dba3",
+      "result": "330d3df9462d15320e1d8c5f08d0cb61fc3ddcf3ce3e1fb8ee27bb65a8065385"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "94ea3517c54783056dc9163ca56929ba4df14468cdb1cccdb9c32a69564780df",
+      "result": "a6a6452960daea5466c1b585065b9d2dab893716805a024482ce6a9d0425d158"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "259bd48f9af958461f5a199126f255ff68a05c01bef278752197062daca160ce",
+      "result": "79f760e99417868e888c8fe1ee90317d3ec1606076d052ba2f5751e146cd9694"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "ebe3d69bb2565c35b21ef77257ae780b22fe29b1df0f68c4fe35035fc2d318c5",
+      "result": "b253df75d7c8df7252c75346ad4b219693a6de4c49c4bcb51347273ebbe20e80"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "e7d1ca05e26134642b20d944865a7d9205f5b7ca07abe584e73ed1bee9e5f5be",
+      "result": "45b1744026ede005ad1ed10207193f852f8137a87d8ad2f83c0ee2e735a41b3d"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "39e6100fc8d8d1b3d8f47cbe887aa3fb73214b43193082594cdb34357d87fb00",
+      "result": "b5765931a68b7cb6943f971288ef41b197c7e513aa9474b7a72011b575b636dd"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "dd221729a29138b5e66fd1b5cd31f76c28a1cec70d2c08f4d134be97b1926b30",
+      "result": "9ae8a91fda73536a507db88ad41e7da0f5ed793c55ce3a8d18de81ed579a04f2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "1db7c7a530cdf446ad1809a50a593720d6b438640cf59275629efbe5720b53e7",
+      "result": "63f7dbd575199f670a91d22492ff456d71204036d6d7d9dd6fdc91f1bd80fa94"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "203fe0dbc81dee49f56bc7550f983127b479db589c9e511f671a1c947027a377",
+      "result": "8c48d793d9da6b20919fabdb2eb436606d84980b3dc72939505a8950e06bf8d0"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "3a39c996e2ea4a39749dedf62a97b22a18e4bdb56cc2904bb5be6b5b75251245",
+      "result": "bf8479cecfe5e4ddbab728f37006ddf62559f8c308bcf34611ec9fcae4996a91"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0b464aee2c9fe40dde900a99576d54d4e09f15cdc7894afbe05430902e2769c0",
+      "result": "b9fbaf65a57ebb33bff930d3fd418742184625b75d1dad4bb1c7b7c99a340b57"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "a78433c80a33d244ea4d56484636f1c374244046bc9c51819c8fff6c07e55a47",
+      "result": "a27ace64a7e792865b04c53d2fb8d94cf974a383eafdde7df7299d755c96a32a"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5802a77b9b0c6f52af2c78de8290c70fb8c2431d9ab95bdf32c3c55a01489522",
+      "result": "a14f8213b9afce463c1d364eb1189aebf38bd1c0acc2473a0fb49d40e67461ad"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9949cbb0859f2c3aeac10523af0d3e7204bfc808ffa6e75e056fec434fc16714",
+      "result": "b3b1eb25cbf615c10162b18230e764c6f0a092c8f0bace90737dac4e95635522"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "78b443540c3b1969890401de3b5f1abb4d1c9cf3b70d90a3e74b86f3e23e82b0",
+      "result": "f0f641d387f5290e13e0138e6ecd20a7d6aeb09e20fa7b499604596c6fdd41c0"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "4b68296b257be662ce2e8b4c139ab22c9a4d4c533a0043d30929f8c75128e3c8",
+      "result": "97e37fd8e1654054111c4bbe9a895cb4795935f5c51a1433c7d503e3c16e581c"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "b0aa2d8b192992a02d07ad4788a36663e30b40cf69a456b276370fa750594ac9",
+      "result": "4c3b5a998e21336fbc214f9e6fc3bb999d99b9407fa891db6df48a7752400dde"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f9132363d5fb58e1489852ac9660084071875fa29146a5b8d4f2631419b40e83",
+      "result": "0c5ce21ce565341560a928137b4b57de420cda633af1098a68cd6c00012ba4c1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5e99287a38a80f89a95bd7d5922f45bd82520217b86f9b2c21edc25cbad4bc9d",
+      "result": "b57a73c66c1a8e5a7f9807d32aab208766c16f5c7752ff3d0c6d1b5dee09b2d9"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "299558684aca5d54b040dacc52c3512746b4486a5ec15894ae08f3500d8f5192",
+      "result": "1ba7a4bb260e3aadd6a303d7098ebbe6db91d1d49c394ab907c12ba5c796f6c6"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "bdd19bf735e966331127816f370e07bdf86dd9ac1dd47e042de6972a012c978c",
+      "result": "b9cf8e78e7e73e778ee7cb7abcf26596609ce2e58f12d6c8dc0e02c2470f2809"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "54d757c7261495f89c149d0ab544fdde481a44b4bab13c9f0a85f43e69e0adb4",
+      "result": "1baef4d0489c00c8f5cdba19ce6c72a2612707c120a69e8ab08542b157c35ddb"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "fbdfd69f9b8703031aedfee8d9ea29a2265d91a7705465b32d606e95f96169d9",
+      "result": "ca2ff29dab5702c31ed59949255b5e2194dcccd2e5014cb262c426a07f7e1ab8"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "720985c6bde6467ac80dac01bd7bd09acba8c2169fef851845bdd0bbbcbfc8e9",
+      "result": "4457a3c25939688194d987326feeaea91e34d336b7ad30dab54043a6df43a654"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "bcdb4b0492950291af0077908d14f10bacd51e8712b071bf3e3c1ee4b975d2b5",
+      "result": "10f53bb01f8c3414acda2df918d5a6592d81fb38b2b1aec4cb6dc8b192b17506"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "2fbe23805c15f5d6d6de5f19c37c8d1176d64b28e84fe0764ae337fa03931a15",
+      "result": "23acb8eb8a3d36adc8656c8f61b3c0c9e6867ee9103d6eec11800a53aef40395"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "dee8bfa4505c2631b8c6c268e48e8da850109183ebb8c335ed11cefae9d3270d",
+      "result": "137bc27c096724189f207a3fea5ec7c1b18bba93e1bb3baf9bad8ef515aeddd2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "a6e5e85a48d1ac49112b54bfe9a3e3af28c13f67c442246f49c631718d81a10c",
+      "result": "3f276c97f4dc514cab4874d73fc4b73bc6f56990c4e5237df15a6e4d7bee5b7c"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "516ddbde8f0431b25a81055ae1ab8efb88e5c13e7d20cf2e4b5b12700195d864",
+      "result": "fedf65e3d1e3fe3c6cde989a120bc035d6308fd0727027f2e7f4c0997348f53b"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "2989c509181ca4eb047bf8a39d727d41875666a9c4b3ecb728cb4e872b0e6d77",
+      "result": "25fc493c8a421d04d62049d0f6f32112c04537bf5452e679eac269e563169876"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f7e028d24a09c2eea07c6115d6a5f001f2d629c04bd618cccb43280ec0864d02",
+      "result": "94f79d6fc3e9a6b006308812fbbb4a923babb79a57e528124b3b47738b7c86d0"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "02e304504c79f9bcfe9a75e0ae415a6d13a378be1719cb4b9b31a48ee7e62eb1",
+      "result": "23f1bef9c2a136fece9cba86da7147eee8930edda0827fac2e77039a6566a866"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "c0b7a90291cca6339b1f887a0aaf5aef359391633fdef3eae2b84d5c64f00b62",
+      "result": "edd0135f9494be75ba4560d9a6f48c9c20c1d41ee33c12884189ac4ef732656e"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "1ff1e561c2341c56ce3ba90274d4e78eb0661b1a36b2839885bfb38681bf8209",
+      "result": "c52873be096d5870fcf5aeda28d0b4ee74065cf00e014773f7d415c75a53efab"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "44dfa49ec62cb36484f275318998bfca836cb67ee19e296dd9449b5558034af7",
+      "result": "34792b26674b8812359069f681b85e49c0f3959f56bec425108a99c50b17d075"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "67a3614a78c0029fd358bb51ea1216c6590623806685ca34b945189f481506c3",
+      "result": "b928c06369b0d7babfa545281978cc954650bf57dbada89fbcc594117fff0635"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "198bc7dfa4ceac856ba3337f558d516df1a6e682e659752a94a8b2e40e083873",
+      "result": "1613c80af4f0a42c717c4826b2d76fcb671222b4e4418a79efc50f949091ecdc"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "7a7b73721a833f5d4f9a0bd861c4b34de9ff59d26f2a833915a8af0f626d5b25",
+      "result": "95f66aad746ad55a276fc482ee66b57902917c970430ee51a675c7918a404730"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "287f40c1ddb5c098684abf1c9eb68a4f7e7e95b10773639f4c914e5a467263dc",
+      "result": "642ae3029457194448e32f465386abe88e73995a8c5d2f58c8a5f309a76276e3"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f1a0b8cb4227f91fe1baf0099160c2eae915817ebf57a0d0797275df69c4f2ac",
+      "result": "36f690af0e1a53270d5ad23563e68ba8090532c23830b7b02879a136125c2735"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "708b8124e87db62b74f4c187ad33c3a704fe0358ff98289a74cc4427c458de84",
+      "result": "41ae898eb7294a21a9020dc4d2cc9439970be576121cb7078ec1da6a56ba9b2e"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "a969e99f56874280166ef6346a75e9986e079d8d42964a43ad43c121264110cb",
+      "result": "b8c3320e86bbfc11ccba3199e8d6f19c4e29cb9b5c55d83caced84005b331b94"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0ba11f70ffe1b518f2ea11fa947286df4904f58c53fc9bae565bc2d363d90e9f",
+      "result": "5202d3b5d42d876cff629fde43d7b2b6280ad64e6d3f1e03e1ea83843bf39a70"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "283b110f3c239c284d7f5b3d7e9d5fac3d8fd8dfdd69eb3864ba6c443221fa00",
+      "result": "014e95449984c549891ec9797eee36633668af02157257631326b85d575c61f2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "6a4b710cee59688cc498b4763444584998bd9aed239fd5d51e8d5559364a2660",
+      "result": "79a3bcd61c41135d6057c387907f413b2117e403e12f839803c81289340ffaa5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "836c1aa7634be2622cebe52ed78d7ed6dac9d222bc735bd9d25f5754324b0fcb",
+      "result": "eb021ae381263db0c8750e9d3e0159830e7333f687273d8ba57319de6fe10d92"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "6353a7346161c1911acdf1f2b39e5cc82fc1fea37b3146e9fe0f3d367ea2f77d",
+      "result": "0c194b7c6c1953ba52b7ba240af15a64db5bd3c4ce2b8ce0bdfd4dcd90061b4c"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "211b160214b971f2828ad989ae9cfd7417272bdb7dec2a31bf85c210116ab2b0",
+      "result": "08535ad3c1740d63fa171886694d1cd997eb65929971ffff2776c2dd25b4cf72"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "c0a822c11777a3dda4b1de2efe30e0bad996ca3912402ff41bad504aa60652aa",
+      "result": "c3e12698015b40ecb174c983a4b4f4ddb2442167883d74d4c001d6b1a74f17d4"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "b6e9acf8083eeb183dba3ddcd5b9d73e8490dca736f8ffdccf1b5c074dcc940f",
+      "result": "29592160de567e14913d16953258e208bdf9c45e260374aa404cbd0c4126f707"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "04499494fb1300587d5e563f8990c5aed1bbbe84eb28370d3198d3686b0b2161",
+      "result": "98748e5e6b6ee142e3615b699043955c4089afaf023f93f961a633faf5f273b0"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f1184067a9af842a737b9d43698465d16055cb0f2e9711f18fa0fe378e0ffb82",
+      "result": "6981df05e770aacdacca228c193e5bb29fa54d95d476f5273a2c0b98c52eacf2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "27851585c18ed2db34ec2609c73b841bbb247be8bbe009cf32301742dfc39666",
+      "result": "c44af2d4d1d044b2e38dfe0fece8c784093bd83728075a46851e35b8cabea852"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "8ed3d27874b1bdecf5e8d3c4f2c3004f93e71607e18e6373ac81cab90284898c",
+      "result": "799750a28bcf5aca7782a0fcc123ff41275f4bcc382ce51af9895e729f3bcb15"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f7e70528cf5cf0dc677d83c23aeb0aa96fa382f6bca73165bfe4a350ea227cbc",
+      "result": "b6b3391bcd7779f1bce4ebc1d25f0726457712da03499d99346f3c61ebf2e75c"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "d7906ce36ebc20b4fcf4ad658c8cf2b3eb4769182da98e9f7f8c5310a8c55427",
+      "result": "1115a6a01c4bd272eb4bdff58dec415d0ad9dd1b7a96dc146e471963d1284a43"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "1cb83013f7dcacdb7e34c6861e64ad5f5f162e2b0f5669cce3b0534c56c4cfa1",
+      "result": "98d0f57c3591f852c3fb554f0ece88d3f7ca0a45f759d0695a20cf6137799075"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "82f4d381f2fec702f39d838f8587910c8d1d6c31e3da77e5e9f8eab86a715404",
+      "result": "61ca65ffa3d0aad8de8c7d1e50c6aee82316e9b11fc2f349b151dbad7c3f9679"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "aa4896acaf3de0310d79718cd8bb7aaec5ac92ef915330f143b6b0c9157c0932",
+      "result": "e837f1fcfdcc5d08931607e474afe79d6a9b4f56487c4f707958dae5345e2494"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9630954339ae00d5eb4447beba9bbef07f21a36ddac825da595cd170ba8c4aea",
+      "result": "2b8a58370690abc9288efaf92f95e953470976ca5b6fb846f2f0febfec11c89a"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "891418d82ebba8b55f12766d89595b7478bdf4bd665b1bc39aae4f5ec25cf50d",
+      "result": "7fd8970d2974ae737818027ed09846303403bbaf8bab6f2b7d08b857fe0dae87"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9ff25d0950ae24e979e1882d9320636cd761fbcde819b9ff3c8a23c6c35cac43",
+      "result": "62e8a9ad9b9a7c9660653b9a243225081f1572a33122f43d00a40de5fafea4e1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "747ac8b90e5ff433df2e1a8c4d01194af22e53628399568c51d928a4fbf30a2d",
+      "result": "fcf1d43809f7b6c63713f4d4125ed3c37350da300ab90feed54dc3d4e1d12150"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "b204feccf618fa8cae2d9f3d2dee5c2b7b443aad41c5b1e9743ccbd65cd5a543",
+      "result": "23bd7b425a828edb68980d5b8f8f89501aa7b058cbe8d1a5612f247196b67b9e"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5d41fada7463e50e11f0c4549f0b33239e6fb1098217c2264da662c46b267a04",
+      "result": "c6749772e67a48e0ed566a43baf73e059eb5de6865873cb230da70c954a0ffac"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9fb8cf1af39eb74442ef5ae101af35a4aa83c05c54e6569cc61ce9cf90929bf2",
+      "result": "2757aa1c8d378ed9ed3b8c513977cbbb986e0048e5e4b43463bd8897c80d9781"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "d24575dc122b0c961e6a8268f6d19672b9fbe67c4814097e03c8eeb2c45c847e",
+      "result": "370a0ddefd4ee95e0e36907bd37e1e2e6bf35d73a76cbd095f8f47a04428da37"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "71c2a7b01cb2642e2ed45c4c80d7de7d572330ac283c98e56d7d4f993775dd52",
+      "result": "634f6bff00299b5a23398e94b05fb7c1965214134d80f146f45bd018c6cc1a5a"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "37f15a43adf87610e4b3f91aad549ef604c04ea3a636e4f15430f2ce2313e69d",
+      "result": "03f86bedf987984b50ac0f72a81aef4bcef8bb3218b76fb47e974411bbea8116"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "d4f94a7d86082ba049ef320e414b87d217f6927d47dc15bd4e601452a4b9adf7",
+      "result": "e5d41630071ac1bc8f74440a283795dba1c9558ef66d877dddb50c78b2cbbfaa"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "3d70bb2c5c2d9c0de936cabe563674013468c7e17592d96d2888dd6fd751be60",
+      "result": "48603916d26ea3ff2d820df4f86a19d8c78f32cd37cb610d56eca0a61e9d4883"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "65aa8e97936ad1c65303fc5375aaaee70ecb9282f8ec75584e13ec6c6b986539",
+      "result": "c854d6d84156f928d5f85dd254a23acdd69197ab91e39921b6e0e5ea7cb1c430"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "629f5516321c930475e216c7782b76b8bdbbd74cb5f0d0ad0884c315a2f63104",
+      "result": "f2144c6c9e57490ef37bfebfedae6983f77b459eebc58b10873e9fcf6edcf511"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f1b9962756532a852d5a896eeb5b6d355f23ee5d954c624df97392748d14c473",
+      "result": "15d554fe79a9f3a2eaa3735fa352c256283bcff7ae577acda65486bc0652045f"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "33345c552e02871c8afe40da6ea73705ed5b2d1546be7477392524b6d33ce1af",
+      "result": "0f5441bb4df58263c36f1412b5d5b00601336ca9d369cb58b58e1afacb0e8d4c"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "21b836183754b078bbb1af3d7e196807ebc92ce01e48b61aa98d638c035be650",
+      "result": "bad8104b000f82c6821b14ad2fe25dfa1cda6e3b8e479998fd85ec3000a43dad"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "425dff38d39876f19fb3de3a958f66517df7cbe5d4900dac2a1a789191ecb131",
+      "result": "5b8fcdf5b96881561f8babcb1f23f4d96c5bf973b915059622aa1a6817e05179"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5aa7f236376089534108009fb44235476de79600d9de0c79daf6b80fd304336b",
+      "result": "3c60de5db884caf4faf5bfb54dec352c88274635f4059941f7b63c746d4f4ce5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5d5148742b7d9d858705b97064b80f481b23bf6983c62b97338f7e5fc7bfd96f",
+      "result": "3ef4a6d1ac39f625857813693b15f258c85f3e7bdb8eea57581d0c02fd4f2415"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "c5f1b552eb32bd986d4dfebe42afe9da4449777ca54f1b73e444730dea027223",
+      "result": "954c4787b45b9f41368d81385c52537ea3ada836943a8f05302bc9d9fc2447d1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "6a2443d1cbd5f90abdbae0d2733de58cc9610cf0f1137ac86d0baf4a4b59d597",
+      "result": "dd6c45b0eb6b81f642e7ed12ad6039a7d8f4def4f7012a3b55677e855bd422ea"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "f71804c59ad3e6eca8817c4e36adde52ff3051dab9005eca2c764bf5a7aca24a",
+      "result": "247f8f491b14d30c32f2eff102ac59fdb81beafbc8bfe2bf98a97f64764165ee"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "b460baadbf451485e14c7dbb60b983de701f98f87083ac64be6ffced1921fd9b",
+      "result": "4d7d4bd4e4ecc2ea422d13926ce1436091a291362585a04c0e18fbd1788f3c02"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0d2e330a7b814b7e29a241b8ded5b9bbd46dd6a6831cc23a28d2a8c1a5b04fd8",
+      "result": "b477b816fa95680bcdfcc9b7f4e82a6985758c68e7c5de35aa46c194af6c0ea1"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "6da7774b982bf3ee712a3e3c560d16a037f615e6cc4848991a5de5ec203854e6",
+      "result": "a8b87737c881407046b0fb2380bc7a55de1c4102bd4521f0acb7997db38d5853"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "7c21731da2700314a87587f30da448a47e6a952b1b7c56a896655d027fa0bdbf",
+      "result": "e7585f7f981811562820278228ce1a3e630251c6f92c9d881d021f7309b85715"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "3f6da563cc83d98b36d3a21edc089c722371b77ef46a5161b75939da8fb780c1",
+      "result": "e6c5b52e71cc9bfd95f800e85b237ac7347e9c7551fc86e61856a12c7890224d"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "c011c7d79e049b05e4e1dfd61b320f2ba44efedd090da54fbff5d9363b01e730",
+      "result": "b1fe2ae2e57aacb4d73fd177f048bcde0944c7f6fae9cd70c72c1707baa61205"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "eb0da85a9dff74e2139799df39c6f739a1171852b273640e645d9f36d0fe7bc1",
+      "result": "9bc8a072cc6c85b948003e77df6525cada577dee849c8d9c96f2581c8c278bd5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "533b9d1e0aca5e0c293e4354e1a0cd07b17c64b5cd362306e952a16fd6ec791f",
+      "result": "4e9b860e2d438c26b459748701a2686c9ae66f98e73c33f3cad131303f9590c4"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "8b301b0732c4b82a5503225a03e166b2b25600890d4e50949732961355876827",
+      "result": "cc610bc54547906f6a2313842007f0529a521d8252f92267d5b03085b8dcf83b"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "76348b62e6a9bd1461b87126ce51d3852c813c14f5b1f0bc10016938a69f8811",
+      "result": "63c7da947fbad6ce3514c0b5718d3be15e3b6e7e831df0ab2043918a6a05e59f"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "efb68e0946978288804840f71a9a6adfd8b78679ed90b6427a09befd39c02372",
+      "result": "32031732b6184eb6b5b732afe506aef43f88b51ab8db0b648d2338622bf56610"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0f6477eb7bd9e190f33f29643e29fa0e947a006317683944229b3fc5014dcf80",
+      "result": "ed7ffabfbc24063abcda50d3f72881f98ba511fb60b2825a3a9d1a95e84e2e42"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "a57dd594b499d9d54d131519c3fd98ac67c9d1762f0ce26f099cfd6ac38b91fc",
+      "result": "6cedab8a7db660ff473b196c1ca227d400b35f5660ab2756c5e4a4ec2ecdfbf2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "8cf6cfac75d9f7cb3b0ea15e886fe587610665af2d8dfa9846478764b3661408",
+      "result": "97d1f76124b736619fb31bb5c64c284119713507819dc5885d686a7b948555c6"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "91a626f7f8fb4c0cf943d155703ce68f32bb854cdf70461ce6abe8110cba7869",
+      "result": "3c106a276532febb7f866a3c6f8cfc1bf2f11b74dfdfe023bbcf09d36e7dda2a"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "5000ce06fe4633ffc6a448e1b9c4183366aea4d50f7eb9194fbe34d8e48a546b",
+      "result": "f1c3542e66fe83b6a1b447e594204cc662fc36fcc5e1a43343b60792eb8e7650"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "9ce047c38d50c2f7cabc995a45af95abae2a8a89b22621dfeef02df046fc0b2b",
+      "result": "cc6c093272e6efe53387e07f90202606b7f4d2c983897bdb75bb22083f65529b"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "ff03b6356ea68b3c98bf7a1faf52eb41ec965a0b8b1f01799a1ff37dcbc02eea",
+      "result": "80a6e362aefe69b8c905feabc8915c66234c02a9056f64aee2433196f57f6829"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "cda188a1e9b8510cde961552d50f2675c9d4fb4467afa7b4ac726634a602da78",
+      "result": "176c33cd70537d87be22173e0479b6b775389c5f65d66886e9e1bfd041119654"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "bd67d103a395ed5dff74c0b40c1a8697628855965a77a6c74a769fb6eacabf76",
+      "result": "634cae0c2bb72f0f935ab2691018c854efa03e66154d77eed18e2b98d4bbbfb3"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "bf4d1a428ea752f35f82be3c6586c4fc5ef393b85f82a1b4a53d65eba6276066",
+      "result": "fa4c4971dbc95e1d11cb84cb50d67f582647d0112e4db3bd2d0df6dbda8afde7"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "0b78b4dd811059166f1f48d471f266dcdca9bdb98db12fb49ff38d4033f15fac",
+      "result": "d04f969ec05c8e698e9c08e1ad76e97bd0f2c7b9b944fc7bc190bb0861a7dba5"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "593e0a6f77c7cb6d5a3a5547fcd21adc650cae062fa6087fad5450259c285b83",
+      "result": "7cfca59eafcf12aa21a050493cf93e656b980c7f3b69999ec88f104fc9814d0e"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "96b74ec8acb075b84b9cba4ec0a401713547fce2c90981f757e40ee94c13998c",
+      "result": "70f2264476ee8f31717105c60926d5427513374cfd073b0cd2687257f36433fe"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "79e1c511aac5aadabba2b962a4d75839d5f1a7e574ac7b977652a7c9744ec134",
+      "result": "8720962ca6544d8c28817706edd3d6649a615489315235247af9ed9101ecc3af"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "e4146efed265fc8e8d849a642f09626caa29033878849798866935cba4db6f94",
+      "result": "4b281d3f0302d922331aefee7aa6188cefc101a9e66c46d052749a24bc5410d2"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "e490910cfebcbc6eff901129b892217d9167a6db5df18320692f4a832364d883",
+      "result": "745ab0c20b7440bfadb39319c811c0e6d99a31230cb9532d518ff5f1c2d61fcb"
+    },
+    {
+      "host": "cl.computrabajo.com",
+      "source": "011e7bad03cf3da3ffd7332c892fea8806b81f51422130a3593f960d0ddba565",
+      "result": "829507669f1a17c1275a58a0ea464dc413ae3b1628e6f26e628b65012024baf5"
+    },
+    {
+      "host": "cl.indeed.com",
+      "source": "fcf5be35f83c6938d3013dd57f1a112d368578098a94f0212b5b3909874e7f84",
+      "result": "b6227288f6b078f5d784fa54bc29cd32d59a11c293614a53e37d80398ca67f3b"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "fb21c657a1dba4378bc22e39febdbf3c6368041d75cd6576ebd0c1d5f192f263",
+      "result": "6b5f2c5d8c3baedd167a7f4733e1f598cff890781761a430604c01abcbb39055"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "d727894dbf7d24eb91bf55f13ff74b7130c5e93f496e7b788daade27abd54a89",
+      "result": "99eacdb1a033f51da8e41a1dbd0826dc6ccc0a14776785efd895b3ea38b41c7b"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "916854afa44f46fffc7f0a0ea2d8d257280bdea7d6e1a54b226f90095b18a921",
+      "result": "5f7d9c373f320f0e207fd6fd44d88a4d271e441bdfe7a5ad910b6767b11ee7cc"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "6db41c78f283fca71b4fac3dc1b87e5cfe50bfbb6a1080168643a871d701667a",
+      "result": "9789d42db6694d08bee78f2ce367bb74eae461f1076b4c7344d747be26f542b5"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "33791ab3dc196984524a18e828108c9aeb4246b76e0ec85f3e4838be49eb2699",
+      "result": "f8d09dcc83ec0c97097ab679ee893493ae0ccb44ff08574fdfcaef93af50ef3a"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "b17ad16548631a8e38be39ad616da67baf275713f1cbbe6ea9ae58690bc094b8",
+      "result": "af069a92ecc9dc9584131a9d46da958be87dd8676e623936169a4eeaa827faff"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "beeb7e99bdb44d107691910d3a8f3829a22139f19de957e9f7088b70d0d13e14",
+      "result": "855244a5fd9cf8ee0073e153ae47ee31485fe2cafc9cc2c915fbcc2a3ad9f597"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "6272485b7091aef4365208b23e6262dcb97ed6267b823b9e28c96c34ac433fb4",
+      "result": "28f50a29318f40f221f54476c47e62c669fbd0ba214a9db2ba5d24568ee0f1bf"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "f61d8436693387fcb99333eda34fa70cce34cde01452e1b0a069e61f1f26565e",
+      "result": "1fb41765800729f063b913e2ab20593498b9dad761eb5b4f6ee19ef85ff729ef"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "e45c61769effb4debf6b77dd4e805fdf373bca6e475544feb15647f4dd2b4ca1",
+      "result": "af17629b443680cc22009e944e1b10377da5fe983a21ad8304298d809641f923"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "4306549b4a78721fb92c54429f2410f62b23eddc611ef3c717e8f7e960d4c2fd",
+      "result": "29e0d9c278f7280c193879ca9fcdb2e8f5fbf804ecf8a3fa0b5c5d13d90a731b"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "13249347312f0e04ec82aba5c7f5e7e2860655e15d8bed7e8eb8f2225c72a64f",
+      "result": "145cde3a56a7a78c4969e8ab21fcfc134178e70fd372147f81e890f5fdaa1351"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "1dc7e67e86b54633bc9cdc1ae4cc4e9c18317a90b2d2fe4c34dbef2301a31c68",
+      "result": "2d02e6ef979164a36cd40acb747e929eb463bb5876100351274cfa88807434a4"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "4454d3e014215dc4c6a4219e830ae1fedd2119544e4f4b4c1fccc177dfcaffc2",
+      "result": "75f1ae9e2ef3aa58571acff5530bd7a8f86f2d7b0ea9707205a96c2e3e965cea"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "e6d03640ef5e368c5f4c6c7654bf4d3f6d4cfd6aa463ac8d1cb63b9fcb6bfd10",
+      "result": "d61891ce7a50a2b5d68cecffcd8c9876c53b254a40bc92d94b969e69577296c9"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "d23d4f33ad4cc7b3a5d35374d1fef74e051c32e7f40ced92f5684444e2f32b06",
+      "result": "b532dbb6d8dc0be3756d0a06d407e6ce34d5438b1fd637f035dd3ade4893dfde"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "edbff02e05648e21d802f93c4f2c9408533cc0dffa8f86692da6fea3dfca1e37",
+      "result": "34391e00cea900bf1ccbe4c047852e1b90022f15c662cd7558e8964367c9fc37"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "63e288d4f6051b92984eb6b6e90c689a8847bb5e2e00fb5b510906a931eb4488",
+      "result": "b85b599c786f0d3fb2ffc0beed473bd8ccab7842cf59527c75e2daccde59f2cc"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "635a79995424de5135a3ca93cb71760bf8b6f7b0ea8f326b634789115bf33a02",
+      "result": "941a6af28599866896f14e1484f350276c77b2c2a7f7d29cfb9ca33d6d3077c8"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "c767fd5bc2eb83d3a5fcf8c7265600045d122a77e87df4a5b7206ddaa7d2800e",
+      "result": "785d77ae75b61f58c3a916b2a836818f36fca910cedaef82e001ac284841d36d"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "e3654cbea7cfa4cd4f1d298d84803b9d437821b1fe3bf06a8734c2e7dd2e39ad",
+      "result": "6981645faf299308f110cbccc4cb6b323d5153066dd352e942bf1324f0d86cce"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "c81e8dfe44e807e36e053b746a8fef1d8872b733e6068abe4a92489fd9324b1e",
+      "result": "dfff7360f04e8bb96390e673e3fbfa04d6c94f29774f4cc15e9df1cd88255cd1"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "6f99fb8c735faf860c3bf08ad8028cd7be1d2b8c86ee99a3df41e408c2e78373",
+      "result": "b6d0f4248eab1f8647ba7454ce44eb6cc736854e0fd561ccb19ce47b722b4f68"
+    },
+    {
+      "host": "cl.jooble.org",
+      "source": "63295e632cded67697454fc5a3b5ce49f03a62ac8cb828b5dee1497f004aa821",
+      "result": "d75657f22a140f71ecee7189eda5bf0fbb49b1918e3c9426b36646a4e9172eed"
+    },
+    {
+      "host": "cmpc.csod.com",
+      "source": "4330eac222635c780d2ab2333dcc43dd3d3119725bf8278b4ac3dff4693b0fb4",
+      "result": "126db8f274c75e319ed1700f400dd2bc1998408889b071f50deaca51031ccb1a"
+    },
+    {
+      "host": "cmpc.trabajando.cl",
+      "source": "3f7bbca9fa6e8a9d0aea22cb35c10e979d8406a12aeeac55e014f6c8113cbab4",
+      "result": "624740348d542e1177effa4a2bec4784ca32bfbf14e8f3b6a08154b48759d8c1"
+    },
+    {
+      "host": "empleospublicos.cl",
+      "source": "8116faf5be99996dde3bd741e4761262bfde89e7357b51a24eb25e18af6edba7",
+      "result": "403"
+    },
+    {
+      "host": "fashionspark.hiringroom.com",
+      "source": "e1af377a9587e71b2740255046c846b0ed50e0fce16254b23f5f1c1870354d4a",
+      "result": "b62c9b1f5e902df5975e5c9fb1edee13f5e68ea4c4c7c133899545f346229358"
+    },
+    {
+      "host": "hospitalangol.cl",
+      "source": "63c02d65107c6815396e4d383fd0f7e7970a7279eb05aa4e6121d0768121231d",
+      "result": "98c7dc4dfd69a29258e2d523d1f9bf3227af7c7d0f72607389a103fee2456136"
+    },
+    {
+      "host": "jobs.arauco.com",
+      "source": "98950dd4fce5a2c637cc132682ec227c2449c8a8b11a70d17ac9759d57ac8d15",
+      "result": "a55c8c7388704193d149db211c369943be267e8a23065725a22140f320ec83a0"
+    },
+    {
+      "host": "jobs.arauco.com",
+      "source": "0fa68f180f0c93d67f42f2ae0987e344f183f617339dcdcbc156a926acde0b20",
+      "result": "fa6b44f0850237e4598811d6fb72e0e473f6dcb793d315f0225fb57fd27aabae"
+    },
+    {
+      "host": "jobs.arauco.com",
+      "source": "659a331af791b6a6472436be4b4cb977ec847b271d15e823a6562f8612a14ce0",
+      "result": "769493e546d021ac65633e500ad812b7283516f66f33b7b4ff05eceb8bbf69c2"
+    },
+    {
+      "host": "jobs.arauco.com",
+      "source": "db8a3895df9e4b9ed048364f5a2ebb246b64da01264d220d49e01f63878cd583",
+      "result": "cb327797d0ac4f48d2c0a6071b0781158e97bd53059246e8057222707580e195"
+    },
+    {
+      "host": "lasnoticiasdemalleco.cl",
+      "source": "f9ee7667017b8ca2ac0a8d3939ddbdb4f8e5c7af8f167a296bab73f0347b9ab2",
+      "result": "18f2ece4a5bbb41f23172d7024b0d3baff7461549ce7ef1e5e738029e4324f60"
+    },
+    {
+      "host": "mtraiguen.cl",
+      "source": "4d834a8d4e766f3032f7168c1faf700521a83306bb4e2ffd6575647ecbca2aa4",
+      "result": "28622ef66b6b02ff662a79ea9cc44009886364862571e8ccd4dc8e782c1ba0a4"
+    },
+    {
+      "host": "muevete.falabella.com",
+      "source": "a44b7e6bb56349159931b42bc3b74fa2e450e2576dae0213ee74060bced79a2b",
+      "result": "4f433ae018b10ead2bdd7e65169b9253742594bed8a10142ab90251c5a42d604"
+    },
+    {
+      "host": "municipalidadcollipulli.cl",
+      "source": "dca878e82d4f38a16ca8f643a45b68233bd78e8c5a931f3c52702a529ce61c06",
+      "result": "3090b105c8773c7f8c347be4fe4cf31f96b16128ae9c1f61d1d7e341f76539a8"
+    },
+    {
+      "host": "municipalidadcollipulli.cl",
+      "source": "7803b100daea91516ff532ea1a3e9d7a0322a7876701769a2356229622fdadfb",
+      "result": "94718431bb6149dcf7ebc7979e5bbe6dbeaf1dc9da41f005e401f4b282dfc16d"
+    },
+    {
+      "host": "municipalidadcollipulli.cl",
+      "source": "7318db6e38b99853f226d395bad7e97cee4f9686b4159fb28885b7f7eb8958e4",
+      "result": "92ab7d972480046edd42fc46281357d02641f899c0ad245e25e707d9a2a5034b"
+    },
+    {
+      "host": "municipalidadcollipulli.cl",
+      "source": "466e8d83b2692e6c5573bedf7578a81852ab7244ff2a02e0423984133ce91d88",
+      "result": "a20f86adfee7117e9ea83a55279b37d0af63a80b6813d54425d9c2f2518bd950"
+    },
+    {
+      "host": "municipalidadrenaico.cl",
+      "source": "1001a20d7269634417034be457bf4d37d001f37eb57ebdb4bacd85342dace80b",
+      "result": "2bd52090c903b6b6e6d62c86bf39fd704af13b5994a40aaede90093a9e6c15fb"
+    },
+    {
+      "host": "municipalidadrenaico.cl",
+      "source": "c7d521f0c88ecb48d3e7f335311992256e45e2d2772c0557d2d12c596bb00921",
+      "result": "5494c1a01f41f0af7d58fd6c34358a6c6419fbadc2735f3d0fbb188b2834590e"
+    },
+    {
+      "host": "muniercilla.cl",
+      "source": "7876d3f708badceaa2f20ac9841233cd7d4e2d01a593660ceccf794ecb22078e",
+      "result": "403"
+    },
+    {
+      "host": "munilossauces.cl",
+      "source": "50d1c3bc02db21fd8d4c278fffe0dc9fe5b1bd0e3455a445391ce2ceb491cad7",
+      "result": "9d84ac2a68d81fcf49c06a883566d9ce8983af8360f6319307d28713441f46b5"
+    },
+    {
+      "host": "munilumaco.cl",
+      "source": "f68df055314320136640c6bc03f83c9159fc8f6e95dbcfa8e961ae416930a780",
+      "result": "gaierror"
+    },
+    {
+      "host": "munilumaco.cl",
+      "source": "c3c12649099b265a786efe818d07aac8b777efa5a5e7b7ca2416b54aa5da3c87",
+      "result": "aa3c30640b7ab3e716250649b48ecc83dc33b04d30521ffffae98267c468618f"
+    },
+    {
+      "host": "munipuren.cl",
+      "source": "a87550200bb6f3ad394d2327bd4f12d3576b36ed8f316d5dbb66216506de8a0e",
+      "result": "e1f4f00336aa54a07d1a38a0cd7569dfc85a4de37bf8d7868a8d27ff65299ce7"
+    },
+    {
+      "host": "munipuren.cl",
+      "source": "0f30217f05cea1cebcb2da7b25afa42b56607a7cd0b34dc74286756dac395147",
+      "result": "e073e7f16e90c867f2e6527805c12f74baa805b26ea1c726c2d0ac8d7a3bd327"
+    },
+    {
+      "host": "nacimiento.cl",
+      "source": "79c4e793ff21a83ca42da2cf39679167969acaf5bb409b72f0dcc768eae95dbe",
+      "result": "6436666f8ea3921af8faa4a1df12bbdd80e0365eb538ad7b14784acfc42b6022"
+    },
+    {
+      "host": "noticias.angol.cl",
+      "source": "c02028ca2aad1c18b389487514c331c5f5b09090f6301f89f625898010f8f60b",
+      "result": "c340db6f48a951014bc309adf69eb6ac1394b34f06ef0052c3c4072e686d655b"
+    },
+    {
+      "host": "portal.chiletrabajos.cl",
+      "source": "2db7cead27ca4db9aa82c587833f1e1b6a03c2f4bb36e6918bd4332671044e64",
+      "result": "1711e317f0826ae309717abd5b8319d0991d39f7a9251b7fd6cada843e94eed2"
+    },
+    {
+      "host": "radioviaducto.cl",
+      "source": "592e1cad29013cf26f6ae8d47edd4ab7a847b47eb1e36694760d83ca329cfc9e",
+      "result": "1526ef6c591d20dace5874d5417953c5d3b82634ca040f3ef7d4d5fbc3d4412c"
+    },
+    {
+      "host": "ryq.trabajando.cl",
+      "source": "93d5c44e79bb087d82f1ab6a434b711a51e94ec70319fdaa8c60121bed2b03f3",
+      "result": "01a45b2fc461fdc302b5588074957edfcf58c8bc060693b864ced2d48c384b59"
+    },
+    {
+      "host": "safcoltda.cl",
+      "source": "a466489ec227da98b77ce73a574567079b137af41cc3931dfe204a8e6b9567e9",
+      "result": "2b7e94a477857f686d7c7966dfb76dd636e77f220741885151959888f6a59bdf"
+    },
+    {
+      "host": "sence.gob.cl",
+      "source": "e1ac49d0990a460d16fc62760b9eda994a37d0a2b77ab15cc49466bde0dca3ac",
+      "result": "860b30d62a7ce8ca11ff0fde98fd19b83f83d980396c509581cb0b326902c61c"
+    },
+    {
+      "host": "serfocol.trabajando.cl",
+      "source": "a5a2c2615ce8cc9d7e0f5453ea83c4caba69d0a535a989e39d5f60fecfb9779f",
+      "result": "7bb99a246bf3898fee0ac8a0bd59bbe573cee014050276fd72b829f20db73c5e"
+    },
+    {
+      "host": "ssan.redsalud.gob.cl",
+      "source": "b8dceff90c47bbe9e2b61ad34ccfd23e7b3f98a34defc59a21e10a9bda091fbf",
+      "result": "445173414945bc24c9c248f9e52c0e4defad12a75772e0ceb9f967dfcceb074f"
+    },
+    {
+      "host": "traiguencity.cl",
+      "source": "18780420bcdd18d25f86456637afabe79f5e29c3f60840e3fe36fe05ff6d1505",
+      "result": "f4429479045355baec327f3f1aeb31a35925341cd376fa2f77b7f13a195d7900"
+    },
+    {
+      "host": "unimarc.trabajando.cl",
+      "source": "9a7d35f6ba6d0704879062fc0e9480f3e05615880896dcbe75e0572e400cb34b",
+      "result": "74790f7e1ec0f971a70ac55574b9cf72ae244d912f5d556a51c97b07bcbc63e0"
+    },
+    {
+      "host": "victoriachile.cl",
+      "source": "5d711ec8847ecf4ff2149c9419e27660bdfdb214992f201ccc3e8ba0b91b4291",
+      "result": "98871d08d9d1925cdbb159ca4530613f590017963bcba26a96ce9ab4ec216182"
+    },
+    {
+      "host": "www.angol.cl",
+      "source": "3ad9600a893f0e2318e7d819275df01080be0cad54ced369048e3b7d345bb300",
+      "result": "ab250147b4d3ce6bf272162bd5c715ea3574a9f73c598560158ca53721047218"
+    },
+    {
+      "host": "www.angolnoticiasnew.cl",
+      "source": "548a389f8d537df2a685137684e9c1e86ed3b7ee16ef7e54cc92fa16a095f34e",
+      "result": "2fe352c5f5e44090f3310a6b832d4078604737c429a8c498e11ff7c6f093d55f"
+    },
+    {
+      "host": "www.bne.gob.cl",
+      "source": "1c19f1bf4adaf2a979949c79f30ab6662728a3668616bdb4a5648a46308ec634",
+      "result": "f18fd8d7e3f4d08e2bda4165f42e489327a93d499e9584164ddbfeeafc6bbb69"
+    },
+    {
+      "host": "www.bne.gob.cl",
+      "source": "4164611048d0e348e78c9957805663ad9991c7dd7bfaf4fa5efb83abadeade8e",
+      "result": "404"
+    },
+    {
+      "host": "www.bne.gob.cl",
+      "source": "5a18d49fef482fc3b2497e5abfb8979c92fead74f7174cf675c98866ffba4890",
+      "result": "136613af644663763655039aee0df809761bb2bc14d2deacee71b77590beda5c"
+    },
+    {
+      "host": "www.bne.gob.cl",
+      "source": "fc99f80a892bc29b480430366cd052ccee936afec44a69f4f630b90badb9cbdb",
+      "result": "6b1b9fab26e3059a19f594d3497b5a278570ef7d4b6372fe16673cc4c5f96af7"
+    },
+    {
+      "host": "www.bne.gob.cl",
+      "source": "b678d4b5bc25b1f42fdec5f7ba6d94d84765472dcec338d00d304b1ee067d0a3",
+      "result": "d7f64f13588f17f6b08780ca69e95f504dc05f7eb7090da34c323b8f0fd43fbe"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "a5e0f15fe35e1ba23c23b68d7a3a096cba4ca7cc69a90b230a1d878a58a6c06d",
+      "result": "b77d6a7d680bd629cb1f4b2f375032ce4c04d842079daa2f16e3093402416c89"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "4df9d36373ca522915e8c17d9c067d5216c1073a3ef95c324a78629f1ddd0aa9",
+      "result": "364edb948eb2cc84a76392f8de6585e866a9c70f46ca3b891ba3432f696d1d68"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b0775cfdab68376ac31d3df3d59fdb45acfe402c18750a46835f2913ee7a55b1",
+      "result": "96fc8339b9e406972dd6f99ea365b5f82197e1d2f25004269a238cf4360af6f5"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "eb879a379c2e4e87712f7c083811ebedc0dd880d85796623f1920c62b9146188",
+      "result": "8672a787ccdacef535d14ad3eb460b870e7d6f471083cd2d9ae453d137b457a4"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "3f00c3109bd69fec3ee5e27d82a2b9c6379baff2274b0f4e15223a812f759e95",
+      "result": "908111b2b51895d8ddb3160ef146476579076465ae3c155c27e46ca08eab2dca"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "2269c0fbb2bba1d2322160d29bf60582d8ead345d3a80be562a7dcac70328d8d",
+      "result": "911fcc9160b21c7657b0455c01058639307de3c1ec5876373b893da4bea97b71"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6627e5d558a424fc79b6e8523880138e5b8999de95f63ce79ed3e64538e79ab0",
+      "result": "f170a5972283204c52825db7f960efb1e9d3b606ab59e54d44251a414c625ff6"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "3891e273b66b1dcafd2d3d7afaef28e512eccf665488bfcc943a4cd32dce755e",
+      "result": "e0ee9a7022c1ee9e7eed85d0a506b69492cc6f65de5d911a989e149d2bacf6fd"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "0cebba9bdcc2e135d9af37c05e70dc778f8a83a053be3031b652e045d7de314a",
+      "result": "01513a82f52b691838931ff83e00692057d0ca6b28826d9808c9621ab0614217"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b2d22f9e8fa645e822ccca6955ec560fc87efe515230d0a84db4754629efc515",
+      "result": "0940bf6767405dce6f0d86761b6219746b679257b278c7ceee38d2d6ada6df00"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "fe4adef32b3613a8cee9c6378794f64e1fff1ee65a4419d569f889c5c134395d",
+      "result": "3a3f6a02dcd7917c065ce64f5aeecd909efa07cd19f2b43133c7adaafa63fc11"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "fbe854ef2911f0bf9ee2a25ada9e3b63d4d61723d51e70aa1468a8fb4d69207c",
+      "result": "b5493f3f1dd780b964f667aac1a373e6386c4fdf7ee274d943af965fa43ca2a3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "f182c6dce632607c68dd32d2ddba73fe8362c0813c18524962dfd9023753e4f4",
+      "result": "e046583c827b71889251d47204ecab0a5ab381eb4547fcc4c84f4fb5e14389be"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "ad12ed0a8d315107d25a3cb7f12423d75b4867d3f3ac21e0c363c0b679b8c116",
+      "result": "82b642310765ea835050974e45b5294608911d2e9131dfbca2bee8957bb618cb"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "bd69f7074d23e02b02f1694ab66f467974519edddb4624e9a40272ece082c783",
+      "result": "c6423f629d1b8a11883b98e2dc64d97b0a7ba706107f4433bd1937341ffb2e46"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e7d1f3af4da7251ac17a0dd766d507374cf75a0775840b25ca368b20c982f17f",
+      "result": "16dc5d82eafb014f822eeeb5a6dff56bbdb4b787e23fd147b664eb24523163ba"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7b4e55d9cbab642478328209a7a8cd26917990513c230ec5835af78c12052f5a",
+      "result": "f41910d3160a1dc3f643cc7fb30f5192e5c83ff74f4b2b9d75cd90c99a444f38"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b4d8eee3a10a6efefe582bd8d6b5ac6093f79e47b24f7c21dbb4bd40a9f22968",
+      "result": "dbe061c0c1136bb5e6d8673165c11cece3a4c607a1e5289204f1ef4ce68a27a6"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "3d53ae56f62273c9b8475be0e70322269974b5767c6063c3558c852c7fd87d7f",
+      "result": "f9cad256423b220eb0b1f10b3c95acb6106c409eab2cbf2ad771e2d7bad4379c"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7e3e1377ef2ef33c4c353a09700a1fa8ee8f88886aceead61dbff6ab46cc9365",
+      "result": "d384aaee36186af9adcf40413317b13876c931b186c8c6b13be9a4999dd28b1c"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "ef056d14f86a6fcac794203b8b2e7edf63d7d8f495f181c559c0bdf302889d88",
+      "result": "3b76dfc3debcac3072417ab54c6716e4cd39b1714465a01f685bd359cd7d157b"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "4a8aa1bab0ad1121b86ab20588a055fd316b60a29ac16c18b4678a4829455cea",
+      "result": "811f900eff0768731915da4629057671a42c86d9a9082715574401da5d812a1c"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "55ae8387d64998c81cbf195ce558a0e5c2344ae33bfcb06f0a794eeefb8a32e8",
+      "result": "e3083633f45b40717594fc428ebddb392e239ea116b60771b4f042cd7a9e2d60"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "0fdc80b9ff5b57c83ce12a37478e51604dec6f09c38207ca0913c31fb1e3870f",
+      "result": "ba5c34e5a54598e65a23b2062c9e36f225adb83c96eca9f8a3cdfd50fef93da4"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "f44fd7c08a3bc97e1cf5b5779a1862f6bd1bc0a1d483ee4c447f0c91e4c75557",
+      "result": "1a51cc6dc5facb2802833ce5035bce5b5920312f1f623f94c0819f2d349186b6"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "836cb32d2f940ebbd83f8e35d531e9fba9c399318e5769438268db893cac5958",
+      "result": "6a31a4a4a3dbcb1c347b667b00d69577d537c0843b3d6bcc9083683ae36259c6"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "343ce0e8f066f50b30bb645ee57601fa4c945ffa3e05a0d1b4d27a9f6eb8f6fb",
+      "result": "a3f915dc5658aecf54db39403e9fe2bc437cbf82a260024a3e8198346f3db111"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "a62d48022d4ea68aeaf6ee39b01fecb9faa296302deb1db33c216cdf20e2c436",
+      "result": "24bcfc08e27d7483569a29dac672bcb324623b5d386ae8ad3d8a8951cbc977bc"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "dbea82c53be39a4f70910a2845d498cdfd24f28ab2719490ddfdf3db37c5bb40",
+      "result": "352f4101db92802e1ee97d9626b6c889943dcd47d6ff2e833ad5f0af73238764"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b5a9c4a9f7826e71f7f4f4889dc4d78e867546f96f583951ed663e6d2c2b31a9",
+      "result": "fc48a3e119843fe98abd478dde2dd1a254bc33f210ee5b188b0afbf799a77883"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "94f8b60b41b8fb291fb8dbb0bfc7cb14ad397f24b2e351c965bb004d1f2e08f2",
+      "result": "8f2e8f9d59f05e4e4ceec7646f54f57bbf2c5e6901b32d739cc22e29d99bc749"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6839dd753b5e49b74f78499cf5d8d41f60873f6a821c08b25f3cde19306add32",
+      "result": "22af158846c3f82eafdb426c88bc0e95a8db67d40116e0a2870fc97bff4943de"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "5b76c7b6d63ff6662601b9fb09f8277f2c8fd42fca76d07755138c480d0ec25e",
+      "result": "e111b12e6aa87fca629e3b3b544362bdbda6b39a74d3f11a154b3e106da0adf3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "927f1f3b417e84dbaf6eeabd983af06b2e5d17f12b93cb7835647a14f6ef9cb2",
+      "result": "61db6c980400c78bcf0e92f5ee54d6efa966e1976e8fb56ce01552c1fe127b81"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "77ac09fb1d1cde019ccf6d6a2903800b70aec1d694ccc7be10596346f4f13fe3",
+      "result": "6b583bd52ce43f8dfc22f6dbc176938f38ec4407496d833280e23af7db8cfec5"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e33609c101a87ac9fe2ac984d9b3c41d89d49c7fcb74d94e5290af038394d48b",
+      "result": "5c35189f96713e559043117bce79f50fb46aa71fa12f78e11b10cf051510d6a3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b5616eafad2326e0db75331975131feb2d432cc9d988ce90bc52af06108294e1",
+      "result": "7f67207f0a34fb188b79b095f44902f21c0d445bb2df2f5537e269960397f2a9"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7fcd837372a214d5adc09e6f74a0343e31f4b7893c62507cf602ebe78883e371",
+      "result": "11e7ebe5f119dbb28d4837d5e6e78c3500558faa3706c6b57e27304a366adeb3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "611504760a1598b66f2eba5c65d66c9e1c6606ef85ef854d73932f17b69a53d1",
+      "result": "2e0709310da525a505ef0f858b6ed10f7c517d24cd75f62047b1f25486d6ac44"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "23cf986a9b36ce88c49487e98c7d787bc04b6e3a99cd8707ec7d7eb2d8fd7c46",
+      "result": "ee9b90f606ec7dfd6aa910c922d93118802611af1c6dc5fb88cc344c2be4de9e"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "8464bb00bb150c3c560c325fde01b67768911fb8d756aa367787f29ed087866a",
+      "result": "008a30d4493241b654e416fb077a0c2ccebe6e20b43abfd6d01e390f0e0be8ac"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "782128c064d36b89644a36ebf87ca4c3192175a316c3cb4c52d45c63c98608fe",
+      "result": "92bc01dbff7d265743f5a996644b761584e16d1ea57b8dd1d51e94b44d01c899"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "2f41669d125c9ea6617855fa71780c9b1f6416ee4931b38884b68282bc93cf41",
+      "result": "2d865e4b54e1c6f5e50aff50f6c7ae89171b2e656913320b3cd2ecf9e7205059"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "f86a7078adc00cf720336939ad30702d7abd0905743862652556a41b48da7a15",
+      "result": "6e5bf657d06ca16381c92602b824146201bf4a4b329f918b360844e362c3b811"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "09c1ab00c14dab3fed62d96beb45ce102c5b5e1c3c4a66412863de92439299dd",
+      "result": "7464389086a4a6446d9d39f10a4876e30abd3fcb508e4c0935e9b9c08028abbd"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e416111def1109a0b1cffeed36a628a1c759a4dec900d4d157ca25b777318e10",
+      "result": "5375bafcdb84504983255ce3193fd35553fbc0104c927b5279f199199da2a810"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e797d1b0674215d01cf9c0333e40d43c123f8c53573584eabbf1229fb2f177ec",
+      "result": "47be52b64120cf3c438e9fa6b865f0763b5cff9e292dc467df8511c057a4e394"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "75ce5f38979be9e4bb72a16bdc388401e150e1e594e55161376d73e6c6809930",
+      "result": "7c3e0c4287c411b7a6f5ba4114dccda4ff740508875f48dc1f752d6e0ba6bb72"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b170cc6eae8ab0f0cfc1d5a99949992d6a53335001c6e772d2a0815026de605f",
+      "result": "ee3333aabb74b8f8a75950e98126bd6f803a229580142e2731fd13501e421b4a"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "621af41f8c98f9b58c39e1030627d7cae0e274ae8768f3bcbac5630222596c65",
+      "result": "6546a790974d68fa8419668127624fc08d1518d480b7e802609761036ae580cb"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "88280cb8598a6e504640f361f5cab99b226e6d2b6772bb696287ebb24fdd7158",
+      "result": "e2f9599f42ac1b5597e0fbcdc56799544b9b99518a157b709f13f33b35f3f177"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "014e6c8571f395271c72c729f1f562a76cad1bf6da9a849c42da177c9e52e7fe",
+      "result": "cd2176943b438eeedab23e02eb23385c3959c38651c9fced0202a7dff9bf1c2e"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "bab8b4f2a7b4a9e09bce13500f4a484e947e88d8f826d39c4cddbd746d61e4df",
+      "result": "34e783fd1e6e66effc66003ca940538e0de4c850ace6bb1ec747b46c9388798e"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "963d40f61e305eaaff3e47e4d2a60ead4ebedcc393374e7af30e713af45289c3",
+      "result": "c0337a90c82ca5f96a6d0f3576e1f82f628d63f1a414923ad41b0e723821f1d5"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "3a023aa28d149b39593200639c7230a8670c79044d19a60347665033f5a7ea32",
+      "result": "9a3b99b0b6710469a596fd8b486623393c114be73901d0a2d1fd5eb8df663a7e"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "03a47bf3f20985f7a374487783228faa75a11b915f544af045af0eeb99be2c3b",
+      "result": "6f459b3e51548358e62a70af9c9c2f997246aca55e76e5729be2e16691c31a92"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "d51d016017c6463655ac7de73cd4678baeb23e05c0b2a62eb9ab6d7bd8fba818",
+      "result": "2a95cd33ea668e8af9eaa3b608b81da68066df79c551743dc5df50417db0a6f0"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "cfb903b68647af4f8f04a7bca7d52efd6ad7cbfebf72a2ad57745a1d63d68558",
+      "result": "2870f5ae15fa51c50ca925bb486557f7ee02b14d3c9ff207ce2ac024b261434d"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "58a20bdc60f81f0aec958eb1c4af3843e7a439d20fe1738e8718df36c895cee2",
+      "result": "a1c61597d889ad9948f119af1631b1b0bdae0d2cbb24fb8a997e04b3f7724ec3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "3be2713757012d47b932d34a3ce787fae4a896eeec980d713d511974bf728579",
+      "result": "7df3291ea674097b2a1fa465e759426f6fe3bae3492be6394c93e5d4650bebaf"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6d438f92b60768acf3efcf84782e192a9f08605135469dd88fed01255b45a22f",
+      "result": "cdee09b7ef052379a06d618b13de68f99a96ef405dfceb2e6445fd0c24a8a33d"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6d45f9383d588c5d04941d3d518dfe1d691da4179a703c66f8f061ff13161bb2",
+      "result": "0af9e648881bdd3934e0d688160ab5a8705e603e9d64bffbcce6d7200fae8155"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "b9fe53eaf63628d04cf6706b905f3731b8163fef90cca1096fa220f438564bb2",
+      "result": "9cb9a8bcad641921e6dcc0dc49c87614f29acc57ec1415d0de0d2e1146a907c4"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "363be544060541f6f56bf12620e40a1d27c5ab51da0967bee0a10b0e963a7288",
+      "result": "a86e8076886bbcb6d14b5576a97b76253693192c3c8fe0c410025b38ff26e2bc"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "89b1c8e6654b1eb3404249ba5ac24a709966c03d7cfd83ec6e74f3a5105cd904",
+      "result": "1fcfdbc7887d91b79d5735f6408781d84e255b7d759d485dc70f1b2c6a717604"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "34417a26cbea0cc916c6e8b2677c1e65674aa3d8581886ffbe27a03425faa11c",
+      "result": "920b10b8a6ccd82b679127f7d6e67b7e2a89b47649daf00bd0e61f7df9e5cf1d"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "c9a7209710e4ccc2807b3b51e8909ad00bcbb49038fc2a7a5c28400c3b1cdad8",
+      "result": "e3c32c739e88b359ad5ece44d9d07ba6641acbfd58885a902f7816c67326f684"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "d7d4a271f434c8a4037d96b834051cf1a163f268ac9267d18757a2ce89ca748d",
+      "result": "1954fc6125a4f91f4f102c49c98fc46e0043018085f8300f9aabf5afff400d26"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "23c1ab09020cb5f08955a3244607419d4bea87f57f3ea74b4cd5f793430054de",
+      "result": "78c80a271990617f10aeb355898e19220aa45380360e4621a74f168e57d8b435"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7d65d64b41320c2ca4a3b5f8f2eb73a49316f8ca60da0328a19341d83d2138a1",
+      "result": "d2c07f1f1e9426a4959fdc88c2f11b599416e59215fbc803295e7aefb3be0a69"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "439fe3aa18cd3d55c06f78700b5a9865bd6795be77de5b0ed64014f6d860c8e0",
+      "result": "2a5bfbf1bf87779685bec9e20dc1f403abc330d618b63eab9ec6ab701766eea4"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "ce8e8fa92a17f890ddce399ef685d550e4cd916b65890c7c6c3649c0b60733ff",
+      "result": "a6627871b5c58b9efb4b51ea6092f5fdac2e724d867747e444b18bba03a7111f"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "203df5e15ea8c7105baf93111b124fec9b9e5c4057f5f3c4f09a04945b3c75db",
+      "result": "af71442f23854acf7a77cadf81d14cd386daf04c9fe3a159ee5345875ef79fe0"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "c98032a7a9b174cf8b72b87439ba9df6c23a8527d8615e8b6eba96902401e6d0",
+      "result": "838eadc08a2daa7bcf07ef549172db2d0a5b8bf5c955633364c68350b2b379b9"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "2853b50483103a35fb7c08bc8c9be59ce464c09c084e96116f55372727df9ab6",
+      "result": "17f3d210eea8fcef5722b33dae792f81da29656d3536388a08a6ef0bf8ea7ead"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "9cfa84f680e3d38caf5ad149138160ba217c0ee97568f9cdfea28a4e1621bcf9",
+      "result": "e003caaf11e9228be86383c30dfc5bea4d765418c67f9110347861a64dc9fe47"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6e9b2777ca3b9f87994ad9d986ae7f2b86ca9102f9d4333148958320a31366a1",
+      "result": "f13c5c9e397a60b386dcdf02bdaafac8ebaf1f9d94a09f60a5897d5b956e0709"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "66c5982c01a5c84c68118c5e07248771f530dcd868da466c82979fbf6dbe7c26",
+      "result": "9ca16c2bd0ca40d23835c547d44e8952e922a5e5f7c092886b96d7298c885121"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "1ab943fff1f7fb94adad6b13f0dd343d8dfb34e8e7a177d017142226430dda8f",
+      "result": "8c33d4d2ae0631fac023246a3071ab59079ed100f2bf08848acbe92a8aa27446"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "d809bd9879f5630e818f4cdbd5931a5672fa73e01639fdde3ea929b9d0b4cf6d",
+      "result": "716a30f6ae271da6ea4787e236fabf57a178d582ff9cb8f3eea15a6a7f915a96"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e92cdacf5f2b58c650c397a081a67ad7a82ba52ef2e515346d357c3d732685d9",
+      "result": "1d1694a6192931192cb241bc4145136336a954cd02c3a136939243bf3754e830"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7d987f6d774e345296156db038d363fed382377fb0ce5f774455ba2af74b6598",
+      "result": "95e81f90d5eb00348b88ee7a0af8ee769399f96731f555401fd46c21a63aeb44"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "be56a7f463e1e4b5296250dd3744288cb79daa51a78a10ab308da1ac687d95d9",
+      "result": "510b2c78ebf0fe70fff909baeafb0c9b512d9b3a0fcc7e931fb7f791ba9c7775"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "53eecc88b2637c6792f3afefde882a94c34c46d955360715789c626363299741",
+      "result": "b13ee1af3403cc2f3192d04b3b6fcf01f799ce05bf36583996c1a6f8db3fbaf4"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "46ff2d9d8a887ed2359753562c3c772b9f6a9a6bb7f37a2dbf8725b197288526",
+      "result": "bd9542d988ea084aaed08e21b5c1d6de67c49446e3811bfa79e6be64f7dfb18d"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "6a1c6a0a923860b335f5cf447dd4fbeef6c8e0fbe4e3928bfcbe21297b179a77",
+      "result": "14331e10ceccdd08c9c0dd9d243eacc83ecd4ec3fde74f74b0e6ac40d89a0cde"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "06640fa233af493e299042797e1ffddf453476db46dc44a5a054cd9f4d02c1cb",
+      "result": "0f8b922f2a99ce02c2f7fd11926bd7ad50f46e1419c95ba38a3077dcc42393d2"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "449dbfbab393a0b285516c04f71d5bd78ddcfc37d937fdd6bedfb3e0b3d111e6",
+      "result": "5aeda13d500819532834dcc1ee411e1dd5cbae2680d5c5caa918ca9f42adeca3"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7ce9f56d9e42d90b0751b7af183c3cf17f007d1eabcc5e756696b679bbf03b35",
+      "result": "3576b69819e5bc10e44b7726f5e27816448c5acedce0706b636f1f430ec18197"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "28e64e0dd09242596b5178e4c9071e30e28e0a7314a62710c90fd8058b1a1aa8",
+      "result": "7b0729da187715a22689b6995ca3a96015149356875aba61dbf40003c90bce95"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "e3477c1c75730e59d52188837070810856af101959b292f733d171f6b4f2e0b0",
+      "result": "5d45a32639301e13ef8032373f286fc64547c37ee73cc7cb3bfa56a2dc1a008e"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "69ddaf9b9182a7c458ad6339b92934306681314be8e352fc66686a01ddaa0171",
+      "result": "90a05400fbcf4059542a74b7606bc2bc14c43f96aa9d970cea5b654359352b1a"
+    },
+    {
+      "host": "www.chiletrabajos.cl",
+      "source": "7a3c22d9207c93edf126342aebf93f9ff7997ab7452d946672878b17112d92a6",
+      "result": "10a03c9015978319106ffead64c4bcc79b6e6b6c2e39cc489fbd56b73e8696ef"
+    },
+    {
+      "host": "www.conaf.cl",
+      "source": "1f93a52b6c117c9a82e6a522fd2dc1b2466ef0c35f1c2760583211e64df0b9b7",
+      "result": "42d6f3b05a2ad3d0ff7185d15494ce58ec811671453cef61adda7004d60c1535"
+    },
+    {
+      "host": "www.empleospublicos.cl",
+      "source": "f815361c4b2070c575d32afb60394f91ccf8aa3027a7530e81ec2da5ebb5c6f7",
+      "result": "403"
+    },
+    {
+      "host": "www.indap.gob.cl",
+      "source": "28fa652c21e40bef8b82b1bca010e9fb6a3db2e4a9b773b4905754c15c9104b4",
+      "result": "87deb33aaa643346388e06af7520b9ab76e9cdc9d50da06975a96cf49f108222"
+    },
+    {
+      "host": "www.indap.gob.cl",
+      "source": "10e0e44cbaafdaad4445c7fa40ada371a8db1280225119a4813dae67452462f4",
+      "result": "63f14101d8a191a0aeec3fedfb263a6749785da4ea4faf62922a1c81158adbe0"
+    },
+    {
+      "host": "www.indap.gob.cl",
+      "source": "7f3c161b303c095c50423e7a4b3d78eb66b6c4f8c74068c7394afc70095ff618",
+      "result": "fb857d6c1f28ced62df6f648e7a4aa34185ce494bcbe93ec8bcad837195a8ae1"
+    },
+    {
+      "host": "www.kitempleo.cl",
+      "source": "a21d3fa88781f9b59657c2d5c6c0dbb1d975ffbe37a0c54aacd4d4a6458d2e77",
+      "result": "4bf72849f7fd41f3f70f8e89a51f71da3f8fe5ee41b2e05bd3d5dd232e429657"
+    },
+    {
+      "host": "www.laborum.cl",
+      "source": "923c6ad62c938702845173a9c971a6310d800fe391f8ea99aebab108f681fd97",
+      "result": "256e0ad28c7671cb860f9611ce401cb1eba1217c742768a16d55dcb7cd1872be"
+    },
+    {
+      "host": "www.malleco7.cl",
+      "source": "1187ef9ff00831ba0ff9841cd82756d33f0e3a7be4b30aca0be7bca7cd02bbdb",
+      "result": "3d4134970f6fe249b16dc3304e4fa147c36bddd35b77002b0a537e37fd752a66"
+    },
+    {
+      "host": "www.munilossauces.cl",
+      "source": "dc4ece3ae276ac0fa7e2174f8c710002a16a135f161cc2a29ef2290ad54b0030",
+      "result": "7aa26d173134d48990816ecae8652dcac51a19da536698a8ab49ec5e57c5f058"
+    },
+    {
+      "host": "www.munilumaco.cl",
+      "source": "ef13c132dc40870bd9edc29c0af023f40f7251bbe1b5b04e26b4ea31c18a391b",
+      "result": "gaierror"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "a1ab8b5111b6fc59532b77b0ed3424470d3b703758574e59802028b1e97aae1f",
+      "result": "gaierror"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "cf351e48f76bf92fe4531f139564124236fe69d75edaae8adf565e83992363f1",
+      "result": "0f44af7b898c8c55a51232c11909fa309a404884cd400ad9f1e09665a8c53190"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "b71890811a0a734816bd458be933873e4faa414047e37c59765acd66502c1cb5",
+      "result": "77846e7347933182ed39e70afa4bc550e911d119dedc68a0a29feed5cbb5076d"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "19cf6fc04436fad712929a8e0d97d720a73367aeaf9ca6d1d40adffad457b504",
+      "result": "b01d8f2b5651d73969fe1eda332a9605fcf860648ef83737448b2dc75b2e4505"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "d57aa4ccaba16607ffad118b63220e0044e6774ce22a81322ed25ddfd5c835f9",
+      "result": "2dc5fce4556017927b6fe226077841c51ad41993316bbd61779b4ea47e122f24"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "dcfcbb779ca79cf10d8b3a8489ff87076fdb85c95c845e21c7690cde574f2448",
+      "result": "5f27df891120e2ee2fbc174fc0bfa68e6b50d2fee1892665755a9d95280109f3"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "f0cde2c0036a32bfc92cab7ada947209ce12644f4bf8c881598526fda0d9c58f",
+      "result": "ff1db21934e4c3fb789c2da0cbf9430414798bb7909ac4b5a9ab70836c8fbefe"
+    },
+    {
+      "host": "www.munimulchen.cl",
+      "source": "e6b08cbe298b17e4ebed4f98ab3b20cb5325c143c285178fcbccc397de18d9b1",
+      "result": "d1c0f37bb50d9e5036863c629f1c21fa988d232e27af36b10290380bdb3c3de4"
+    },
+    {
+      "host": "www.muninegrete.cl",
+      "source": "18518327309086b2dd0fa05b54e5e4fa248bca2e2c08b5bd9f985e3fd8baf509",
+      "result": "bc2fdd639569b5ff5b0e47c2e4229777921442555884e74ffec2e2d9b8276c7d"
+    },
+    {
+      "host": "www.muninegrete.cl",
+      "source": "b5cac2ceb2853f3668ab5d3ef6fbbc832c91a82e27c8a544e861ea2f83a71560",
+      "result": "8268b0566310fc0d17ab01feda79ed0085081c79b1cd9e81d59c93e09a8bf727"
+    },
+    {
+      "host": "www.nacimiento.cl",
+      "source": "2e223581ba0c4519d43e57accb12eda7c9d015242a1b18d62567f910474e5efd",
+      "result": "dbbedaf09dfafb75d256c62bbd71c3d2374692b7052729c7df1335eeda94b880"
+    },
+    {
+      "host": "www.opcionempleo.cl",
+      "source": "cff51a5ac5b01cd88aca110bb5e3e09dcca66fff4f8872e755ce36f6f557a0d4",
+      "result": "106f62af69885c9007afa6c3089324c6d68a8165a2a9519d69a810636c694877"
+    },
+    {
+      "host": "www.radionativa.cl",
+      "source": "9a31ad1afc750e64cff0ee82e951e52c1b2991d46ab7210d3260cfc7686a3880",
+      "result": "96fffd081625b200eaca0857bfc14c1996ada81a92208fb7a9bcb755435e78f3"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "41a692bb30ac4b0d801c9b64ebff6dbdeb070684c4905199f17d4d90e047f1df",
+      "result": "aead097c1ca4914b89b8d4d458d6361d96455fc2e7b0f5613fc3304aebfbb872"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "2ee2463d283e368b1306955ab428a9437b48b52da02386e7f88d325562d1bd00",
+      "result": "29ab5c37deae3de7da44898dc130179411f0c6be4d8e0ea9ff5a32a18c9aca2a"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "465e3efd7b06fcb82c72953cd0f61991440dc1116276a2c8955f0406658ba72c",
+      "result": "695292379528c1c6a09552ee0818bf7a650ee2c6971adb1e3d8ef3943a6b0eac"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "3826f0d18ff049d00f518162e445a08bb1dda0270bda448fda971bf9f0d7df76",
+      "result": "467fd5448d8466f874e7e8e9bf16fa3f811cd9b6fbad4c5800a635a50d1abc50"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "7ab79ecc22bb247b7f6c27b3d2117ab243389354bfc0afc007382ced6b173155",
+      "result": "b5d7065b896402512388eb4414afabbb60d41f4bc489feb618e988f07e7bd573"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "1b729d7740aa8b48c25d9cb999191ad035546a707116985a24ffe7a6ebf0aeff",
+      "result": "d5f213563a59cca292f7342835ceba02555aa6b54483750c31de73ed9c1741af"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "af5bec9c602c68f85c6e7d3628f206472fb944c276c937f83dab9a3ae7e0460b",
+      "result": "74991bafbed59a75dca5b92ce0e21006a7c64e1736867c449bf7d923a7b792c8"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "1e3a5a80218adceef598488f4f1c014ca0e4feb300927d74ca0ae4f7c7b122dc",
+      "result": "49139087736f524766117818fc1704864a3ad22f2332d5494ec9b1fd9003e1f5"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "7cdcb06e3174e4e9ba27a9c60e2f5e7e38ef94ef70f11c71e3aff541753bf268",
+      "result": "a21c04d254bab7d1011685a1e4a186fa30dc7edcf1226254c662a9478c7833e4"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "7ffc66703ebb9596f209c81f3d0be130aed2d4f1cec91f30079b9d98e80db265",
+      "result": "4ec99458a80d2ad00014ec744afaebf4bdc7f270f17181e06d7b0457c2dcf123"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "c0826e761a91b6440ccd93aada1bfa5d446efcd4c5bb47cf46290449ba905093",
+      "result": "1b05253f966cce127ba9f8065c6ff42f28c2845531fea4d26b3e2b437a77c40a"
+    },
+    {
+      "host": "www.trabajando.cl",
+      "source": "bd7e9ff5b61ed5615f4e2eb691ae0079f0c97ff3358838e6097e31400ca91fce",
+      "result": "a0104cc29b77c70b8b7ac72d88bded16e528eaa6c19bc7ca1d850fc189fb17ed"
+    }
+  ]
+}

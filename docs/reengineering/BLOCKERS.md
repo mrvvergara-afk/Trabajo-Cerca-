@@ -1,3 +1,9 @@
+## [Resolución funcional](FUNCTIONAL.md) · 15-12-2026 UTC
+
+Dependencias externas consolidadas en FUNCTIONAL.md. Sin permisos de publicación, consumo de AppDeploy ni infraestructura. El 401 oficial no está resuelto.
+
+Antecedentes anteriores a esta orden
+
 ## [Puesta en marcha](PUESTA_EN_MARCHA.md) · 15-12-2026 UTC
 
 Autorización AWS, DNS, custodia externa, permisos de emisores y BI, contrato completo del SDK para el enlace y autorización separada de AppDeploy.

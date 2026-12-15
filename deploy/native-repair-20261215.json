@@ -151,13 +151,17 @@
   ],
   "controls": {
     "anchor_matches": "all unique on live snapshot",
-    "runtime_test": "pending full SDK, TypeScript and integration",
+    "runtime_test": "11 isolated D flow tests and 17 focused verifier tests passed; full app build, effective SDK and live write/receipt still unverified",
     "production": "unchanged",
     "scope": "native Motor D, Gemini credential selection, Trabajando outcome diagnostics; no Core V2 external runtime required; native CT/Indeed bound apply evidence and CT technical-window review",
     "focused_tests": {
-      "count": 15,
-      "result": "passed in local tsc and node using copied new pure functions; stubbed existing dependencies; tested before additional visibleHtml guard",
-      "guard": "additional stripping of scripts in Indeed before control scan, full verification pending"
+      "count": 17,
+      "result": "pass",
+      "method": "tsc strict + Node, copied new pure helpers including final visibleHtml guard, dependencies stubbed; not entire app compilation",
+      "additional": [
+        "Indeed script control excluded",
+        "Indeed footer control excluded"
+      ]
     },
     "D_flow_tests": {
       "passed": 11,
@@ -208,6 +212,28 @@
           "pass": true
         }
       ]
-    }
+    },
+    "anchor_checks": [
+      {
+        "file": "backend/chatgpt-direct-import.ts",
+        "anchors": 1
+      },
+      {
+        "file": "backend/motor-d-auto-import.ts",
+        "anchors": 20
+      },
+      {
+        "file": "backend/motor-gemini-github-pull.ts",
+        "anchors": 1
+      },
+      {
+        "file": "backend/trabajando-targeted.ts",
+        "anchors": 3
+      },
+      {
+        "file": "backend/public-source-verifier.ts",
+        "anchors": 5
+      }
+    ]
   }
 }

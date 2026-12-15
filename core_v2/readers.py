@@ -17,6 +17,7 @@ from .store import (
     identity,
 )
 from .inputs import postings, scan
+from .indap_discovery import indap_job_link
 from .shadow import extract, drain
 
 UA = "TrabajoCercaCore/2.0"
@@ -1063,7 +1064,11 @@ def visit(s, entry, reader):
             if (
                 not canonical_url(u)
                 or urlsplit(u).hostname != urlsplit(url).hostname
-                or not (special or re.fullmatch(entry["links"], path))
+                or not (
+                    special
+                    or re.fullmatch(entry["links"], path)
+                    or indap_job_link(url, u, a.get_text(" ", strip=True))
+                )
             ):
                 continue
             child = dict(

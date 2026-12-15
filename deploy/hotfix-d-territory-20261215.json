@@ -1,0 +1,29 @@
+{
+  "base_snapshot": "1797036931742",
+  "app_id": "trabajo-cerca-laboratorio-3ojgro",
+  "release": false,
+  "reason": "Territorial false positive: Victoria's Secret at Mallplaza Trébol, Concepción. Batch returns repeated HTTP 400. Quarantine preserves evidence and allows iteration over following batch; does not assert that territorial error caused HTTP 400.",
+  "evidence": {
+    "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
+    "source": "https://www.chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-tr-bol-3925525",
+    "next_batch": "motor-d-20261210-11e91034c02e34900e",
+    "checked": "2026-12-15"
+  },
+  "files": [
+    {
+      "filename": "backend/motor-d-auto-import.ts",
+      "diffs": [
+        {
+          "from": "  'motor-d-20261108-50a5c80afe2d3bf4fd',\n",
+          "to": "  'motor-d-20261108-50a5c80afe2d3bf4fd',\n  // Source Chiletrabajos 3925525: Concepción, not Victoria commune.\n  'motor-d-20261207-4bbb5a72ab4c9bc9fb',\n"
+        }
+      ]
+    }
+  ],
+  "acceptance": [
+    "Verify snapshot and single match before applying",
+    "Review next batch and existing receipts before any official run",
+    "Confirm invalid batch remains quarantined, later batch is examined, no false publication receipts",
+    "Do not delete source data or reimport uncertain writes"
+  ]
+}

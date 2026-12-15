@@ -160,9 +160,54 @@
       "guard": "additional stripping of scripts in Indeed before control scan, full verification pending"
     },
     "D_flow_tests": {
-      "passed": 7,
-      "method": "executed patched official D source with explicit TypeScript type stripping, simulated SDK, fetch and importer, before adding six additional malformed-reference/OCR guards",
-      "status": "retest required for final version"
+      "passed": 11,
+      "method": "official patched D source, explicit TypeScript type stripping, isolated simulated SDK, Git fetch and importer; not full typecheck or actual runtime",
+      "cases": [
+        {
+          "name": "mixed",
+          "pass": true
+        },
+        {
+          "name": "duplicate IDs",
+          "pass": true
+        },
+        {
+          "name": "all invalid and restart",
+          "pass": true
+        },
+        {
+          "name": "503 preserves sequence",
+          "pass": true
+        },
+        {
+          "name": "uncertain exception",
+          "pass": true
+        },
+        {
+          "name": "visibility excludes rejected",
+          "pass": true
+        },
+        {
+          "name": "empty feed",
+          "pass": true
+        },
+        {
+          "name": "null and numeric ids",
+          "pass": true
+        },
+        {
+          "name": "bad index entry and missing file",
+          "pass": true
+        },
+        {
+          "name": "unapproved batch",
+          "pass": true
+        },
+        {
+          "name": "invalid OCR authorization",
+          "pass": true
+        }
+      ]
     }
   }
 }

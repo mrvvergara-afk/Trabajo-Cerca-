@@ -1,3 +1,9 @@
+## [Vigencia del 15 de diciembre de 2026](VIGENCIA.md)
+
+La solicitud consolidada figura en VIGENCIA.md. El acceso Git de Gemini funcionó en esta sesión. Siguen pendientes la identidad del servicio, la producción continua, los recibos y las fuentes restringidas.
+
+### Antecedentes anteriores al reproceso
+
 ## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
 
 Pendientes catálogo actual, permisos de origen y productores, P26 y autorización de despliegue. Sin contratación.

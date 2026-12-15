@@ -1,3 +1,9 @@
+## [Vigencia del 15 de diciembre de 2026](VIGENCIA.md)
+
+Continuar desde el código 3ceafc02795c57ba53510acf6ab2f6bae97a1300. Sustituye la preselección anterior. 67 conciliadas en aislamiento, liberación oficial bloqueada. Renovar el lote antes del uso. AWS suspendido.
+
+### Antecedentes anteriores al reproceso
+
 ## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
 
 Continuar desde 5c93f4c3f7095e098fb7e257dc2369dccfe2177b. AWS suspendido. Revalidar catálogo y recibos de la preselección antes de preparar la incorporación. No repetir publicaciones aisladas como si fueran oficiales.

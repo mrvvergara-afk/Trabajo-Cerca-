@@ -1,7 +1,7 @@
 {
   "branch": "reengineering/core-v2",
   "base": "ba6ccdc4135e74b0a0ec97d0e3486ab6c37c09c8",
-  "last_verified_code": "5c93f4c3f7095e098fb7e257dc2369dccfe2177b",
+  "last_verified_code": "3ceafc02795c57ba53510acf6ab2f6bae97a1300",
   "status": "NO-GO",
   "completed_local": [
     "P0",
@@ -33,7 +33,7 @@
     "P8-production",
     "P20-seven-days"
   ],
-  "next": "Contrastar preselección con catálogo contemporáneo y recibos. Validar productores y P26 con autorización. AWS suspendido.",
+  "next": "Renovar originales, comparar con corte oficial posterior y recibos, comprobar los seis productores y P26 antes de autorizar una intervención. AWS suspendido.",
   "observations": 434,
   "identities": 311,
   "pending": 300,
@@ -118,7 +118,7 @@
     "aws": "suspended",
     "tests": 98
   },
-  "closure": {
+  "previous_closure": {
     "report": "CIERRE_FUNCIONAL.md",
     "code": "5c93f4c3f7095e098fb7e257dc2369dccfe2177b",
     "base": "435b1a2207f35418e2dee9fc6faf995941de63a5",
@@ -129,5 +129,19 @@
     "p26_accepted": false,
     "tests": 103,
     "live_visibility": null
+  },
+  "closure": {
+    "report": "VIGENCIA.md",
+    "base": "c1685de8168bcc8dd5317dce8624df2f59354ba4",
+    "code": "3ceafc02795c57ba53510acf6ab2f6bae97a1300",
+    "scope": "isolated",
+    "url_count": 327,
+    "assessed": 318,
+    "positive": 180,
+    "local_visible": 67,
+    "official_visible": null,
+    "p26_accepted": false,
+    "continuous_verified": 0,
+    "aws": "suspended"
   }
 }

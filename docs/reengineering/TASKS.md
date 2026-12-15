@@ -1,3 +1,9 @@
+## [Vigencia del 15 de diciembre de 2026](VIGENCIA.md)
+
+Ejecutado el reproceso de 327 URL. Pendientes de cierre la revisión de similitud, comunas sin originales, corte posterior, recibos, productores continuos y P26.
+
+### Antecedentes anteriores al reproceso
+
 ## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
 
 Resolver originales retenidos y verificar el corte de catálogo al incorporar. Mantener el aislamiento.

@@ -1,3 +1,9 @@
+## [Vigencia del 15 de diciembre de 2026](VIGENCIA.md)
+
+49 pruebas Python del núcleo, 35 de automatización, 19 TypeScript del entorno local. Pasaron. Dos paneles y cinco ventanas con 318 identidades de trabajo. El validador v99 aceptó 67 filas separadas sin SDK. No se ejecutó publicación oficial.
+
+### Antecedentes anteriores al reproceso
+
 ## [Continuidad funcional del 15 de diciembre](CIERRE_FUNCIONAL.md)
 
 103 casos aprobados, dos fichas visibles únicamente en aislamiento. Ver evidencias por cohorte.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-15T07:02:47.826105-03:00",
+  "last_run": "2026-12-15T11:06:49.679962-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14190,6 +14190,12 @@
       "first_seen": "2026-12-15T07:02:47.826105-03:00",
       "url": "https://jobs.arauco.com/Chile/job/San-Jose-de-la-Mariquina-Ingenieroa-Confiabilidad-Celulosa-Planta-Valdivia-LR-5150000/1428263400/",
       "source": "Arauco empleo",
+      "commune": null
+    },
+    "48f7041ba8445150c068": {
+      "first_seen": "2026-12-15T11:06:49.679962-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/oportunidad-laboral-en-coronel-peoneta-3097122.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

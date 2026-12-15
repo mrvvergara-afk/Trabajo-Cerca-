@@ -237,5 +237,65 @@ def process(manifest, mirror, archive, out):
     print(Counter(x["town"] for x in confirmed.values()))
 
 
-if __name__ == "__main__":
+def renew(batch, folder, reader=None):
+    """Read only the preselected public originals. No delivery or catalogue access."""
+    from .readers import Reader
+
+    if (
+        batch.get("scope") != "isolated"
+        or batch.get("release") is not False
+        or not 1 <= len(batch["offers"]) <= 500
+    ):
+        raise ValueError("isolated shortlist required")
+    reader = reader or Reader()
+    folder = Path(folder)
+    folder.mkdir(mode=0o700, exist_ok=False)
+    urls = []
+    for x in batch["offers"]:
+        u = x["url"]
+        host = urlsplit(u).hostname
+        if (
+            host
+            not in {
+                "www.chiletrabajos.cl",
+                "portal.chiletrabajos.cl",
+                "cl.computrabajo.com",
+                "cl.indeed.com",
+            }
+            or identity(x) != x["core_id"]
+            or u in urls
+        ):
+            raise ValueError("unknown original")
+        urls.append(u)
+        path = folder / hashlib.sha256(u.encode()).hexdigest()
+        if host in reader.paused:
+            continue
+        try:
+            code, body = reader.fetch(u)
+        except (OSError, ValueError):
+            code, body = 0, b""
+        reader.seen.clear()
+        if b"Verificando su navegador" in body:
+            reader.paused.add(host)
+            code, body = "challenge", b""
+        if code == 200:
+            path.write_bytes(body)
+        path.with_suffix(".json").write_text(
+            json.dumps(
+                dict(
+                    url=u,
+                    status=code,
+                    at=time.time(),
+                    sha256=hashlib.sha256(body).hexdigest() if body else None,
+                )
+            )
+        )
+    print(
+        len(urls), "selected", len(list(folder.glob("*.json"))), "checked or attempted"
+    )
+
+
+if __name__ == "__main__" and sys.argv[1:2] == ["--renew"]:
+    renew(json.loads(Path(sys.argv[2]).read_text()), sys.argv[3])
+elif __name__ == "__main__":
     process(*[json.loads(Path(x).read_text()) for x in sys.argv[1:3]], *sys.argv[3:])

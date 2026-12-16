@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 8
     env:
       ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
-      CANDIDATE_VERSION: '1797459674254'
+      CANDIDATE_VERSION: '1797460174921'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

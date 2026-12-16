@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {chromium} from 'playwright';
-const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797459674254';
+const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797460174921';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.ISOLATED_APP_ID!==APP||process.env.CANDIDATE_VERSION!==VERSION)throw Error('wrong candidate');

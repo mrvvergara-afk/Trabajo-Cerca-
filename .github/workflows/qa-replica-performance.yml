@@ -1,0 +1,38 @@
+name: QA replica isolated catalogue and mobile performance
+on:
+  pull_request:
+    paths:
+      - 'automation/qa-replica-probe.mjs'
+      - '.github/workflows/qa-replica-performance.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tc-isolated-replica-mobile
+  cancel-in-progress: false
+jobs:
+  replica-readonly:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
+      CANDIDATE_VERSION: '1797455178724'
+      SYNTHETIC_DATA_CONFIRMED: 'yes'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser harness
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Verify isolated fixture, integrity, access controls and 20 cold mobile samples
+        run: node automation/qa-replica-probe.mjs
+      - name: Retain evidence even if thresholds fail
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-replica-evidence
+          path: qa-replica-evidence.json
+          if-no-files-found: warn

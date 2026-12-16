@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-16T15:05:20.747894-03:00",
+  "last_run": "2026-12-16T16:26:09.428837-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14298,6 +14298,24 @@
       "first_seen": "2026-12-16T10:09:50.475152-03:00",
       "url": "https://jobs.arauco.com/Chile/job/San-Jose-de-la-Mariquina-Brigadista-Unidad-Terrestre-Zona-Valdivia-LR-5150000/1459100700/",
       "source": "Arauco empleo",
+      "commune": null
+    },
+    "0f6a604917cb4742516f": {
+      "first_seen": "2026-12-16T16:26:09.428837-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-limpieza-servicios-generales-lunes-a-viernes-473000-liq-concepcion-aramark-3099002.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ed6b6d36ba5022682dcc": {
+      "first_seen": "2026-12-16T16:26:09.428837-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-limpieza-lunes-a-viernes-solo-am-507000-liq-concepcion-aramark-3098995.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ea958279383a8395f7f2": {
+      "first_seen": "2026-12-16T16:26:09.428837-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/gt-rutalos-angelesangol-promotores-ruteros-temporada-escolar-2027-full-time-3098993.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

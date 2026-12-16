@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-16T19:27:53+00:00",
+  "generated_at": "2026-12-16T20:58:45+00:00",
   "complete": true,
-  "totalItemsReported": 235,
-  "jobIdentityCount": 235,
+  "totalItemsReported": 234,
+  "jobIdentityCount": 234,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 107,
-  "outside12CommuneScopeCount": 128,
+  "visibleIn12CommunesCount": 108,
+  "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "61f576304c091ad82229defcfcf3f7c813ef93edf976e40440d5e70ae9be1b49",
+  "fingerprint": "19b8d54c4f32ff7b16b2da74922625ec3ac898acd2cb27a6b9b3acbddb7cdf50",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -199,17 +199,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/operador-para-sucursal-|-angol-1118369173.html",
       "urlHashSha256": "7eb75d07be5ac90de3b00e566a7dd520ca7900b44232748bceb245df0e42d159"
-    },
-    {
-      "id": "571a8eed-a8b3-41af-b300-aa9a3dbc0d19",
-      "title": "Administrativo/a de RRHH",
-      "company": "Vigias Security SpA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/administrativo-a-de-rrhh-3908391",
-      "urlHashSha256": "b0ccec70c5f5b858e038b01beb77004a6a0081ac280f8f522ddd4146d8a00bfb"
     },
     {
       "id": "607909b5-0d18-4480-a4f1-4292dc073dd6",
@@ -588,17 +577,6 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -718,17 +696,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
       "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -929,6 +896,17 @@
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
     },
     {
+      "id": "chatgpt_d_e4d91d5391e4926a52c4",
+      "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
+      "company": "CMPC",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "urlHashSha256": "e13c48c2cc1d6cad9f4d67e7f42397fbee4ba37fe91af5166b082a47443ce32c"
+    },
+    {
       "id": "chatgpt_d_e98b7b6f8f92dd4d7059",
       "title": "Jefe de Ventas Pt 18hrs - Collipulli",
       "company": "abc",
@@ -971,17 +949,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/encargado-a-de-sala-nacimiento-formato-superbodega-acuenta-walmart-chile-s.a.-1118349826.html",
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
-    },
-    {
-      "id": "eb54af21-eccd-4e3c-ace2-d06da87235c3",
-      "title": "Psicólogo (a)",
-      "company": "PROGRAMA AFT PF FREIRE TOLTÉN TEODORO SCHMIDT",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-3908370",
-      "urlHashSha256": "fc77132b6ef52d5cce29404d3d6e42ac9a6c7087306013735bbdb5eb07668e54"
     },
     {
       "id": "f33b614f-626c-4c26-8d83-d9d982d21979",
@@ -1127,17 +1094,6 @@
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
     },
     {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
       "title": "ENCUESTADOR EN TERRENO TEMUCO",
       "company": "Metaservicios Spa",
@@ -1147,6 +1103,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-temuco-3907224",
       "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
+    },
+    {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
@@ -2168,6 +2135,17 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
+    },
+    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2575,6 +2553,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

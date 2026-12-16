@@ -6,7 +6,7 @@ const APP='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.EXPLICIT_READONLY_SMOKE!=='yes')throw Error('Read-only smoke not authorized');
-const report={deployment:'1797457973053',previousDeployment:'1797451646316',baselinePublicRows:234,executedAt:new Date().toISOString(),checks:{},errors:[]};
+const report={deployment:'1797460347255',previousDeployment:'1797457973053',baselinePublicRows:234,executedAt:new Date().toISOString(),checks:{},errors:[]};
 const primary=['Angol','Collipulli','Ercilla','Lumaco','Los Sauces','Purén','Renaico','Traiguén','Victoria','Mulchén','Negrete','Nacimiento'];
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 const local=new Set(primary.map(norm));

@@ -5,11 +5,6 @@ on:
       - 'scripts/release-performance-gate.mjs'
       - '.github/workflows/release-performance-evidence.yml'
   workflow_dispatch:
-    inputs:
-      evidence_json:
-        description: 'JSON with evidence for exact isolated candidate; never include secrets'
-        required: true
-        type: string
 permissions:
   contents: read
 jobs:
@@ -20,14 +15,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: Test fail-closed validator
         run: node scripts/release-performance-gate.mjs --self-test
-      - name: Evaluate release evidence
-        if: github.event_name == 'workflow_dispatch'
-        env:
-          EVIDENCE_JSON: ${{ inputs.evidence_json }}
+      - name: Reject operator supplied synthetic release claim
         run: |
-          umask 077
-          printf '%s' "$EVIDENCE_JSON" > "$RUNNER_TEMP/release-evidence.json"
-          node scripts/release-performance-gate.mjs "$RUNNER_TEMP/release-evidence.json"
+          printf '%s' '{"provenance":{"synthetic":true}}' > "$RUNNER_TEMP/untrusted.json"
+          set +e
+          node scripts/release-performance-gate.mjs "$RUNNER_TEMP/untrusted.json" > "$RUNNER_TEMP/result.json"
+          code=$?
+          set -e
+          test "$code" -eq 1
+          node -e 'const r=require(process.argv[1]); if(r.decision!=="NO-GO") process.exit(1)' "$RUNNER_TEMP/result.json"
       - name: Explicit scope
         if: always()
-        run: echo "Evidence validation only. No deployment, no publication and no production traffic."
+        run: echo "Validator self-test only; no trusted performance evidence, no release authorization, no deployment or production traffic."

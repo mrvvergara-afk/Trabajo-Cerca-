@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T07:01:33.367866+00:00",
-  "items_total": 12,
+  "updated_at": "2026-12-16T18:05:06.212012+00:00",
+  "items_total": 18,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-16T07:01:33.367866+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,118 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_59336d67ccc4d18a5021",
+      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-23 16:14:57",
+      "deadline_hint": "2027-02-06T16:14:57",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_ac66d7e29feff39183a0",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-traiguen-3950122",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Traiguén - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:52:10",
+      "deadline_hint": "2027-03-01T09:52:10",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_730c7c40ae5d5e72f905",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Victoria - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:53:02",
+      "deadline_hint": "2027-03-01T09:53:02",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_b0f7a04470328c83f5eb",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Traiguén - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:35",
+      "deadline_hint": "2027-03-01T09:51:35",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_097506125c48f9951ead",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Victoria - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:53:05",
+      "deadline_hint": "2027-03-01T09:53:05",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_26f868e36ef66de066a2",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Collipulli - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:32",
+      "deadline_hint": "2027-03-01T09:51:32",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_b1765c567fca8e01bf6b",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-3950118",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Collipulli - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:28",
+      "deadline_hint": "2027-03-01T09:51:28",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-16T18:05:06.212012+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_d7d4a271f434c8a4037d",
@@ -107,22 +219,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_59336d67ccc4d18a5021",
-      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Ayudante Obra Civil - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-23 16:14:57",
-      "deadline_hint": "2027-02-06T16:14:57",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-15T14:06:35.507115+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_607782f8a7f4f6383b57",
@@ -218,12 +314,12 @@
     }
   ],
   "metrics": {
-    "added": 17,
-    "updated": 3,
+    "added": 25,
+    "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 17,
+    "published_reconciled": 19,
     "territory_mismatch": 5
   }
 }

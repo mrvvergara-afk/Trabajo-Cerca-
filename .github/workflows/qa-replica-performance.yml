@@ -12,7 +12,7 @@ concurrency:
 jobs:
   replica-readonly:
     if: github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
       ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn

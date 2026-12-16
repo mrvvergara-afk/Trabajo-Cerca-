@@ -1,6 +1,27 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "id_fuente": "cmpc_19764",
+      "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    }
+  ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19839?c=cmpc",
+      "title": "Analista Operaciones Financieras",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19734?c=cmpc",
       "title": "Técnico Administrativo",
@@ -148,14 +169,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19534?c=cmpc",
-      "title": "Práctica: Reportabilidad de indicadores y estandarización procesos - Coronel",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19517?c=cmpc",
       "title": "Práctica: Actualización de estándares y manual de operación Planta de agua - Laja",
       "workplaces": [],
@@ -199,14 +212,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
       "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19692?c=cmpc",
-      "title": "INGENIERO PLANIFICACION SR",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

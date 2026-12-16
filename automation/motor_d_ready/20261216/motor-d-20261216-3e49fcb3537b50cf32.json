@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261216-3e49fcb3537b50cf32",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_e4d91d5391e4926a52c4",
+      "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_descubrimiento": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    }
+  ]
+}

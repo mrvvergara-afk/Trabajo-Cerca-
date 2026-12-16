@@ -1,0 +1,31 @@
+name: Isolated public UI regression
+on:
+  push:
+    branches: [fix/isolated-ui-regression-20261216]
+    paths:
+      - 'automation/isolated-ui-regression.mjs'
+      - '.github/workflows/isolated-ui-regression.yml'
+permissions:
+  contents: read
+jobs:
+  ui:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
+      CANDIDATE_VERSION: '1797459674254'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/isolated-ui-regression.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isolated-ui-regression
+          path: isolated-ui-regression.json
+          if-no-files-found: warn

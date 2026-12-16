@@ -1,0 +1,33 @@
+name: Release performance evidence gate
+on:
+  pull_request:
+    paths:
+      - 'scripts/release-performance-gate.mjs'
+      - '.github/workflows/release-performance-evidence.yml'
+  workflow_dispatch:
+    inputs:
+      evidence_json:
+        description: 'JSON with evidence for exact isolated candidate; never include secrets'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test fail-closed validator
+        run: node scripts/release-performance-gate.mjs --self-test
+      - name: Evaluate release evidence
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          EVIDENCE_JSON: ${{ inputs.evidence_json }}
+        run: |
+          umask 077
+          printf '%s' "$EVIDENCE_JSON" > "$RUNNER_TEMP/release-evidence.json"
+          node scripts/release-performance-gate.mjs "$RUNNER_TEMP/release-evidence.json"
+      - name: Explicit scope
+        if: always()
+        run: echo "Evidence validation only. No deployment, no publication and no production traffic."

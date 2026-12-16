@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-16T04:32:42.912043+00:00",
+  "updated_at": "2026-12-16T07:25:26.209171+00:00",
   "items_total": 36,
   "pending_total": 36,
   "publication_enabled": false,
@@ -1007,7 +1007,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "1d3b8c0d2ec273a70a2c68801df48447477496a9f02cf49d951a754e25b54857",
+      "document_sha256": "3e3b3fdfd4860db4ce280dad3074d7f9a3eb5411c9b0ee738499073b7fd8ff7a",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -1040,7 +1040,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "aa1d2d0f81620633e33064088307b8003383c2766e38fde53ea979197354d5cd",
+      "document_sha256": "f3f1a282ed576d7b249e51e38a83a9d4b677364441a5c1b3e65d04f154ac25c5",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -1086,6 +1086,5 @@
       "first_discovered": "2026-12-15",
       "last_seen": "2026-12-15"
     }
-  ],
-  "added_this_run": 0
+  ]
 }

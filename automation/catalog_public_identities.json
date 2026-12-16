@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-15T06:35:55+00:00",
+  "generated_at": "2026-12-16T00:14:12+00:00",
   "complete": true,
-  "totalItemsReported": 240,
-  "jobIdentityCount": 238,
+  "totalItemsReported": 238,
+  "jobIdentityCount": 236,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 106,
-  "outside12CommuneScopeCount": 132,
+  "visibleIn12CommunesCount": 107,
+  "outside12CommuneScopeCount": 129,
   "pagesChecked": 13,
-  "fingerprint": "be42d2e4498330d10da5ef6bd0e9237cec10c3f06cf99c43cbf4c40eaec42afb",
+  "fingerprint": "3761f709e48733850131f69bcffb5c8b4f809340470e592370b17edfa0ff1d3a",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -168,17 +168,6 @@
       "urlHashSha256": "43708c288c52f8c0e20647a496ffb0ee0f491eb5d13ecadc2b2cd8ff95269a79"
     },
     {
-      "id": "3f1eea8d-434b-4591-b004-a170e111a819",
-      "title": "SECRETARIA/O CONTABLE - DCE LOS ÁNGELES",
-      "company": "FUNDACION PRODERE",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/secretaria-o-contable-dce-los-angeles-3907541",
-      "urlHashSha256": "ff6f29b3ac5a2f1c2eca4704d3566c501c3089954b71227c1c34039f972bf3d3"
-    },
-    {
       "id": "41397f15-f43a-4baa-84f4-d1603e9425f8",
       "title": "SUPERVISOR DE FLOTA",
       "company": "TRANSPORTES LLICO",
@@ -188,17 +177,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/supervisor-de-flota-3654306",
       "urlHashSha256": "5ee370606175bfc7a5923cd7df8abacb7f21d8e3e47944a916afc055549e94c9"
-    },
-    {
-      "id": "4b9b5f12-4398-4b97-99ed-e9adc7350cab",
-      "title": "SUPERVISOR CLIMATIZACIÓN TEMUCO",
-      "company": "CLIMA BIOBIO SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-climatizacion-temuco-3392715",
-      "urlHashSha256": "e629609e62698809188bff8f6c68def2fa735007cf4df4a1bbcf75770b019ac4"
     },
     {
       "id": "4ba4e5d1-8556-4b33-8304-329a35184274",
@@ -221,17 +199,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/operador-para-sucursal-|-angol-1118369173.html",
       "urlHashSha256": "7eb75d07be5ac90de3b00e566a7dd520ca7900b44232748bceb245df0e42d159"
-    },
-    {
-      "id": "4ed2d4d0-4683-442e-ab29-d5c46f1bcac3",
-      "title": "Practica Gestión Personas Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-gestion-personas-nacimiento-3899780",
-      "urlHashSha256": "59f89cfcb0067637f4c9f26568b22557297630a75b410789b3ea75bca3731edc"
     },
     {
       "id": "571a8eed-a8b3-41af-b300-aa9a3dbc0d19",
@@ -643,17 +610,6 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -742,6 +698,17 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -753,17 +720,6 @@
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
     },
     {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
       "id": "chatgpt_d_561f393870110fb67e2a",
       "title": "Técnico Telecomunicaciones - Angol",
       "company": "DOMINION SPA",
@@ -773,17 +729,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
       "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -995,6 +940,17 @@
       "urlHashSha256": "0228c36affcb1a1dc883bfabfd613dc91b1c7fda131e25398c651bf025e4f9fa"
     },
     {
+      "id": "chatgpt_d_d636c934b959b92e682b",
+      "title": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "company": "CMPC",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
+    },
+    {
       "id": "chatgpt_d_e98b7b6f8f92dd4d7059",
       "title": "Jefe de Ventas Pt 18hrs - Collipulli",
       "company": "abc",
@@ -1191,6 +1147,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-temuco-3907224",
       "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
+    },
+    {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
@@ -1996,6 +1963,17 @@
       "urlHashSha256": "de417f1d5ff82b36f1199aa67580ba2ae71abc60cf6213a2fef7ea255cffe61c"
     },
     {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2183,15 +2161,15 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",

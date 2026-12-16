@@ -1,0 +1,33 @@
+name: Catalogue production single-user read-only smoke
+on:
+  push:
+    branches: [fix/catalogue-live-smoke-20261216]
+    paths:
+      - 'automation/catalogue-live-smoke.mjs'
+      - '.github/workflows/catalogue-live-smoke.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tc-catalogue-single-user-smoke
+  cancel-in-progress: false
+jobs:
+  readonly-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    env:
+      EXPLICIT_READONLY_SMOKE: 'yes'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/catalogue-live-smoke.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalogue-live-smoke
+          path: catalogue-live-smoke.json
+          if-no-files-found: warn

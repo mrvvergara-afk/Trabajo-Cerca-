@@ -84,6 +84,23 @@ class MotorDPublicationReconciliationTests(unittest.TestCase):
         self.assertEqual(snap["unexpected_active_source_overlaps"][0]["origin_identity"],
                          "chiletrabajos:3999112")
 
+    def test_social_profile_is_not_an_offer_identity(self):
+        profile="https://www.instagram.com/omil_traiguen/"
+        batches=[batch("poster", [("d_1","Mecánico",profile),("d_2","Vendedor",profile)])]
+        feed=[{"kind":"job_offer","id":"chatgpt_d_1","url":profile,"active":True}]
+        snap=reconcile(batches,feed,True)
+        self.assertEqual(snap["unexpected_active_source_overlaps"],[])
+        self.assertEqual(snap["active_status_counts"],{
+            "not_found_in_complete_public_feed":1,"visible_by_public_id":1})
+        self.assertIsNone(snap["active_records"][0]["origin_identity"])
+
+    def test_same_individual_social_post_remains_duplicate_alert(self):
+        url="https://www.instagram.com/p/Example123/"
+        batches=[batch("one",[("d_1","Mecánico",url)]),
+                 batch("two",[("d_2","Mecánico","https://instagram.com/p/Example123/")])]
+        snap=reconcile(batches,[],False,"offline")
+        self.assertEqual(len(snap["unexpected_active_source_overlaps"]),1)
+
     def test_quarantined_offer_never_counts_as_publication_or_active(self):
         target="https://www.chiletrabajos.cl/trabajo/oferta-3999101"
         batches=[batch("held",[("id1","Operario",target)],True),

@@ -9,6 +9,7 @@ import hashlib
 import json
 import pathlib
 import re
+import subprocess
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -23,6 +24,15 @@ EXPECTED = {
 }
 NEW_FILES = {"backend/worksite-semantics.ts", "backend/gemini-verify-scheduler.ts"}
 SNAPSHOT = "1795108368721"
+ARCHIVED_REVISION = "a1f3e2b44f48764237ed84fc7f2f23f5c0ff1114"
+
+def archived_source(name: str) -> str:
+    """Read the immutable historical RC1 source, never the mutable staging folder."""
+    return subprocess.check_output(
+        ["git", "show", ARCHIVED_REVISION + ":appdeploy_staging/" + name.removeprefix("backend/")],
+        cwd=ROOT,
+    ).decode("utf-8")
+
 
 
 def git_blob_sha(text: str) -> str:
@@ -53,18 +63,17 @@ class ReleaseCandidatePreflight(unittest.TestCase):
         self.assertFalse(any(x.startswith("src/") for x in self.files))
 
     def test_staged_source_is_cryptographically_pinned(self):
+        self.assertEqual(self.manifest["git_source"]["revision"], ARCHIVED_REVISION)
         blobs = self.manifest["source_file_blobs"]
         self.assertEqual(set(blobs), EXPECTED)
         for name in sorted(EXPECTED):
-            src = ROOT / "appdeploy_staging" / name.removeprefix("backend/")
-            self.assertTrue(src.is_file(), name)
-            content = src.read_text(encoding="utf-8")
+            content = archived_source(name)
             self.assertEqual(git_blob_sha(content), blobs[name], name)
 
     def test_update_diffs_not_fullfile_rewrites(self):
         for name, entry in self.files.items():
             self.assertNotIn("content", entry) if name not in NEW_FILES else self.assertNotIn("diffs", entry)
-            staged = (ROOT / "appdeploy_staging" / name.removeprefix("backend/")).read_text(encoding="utf-8")
+            staged = archived_source(name)
             if name in NEW_FILES:
                 self.assertEqual(entry["content"], staged)
                 continue

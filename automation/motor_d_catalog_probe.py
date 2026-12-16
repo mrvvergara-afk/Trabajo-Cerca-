@@ -21,6 +21,14 @@ def source_identity(raw):
         return None
     parsed = urlsplit(clean)
     host = (parsed.hostname or "").removeprefix("www.")
+    # A profile is a discovery source, never an offer identity.
+    if host in ("instagram.com", "m.instagram.com"):
+        parts = [part for part in parsed.path.split("/") if part]
+        if len(parts) < 2 or parts[0] not in ("p", "reel", "tv"):
+            return None
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", parts[1]):
+            return None
+        return "https://instagram.com/" + parts[0] + "/" + parts[1]
     if host == "chiletrabajos.cl":
         path = re.search(r"^/trabajo/([^/]+)/?$", parsed.path)
     elif host == "portal.chiletrabajos.cl":

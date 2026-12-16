@@ -359,3 +359,7 @@ Las siguientes **fichas individuales de contraste**, descubiertas después del c
 - **Victoria y Traiguén — Cultivasp, personal para toma de inventario:** https://www.chiletrabajos.cl/trabajo/personal-toma-de-inventario-victoria-traiqguen-3925455
 
 Estos controles permiten detectar ofertas cuyo lugar de ejecución se encuentra en las 12 comunas, aun cuando el portal las indexe bajo otra ciudad. La prueba de ejecución debe contrastar cada ficha original y su estado, no sólo el catálogo del portal.
+
+## Incorporación controlada de fuentes sociales — 16 de diciembre de 2026
+
+- OMIL Traiguén Instagram: https://www.instagram.com/omil_traiguen/ — cuenta institucional configurada para auditoría de acceso, no URL individual de oferta; no implica acceso automático ni publicación autorizada. Dos afiches distintos pueden compartir esta cuenta. Conservar evidencia individual y fecha de cierre.

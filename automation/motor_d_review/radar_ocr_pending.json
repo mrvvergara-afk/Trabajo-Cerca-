@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-16T19:39:18.818900+00:00",
+  "updated_at": "2026-12-16T22:40:39.602658+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -23,7 +23,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "7bd4fac04b9bc4cee5b0be6760b9eca0a42f50f70c6352a6de2588e6d9398adf",
+      "document_sha256": "984f4bc5ec009601a67eba3ffd9b3633c1ca3ec42c3a4434e4790908ae0141ca",
       "original_classification": null,
       "date_source": "2026-10-17",
       "date_discovered": "2026-12-16",
@@ -627,7 +627,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "56dbf8584becc8b46534b8ff640573650fb6edf16b8374be69c1cdfba79cca7c",
+      "document_sha256": "2cc89510384cbf976683c3f20c119eba2a7cc3ce6292928a2ed9693c24f3018f",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -977,7 +977,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "6eaf4dabee6106b55f1fcc1036b1dc7e0e062451d76a09cd30c47662cb711fb5",
+      "document_sha256": "ed86018494c9d2a1b00a187093a41f0f15199d524bfed421ddb4b1eb191c9e17",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -1101,11 +1101,11 @@
         "Angol"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "f24421f9df1fd90de46fd7e98c865aa0722aa71b9528c491431a641e873baf5e",
+      "document_sha256": "8279052b47a334b87ba7a8fa94b925be38ffa6f7ba600e38a993e294c2f22e89",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -1117,7 +1117,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "review_signature": null
     },
     {
       "review_id": "ocr_e3fbf4c96f04831fafdb012c",
@@ -1133,11 +1134,11 @@
         "Lumaco"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "9d3bf8ada491dcb1604553f2342dfbffffe4958ca709e6f4e42686764d0c5d32",
+      "document_sha256": "d45ed6075cbb2b1aeff71506a39cff6fb49ec8f85bdfd5e9162eb8ea2c478ad8",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-16",
@@ -1149,8 +1150,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

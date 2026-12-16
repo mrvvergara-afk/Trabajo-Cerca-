@@ -17,6 +17,26 @@ const patches=[
     "path": "src/App.tsx",
     "from": "      setFeedUpdatedAt(typeof response.data.updatedAt==='string'?response.data.updatedAt:null);\n      setFeedComplete(!refreshedCursor);",
     "to": "      // Clear the previous recovery banner only after a complete valid response.\n      setLoadError('');\n      setFeedUpdatedAt(typeof response.data.updatedAt==='string'?response.data.updatedAt:null);\n      setFeedComplete(!refreshedCursor);"
+  },
+  {
+    "path": "src/App.tsx",
+    "from": "function App() {",
+    "to": "// Coalesce identical in-flight public catalogue reads only. Never cache results,\n // owner actions, sessions or private routes. Existing generation guards still reject obsolete responses.\nconst publicFeedRequests=new Map<string,ReturnType<typeof api.get>>();\nfunction getPublicFeed(url:string):ReturnType<typeof api.get>{\n  const inFlight=publicFeedRequests.get(url);\n  if(inFlight)return inFlight;\n  const pending=api.get(url).finally(()=>{if(publicFeedRequests.get(url)===pending)publicFeedRequests.delete(url);});\n  publicFeedRequests.set(url,pending);\n  return pending;\n}\nfunction App() {"
+  },
+  {
+    "path": "src/App.tsx",
+    "from": "response=await api.get('/api/listings?' + params.toString());",
+    "to": "response=await getPublicFeed('/api/listings?' + params.toString());"
+  },
+  {
+    "path": "src/App.tsx",
+    "from": "async next=>(await api.get('/api/listings?cursor='+encodeURIComponent(next)+'&limit=40')).data,",
+    "to": "async next=>(await getPublicFeed('/api/listings?cursor='+encodeURIComponent(next)+'&limit=40')).data,"
+  },
+  {
+    "path": "src/App.tsx",
+    "from": "async cursor=>(await api.get('/api/listings?cursor='+encodeURIComponent(cursor)+'&limit=40')).data,",
+    "to": "async cursor=>(await getPublicFeed('/api/listings?cursor='+encodeURIComponent(cursor)+'&limit=40')).data,"
   }
 ];
 const [mode,dir,version]=process.argv.slice(2);

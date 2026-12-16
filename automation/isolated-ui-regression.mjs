@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {chromium} from 'playwright';
-const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797460174921';
+const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797461980643';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.ISOLATED_APP_ID!==APP||process.env.CANDIDATE_VERSION!==VERSION)throw Error('wrong candidate');
@@ -40,7 +40,7 @@ try{
  });
  await record('publication form loads without submitting',async()=>{
   await page.getByRole('button',{name:'Publicar gratis en Trabajo Cerca',exact:true}).click();
-  await page.getByRole('button',{name:/Busco trabajo/}).click();await heading('Ofrezco mi trabajo');await close();
+  await page.getByRole('button',{name:/Busco trabajo/}).click();await heading('Ofrezco mi trabajo');const input=page.getByRole('dialog').locator('input[type=text],input:not([type])').first();await input.fill('PRUEBA BORRADOR NO PUBLICAR');assert.equal(await input.inputValue(),'PRUEBA BORRADOR NO PUBLICAR');page.once('dialog',d=>d.accept());await close();await page.getByRole('dialog').waitFor({state:'hidden'});
  });
  await record('advertising form loads without submitting',async()=>{
   await menu();await page.getByRole('button',{name:'Promocionar mi negocio',exact:true}).click();await heading('Solicita publicidad para tu negocio');page.once('dialog',d=>d.accept());await close();await page.getByRole('dialog').waitFor({state:'hidden'});

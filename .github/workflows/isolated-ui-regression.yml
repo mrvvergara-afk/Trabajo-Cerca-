@@ -10,10 +10,11 @@ permissions:
 jobs:
   ui:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
     env:
       ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
-      CANDIDATE_VERSION: '1797460174921'
+      SYNTHETIC_DATA_CONFIRMED: 'yes'
+      CANDIDATE_VERSION: '1797461980643'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,10 +23,16 @@ jobs:
       - run: |
           npm install --no-save playwright@1.58.2
           npx playwright install --with-deps chromium
-      - run: node automation/isolated-ui-regression.mjs
+      - name: Measure cold mobile critical path
+        run: node automation/qa-compat-performance.mjs
+      - name: Run read-only functional regression
+        if: always()
+        run: node automation/isolated-ui-regression.mjs
       - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: isolated-ui-regression
-          path: isolated-ui-regression.json
+          path: |
+            isolated-ui-regression.json
+            qa-replica-evidence.json
           if-no-files-found: warn

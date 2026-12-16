@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-15T22:53:38.885717-03:00",
+  "last_run": "2026-12-16T01:17:58.510938-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14220,6 +14220,12 @@
       "first_seen": "2026-12-15T22:53:38.885717-03:00",
       "url": "https://jobs.arauco.com/Chile/job/Arauco-Mantenedora-Mec%C3%A1nicoa-CIMA-Zona-Arauco-BI-4360000/1458962100/",
       "source": "Arauco empleo",
+      "commune": null
+    },
+    "60db241c6d970cdac4a5": {
+      "first_seen": "2026-12-16T01:17:58.510938-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/quimico-farmaceutico-3098187.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

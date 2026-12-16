@@ -1,5 +1,6 @@
 """Regression for publication visibility without importing or altering any batch."""
 import json
+import hashlib
 import tempfile
 import unittest
 from pathlib import Path
@@ -120,6 +121,24 @@ class MotorDPublicationReconciliationTests(unittest.TestCase):
         snap=reconcile([batch("batch",[("d_1","Operario",target)])],rows,True)
         self.assertEqual(len(snap["public_source_duplicate_ids"]),1)
         self.assertEqual(snap["public_source_duplicate_ids"][0]["count"],2)
+
+    def test_verified_municipal_roles_share_notice_without_false_duplicate(self):
+        from qa_motor_d_manifest_public import MULCHEN_DETAIL
+        def role(title):
+            key=hashlib.sha256((MULCHEN_DETAIL+"\n"+title.lower()).encode()).hexdigest()
+            return {"id":"omil-role-"+key[:40],"kind":"job_offer","active":True,
+                    "url":MULCHEN_DETAIL,"applicationUrl":MULCHEN_DETAIL,
+                    "title":title+" · embalaje de arándanos","sourceProducer":"omil_mulchen_roles_v1",
+                    "municipalRoleVerified":True,"municipalRoleKey":key,"verified":True,"review":False}
+        rows=[role("Operario"),role("Supervisor")]
+        snap=reconcile([],rows,True)
+        self.assertEqual(snap["public_source_duplicate_ids"],[])
+        bad={**rows[0],"id":"different-id"}
+        snap=reconcile([],rows+[bad],True)
+        self.assertEqual(snap["public_source_duplicate_ids"][0]["reason"],
+                         "mixed_verified_roles_and_unresolved_notice")
+        unverified=[{**x,"municipalRoleVerified":False} for x in rows]
+        self.assertEqual(len(reconcile([],unverified,True)["public_source_duplicate_ids"]),1)
 
     def test_untrusted_manifest_path_or_missing_quarantine_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:

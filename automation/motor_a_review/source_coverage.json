@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T14:06:29.656465+00:00",
-  "local_discovery_at": "2026-12-15T14:06:22.495805+00:00",
+  "checked_at": "2026-12-16T04:53:36.096740+00:00",
+  "local_discovery_at": "2026-12-16T04:53:25.007033+00:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -48,11 +48,11 @@
   "municipalities_unreadable": [],
   "local_sources_expected": 17,
   "local_sources_attempted": 17,
-  "local_candidates": 88,
+  "local_candidates": 85,
   "chiletrabajos_queries_attempted": 15,
-  "chiletrabajos_candidates": 130,
+  "chiletrabajos_candidates": 133,
   "job_details_checked": 60,
-  "ready_for_d_review": 21,
+  "ready_for_d_review": 19,
   "publication_confirmed": false,
   "coverage_complete": false,
   "source_failures": [
@@ -62,13 +62,6 @@
       "pages_scanned": 1,
       "status": "partial",
       "errors": 1
-    },
-    {
-      "source": "Municipio Purén",
-      "commune": "Purén",
-      "pages_scanned": 4,
-      "status": "partial",
-      "errors": 2
     },
     {
       "source": "SERFONAC ofertas",

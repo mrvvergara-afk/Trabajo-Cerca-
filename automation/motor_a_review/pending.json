@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:06:35.507115+00:00",
+  "updated_at": "2026-12-16T04:53:59.586668+00:00",
   "items_total": 12,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-15T14:06:35.507115+00:00",
+      "last_checked_at": "2026-12-16T04:53:59.586668+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -23,6 +23,22 @@
       "catalog_work_communes": [
         "Ercilla"
       ]
+    },
+    {
+      "id": "a_6d438f92b60768acf3ef",
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-26 10:59:36",
+      "deadline_hint": "2027-02-09T10:59:36",
+      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
+      "last_checked_at": "2026-12-16T04:53:59.586668+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_59336d67ccc4d18a5021",
@@ -107,22 +123,6 @@
       "catalog_work_communes": [
         "Collipulli"
       ]
-    },
-    {
-      "id": "a_6d438f92b60768acf3ef",
-      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-26 10:59:36",
-      "deadline_hint": "2027-02-09T10:59:36",
-      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
-      "last_checked_at": "2026-12-14T17:38:09.404061+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_607782f8a7f4f6383b57",
@@ -218,12 +218,12 @@
     }
   ],
   "metrics": {
-    "added": 19,
+    "added": 17,
     "updated": 2,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 19,
+    "published_reconciled": 17,
     "territory_mismatch": 5
   }
 }

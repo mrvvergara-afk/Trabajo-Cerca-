@@ -1,0 +1,35 @@
+name: Isolated capacity 100 users sustained
+on:
+  push:
+    branches: [fix/isolated-capacity-20261216]
+    paths:
+      - 'automation/isolated-capacity.mjs'
+      - '.github/workflows/isolated-capacity.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tc-isolated-capacity-one-run
+  cancel-in-progress: false
+jobs:
+  capacity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
+      CANDIDATE_VERSION: '1797457710374'
+      SYNTHETIC_DATA_CONFIRMED: 'yes'
+      ISOLATED_LOAD_APPROVED: 'yes'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run bounded sustained capacity
+        run: node automation/isolated-capacity.mjs
+      - name: Preserve raw evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isolated-capacity-raw
+          path: isolated-capacity-raw.json
+          if-no-files-found: warn

@@ -6,7 +6,7 @@ import {gzipSync} from 'node:zlib';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797455878119';
+const SNAPSHOT='1797457710374';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -101,6 +101,18 @@ try{
       firstOfferMs=performance.now()-start;
     }catch(e){errors.push(String(e));}
     collecting=false;await Promise.allSettled(tasks);
+    // Verify completion without any click, filter change or manual pagination request.
+    if(i===0){
+      const expected=rows.filter(x=>(x.workCommunes||[]).some(t=>COMMUNES.slice(0,12).includes(t))).length;
+      const started=performance.now();
+      try{
+        await page.locator('.tcFeedStatusCompact').filter({hasText:new RegExp('\\b'+expected+'\\s+ofertas disponibles')}).waitFor({state:'visible',timeout:25000});
+        const next=page.getByRole('button',{name:'Siguiente página',exact:true});assert(await next.isEnabled());
+        await next.click();
+        const second=page.locator('.tcResultsPagination');await second.filter({hasText:/Página 2 de/}).waitFor({state:'visible',timeout:5000});
+        report.checks.automaticHomeCatalogue={expected,completed:true,elapsedAfterFirstMs:performance.now()-started,pagination:true};
+      }catch(e){report.checks.automaticHomeCatalogue={expected,completed:false,error:String(e)};errors.push('Automatic catalogue: '+e.message);}
+    }
     const js=[...scripts].map(([url,sizes])=>({url,...(sizes||{})}));
     report.samples.push({sample:i+1,firstOfferMs,jsGzipBytes:js.every(x=>Number.isInteger(x.gzipBytes))?js.reduce((n,x)=>n+x.gzipBytes,0):null,js,errors,apiErrors});
     console.log('QA_MOBILE_SAMPLE '+JSON.stringify({sample:i+1,firstOfferMs,jsGzipBytes:report.samples.at(-1).jsGzipBytes,errors:errors.length,apiErrors:apiErrors.length}));
@@ -121,4 +133,4 @@ try{
 }catch(e){report.errors.push(String(e));process.exitCode=1;}
 finally{if(browser)await browser.close();save();}
 console.log('QA_REPLICA_SUMMARY '+JSON.stringify({checks:report.checks,mobile:report.mobile,errors:report.errors}));
-if(!report.checks.mobileThreshold||!report.checks.networkBundleThreshold||!report.checks.adminExcluded)process.exitCode=1;
+if(!report.checks.mobileThreshold||!report.checks.networkBundleThreshold||!report.checks.adminExcluded||!report.checks.automaticHomeCatalogue?.completed)process.exitCode=1;

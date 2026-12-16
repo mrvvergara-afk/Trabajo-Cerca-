@@ -6,7 +6,7 @@ import {gzipSync} from 'node:zlib';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797455178724';
+const SNAPSHOT='1797455878119';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -60,6 +60,10 @@ try{
   report.checks.writesAndAdminDenied=true;
   const again=await json('/api/lab/fixture');assert.equal(again.manifestId,init.manifestId);
   report.checks.idempotentFixture=true;
+  const bundleResponse=await fetch(HOST+'qa-bundle-report.json',{redirect:'error',signal:AbortSignal.timeout(15000)});
+  assert(bundleResponse.ok,'Build graph report unavailable');
+  const bundle=await bundleResponse.json();assert(Array.isArray(bundle)&&bundle.length>0);
+  report.bundleGraph=bundle;
   save();
   browser=await chromium.launch({headless:true});
   for(let i=0;i<20;i++){
@@ -108,9 +112,13 @@ try{
     p95FirstOfferMs:times.length===20?times[Math.ceil(times.length*.95)-1]:null,
     maxInitialJsGzipBytes:sizes.length===20?Math.max(...sizes):null,
     failedSamples:report.samples.filter(x=>x.firstOfferMs===null||x.errors.length||x.apiErrors.length).length};
+  const requestedNames=new Set(report.samples.flatMap(s=>s.js.map(j=>new URL(j.url).pathname.split('/').pop())));
+  const adminFiles=/^(operations-panel|administrator-panel|admin-panel|admin-dashboard|admin-route)\.(tsx?|jsx?)$/;
+  report.checks.adminExcluded= !bundleModulesFromSamples();
+  function bundleModulesFromSamples(){return report.bundleGraph.some(c=>requestedNames.has(c.fileName.split('/').pop())&&c.modules.some(m=>adminFiles.test(m)));}
   report.checks.mobileThreshold=report.mobile.p95FirstOfferMs!==null&&report.mobile.p95FirstOfferMs<1500&&report.mobile.failedSamples===0;
   report.checks.networkBundleThreshold=report.mobile.maxInitialJsGzipBytes!==null&&report.mobile.maxInitialJsGzipBytes<150000;
 }catch(e){report.errors.push(String(e));process.exitCode=1;}
 finally{if(browser)await browser.close();save();}
 console.log('QA_REPLICA_SUMMARY '+JSON.stringify({checks:report.checks,mobile:report.mobile,errors:report.errors}));
-if(!report.checks.mobileThreshold||!report.checks.networkBundleThreshold)process.exitCode=1;
+if(!report.checks.mobileThreshold||!report.checks.networkBundleThreshold||!report.checks.adminExcluded)process.exitCode=1;

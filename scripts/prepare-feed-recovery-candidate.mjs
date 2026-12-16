@@ -11,20 +11,26 @@ const patches=[
   {
     "path": "src/App.tsx",
     "from": "        if (items.length) setCachedView(false);\n        else setLoadError('El catálogo se está recuperando. No significa que no existan ofertas. Vuelve a intentar.');\n        return;",
-    "to": "        if (items.length) {\n          setCachedView(false);\n        } else if (!append && incoming.length && response.data.totalsProvisional === true &&\n            ['building_partial','degraded_emergency_subset','degraded_last_good'].includes(response.data.feedState)) {\n          // An approved emergency subset is useful, but never authoritative. Do not persist it or expose its cursor.\n          setItems([...new Map(incoming.filter(item=>item.kind==='job_offer'&&item.verified===true&&!item.review).map(item=>[item.id,item])).values()]);\n          setNextCursor(null);\n          setCachedView(true);\n          setLoadError('Catálogo en sincronización. Solo se muestran ofertas verificadas recuperadas; el total aún no está confirmado.');\n        } else setLoadError('El catálogo se está recuperando. No significa que no existan ofertas. Vuelve a intentar.');\n        return;"
+    "to": "        if (items.length) {\n          setCachedView(true);\n        } else if (!append && response.data.totalsProvisional === true &&\n            ['building_partial','degraded_emergency_subset','degraded_last_good'].includes(response.data.feedState)) {\n          // Show only approved, active public jobs. Never persist a provisional inventory.\n          const safe = incoming.filter(item=>item && item.kind==='job_offer' &&\n            item.verified===true && item.review===false && item.active!==false &&\n            typeof item.id==='string' && /^[A-Za-z0-9_-]{1,128}$/.test(item.id));\n          const unique = [...new Map(safe.map(item=>[item.id,item])).values()];\n          if(unique.length) {\n            setItems(unique);\n            setNextCursor(null);\n            setCachedView(true);\n            setLoadError('Catálogo en sincronización. Solo se muestran ofertas verificadas recuperadas; el total aún no está confirmado.');\n          } else setLoadError('El catálogo se está recuperando. No significa que no existan ofertas. Vuelve a intentar.');\n        } else setLoadError('El catálogo se está recuperando. No significa que no existan ofertas. Vuelve a intentar.');\n        return;"
+  },
+  {
+    "path": "src/App.tsx",
+    "from": "      setFeedUpdatedAt(typeof response.data.updatedAt==='string'?response.data.updatedAt:null);\n      setFeedComplete(!refreshedCursor);",
+    "to": "      // Clear the previous recovery banner only after a complete valid response.\n      setLoadError('');\n      setFeedUpdatedAt(typeof response.data.updatedAt==='string'?response.data.updatedAt:null);\n      setFeedComplete(!refreshedCursor);"
   }
 ];
 const [mode,dir,version]=process.argv.slice(2);
 if(!['--check','--apply'].includes(mode)||!dir||version!=='1797451646316')throw Error('Usage: node scripts/prepare-feed-recovery-candidate.mjs --check|--apply <exported-source-dir> 1797451646316');
 const root=realpathSync(dir);
 if(existsSync(resolve(root,'.git')))throw Error('Use a disposable exported source copy, not a Git working tree');
-const changes=patches.map(p=>{
+const byPath=new Map();
+for(const p of patches) {
  const path=realpathSync(resolve(root,p.path));
  const rel=relative(root,path);
  if(rel.startsWith('..'+sep)||rel==='..'||isAbsolute(rel))throw Error('Path escapes export');
- const before=readFileSync(path,'utf8');
+ const before=byPath.get(path) ?? readFileSync(path,'utf8');
  if(before.split(p.from).length!==2)throw Error('Source drift or already patched: '+p.path);
- return {path,after:before.replace(p.from,p.to)};
-});
-if(mode==='--apply')for(const c of changes)writeFileSync(c.path,c.after,'utf8');
+ byPath.set(path,before.replace(p.from,p.to));
+}
+if(mode==='--apply')for(const [path,after] of byPath)writeFileSync(path,after,'utf8');
 console.log(JSON.stringify({mode,baseVersion:version,files:patches.map(p=>p.path),status:mode==='--apply'?'candidate_patch_applied_not_compiled':'exact_context_verified'},null,2));

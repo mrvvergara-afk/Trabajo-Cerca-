@@ -51,5 +51,19 @@ try {
   const good={leaf:{entries:[{key:'a',item:{...job,withdrawn:true}},{key:'b',item:{...job,id:'test-2'}}]},ref:{keys:['a','b']}};
   assert.deepEqual(select([bad,good],40,x=>x.withdrawn===true),[{...job,id:'test-2'}]);
  });
+ // Execute the candidate request-coalescing helper itself, with SDK stub only.
+ const helper=patches.find(p=>p.to.includes('const publicFeedRequests=new Map')).to
+   .replace('new Map<string,ReturnType<typeof api.get>>()','new Map()')
+   .replace('getPublicFeed(url:string):ReturnType<typeof api.get>','getPublicFeed(url)')
+   .replace('function App() {','');
+ let requests=0;
+ const getPublicFeed=new Function('api',helper+';return getPublicFeed;')({get:(url)=>{requests++;return url==='reject'?Promise.reject(Error('network')):Promise.resolve({data:{url}});}});
+ const a=getPublicFeed('one'),b=getPublicFeed('one'),c=getPublicFeed('two');
+ test('identical in-flight reads coalesce without merging different queries',()=>{assert.equal(a,b);assert.notEqual(a,c);assert.equal(requests,2);});
+ await Promise.all([a,b,c]);
+ await getPublicFeed('one');
+ test('completed reads are not cached',()=>assert.equal(requests,3));
+ await assert.rejects(getPublicFeed('reject'));await assert.rejects(getPublicFeed('reject'));
+ test('failed reads clear in-flight registry for retry',()=>assert.equal(requests,5));
  console.log('Synthetic patch contracts passed: '+count);
 } finally {rmSync(root,{recursive:true,force:true});}

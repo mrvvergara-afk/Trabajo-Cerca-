@@ -1,5 +1,43 @@
-// Fail-closed release evidence validator. This checks claims, not authenticity of the referenced artifacts.
-import { readFileSync } from 'node:fs';
+// Fail-closed release evidence validator. Checks metric claims and local artifact hashes; never authorizes deployment.
+import { readFileSync, realpathSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { dirname, resolve, relative, sep, isAbsolute } from 'node:path';
+
+// An operator-supplied JSON is not a trusted release attestation.
+// Hashes establish byte integrity only, never the truth of measured claims.
+function provenanceFailures(e, evidencePath) {
+  const failures=[];
+  const sha256=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
+  const provenance=e?.provenance;
+  if(provenance?.synthetic!==false) failures.push('Evidence must explicitly be non-synthetic');
+  if(!Number.isSafeInteger(provenance?.runId)||provenance.runId<=0) failures.push('Missing CI run ID');
+  if(!Number.isSafeInteger(provenance?.runAttempt)||provenance.runAttempt<=0) failures.push('Missing CI run attempt');
+  if(!sha256(provenance?.sourceSha256)) failures.push('Missing source snapshot SHA-256');
+  const timestamp=Date.parse(provenance?.executedAt||'');
+  if(!Number.isFinite(timestamp)||timestamp>Date.now()+300000) failures.push('Invalid execution timestamp');
+  try {
+    const u=new URL(provenance?.isolatedUrl);
+    if(u.protocol!=='https:'||u.username||u.password||u.hostname==='trabajo-cerca-laboratorio-3ojgro.v2.appdeploy.ai'||u.hostname==='api-v2.appdeploy.ai') failures.push('Isolated environment identity not acceptable');
+  } catch { failures.push('Missing isolated environment URL'); }
+  const root=realpathSync(dirname(resolve(evidencePath)));
+  for(const key of ['bundle','mobile','load','integrity','rollback','security']){
+    const entry=e?.[key];
+    if(entry?.synthetic!==false||typeof entry?.command!=='string'||!entry.command.trim()||!sha256(entry?.sha256)) {
+      failures.push(key+': missing non-synthetic provenance, command or SHA-256');continue;
+    }
+    try {
+      if(typeof entry.artifact!=='string'||!entry.artifact||isAbsolute(entry.artifact)) throw Error('relative artifact required');
+      const file=realpathSync(resolve(root,entry.artifact));
+      const rel=relative(root,file);
+      if(!rel||rel==='..'||rel.startsWith('..'+sep)||isAbsolute(rel))throw Error('artifact outside evidence directory');
+      const stat=statSync(file);
+      if(!stat.isFile()||stat.size<1||stat.size>64*1024*1024)throw Error('invalid artifact size');
+      if(createHash('sha256').update(readFileSync(file)).digest('hex')!==entry.sha256)throw Error('artifact digest mismatch');
+    }catch(error){failures.push(key+': '+error.message);}
+  }
+  return failures;
+}
+
 function validateRelease(e){
  const failures=[];
  const check=(ok,msg)=>{if(!ok)failures.push(msg)};
@@ -863,7 +901,16 @@ if (process.argv[2] === '--self-test') {
   console.log('Synthetic tests passed: ' + cases.length);
 } else {
   let result;
-  try { if (!process.argv[2]) throw Error('Evidence file required'); result = validateRelease(JSON.parse(readFileSync(process.argv[2], 'utf8'))); }
+  try {
+    const path=process.argv[2];
+    if(!path)throw Error('Evidence file required');
+    const evidence=JSON.parse(readFileSync(path,'utf8'));
+    const metrics=validateRelease(evidence);
+    const provenance=provenanceFailures(evidence,path);
+    result={decision:'NO-GO',metricsDecision:metrics.decision==='GO'?'METRICS_PASS':'METRICS_FAIL',
+      artifactIntegrity:provenance.length===0?'HASHES_MATCH':'NOT_VERIFIED',
+      failures:[...metrics.failures,...provenance,'Trusted measurement pipeline and independent release approval not connected; local JSON can never authorize release']};
+  }
   catch (error) { result = {decision:'NO-GO', failures:[String(error)]}; }
   console.log(JSON.stringify(result,null,2)); process.exitCode = result.decision === 'GO' ? 0 : 1;
 }

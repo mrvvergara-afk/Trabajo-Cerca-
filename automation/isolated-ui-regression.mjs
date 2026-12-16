@@ -43,7 +43,7 @@ try{
   await page.getByRole('button',{name:/Busco trabajo/}).click();await heading('Ofrezco mi trabajo');await close();
  });
  await record('advertising form loads without submitting',async()=>{
-  await menu();await page.getByRole('button',{name:'Promocionar mi negocio',exact:true}).click();await heading('Solicita publicidad para tu negocio');await close();
+  await menu();await page.getByRole('button',{name:'Promocionar mi negocio',exact:true}).click();await heading('Solicita publicidad para tu negocio');page.once('dialog',d=>d.accept());await close();await page.getByRole('dialog').waitFor({state:'hidden'});
  });
  await record('activity and notification settings without enabling',async()=>{
   await menu();await page.getByRole('button',{name:'Configurar avisos',exact:true}).click();await heading('Novedades');

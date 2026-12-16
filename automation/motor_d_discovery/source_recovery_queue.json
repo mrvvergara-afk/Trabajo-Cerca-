@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-16T01:17:58.510938-03:00",
+  "source_scan_date": "2026-12-16T01:52:17.986403-03:00",
   "registered_total": 205,
   "total_pending": 112,
   "group_counts": {
@@ -19,11 +19,11 @@
       "high_priority": 5
     },
     "Collipulli": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 17,
+      "pending": 18,
       "high_priority": 5
     },
     "Lumaco": {
@@ -35,7 +35,7 @@
       "high_priority": 5
     },
     "Purén": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 5
     },
     "Renaico": {
@@ -59,7 +59,7 @@
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 19,
+      "pending": 20,
       "high_priority": 5
     }
   },
@@ -260,20 +260,6 @@
       "recovered": false
     },
     {
-      "id": "178f8b8a9c2565ee9c9a",
-      "name": "Portal LinkedIn · Purén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Purén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "18e59f401f833786ae3a",
       "name": "Portal Laborum · Lumaco",
       "url": "https://www.laborum.cl/empleos-busqueda-lumaco.html",
@@ -383,11 +369,39 @@
       "recovered": false
     },
     {
+      "id": "2d62de66c62bb79d6e4c",
+      "name": "Portal LinkedIn · Nacimiento",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "33d40f93bf9432db64cd",
       "name": "Inventario M08",
       "url": "https://noticias.angol.cl/index.php/noticias",
       "communes": [
         "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "361f692c40d13907f684",
+      "name": "Portal LinkedIn · Ercilla",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Ercilla"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -506,39 +520,11 @@
       "recovered": false
     },
     {
-      "id": "6dabc9c775cb2dba670c",
-      "name": "Municipio Negrete OMIL",
-      "url": "https://www.muninegrete.cl/oficina-municipal-de-intermediacion-laboral-omil/",
-      "communes": [
-        "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "78903755478202667606",
       "name": "Portal Opción Empleo · Lumaco",
       "url": "https://www.opcionempleo.cl/empleo-en-lumaco.html",
       "communes": [
         "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "790f1e381e46e12ce81f",
-      "name": "Portal LinkedIn · Collipulli",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Collipulli"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -662,6 +648,20 @@
       "url": "https://muevete.falabella.com/",
       "communes": [
         "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Negrete"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

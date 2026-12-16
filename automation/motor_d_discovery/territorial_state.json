@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-16T01:17:58.510938-03:00",
+  "last_run": "2026-12-16T01:52:17.986403-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14226,6 +14226,12 @@
       "first_seen": "2026-12-16T01:17:58.510938-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/quimico-farmaceutico-3098187.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "44cb7c57226fc4aa86c3": {
+      "first_seen": "2026-12-16T01:52:17.986403-03:00",
+      "url": "https://www.radionativa.cl/sorprenden-a-conductor-hurtando-madera-de-mininco-en-predio-de-victoria-fue-detenido/",
+      "source": "Inventario P06",
       "commune": null
     }
   }

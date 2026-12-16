@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-15T11:06:49.679962-03:00",
+  "last_run": "2026-12-15T22:53:38.885717-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14196,6 +14196,30 @@
       "first_seen": "2026-12-15T11:06:49.679962-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/oportunidad-laboral-en-coronel-peoneta-3097122.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "fa61f73d5fb5bd11edda": {
+      "first_seen": "2026-12-15T22:53:38.885717-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Arauco-Operadora-Maquinaria-Forestal-Clasificado-Zona-Arauco-BI-4360000/1458958000/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "1abdcfa84042ff0597da": {
+      "first_seen": "2026-12-15T22:53:38.885717-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Valdivia-Operadora-Maquinaria-Forestal-Skidder-Zona-Arauco-BI-4360000/1458958200/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "19f407f7b6bd137c7615": {
+      "first_seen": "2026-12-15T22:53:38.885717-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Arauco-Operadora-Maquinaria-Forestal-Shovel-Feller-Zona-Arauco-BI-4360000/1458958600/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "8f4c655caa746f46ce4d": {
+      "first_seen": "2026-12-15T22:53:38.885717-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Arauco-Mantenedora-Mec%C3%A1nicoa-CIMA-Zona-Arauco-BI-4360000/1458962100/",
+      "source": "Arauco empleo",
       "commune": null
     }
   }

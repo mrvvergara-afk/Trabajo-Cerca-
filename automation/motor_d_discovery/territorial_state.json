@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-16T04:01:52.572318-03:00",
+  "last_run": "2026-12-16T10:09:50.475152-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14244,6 +14244,60 @@
       "first_seen": "2026-12-16T04:01:52.572318-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/repartidor-con-auto-en-talcahuano-para-fin-de-semana-3098211.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "26f868e36ef66de066a2": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "b0f7a04470328c83f5eb": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "ac66d7e29feff39183a0": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-traiguen-3950122",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "b1765c567fca8e01bf6b": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-3950118",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "730c7c40ae5d5e72f905": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "097506125c48f9951ead": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "327e24361afd3b933490": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/kam-cuentas-clave-b2b-exp-industrial-o-retail-la-araucania-3098279.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a437811904c873365a66": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/auxiliar-de-aseo-victoria-5x2-part-time-190000-3098275.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e53fbdea4bfa6de2d144": {
+      "first_seen": "2026-12-16T10:09:50.475152-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/San-Jose-de-la-Mariquina-Brigadista-Unidad-Terrestre-Zona-Valdivia-LR-5150000/1459100700/",
+      "source": "Arauco empleo",
       "commune": null
     }
   }

@@ -194,7 +194,7 @@
         },
         {
           "from": "  useEffect(() => {\n    track('tc_app_open', { surface:'pwa_web' });",
-          "to": "  const latestLoad=useRef(load);latestLoad.current=load;\n  const degradedRetry=useRef(0);\n  useEffect(()=>{\n    if(feedState!=='degraded_last_good'){degradedRetry.current=0;return;}\n    if(loading||loadingMore||degradedRetry.current>=3)return;\n    const timer=window.setTimeout(()=>{\n      if(document.visibilityState!=='visible'||!navigator.onLine)return;\n      degradedRetry.current++;\n      void latestLoad.current();\n    },[2500,6500,15000][degradedRetry.current]);\n    return()=>window.clearTimeout(timer);\n  },[feedState,loading,loadingMore]);\n  useEffect(() => {\n    track('tc_app_open', { surface:'pwa_web' });"
+          "to": "  const latestLoad=useRef(load);latestLoad.current=load;\n  const degradedRetry=useRef(0);\n  useEffect(()=>{\n    if(feedState!=='degraded_last_good'){degradedRetry.current=0;return;}\n    if(loading||loadingMore||degradedRetry.current>=3)return;\n    let disposed=false;let timer:number|undefined;\n    const schedule=()=>{\n      if(disposed||degradedRetry.current>=3)return;\n      const generation=requestGeneration.current;\n      timer=window.setTimeout(async()=>{\n        if(disposed||generation!==requestGeneration.current||document.visibilityState!=='visible'||!navigator.onLine)return;\n        degradedRetry.current++;\n        await latestLoad.current();\n        if(!disposed)schedule();\n      },[2500,6500,15000][degradedRetry.current]);\n    };\n    schedule();\n    return()=>{disposed=true;if(timer!==undefined)window.clearTimeout(timer);};\n  },[feedState,loading,loadingMore]);\n  useEffect(() => {\n    track('tc_app_open', { surface:'pwa_web' });"
         },
         {
           "from": "    const recordPush = (title?: string, data: Record<string, string> = {}) => {",
@@ -206,7 +206,7 @@
         },
         {
           "from": "  const matchingListings = useMemo(() => {",
-          "to": "  // Stable per-inventory worksite index, shared by filters and counts. No change to eligibility.\n  const workIndex=useMemo(()=>new Map(items.map(item=>[item.id,workLocations(item)])),[items]);\n  const searchIndex=useMemo(()=>new Map(items.map(item=>[item.id,[item.title,item.company,item.note,item.workLocation,item.recruitmentZones.join(' '),item.portalPlace||'',item.evidence||'',...item.tags].join(' ').toLocaleLowerCase('es-CL')])),[items]);\n  const matchingListings = useMemo(() => {\n    const query=q.toLocaleLowerCase('es-CL');"
+          "to": "  // Stable per-inventory worksite index, shared by filters and counts. No change to eligibility.\n  const workIndex=useMemo(()=>new Map(items.map(item=>[item.id,workLocations(item)])),[items]);\n  const searchIndex=useMemo(()=>new Map(items.map(item=>[item.id,[item.title,item.company,item.note,item.workLocation,(Array.isArray(item.recruitmentZones)?item.recruitmentZones:[]).join(' '),item.portalPlace||'',item.evidence||'',...(Array.isArray(item.tags)?item.tags:[])].join(' ').toLocaleLowerCase('es-CL')])),[items]);\n  const matchingListings = useMemo(() => {\n    const query=q.toLocaleLowerCase('es-CL');"
         },
         {
           "from": "        : matchesTerritorialView(item, place, places);",
@@ -230,7 +230,7 @@
         },
         {
           "from": "        window.setTimeout(()=>writePublicJobCache(full as unknown as Record<string,unknown>[],\n          feedSummary as unknown as Record<string,unknown>),250);",
-          "to": "        deferPublicJobCache(full as unknown as Record<string,unknown>[],feedSummary as unknown as Record<string,unknown>,()=>active&&generation===requestGeneration.current);"
+          "to": "        deferPublicJobCache(full as unknown as Record<string,unknown>[],feedSummary as unknown as Record<string,unknown>,()=>generation===requestGeneration.current);"
         },
         {
           "from": "  const scopedJobs=items.filter(item=>item.kind==='job_offer'&&matchesTerritorialView(item,place,places));\n  const scopedRecent=scopedJobs.filter(isFresh);",

@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-16T09:50:41.906435+00:00",
-  "items_total": 36,
-  "pending_total": 36,
+  "updated_at": "2026-12-16T19:31:03.668066+00:00",
+  "items_total": 38,
+  "pending_total": 38,
   "publication_enabled": false,
   "items": [
     {
@@ -15,17 +15,18 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén"
+        "Traiguén",
+        "Lumaco"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "5bdce6b154ab1afe24d8a27d26aa31a78ccf6560d6564481a0d235ddb50cbcc2",
+      "document_sha256": "7bd4fac04b9bc4cee5b0be6760b9eca0a42f50f70c6352a6de2588e6d9398adf",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-13",
+      "date_discovered": "2026-12-16",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +35,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "review_signature": null
     },
     {
@@ -626,10 +627,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "8783032807f5f0a388ec930db8d0d4afa331ee94fdd614f7ddc294c2b316776a",
+      "document_sha256": "56dbf8584becc8b46534b8ff640573650fb6edf16b8374be69c1cdfba79cca7c",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-13",
+      "date_discovered": "2026-12-16",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -638,7 +639,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "review_signature": null
     },
     {
@@ -972,14 +973,14 @@
         "Angol"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "15b81db8ff0787e35c7cff800ab5812c5e2c3fbf82f612d15ade52ee8c747551",
+      "document_sha256": "6eaf4dabee6106b55f1fcc1036b1dc7e0e062451d76a09cd30c47662cb711fb5",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-13",
+      "date_discovered": "2026-12-16",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -988,7 +989,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16",
+      "review_signature": null
     },
     {
       "review_id": "ocr_8e10d10d8dedf4b7e3b9c10d",
@@ -1085,6 +1087,69 @@
       "review_status": "pending",
       "first_discovered": "2026-12-15",
       "last_seen": "2026-12-15"
+    },
+    {
+      "review_id": "ocr_173964b29fca14e45f5d3cf3",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
+      "source": "TC-006",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "f24421f9df1fd90de46fd7e98c865aa0722aa71b9528c491431a641e873baf5e",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-16",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "review_id": "ocr_e3fbf4c96f04831fafdb012c",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
+      "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
+      "source": "TC-040",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Lumaco"
+      ],
+      "possible_communes": [
+        "Angol",
+        "Lumaco"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "9d3bf8ada491dcb1604553f2342dfbffffe4958ca709e6f4e42686764d0c5d32",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-16",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-16",
+      "last_seen": "2026-12-16"
     }
   ]
 }

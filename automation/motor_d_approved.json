@@ -2,7 +2,7 @@
   "schema_version": 1,
   "approval": "approved_for_publication",
   "producer": "motor_d_cmpc_browser",
-  "batch_id": "motor-d-cmpc-5b98721807e0912f",
+  "batch_id": "motor-d-cmpc-a71cc0c453cf53a5",
   "offers": [
     {
       "id_fuente": "cmpc_19764",
@@ -12,6 +12,18 @@
         "Nacimiento"
       ],
       "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19756",
+      "cargo": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
       "fecha_publicacion": "2026-12-16",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."

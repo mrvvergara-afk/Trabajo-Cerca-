@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-17T16:03:40.105213+00:00",
+  "updated_at": "2026-12-17T17:52:26.401765+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -56,7 +56,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d638fe9fbb962a473c1d412d17761e16533c4835246864a5b70a6d19f52ce572",
+      "document_sha256": "bfb576504fcbed916091b577af787f71146f0f2e16955e64bc4b2d42a78b65f7",
       "original_classification": null,
       "date_source": "2026-10-18",
       "date_discovered": "2026-12-17",
@@ -152,7 +152,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "38987099ef7d1041388e2272776e1d2aa6db2bb92a6a90a95ae6ec1655570024",
+      "document_sha256": "ff582ddf1113fadcd064b9d37b74c14729acf1828b2f714ff3c42d2589969133",
       "original_classification": null,
       "date_source": "2026-08-20",
       "date_discovered": "2026-12-17",
@@ -375,7 +375,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "6fa206299b40a67b1fc5396f2928576f72c07ce82ac734ecaac096a0e93332bb",
+      "document_sha256": "9fb89c83a90c540ecb5049630e1b39a9b25eeefcd0293939c438fd071ebccde1",
       "original_classification": null,
       "date_source": "2026-10-23",
       "date_discovered": "2026-12-17",
@@ -504,7 +504,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "bc959e28632bde62d03643d1d5d05949123e75540157760e1babe8b0ae15b59c",
+      "document_sha256": "e83244b553ac460daa8f69994e9b01d86262d1a17931026627cb5e521fd7f05a",
       "original_classification": null,
       "date_source": "2026-10-22",
       "date_discovered": "2026-12-17",
@@ -595,7 +595,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "366c38aa0b6dfcfb512c07b9299a611e9d53ee985721af7805d6bc567b3352bc",
+      "document_sha256": "43ceacdf82c73e0c9ecd3cb146b54a705d5419ddb6595985ece6bff7bd95e577",
       "original_classification": null,
       "date_source": "2026-11-04",
       "date_discovered": "2026-12-17",
@@ -659,7 +659,7 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "f942670fdf0528e588205021347ad684cad04d9d9919ebe77eaebd7d69e8b3a8",
+      "document_sha256": "b307f2ff20e64f6bb9bd5758e797862788f8f9bb3e9c70e26b28ec4b0d36655e",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-17",
@@ -1154,6 +1154,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

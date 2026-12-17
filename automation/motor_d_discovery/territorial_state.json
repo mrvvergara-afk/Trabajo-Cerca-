@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T12:25:55.115542-03:00",
+  "last_run": "2026-12-17T12:47:04.534502-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14616,6 +14616,18 @@
       "first_seen": "2026-12-17T12:25:55.115542-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/ayudante-de-cocina-tienda-pronto-copec-victoria-jornada-full-y-part-time-3084678.html",
       "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "4b7c1bed823630a2f667": {
+      "first_seen": "2026-12-17T12:47:04.534502-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedores-full-time-y-part-time-coronel-bio-bio-3099762.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3a83e5f50e5de29e4b09": {
+      "first_seen": "2026-12-17T12:47:04.534502-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedores-full-time-y-part-time-coronel-bio-bio-3099757.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

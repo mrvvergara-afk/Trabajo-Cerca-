@@ -1,5 +1,6 @@
 """Regression for publication visibility without importing or altering any batch."""
 import json
+import hashlib
 import tempfile
 import unittest
 from pathlib import Path
@@ -84,6 +85,23 @@ class MotorDPublicationReconciliationTests(unittest.TestCase):
         self.assertEqual(snap["unexpected_active_source_overlaps"][0]["origin_identity"],
                          "chiletrabajos:3999112")
 
+    def test_social_profile_is_not_an_offer_identity(self):
+        profile="https://www.instagram.com/omil_traiguen/"
+        batches=[batch("poster", [("d_1","Mecánico",profile),("d_2","Vendedor",profile)])]
+        feed=[{"kind":"job_offer","id":"chatgpt_d_1","url":profile,"active":True}]
+        snap=reconcile(batches,feed,True)
+        self.assertEqual(snap["unexpected_active_source_overlaps"],[])
+        self.assertEqual(snap["active_status_counts"],{
+            "not_found_in_complete_public_feed":1,"visible_by_public_id":1})
+        self.assertIsNone(snap["active_records"][0]["origin_identity"])
+
+    def test_same_individual_social_post_remains_duplicate_alert(self):
+        url="https://www.instagram.com/p/Example123/"
+        batches=[batch("one",[("d_1","Mecánico",url)]),
+                 batch("two",[("d_2","Mecánico","https://instagram.com/p/Example123/")])]
+        snap=reconcile(batches,[],False,"offline")
+        self.assertEqual(len(snap["unexpected_active_source_overlaps"]),1)
+
     def test_quarantined_offer_never_counts_as_publication_or_active(self):
         target="https://www.chiletrabajos.cl/trabajo/oferta-3999101"
         batches=[batch("held",[("id1","Operario",target)],True),
@@ -103,6 +121,24 @@ class MotorDPublicationReconciliationTests(unittest.TestCase):
         snap=reconcile([batch("batch",[("d_1","Operario",target)])],rows,True)
         self.assertEqual(len(snap["public_source_duplicate_ids"]),1)
         self.assertEqual(snap["public_source_duplicate_ids"][0]["count"],2)
+
+    def test_verified_municipal_roles_share_notice_without_false_duplicate(self):
+        from qa_motor_d_manifest_public import MULCHEN_DETAIL
+        def role(title):
+            key=hashlib.sha256((MULCHEN_DETAIL+"\n"+title.lower()).encode()).hexdigest()
+            return {"id":"omil-role-"+key[:40],"kind":"job_offer","active":True,
+                    "url":MULCHEN_DETAIL,"applicationUrl":MULCHEN_DETAIL,
+                    "title":title+" · embalaje de arándanos","sourceProducer":"omil_mulchen_roles_v1",
+                    "municipalRoleVerified":True,"municipalRoleKey":key,"verified":True,"review":False}
+        rows=[role("Operario"),role("Supervisor")]
+        snap=reconcile([],rows,True)
+        self.assertEqual(snap["public_source_duplicate_ids"],[])
+        bad={**rows[0],"id":"different-id"}
+        snap=reconcile([],rows+[bad],True)
+        self.assertEqual(snap["public_source_duplicate_ids"][0]["reason"],
+                         "mixed_verified_roles_and_unresolved_notice")
+        unverified=[{**x,"municipalRoleVerified":False} for x in rows]
+        self.assertEqual(len(reconcile([],unverified,True)["public_source_duplicate_ids"]),1)
 
     def test_untrusted_manifest_path_or_missing_quarantine_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:

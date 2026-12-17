@@ -5,6 +5,8 @@ historical import receipt equals a newly visible job. CI artifacts are evidence,
 not the application database or the AppDeploy internal receipts.
 """
 import argparse
+import hashlib
+import unicodedata
 import json
 import re
 from collections import Counter, defaultdict
@@ -20,6 +22,26 @@ BATCH_RE = re.compile(r"^\d{8}/motor-d-\d{8}-[a-f0-9]{18}\.json$")
 # Legacy duplicates existed before this check was introduced. Record them,
 # but never allow a NEW duplicate to be hidden behind this exception.
 KNOWN_ACTIVE_OVERLAPS = {"chiletrabajos:3926105", "chiletrabajos:3732391"}
+
+
+MULCHEN_DETAIL = "https://www.munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos/"
+MULCHEN_ORIGIN = source_identity(MULCHEN_DETAIL)
+
+def _verified_municipal_role(row, origin):
+    """Match the deployed producer's role identity; do not trust an ID prefix alone."""
+    if (origin != MULCHEN_ORIGIN or row.get("sourceProducer") != "omil_mulchen_roles_v1"
+            or row.get("municipalRoleVerified") is not True or row.get("verified") is not True
+            or row.get("review") is not False):
+        return None
+    title = row.get("title")
+    suffix = " · embalaje de arándanos"
+    if not isinstance(title, str) or not title.endswith(suffix) or len(title) <= len(suffix):
+        return None
+    role = unicodedata.normalize("NFC", title[:-len(suffix)]).lower()
+    key = hashlib.sha256((MULCHEN_DETAIL + "\n" + role).encode("utf-8")).hexdigest()
+    if row.get("municipalRoleKey") != key or row.get("id") != "omil-role-" + key[:40]:
+        return None
+    return origin + "#municipal-role:" + key
 
 
 def _public_job(row):
@@ -107,6 +129,7 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
     quarantine_repeats = sorted(set(active_by_source) & set(quarantine_by_source))
 
     public_by_id, public_by_source, public_by_semantic = defaultdict(list), defaultdict(list), defaultdict(list)
+    mulchen_roles, mulchen_unresolved = set(), set()
     if feed_complete:
         for row in public_rows:
             if not _public_job(row):
@@ -118,7 +141,13 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
                 value = row.get(key)
                 ident = source_identity(value) if isinstance(value, str) else None
                 if ident:
-                    public_by_source[ident].append(row)
+                    role_identity = _verified_municipal_role(row, ident)
+                    if ident == MULCHEN_ORIGIN:
+                        if role_identity:
+                            mulchen_roles.add(public_id)
+                        else:
+                            mulchen_unresolved.add(public_id)
+                    public_by_source[role_identity or ident].append(row)
             site_values = row.get("workCommunes")
             if isinstance(site_values, list):
                 for site in site_values:
@@ -161,6 +190,10 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
         for key,rows in sorted(public_by_source.items())
         if len({row.get("id") for row in rows if row.get("id")}) > 1
     ]
+    if mulchen_roles and mulchen_unresolved:
+        public_source_duplicates.append({"origin_identity":MULCHEN_ORIGIN,
+            "public_ids":sorted(str(x) for x in mulchen_roles | mulchen_unresolved if x),
+            "count":len(mulchen_roles | mulchen_unresolved),"reason":"mixed_verified_roles_and_unresolved_notice"})
     return {
         "schema":"trabajo-cerca.motor-d-manifest-reconciliation.v1",
         "feed_complete":bool(feed_complete), "feed_error":feed_error,

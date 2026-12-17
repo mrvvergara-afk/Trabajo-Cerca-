@@ -1,0 +1,39 @@
+name: Release performance evidence gate
+on:
+  pull_request:
+    paths:
+      - 'scripts/release-performance-gate.mjs'
+      - 'scripts/prepare-feed-recovery-candidate.mjs'
+      - 'scripts/test-feed-recovery-candidate.mjs'
+      - 'automation/staging-load-test.js'
+      - 'automation/staging-mobile-performance.mjs'
+      - '.github/workflows/release-performance-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test fail-closed validator
+        run: node scripts/release-performance-gate.mjs --self-test
+      - name: Test isolated feed recovery patch contracts
+        run: node scripts/test-feed-recovery-candidate.mjs
+      - name: Reject operator supplied synthetic release claim
+        run: |
+          printf '%s' '{"provenance":{"synthetic":true}}' > "$RUNNER_TEMP/untrusted.json"
+          set +e
+          node scripts/release-performance-gate.mjs "$RUNNER_TEMP/untrusted.json" > "$RUNNER_TEMP/result.json"
+          code=$?
+          set -e
+          test "$code" -eq 1
+          node -e 'const r=require(process.argv[1]); if(r.decision!=="NO-GO") process.exit(1)' "$RUNNER_TEMP/result.json"
+      - name: Check performance scripts syntax (no network tests)
+        run: |
+          node --check automation/staging-mobile-performance.mjs
+          node --input-type=module --check < automation/staging-load-test.js
+      - name: Explicit scope
+        if: always()
+        run: echo "Validator self-test only; no trusted performance evidence, no release authorization, no deployment or production traffic."

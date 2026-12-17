@@ -1,6 +1,7 @@
 """Read-only GO autonomy observation. Never authorize a release or write AppDeploy."""
 import argparse
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 import hashlib
 import json
@@ -89,7 +90,7 @@ def autonomous_run_status(runs,now,limit):
     last=scheduled[0] if scheduled else {}
     return {"run_id":last.get("id"),"completed_at":last.get("updated_at"),"conclusion":last.get("conclusion"),
             "fresh_success":last.get("conclusion")=="success" and fresh(last.get("updated_at"),now,limit),
-            "failed_runs":[r["id"] for r in scheduled if r.get("conclusion") not in ("success","skipped") and fresh(r.get("updated_at"),now,72)]}
+            "failed_runs":[{"id":r["id"],"at":r.get("updated_at")} for r in scheduled if r.get("conclusion") not in ("success","skipped") and fresh(r.get("updated_at"),now,72)]}
 
 
 def exact_d_visible(rows,batches):
@@ -103,6 +104,18 @@ def exact_d_visible(rows,batches):
                 if r and source_identity(r.get("url"))==source_identity(offer.get("url_original")) and set(r.get("workCommunes") or [])==set(offer.get("comunas") or []):
                     result[ident]=batch["batch_id"]
     return result
+
+
+def recheck_historical_missing(missing,now,reader=original_chiletrabajos_status):
+    # Only exact original Chiletrabajos identities; no login, no bypass.
+    # Deduplicate repeated historical batch IDs, preserve each original
+    # pending record, and never mistake an inaccessible page for a closure.
+    urls=list(dict.fromkeys(x.get("url_original") for x in missing if isinstance(x.get("url_original"),str)))
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results=dict(zip(urls[:24],pool.map(lambda url:reader(url,now.astimezone(TZ).date()),urls[:24])))
+    return [{"id_fuente":x.get("id_fuente"),"url":x.get("url_original"),
+             "source_status":results.get(x.get("url_original"),"unverified"),
+             "closure_confirmed":results.get(x.get("url_original")) in ("closed","expired")} for x in missing]
 
 
 def assess(now,a,bc,ac,heartbeat,report,report_hash,public,rows,runs,batches,run_id,event,attempt):
@@ -131,7 +144,8 @@ def assess(now,a,bc,ac,heartbeat,report,report_hash,public,rows,runs,batches,run
     # Historical missing and territory conflicts are not automatically declared
     # resolved merely because the current feed or a workflow is healthy.
     missing=public.get("unresolved_active_batches") or []
-    require(not missing,"HISTORICAL_PUBLICATION_REVIEW_PENDING")
+    historical=recheck_historical_missing(missing,now)
+    require(all(x["closure_confirmed"] for x in historical),"HISTORICAL_PUBLICATION_REVIEW_PENDING")
     require(public.get("territory_mismatches_count")==0,"TERRITORY_RECONCILIATION_PENDING")
     for k in WORKFLOWS:
         require(runs[k]["fresh_success"],"SCHEDULE_"+k.upper()+"_STALE_OR_FAILED")
@@ -142,12 +156,13 @@ def assess(now,a,bc,ac,heartbeat,report,report_hash,public,rows,runs,batches,run
     require(type(a_pending) is int and a_pending>=0,"A_PENDING_COUNT_UNKNOWN")
     return {"revision":REVISION,"run_id":str(run_id),"event":event,"attempt":attempt,"observed_at":now.isoformat(),
             "errors":errors,"coverage_gaps":gaps,"catalog_count":len(rows),"local_verified_ids":sorted(verified_local),
-            "d_exact_visible":exact_d_visible(rows,batches),"duplicate_origins":duplicates,
+            "d_exact_visible":exact_d_visible(rows,batches),"d_batch_ids":sorted(b["batch_id"] for b in batches),"duplicate_origins":duplicates,
             "scheduled":runs,"a_pending":a_pending,"a_rechecks":(a.get("summary") or {}).get("reverificationBacklog"),
             "bc_pdf_pending":(bc.get("lastBatch") or {}).get("remainingPdf"),
             "d_sources":report.get("sources_total"),"d_accessible":report.get("sources_accessible"),
             "d_blocked":report.get("sources_blocked"),"d_pending_coverage":inventory.get("unresolved_total"),
-            "historical_pending":len(missing),"territory_mismatches":public.get("territory_mismatches_count"),
+            "historical_pending":sum(not x["closure_confirmed"] for x in historical),"historical_original_recheck":historical,
+            "territory_mismatches":public.get("territory_mismatches_count"),
             "publication_changes_by_observer":0}
 
 
@@ -169,15 +184,19 @@ def window(history,current):
     newly_visible=set()
     if streak:
         before=set(streak[0].get("local_verified_ids",[]))
-        initial_batches=set(streak[0].get("d_exact_visible",{}).values())
+        initial_batches=set(streak[0].get("d_batch_ids",[]))
         for x in streak[1:]:
             for ident,batch in x.get("d_exact_visible",{}).items():
                 if ident not in before and batch not in initial_batches:newly_visible.add(ident)
     reduced=bool(streak and type(streak[0].get("a_pending")) is int and type(streak[-1].get("a_pending")) is int and streak[-1]["a_pending"]<=streak[0]["a_pending"])
-    qualified=bool(streak and streak[-1]["run_id"]==current["run_id"] and hours>=72 and len(streak)>=17 and newly_visible and reduced)
+    failures_in_window=[]
+    if streak:
+        start=stamp(streak[0]["observed_at"])
+        failures_in_window=sorted({str(f["id"]) for x in streak for s in x.get("scheduled",{}).values() for f in s.get("failed_runs",[]) if stamp(f.get("at")) and stamp(f["at"])>=start})
+    qualified=bool(streak and streak[-1]["run_id"]==current["run_id"] and hours>=72 and len(streak)>=17 and newly_visible and reduced and not failures_in_window)
     return {"status":"AUTONOMY_EVIDENCE_READY_FOR_HUMAN_REVIEW" if qualified else "BLOCKED" if current.get("errors") else "OBSERVING",
             "continuous_clean_hours":round(hours,2),"eligible_samples":len(streak),"new_exact_d_public_ids":sorted(newly_visible),
-            "a_queue_not_grown":reduced,"manual_go_granted":False,"backup_certified":False}
+            "a_queue_not_grown":reduced,"scheduled_failures_in_window":failures_in_window,"manual_go_granted":False,"backup_certified":False}
 
 
 def main():

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T16:07:29.611057-03:00",
+  "last_run": "2026-12-17T18:11:07.121234-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14640,6 +14640,48 @@
       "first_seen": "2026-12-17T15:58:36.687463-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ingreso-inmediato-testeador-promotor-de-perfume-18-de-diciembre-la-serena-3100070.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "973831545787166540b5": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asesor-de-admisiones-3100207.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b3f29de3dc8d5b572e28": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asesor-de-admisiones-teletrabajo-3100203.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "33f6e0a8dd7b579b23f8": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operador-tienda-de-supermercado-en-pucon-turnos-continuos-horario-rotativos-am-pm-3100192.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "23b20d07f1289defd9b6": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/liniero-de-fibra-ptica-temuco-3100190.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1efdac5c81cfbad81adc": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Valdivia-Conductora-Brigada-Terrestre-Zona-Valdivia-LR/1459700000/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "923e0f2b54216f9de28b": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.radionativa.cl/ingeniero-civil-quimico-sera-el-nuevo-delegado-provincial-de-malleco/",
+      "source": "Inventario P06",
+      "commune": null
+    },
+    "672480caf45cb9d48f67": {
+      "first_seen": "2026-12-17T18:11:07.121234-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-para-nacimiento-3100148.html",
+      "source": "Mipleo · Nacimiento",
       "commune": null
     }
   }

@@ -37,6 +37,43 @@ def assert_historical_closure(url,matches):
         raise AssertionError("Previously closed Preunic identity reappeared; reverify original before accepting")
 
 
+
+def original_chiletrabajos_status(url, today, reader=None):
+    """Recheck a known original before treating an absent historical row as a regression."""
+    import re
+    import html
+    parsed=urllib.parse.urlsplit(url)
+    if parsed.scheme!="https" or parsed.netloc!="www.chiletrabajos.cl" or not re.fullmatch(r"/trabajo/[a-z0-9-]+-\d{5,12}",parsed.path):
+        return "unverified"
+    try:
+        if reader is None:
+            request=urllib.request.Request(url,headers={"User-Agent":"TrabajoCerca-A-D-ReadOnlyQA/1.0","Accept":"text/html"})
+            with urllib.request.urlopen(request,timeout=12) as response:
+                if response.status!=200 or urllib.parse.urlsplit(response.geturl()).netloc!=parsed.netloc:
+                    return "unverified"
+                final=urllib.parse.urlsplit(response.geturl()).path
+                identity=parsed.path.rsplit("-",1)[-1]
+                if not (final.rstrip("/")==parsed.path or final.rstrip("/")=="/trabajo/"+identity):
+                    return "unverified"
+                raw=response.read(1_000_000).decode("utf-8","replace")
+        else:
+            raw=reader(url)
+        text=re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",raw)))
+        if re.search(r"este anuncio ha expirado o ha sido desactivado por el empleador",text,re.I):
+            return "closed"
+        expiry=re.search(r"\bExpira\s+(20\d{2}-\d{2}-\d{2})\b",text,re.I)
+        if expiry:
+            try:
+                if datetime.fromisoformat(expiry.group(1)).date()<today:return "expired"
+            except ValueError:
+                return "unverified"
+            if re.search(r"\bPostular\b",text,re.I) and re.search(r"\bBuscado\b",text,re.I):
+                return "open"
+        return "unverified"
+    except (OSError, ValueError, TypeError):
+        return "unverified"
+
+
 def main():
     status=fetch("/api/ops/free-public-sources")
     print("A_SOURCE_STATUS",json.dumps({
@@ -141,6 +178,11 @@ def main():
     }
     required=KNOWN_D-due_or_expired
     missing=sorted(required-urls)
+    # The absent historical identity is only exempted with explicit closure
+    # from a new original page read; a blocked or unknown source stays red.
+    missing_original_status={url:original_chiletrabajos_status(url,today_local) for url in missing}
+    print("D_MISSING_ORIGINAL_RECHECK",json.dumps(missing_original_status,ensure_ascii=False))
+    missing=[url for url in missing if missing_original_status[url] not in ("closed","expired")]
     print("PUBLIC_FEED",json.dumps({"items":len(items),
         "known_D_found":len(KNOWN_D & urls),
         "missing_still_expected_D":missing,

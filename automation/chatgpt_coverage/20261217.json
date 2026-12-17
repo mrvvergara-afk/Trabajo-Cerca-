@@ -197,6 +197,226 @@
       "url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
       "status": "unsupported",
       "reason": "Página de inscripción OMIL legible; no índice de vacantes individuales."
+    },
+    {
+      "source_id": "linkedin-Angol",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas.",
+      "alternative_evidence": {
+        "url": "https://cl.linkedin.com/jobs/empleos-en-angol",
+        "result": "Índice alternativo legible con mezcla geográfica; no equivale a lectura del endpoint original."
+      }
+    },
+    {
+      "source_id": "computrabajo-Collipulli",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli",
+      "status": "blocked",
+      "reason": "Respuesta exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "trabajando-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/ercilla",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/ercilla",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "chiletrabajos-Renaico",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "opcionempleo-Mininco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.opcionempleo.cl/empleo-en-mininco.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-mininco.html",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "laborum-Nacimiento",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "linkedin-Negrete",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "computrabajo-Mulchén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-mulchen",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-biobio-en-mulchen",
+      "status": "blocked",
+      "reason": "Respuesta exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-Los Sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Los%20Sauces&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Los%20Sauces&fromage=45",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "trabajando-Los Sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/los-sauces",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/los-sauces",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "chiletrabajos-Purén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Pur%C3%A9n",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Pur%C3%A9n",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "opcionempleo-Traiguén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.opcionempleo.cl/empleo-en-traiguen.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-traiguen.html",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "laborum-Lumaco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.laborum.cl/empleos-busqueda-lumaco.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-lumaco.html",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "linkedin-Victoria",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "computrabajo-secondary-Los Ángeles",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-los-angeles",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-biobio-en-los-angeles",
+      "status": "blocked",
+      "reason": "Respuesta exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-secondary-Temuco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Temuco&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Temuco&fromage=45",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "trabajando-secondary-Temuco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/temuco",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/temuco",
+      "status": "failed",
+      "reason": "Apertura directa no accesible mediante herramienta; no inferir HTTP ni ausencia de ofertas."
+    },
+    {
+      "source_id": "omil-los-sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.munilossauces.cl/noticias",
+      "evidence_url": "https://www.munilossauces.cl/noticias",
+      "status": "unsupported",
+      "reason": "Portada, contenido editorial o carcasa sin índice laboral territorial verificable."
+    },
+    {
+      "source_id": "omil-collipulli",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "evidence_url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "status": "unsupported",
+      "reason": "Tabla histórica legible; entradas recientes observadas vencidas, no se certificó totalidad del índice."
+    },
+    {
+      "source_id": "radio-nativa",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.radionativa.cl/",
+      "evidence_url": "https://www.radionativa.cl/",
+      "status": "unsupported",
+      "reason": "Portada, contenido editorial o carcasa sin índice laboral territorial verificable."
+    },
+    {
+      "source_id": "radio-viaducto",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://radioviaducto.cl/",
+      "evidence_url": "https://radioviaducto.cl/",
+      "status": "unsupported",
+      "reason": "Portada, contenido editorial o carcasa sin índice laboral territorial verificable."
+    },
+    {
+      "source_id": "registry-portal-empleo-biobio",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://portalempleobiobio.cl/",
+      "evidence_url": "https://portalempleobiobio.cl/",
+      "status": "unsupported",
+      "reason": "Portada, contenido editorial o carcasa sin índice laboral territorial verificable."
+    },
+    {
+      "source_id": "registry-omil-chillan-ofertas",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
+      "evidence_url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
+      "status": "checked_empty",
+      "reason": "Índice municipal explícitamente sin ofertas; solo alcance municipal Chillán."
     }
   ],
   "discovery": [
@@ -231,6 +451,44 @@
       "checked_at": "2026-12-17T10:09:14-03:00",
       "status": "failed",
       "reason": "Búsqueda indexada específica realizada; sin resultado individual atribuible a radio y vigencia verificable."
+    },
+    {
+      "source_id": "los-angeles-bridge",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "status": "unsupported",
+      "reason": "Búsqueda indexada realizada; resultados mezclados o sin ficha territorial individual acreditada.",
+      "evidence_url": "https://empleovivo.cl/empleos-en-biobio/"
+    },
+    {
+      "source_id": "aggregators",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "status": "unsupported",
+      "reason": "Búsqueda indexada realizada; resultados mezclados o sin ficha territorial individual acreditada.",
+      "evidence_url": "https://empleovivo.cl/empleos-en-biobio/"
+    },
+    {
+      "source_id": "linkedin",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "status": "checked_found",
+      "reason": "Fichas individuales CMPC Collipulli y Nacimiento; fecha relativa, no aprobar. Nacimiento coincide semánticamente con requisición 19764 del espejo público.",
+      "evidence_url": "https://cl.linkedin.com/jobs/view/jefe-a-de-unidad-turno-planta-planta-pac%C3%ADfico-at-cmpc-4503425591"
+    },
+    {
+      "source_id": "radio-ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "status": "failed",
+      "reason": "Búsqueda indexada específica sin evidencia laboral atribuible al medio."
+    },
+    {
+      "source_id": "alfarero-nacimiento",
+      "scan_wave": 2,
+      "checked_at": "2026-12-17T11:58:26-03:00",
+      "status": "failed",
+      "reason": "Búsqueda indexada específica sin evidencia laboral atribuible al medio."
     }
   ],
   "pending": [
@@ -320,8 +578,39 @@
       "status": "recheck_original",
       "publication_eligible": false,
       "reason": "Referencia secundaria en https://empleovivo.cl/empleos-en-angol/; ficha original devuelve carcasa sin datos. No deduplicación ni aprobación final."
+    },
+    {
+      "url": "https://cl.linkedin.com/jobs/view/jefe-a-de-unidad-turno-planta-planta-pac%C3%ADfico-at-cmpc-4503425591",
+      "cargo": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "empresa": "CMPC",
+      "commune": "Collipulli",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Ficha individual legible, fecha relativa y solicitud visible; no coincidencia semántica en espejo 236 filas 14:53:45 UTC. Falta fecha original y verificación ATS/validadores."
+    },
+    {
+      "url": "https://www.bne.gob.cl/buscar-empleo",
+      "source_job_code": "2026-175524",
+      "cargo": "Trabajador social",
+      "empresa": "Fundación Paula Jaraquemada",
+      "commune": "Mulchén",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Tarjeta indexada BNE con código y comuna, fecha relativa; apertura actual devuelve carcasa. EmpleoVivo indica cierre 21/12/2026, no confirmado en ficha original. No coincidencia empresa en espejo 236 filas. URL de índice no es ficha individual.",
+      "alternative_evidence": "https://empleovivo.cl/empleos-bne/biobio/?pagina=1"
+    },
+    {
+      "url": "https://www.bne.gob.cl/buscar-empleo",
+      "source_job_code": "2026-175520",
+      "cargo": "Psicólogo",
+      "empresa": "Fundación Paula Jaraquemada",
+      "commune": "Mulchén",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Tarjeta indexada BNE con código y comuna, fecha relativa; apertura actual devuelve carcasa. EmpleoVivo indica cierre 21/12/2026, no confirmado en ficha original. No coincidencia empresa en espejo 236 filas. URL de índice no es ficha individual.",
+      "alternative_evidence": "https://empleovivo.cl/empleos-bne/biobio/?pagina=1"
     }
   ],
   "publication_confirmed": 0,
-  "run_note": "Primer ciclo manual de recuperación del productor ChatGPT; ola 1. No se inventan lecturas de fuentes inaccesibles. 24 intentos directos, 0 lecturas laborales completas del endpoint, 3 bloqueadas, 18 fallidas, 3 no aptas para comprobar inventario. Alternativas y pendientes separados."
+  "run_note": "Primer ciclo manual de recuperación del productor ChatGPT; ola 1. No se inventan lecturas de fuentes inaccesibles. 24 intentos directos, 0 lecturas laborales completas del endpoint, 3 bloqueadas, 18 fallidas, 3 no aptas para comprobar inventario. Alternativas y pendientes separados. | Ola 2: 24 intentos, 1 lectura efectiva (Chillán sin ofertas), 3 bloqueadas, 5 no aptas, 15 fallidas; 5 discovery asignados. BNE búsqueda alternativa: dos tarjetas Mulchén pendientes, Brayben Temuco 07/12 desactivada y fuera de alcance. Ola 0 no recuperada por presupuesto. Sin ejecución de validadores ni lote."
 }

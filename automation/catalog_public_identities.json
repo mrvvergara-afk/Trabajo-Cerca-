@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-17T13:10:30+00:00",
+  "generated_at": "2026-12-17T14:39:41+00:00",
   "complete": true,
-  "totalItemsReported": 235,
-  "jobIdentityCount": 235,
+  "totalItemsReported": 236,
+  "jobIdentityCount": 236,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 109,
+  "visibleIn12CommunesCount": 110,
   "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "47fe6fdc704611d5aa42ec6c3aef1782b7ff4eff3bc141a0589bd057c108704b",
+  "fingerprint": "87640a7dee041a202f028d89c225518472296b3c338e0de2cd3efd90de391298",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -564,6 +564,17 @@
       "visibleIn12Communes": true,
       "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/supervisor-a-de-tienda-victoria-3068102.html",
       "urlHashSha256": "d8bc12a30ccf38753378c2e632d65c8bd776bbca8e1863023ff523d41f86626b"
+    },
+    {
+      "id": "chatgpt_cg_e2596ec2e4f75d508172",
+      "title": "Auxiliar de Producción - Victoria (Temporada)",
+      "company": "Empresas Agrotop",
+      "workCommunes": [
+        "Victoria"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "urlHashSha256": "e2596ec2e4f75d50817207ca1f9a0628ea58fafef59151a7dbc85f6f375a4772"
     },
     {
       "id": "chatgpt_chiletrabajos_3927989",

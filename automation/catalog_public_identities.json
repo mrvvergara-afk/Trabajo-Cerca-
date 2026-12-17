@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-17T14:59:02+00:00",
+  "generated_at": "2026-12-17T15:06:28+00:00",
   "complete": true,
-  "totalItemsReported": 236,
-  "jobIdentityCount": 236,
+  "totalItemsReported": 237,
+  "jobIdentityCount": 237,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 110,
+  "visibleIn12CommunesCount": 111,
   "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "87640a7dee041a202f028d89c225518472296b3c338e0de2cd3efd90de391298",
+  "fingerprint": "63ff9b9cc4b6fd04159621d832e78d66ae1d3d1a0be7d4fd1147ed1d6316d3c7",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -971,6 +971,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
+    },
+    {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
     },
     {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",

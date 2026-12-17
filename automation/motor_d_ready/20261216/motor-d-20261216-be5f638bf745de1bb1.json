@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261216-be5f638bf745de1bb1",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_57c752c04a80f7d8fb75",
+      "cargo": "Analista de Procesos y Medioambiente",
+      "empresa": "Empresa de Servicios",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_descubrimiento": "2026-12-16",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-01",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

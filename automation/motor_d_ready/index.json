@@ -264,6 +264,12 @@
       "file": "20261216/motor-d-20261216-3e49fcb3537b50cf32.json",
       "count": 1,
       "batch_type": "recovery"
+    },
+    {
+      "batch_id": "motor-d-20261216-be5f638bf745de1bb1",
+      "file": "20261216/motor-d-20261216-be5f638bf745de1bb1.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
@@ -294,6 +300,7 @@
     "d_5241af5f68d396e67450",
     "d_561f393870110fb67e2a",
     "d_56d079ed0f37b488c6d6",
+    "d_57c752c04a80f7d8fb75",
     "d_5813016bef2debcf1ea2",
     "d_5c980138c7556d6f7de9",
     "d_5ca6fdce4da0aaa7911b",
@@ -352,6 +359,7 @@
   ],
   "seen_identity_keys": [
     "job:[\"alarife angol\", \"consultores 2000\", [\"angol\"]]",
+    "job:[\"analista de procesos y medioambiente\", \"empresa de servicios\", [\"collipulli\"]]",
     "job:[\"analista de vibraciones mininco planta plywood\", \"cmpc\", [\"collipulli\"]]",
     "job:[\"analista de vibraciones mininco planta plywood\", \"cmpc\", [\"puren\"]]",
     "job:[\"analista laboratorio i turno\", \"cmpc\", [\"nacimiento\"]]",
@@ -370,6 +378,7 @@
     "job:[\"conductor a clinico urgencias angol\", \"xinerlink\", [\"angol\"]]",
     "job:[\"conductor profesional con vehiculo sedan diesel angol\", \"jobconsulting\", [\"angol\"]]",
     "job:[\"coordinador a de visual merchandising collipulli\", \"abc s a\", [\"collipulli\"]]",
+    "job:[\"coordinador a materias primas nacimiento\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"cuidador a residencia de ninos y ninas angol\", \"aldeas infantiles sos\", [\"angol\"]]",
     "job:[\"docente de matematicas reemplazo\", \"liceo agricola de negrete\", [\"negrete\"]]",
     "job:[\"ejecutivo a atencion a usuarios 42hrs call center presencial\", \"empresa de tecnologia e\", [\"angol\"]]",
@@ -494,7 +503,9 @@
     "source:chiletrabajos:3939921",
     "source:chiletrabajos:3940244",
     "source:chiletrabajos:3944317",
+    "source:chiletrabajos:3950765",
     "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
+    "url:https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
     "url:https://chiletrabajos.cl/trabajo/analista-tecnico-3937254",
     "url:https://chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",
@@ -569,6 +580,7 @@
     "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19446?c=cmpc",
     "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
     "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19473?c=cmpc",
+    "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
     "url:https://instagram.com/omil_traiguen",
     "url:https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-contador-auditor-nacimiento-3911316",

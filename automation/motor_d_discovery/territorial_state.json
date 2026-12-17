@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-16T16:26:09.428837-03:00",
+  "last_run": "2026-12-16T21:18:54.086260-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14317,6 +14317,12 @@
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/gt-rutalos-angelesangol-promotores-ruteros-temporada-escolar-2027-full-time-3098993.html",
       "source": "Inventario D04",
       "commune": null
+    },
+    "54e8d1f81aedf15da6f3": {
+      "first_seen": "2026-12-16T21:18:54.086260-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
+      "source": "Motor A · ficha original a verificar",
+      "commune": "Collipulli"
     }
   }
 }

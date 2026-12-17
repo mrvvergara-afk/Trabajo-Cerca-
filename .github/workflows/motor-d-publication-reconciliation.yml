@@ -60,7 +60,7 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     concurrency:
       # Both operational writers use the same repository-wide lock.
-      group: trabajo-cerca-motor-d-state-writer
+      group: trabajo-cerca-motor-d-territorial
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10

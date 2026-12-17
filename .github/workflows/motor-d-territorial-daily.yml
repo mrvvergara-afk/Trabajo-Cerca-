@@ -252,7 +252,7 @@ jobs:
     if: github.event_name != 'pull_request'
     concurrency:
       # Shared with the reconciliation writer; checkout only after acquiring.
-      group: trabajo-cerca-motor-d-state-writer
+      group: trabajo-cerca-motor-d-territorial
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30

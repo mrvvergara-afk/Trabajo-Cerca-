@@ -132,9 +132,9 @@ class PublicReconciliationTests(unittest.TestCase):
         producer=(root/"motor-d-territorial-daily.yml").read_text().split("  territorial_scan:",1)[1]
         reconciler=(root/"motor-d-publication-reconciliation.yml").read_text().split("  confirm_live_publication:",1)[1]
         for job in (producer,reconciler):
-            self.assertIn("group: trabajo-cerca-motor-d-state-writer",job)
+            self.assertIn("group: trabajo-cerca-motor-d-territorial",job)
             self.assertIn("cancel-in-progress: false",job)
-            self.assertLess(job.index("group: trabajo-cerca-motor-d-state-writer"),job.index("actions/checkout"))
+            self.assertLess(job.index("group: trabajo-cerca-motor-d-territorial"),job.index("actions/checkout"))
             self.assertIn("git rebase --abort",job)
         self.assertIn("ref: main",reconciler)
         self.assertIn("github.ref == 'refs/heads/main'",reconciler)

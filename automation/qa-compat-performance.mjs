@@ -6,7 +6,7 @@ import {gzipSync} from 'node:zlib';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797474698781';
+const SNAPSHOT='1797475023518';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;

@@ -16,8 +16,8 @@ jobs:
     timeout-minutes: 4
     env:
       EXPLICIT_READONLY_SMOKE: 'yes'
-      RELEASE_STAGE: before
-      DEPLOYMENT_VERSION: '1797460347255'
+      RELEASE_STAGE: after
+      DEPLOYMENT_VERSION: '1797503842191'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

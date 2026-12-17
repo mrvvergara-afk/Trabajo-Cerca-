@@ -6,7 +6,7 @@ const APP='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.EXPLICIT_READONLY_SMOKE!=='yes')throw Error('Read-only smoke not authorized');
-const report={deployment:'1797460347255',previousDeployment:'1797457973053',baselinePublicRows:234,executedAt:new Date().toISOString(),checks:{},errors:[]};
+const report={deployment:'1797503842191',previousDeployment:'1797460347255',baselinePublicRows:235,executedAt:new Date().toISOString(),checks:{},errors:[]};
 const primary=['Angol','Collipulli','Ercilla','Lumaco','Los Sauces','Purén','Renaico','Traiguén','Victoria','Mulchén','Negrete','Nacimiento'];
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 const local=new Set(primary.map(norm));
@@ -22,6 +22,7 @@ try {
    return route.continue();
  });
  const page=await context.newPage(),requests=[],responses=[],tasks=[];
+ const started=performance.now();
  page.on('pageerror',e=>report.errors.push(String(e)));
  page.on('response',r=>{
    const u=new URL(r.url());
@@ -29,7 +30,11 @@ try {
    requests.push({status:r.status(),cursor:u.searchParams.get('cursor')});
    if(r.ok())tasks.push(r.json().then(data=>responses.push({cursor:u.searchParams.get('cursor'),data})).catch(e=>report.errors.push(String(e))));
  });
- await page.goto(HOST,{waitUntil:'domcontentloaded',timeout:20000});
+ await page.goto(HOST,{waitUntil:'commit',timeout:20000});
+ const firstButton=page.locator('.neoJobsGrid article').first().getByRole('button',{name:/^Ver oferta:/});
+ await firstButton.waitFor({state:'visible',timeout:20000});assert(await firstButton.isEnabled());
+ report.firstUsableOfferMs=performance.now()-started;
+ await firstButton.click();await page.getByRole('button',{name:'Cerrar detalle',exact:true}).waitFor({timeout:10000});await page.getByRole('button',{name:'Cerrar detalle',exact:true}).click();
  const status=page.locator('.tcFeedStatusCompact');
  await status.filter({hasText:/ofertas disponibles/}).waitFor({state:'visible',timeout:40000});
  await Promise.allSettled(tasks);
@@ -57,6 +62,8 @@ try {
  const next=page.getByRole('button',{name:'Siguiente página',exact:true});assert(await next.isEnabled());await next.click();
  await page.locator('.tcResultsPagination').filter({hasText:/Página 2 de/}).waitFor({state:'visible',timeout:5000});
  report.checks.pagination=true;
+ const manifest=await fetch(HOST+'manifest.webmanifest',{redirect:'error'}).then(r=>r.json());assert.equal(manifest.display,'standalone');assert.equal(manifest.name,'Trabajo Cerca');report.checks.productionManifest=true;
+ const auth=await fetch(API+'/api/admin/session',{redirect:'error'});assert([401,403].includes(auth.status));report.checks.unauthenticatedAdminDenied=true;
  assert(report.errors.length===0,'Browser runtime error');
  assert(requests.every(r=>r.status===200),'Public API error');
 }catch(e){report.errors.push(String(e));process.exitCode=1;}

@@ -1,4 +1,17 @@
 {
   "schema": "trabajo-cerca.municipal-pdf-deferred.v1",
-  "items": []
+  "items": [
+    {
+      "url": "https://munipuren.cl/wp-content/uploads/2026/04/BASES-LLAMADO-A-CONCURSO-ORIENTADOR-LABORAL-OMIL.pdf",
+      "kind": "document",
+      "anchor": "Descargar bases",
+      "publisher_page": "https://munipuren.cl/",
+      "review_required": true,
+      "date_source": null,
+      "deadline": null,
+      "reader_status": "requires_document_reader_and_signed_review",
+      "source": "Municipio Purén",
+      "commune": "Purén"
+    }
+  ]
 }

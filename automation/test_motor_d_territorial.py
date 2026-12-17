@@ -1084,5 +1084,61 @@ class MulchenClosureReconciliationTests(unittest.TestCase):
         self.assertIsNone(offer)
 
 
+
+class TerritorialReviewIndexesTests(unittest.TestCase):
+    M="https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-araucania-victoria/"
+    B="https://empleovivo.cl/empleos-en-angol/"
+    J="https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asistente-victoria-3070013.html"
+
+    def page(self,body):
+        from bs4 import BeautifulSoup
+        return BeautifulSoup(body,"html.parser")
+
+    def test_verified_heading_and_dedup(self):
+        p=self.page(f'<h1>Trabajos en Victoria, Araucanía</h1><a href="{self.J}">Asistente</a><a href="{self.J}">duplicada</a>')
+        self.assertEqual(engine.review_index_links(p,self.M,"Victoria"),[(self.J,"Asistente")])
+        self.assertIsNone(engine.review_index_links(p,self.M,"Angol"))
+        self.assertIsNone(engine.review_index_links(self.page("<h1>Trabajos en Chile</h1>"),self.M,"Victoria"))
+
+    def test_bne_only_exact_official_individual_urls(self):
+        p=self.page('<h1>Empleos en Angol</h1><a href="https://www.bne.gob.cl/ofertas/1593010">Administrador</a>'
+                    '<a href="https://www.bne.gob.cl/ofertas/1593010">Postular</a>'
+                    '<a href="https://www.bne.gob.cl/buscar-empleo">General</a>'
+                    '<a href="https://example.org/ofertas/1593011">Falsa</a>'
+                    '<a href="https://www.bne.gob.cl/ofertas/1593012?token=x">Token</a>')
+        self.assertEqual(engine.review_index_links(p,self.B,"Angol"),
+                         [("https://www.bne.gob.cl/ofertas/1593010","Administrador")])
+
+    def test_original_bne_shell_not_approved(self):
+        from unittest.mock import patch
+        from motor_d_express import classify
+        index=self.page('<h1>Empleos en Angol</h1><a href="https://www.bne.gob.cl/ofertas/1593010">Administrador</a>')
+        shell=self.page("<h1>Bolsa Nacional de Empleo</h1><p>Iniciar sesión</p>")
+        with patch.object(engine,"request_page",side_effect=lambda url:(200,index if url==self.B else shell,None)):
+            report=engine.inspect(("Angol","BNE referencias",self.B))
+        self.assertEqual(report["status"],"scanned_partial_index")
+        self.assertEqual(report["links_found"],1)
+        self.assertIsNone(report["candidates"][0]["date_source"])
+        self.assertIsNone(classify(report["candidates"][0],engine.NOW.date())[2])
+
+    def test_mipleo_detail_date_not_automatic_approval(self):
+        from unittest.mock import patch
+        from motor_d_express import classify
+        index=self.page(f'<h1>Trabajos en Victoria, Araucanía</h1><a href="{self.J}">Asistente</a>')
+        detail=self.page("<h1>Asistente Victoria</h1><p>Activo desde: 03/11/2026</p>")
+        with patch.object(engine,"request_page",side_effect=lambda url:(200,index if url==self.M else detail,None)):
+            report=engine.inspect(("Victoria","Mipleo",self.M))
+        self.assertEqual(report["status"],"scanned_partial_index")
+        self.assertFalse(report["candidates"][0]["application_evidence"])
+        self.assertIsNone(classify(report["candidates"][0],engine.NOW.date())[2])
+
+    def test_invalid_sitemap_not_empty_job_index(self):
+        from unittest.mock import patch
+        url="https://portal.chiletrabajos.cl/empresa/brayben/rss.xml"
+        with patch.object(engine,"request_page",return_value=(200,self.page("<h1>Inicio</h1>"),None)):
+            report=engine.inspect(("Nacimiento","Brayben",url))
+        self.assertEqual(report["status"],"source_format_unconfirmed")
+
+
 if __name__=="__main__":
     unittest.main()

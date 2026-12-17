@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T12:47:04.534502-03:00",
+  "last_run": "2026-12-17T15:58:36.687463-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14627,6 +14627,18 @@
     "3a83e5f50e5de29e4b09": {
       "first_seen": "2026-12-17T12:47:04.534502-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedores-full-time-y-part-time-coronel-bio-bio-3099757.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "cf762047df0d1ce2e835": {
+      "first_seen": "2026-12-17T15:58:36.687463-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
+      "source": "Chiletrabajos · Angol",
+      "commune": "Angol"
+    },
+    "2d971a428532d6ea53b5": {
+      "first_seen": "2026-12-17T15:58:36.687463-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ingreso-inmediato-testeador-promotor-de-perfume-18-de-diciembre-la-serena-3100070.html",
       "source": "Inventario D04",
       "commune": null
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T03:12:01.036748-03:00",
+  "last_run": "2026-12-17T09:21:19.891740-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14327,6 +14327,24 @@
     "96364ed502d65dceacac": {
       "first_seen": "2026-12-17T03:12:01.036748-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/especialista-en-tratamiento-de-aguas-servicio-sanitario-coigue-negrete-3099374.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d1f00f626a1eeaebe5cf": {
+      "first_seen": "2026-12-17T09:21:19.891740-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-a-pool-bp-concepcion-3099417.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "125971e0fa37dd42073e": {
+      "first_seen": "2026-12-17T09:21:19.891740-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/gt-rutatemuco-promotores-ruteros-temporada-escolar-2027-full-time-3099415.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "89d27cafd39b2a2331d2": {
+      "first_seen": "2026-12-17T09:21:19.891740-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ingresos-semanales-y-pagos-quincenales-on-line-3099404.html",
       "source": "Inventario D04",
       "commune": null
     }

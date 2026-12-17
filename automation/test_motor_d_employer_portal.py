@@ -162,5 +162,88 @@ class EmployerPortalEvidenceTests(unittest.TestCase):
         self.assertIsNone(offer)
 
 
+class DuocReviewOnlyTests(unittest.TestCase):
+    INDEX = "https://empleos.duoc.cl/search"
+    JOB = "https://empleos.duoc.cl/job/Nacimiento-Docente-Diseno/1338577662/"
+    OTHER = "https://empleos.duoc.cl/job/Santiago-Docente-Diseno/1338577663/"
+
+    def page(self, body):
+        from bs4 import BeautifulSoup
+        return BeautifulSoup(body,"html.parser")
+
+    def detail(self):
+        return self.page("""<h1>Docente - Diseño de Mallas - Campus Nacimiento</h1>
+            <p>ID de solicitud de puesto: 804</p><p>Fecha de Publicación: 26 nov 2026</p>
+            <p>Sede: Sede Nacimiento</p><p>Comuna: Nacimiento</p>
+            <p>Descripción del puesto: Duoc UC requiere contratar docente.</p>
+            <a href="/talentcommunity/apply/1338577662/?locale=es_ES">Postular ahora »</a>""")
+
+    def test_same_host_local_details_only_and_dedup(self):
+        from motor_d_employer_portal import duoc_review_links
+        index=self.page(f'<a href="{self.JOB}">local</a><a href="{self.OTHER}">other</a>'
+            '<a href="https://example.com/job/Nacimiento-Falso/1338577664/">fake</a>'
+            '<a href="/job/Nacimiento-Otro-slug/1338577662/">same ID</a>')
+        self.assertEqual(duoc_review_links(index,[self.JOB]),[self.JOB])
+
+    def test_real_shape_date_and_commune_but_never_publish_apply_link_only(self):
+        from motor_d_employer_portal import read_duoc_review
+        from motor_d_express import classify
+        from datetime import date
+        result=read_duoc_review(self.detail(),self.JOB,date(2026,12,17))
+        self.assertEqual(result["date_source"],"2026-11-26")
+        self.assertEqual(result["work_commune"],"Nacimiento")
+        self.assertTrue(result["application_link_present"])
+        self.assertFalse(result["application_evidence"])
+        state,_,offer=classify({**result,"url":self.JOB,"http":200},date(2026,12,17))
+        self.assertEqual(state,"SEGUNDA_PASADA")
+        self.assertIsNone(offer)
+
+    def test_slug_never_proves_workplace(self):
+        from motor_d_employer_portal import read_duoc_review
+        from datetime import date
+        result=read_duoc_review(self.page("<h1>Docente Nacimiento</h1><p>Comuna: Santiago</p>"),
+            self.JOB,date(2026,12,17))
+        self.assertIsNone(result["work_commune"])
+        self.assertIsNone(result["date_source"])
+
+    def test_index_always_partial_and_individual_rechecked(self):
+        from unittest.mock import patch
+        import motor_d_territorial_daily as engine
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        index=self.page(f'<a href="{self.JOB}">Docente Nacimiento</a>')
+        with patch.object(engine,"NOW",datetime(2026,12,17,12,tzinfo=ZoneInfo("America/Santiago"))), \
+             patch.object(engine,"recent_duoc_leads",return_value=[]), \
+             patch.object(engine,"request_page",side_effect=lambda url:(200,index if url==self.INDEX else self.detail(),None)):
+            result=engine.inspect(("Nacimiento","Duoc UC",self.INDEX))
+        self.assertEqual(result["status"],"scanned_partial_index")
+        self.assertEqual(result["details_opened"],1)
+        self.assertFalse(result["candidates"][0]["application_evidence"])
+
+    def test_blocked_index_does_not_turn_into_covered_source(self):
+        from unittest.mock import patch
+        import motor_d_territorial_daily as engine
+        with patch.object(engine,"recent_duoc_leads",return_value=[self.JOB]), \
+             patch.object(engine,"request_page",side_effect=lambda url:(403,None,None) if url==self.INDEX else (200,self.detail(),None)):
+            result=engine.inspect(("Nacimiento","Duoc UC",self.INDEX))
+        self.assertEqual(result["status"],"http_restricted")
+        self.assertEqual(result["links_found"],1)
+        self.assertFalse(result["candidates"][0]["application_evidence"])
+
+    def test_recent_leads_are_unapproved_and_bounded_to_actual_day(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from datetime import date
+        from motor_d_employer_portal import recent_duoc_leads
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            row={"url":self.JOB,"status":"recheck_original","publication_eligible":False,"commune":"Nacimiento"}
+            (root/"20261217.json").write_text(json.dumps({"schema_version":1,"date":"2026-12-17","pending":[row,{**row,"publication_eligible":True}]}))
+            (root/"20261215.json").write_text(json.dumps({"schema_version":1,"date":"2026-12-15","pending":[{**row,"url":"https://empleos.duoc.cl/job/Nacimiento-Old/1338577664/"}]}))
+            self.assertEqual(recent_duoc_leads(root,date(2026,12,17)),[self.JOB])
+
+
+
 if __name__=="__main__":
     unittest.main()

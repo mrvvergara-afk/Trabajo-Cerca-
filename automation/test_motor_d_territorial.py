@@ -1030,5 +1030,59 @@ class TerritorialSafetyTests(unittest.TestCase):
         self.assertEqual(state,"RECUPERACION")
         self.assertIsNone(offer["fecha_publicacion"])
 
+
+class MulchenClosureReconciliationTests(unittest.TestCase):
+    INDEX = "https://www.munimulchen.cl/pagina-central-ofertas-laborales/"
+    OFFER = "https://www.munimulchen.cl/oferta-laboral-jefe-de-terreno/"
+    OTHER = "https://www.munimulchen.cl/oferta-laboral-cosecha/"
+
+    def official(self, status="closed", http=200, url=None):
+        return {"url":url or self.INDEX, "http":http,
+                "status":"scanned_with_candidates" if http==200 else "http_restricted",
+                "candidates":[{"url":self.OFFER,"index_status":status,"http":200}]}
+
+    def historical(self, url=None):
+        return {"url":url or self.OFFER, "http":200,
+                "evidence":"individual_page_with_job_terms", "index_status":"not_indicated",
+                "express_ready":True,"official_index_open_verified":True}
+
+    def test_authoritative_closed_wins_even_when_historical_record_richer(self):
+        raw=self.historical()
+        for candidates in ([raw, {"url":self.OFFER,"index_status":"closed","evidence":"closed"}],
+                           [{"url":self.OFFER,"index_status":"closed","evidence":"closed"},raw]):
+            result=engine.reconcile_mulchen_official_closures([self.official()],candidates)
+            self.assertTrue(all(x["evidence"]=="closed" and not x["express_ready"] for x in result))
+            self.assertTrue(all(x["closure_source_url"]==self.INDEX for x in result))
+        self.assertEqual(raw["evidence"],"individual_page_with_job_terms")
+
+    def test_www_and_trailing_slash_aliases_match_exact_job(self):
+        alias=self.OFFER.replace("www.","").rstrip("/")
+        result=engine.reconcile_mulchen_official_closures([self.official()],[self.historical(alias)])
+        self.assertEqual(result[0]["index_status"],"closed")
+
+    def test_blocked_index_not_closure(self):
+        raw=self.historical()
+        self.assertEqual(engine.reconcile_mulchen_official_closures([self.official(http=403)],[raw]),[raw])
+
+    def test_absence_and_open_label_not_closure(self):
+        raw=self.historical()
+        other=self.historical(self.OTHER)
+        self.assertEqual(engine.reconcile_mulchen_official_closures([self.official("open")],[raw]),[raw])
+        self.assertEqual(engine.reconcile_mulchen_official_closures([self.official()],[other]),[other])
+
+    def test_other_source_or_off_host_not_authoritative(self):
+        raw=self.historical()
+        foreign=self.historical(self.OFFER.replace("www.munimulchen.cl","example.org"))
+        self.assertEqual(engine.reconcile_mulchen_official_closures([self.official(url="https://www.munimulchen.cl/?s=oferta+laboral")],[raw]),[raw])
+        self.assertEqual(engine.reconcile_mulchen_official_closures([self.official()],[foreign]),[foreign])
+
+    def test_closed_never_reaches_publication_classifier(self):
+        from motor_d_express import classify
+        result=engine.reconcile_mulchen_official_closures([self.official()],[self.historical()])
+        state,_,offer=classify(result[0],engine.NOW.date())
+        self.assertEqual(state,"DESCARTADO")
+        self.assertIsNone(offer)
+
+
 if __name__=="__main__":
     unittest.main()

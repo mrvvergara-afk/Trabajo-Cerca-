@@ -841,6 +841,53 @@ def candidate_evidence_rank(item):
     )
 
 
+
+MULCHEN_AUTHORITATIVE_INDEX = "https://www.munimulchen.cl/pagina-central-ofertas-laborales/"
+
+
+def mulchen_offer_identity(url):
+    """Only same-publisher individual OMIL vacancies; never an index or query."""
+    try:
+        parsed = urlsplit(url)
+        if (parsed.scheme != "https" or parsed.netloc not in ("munimulchen.cl", "www.munimulchen.cl")
+                or parsed.query or parsed.fragment
+                or not re.fullmatch(r"/oferta-laboral-[a-z0-9-]+/?", parsed.path, re.I)):
+            return None
+        return parsed.path.rstrip("/")
+    except (TypeError, ValueError):
+        return None
+
+
+def reconcile_mulchen_official_closures(rows, candidates):
+    """A current, explicit closed label from the exact official index wins.
+
+    The historical search may surface the same article without its current
+    status. Retain original observations and block only those exact identities;
+    absence from the official index, HTTP failure, or generic closed text is
+    not a closure. This function does not delete or archive production rows.
+    """
+    closed = {}
+    for row in rows:
+        if (row.get("url") != MULCHEN_AUTHORITATIVE_INDEX or row.get("http") != 200
+                or not str(row.get("status", "")).startswith("scanned")):
+            continue
+        for item in row.get("candidates", []):
+            identity = mulchen_offer_identity(item.get("url"))
+            if identity and item.get("index_status") == "closed":
+                closed[identity] = item["url"]
+    corrected = []
+    for item in candidates:
+        identity = mulchen_offer_identity(item.get("url"))
+        if identity in closed:
+            item = dict(item, evidence="closed", index_status="closed",
+                        express_ready=False, official_index_open_verified=False,
+                        closure_source_url=MULCHEN_AUTHORITATIVE_INDEX,
+                        closure_offer_url=closed[identity],
+                        closure_reason="explicit_official_index_closed")
+        corrected.append(item)
+    return corrected
+
+
 def main():
     ROOT.mkdir(parents=True,exist_ok=True)
     # Every source registered in both catalogs is attempted on every cycle.
@@ -956,6 +1003,7 @@ def main():
                 seen_documents.add(document["url"])
                 documents_for_review.append(dict(document,
                     source=row["source"],commune=row["commune"]))
+    candidates=reconcile_mulchen_official_closures(rows,candidates)
     unique={}
     for item in candidates:
         previous=unique.get(item["id"])

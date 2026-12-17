@@ -448,6 +448,99 @@ def explicit_deadline_expired(body, today=None):
     deadline=explicit_deadline_date(body)
     return deadline is not None and deadline < (today or NOW.date())
 
+
+# Public routes observed on 17/12. Secondary indexes are discovery only.
+REVIEW_INDEXES = {
+    "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-araucania-victoria/": ("mipleo","Victoria"),
+    "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-biobio-mulchen/": ("mipleo","Mulchén"),
+    "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-biobio-nacimiento/": ("mipleo","Nacimiento"),
+    "https://empleovivo.cl/empleos-en-angol/": ("bne","Angol"),
+    "https://empleovivo.cl/empleos-en-nacimiento/": ("bne","Nacimiento"),
+    "https://www.kitempleo.cl/search/Angol/": ("kit","Angol"),
+}
+
+
+def review_index_links(soup, url, town):
+    family, expected = REVIEW_INDEXES[url]
+    heading=soup.find("h1")
+    actual=fold(heading.get_text(" ",strip=True)) if heading else ""
+    prefix={"mipleo":"trabajos en ","bne":"empleos en ","kit":"empleos relacionados con "}[family]
+    wanted=prefix+fold(town)
+    if expected!=town or not (actual==wanted or actual.startswith(wanted+" ") or actual.startswith(wanted+",")):
+        return None
+    found={}
+    for a in soup.select("a[href]")[:3000]:
+        try:
+            target=urlsplit(urljoin(url,a["href"]))
+        except (ValueError,TypeError):
+            continue
+        if target.scheme!="https" or target.query or target.fragment:
+            continue
+        if family=="mipleo":
+            valid=target.netloc=="www.mipleo.cl"
+            match=re.fullmatch(r"/ofertas-de-trabajo/oferta-de-trabajo-en-(?:araucania|biobio)/[^/]+-(\d{5,12})\.html",target.path)
+        elif family=="bne":
+            valid=target.netloc in ("www.bne.gob.cl","bne.gob.cl")
+            match=re.fullmatch(r"/ofertas/(\d{5,12})/?",target.path)
+        else:
+            valid=target.netloc=="www.kitempleo.cl"
+            match=re.fullmatch(r"/empleo/(\d{5,12})/[^/]+/?",target.path)
+        if valid and match:
+            found.setdefault(match.group(1),(target.geturl(),a.get_text(" ",strip=True)[:180]))
+    return list(found.values())[:12]
+
+
+def read_review_index(town, url, out):
+    family,_=REVIEW_INDEXES[url]
+    code,index,reason=request_page(url)
+    out.update(http=code,source_reader=family+"_territorial_review_only")
+    if code!=200 or index is None:
+        out["status"]="http_restricted" if code in (401,403,406,429) else (reason or "http_error")
+        return out
+    links=review_index_links(index,url,town)
+    if links is None:
+        out.update(status="search_filter_not_confirmed",index_scope_confirmed=False)
+        return out
+    out.update(status="scanned_partial_index",index_incomplete=True,
+               index_scope_confirmed=family!="kit",links_found=len(links))
+    out["errors"].append("bounded_discovery_requires_original_validation")
+    for link,label in links:
+        # No publication fields derived from a secondary source or search card.
+        item={"id":key(link),"url":link,"label":label,"source_scope_commune":town,
+              "source_commune_not_confirmed":True,"evidence":"detail_unavailable",
+              "index_status":"not_indicated","http":None,"date_source":None,
+              "work_commune":None,"application_evidence":False,"express_ready":False,
+              "discovery_source_url":url}
+        try:
+            status,page,_=request_page(link)
+            item["http"]=status
+            if status==200 and page is not None:
+                item["evidence"]="inconclusive_page"
+                h=page.find("h1")
+                item["title"]=h.get_text(" ",strip=True)[:180] if h else None
+                item["review_reason"]="original_employer_worksite_and_vigency_required"
+                if family=="mipleo":
+                    body=page.get_text(" ",strip=True)
+                    dm=re.search(r"\bActivo desde\s*:\s*(\d{2}/\d{2}/20\d{2})\b",body,re.I)
+                    if dm:
+                        try:
+                            day=datetime.strptime(dm.group(1),"%d/%m/%Y").date()
+                            if day<=NOW.date():
+                                item["date_source"]=day.isoformat()
+                                item["source_date_method"]="explicit_mipleo_active_since"
+                        except ValueError:
+                            pass
+                    work=explicit_work_commune(focused_job_text(page))
+                    if work==town:
+                        item["work_commune"]=work
+                    if CLOSED.search(body[:7000]):
+                        item["evidence"]="closed"
+        except requests.exceptions.RequestException as exc:
+            item["error"]=type(exc).__name__
+        out["candidates"].append(item)
+    return out
+
+
 def inspect(seed):
     town,source,url=seed[:3]
     # Optional persisted source-attempt ordinal: rotate among excess jobs
@@ -458,6 +551,8 @@ def inspect(seed):
          "details_opened":0,"candidates":[],"errors":[],
          "documents_for_review":[]}
     try:
+        if url in REVIEW_INDEXES:
+            return read_review_index(town,url,out)
         if url.rstrip("/") == DUOC_INDEX:
             # A bounded original-source reader. No login, no publishing, and
             # no claim of full coverage from a progressive national index.
@@ -590,6 +685,10 @@ def inspect(seed):
         # Keep scanning 35 safely, but mark the source as NOT fully covered,
         # so a pagination/structured adapter is a mandatory next action.
         sitemap_links = employer_sitemap_links(soup, links_base)
+        if employer_sitemap_account(links_base) and sitemap_links is None:
+            out["status"]="source_format_unconfirmed"
+            out["errors"].append("employer_sitemap_not_valid_xml_index")
+            return out
         index_all = links_from(soup, links_base, limit=None) if sitemap_links is None else sitemap_links
         index_raw_anchors = len(soup.select("a[href]")) if sitemap_links is None else len(soup.select("urlset > url > loc"))
         detail_budget=35

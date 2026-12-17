@@ -121,6 +121,48 @@
       "url": "https://empleos.duoc.cl/search",
       "tag": "official_ats_review_only",
       "note": "Índice nacional de carga progresiva; no certificar cobertura total. Fichas individuales y pistas recientes se releen con fecha y comuna explícitas; no publicar por botón de postulación sin vigencia acreditada."
+    },
+    {
+      "name": "Mipleo · Victoria",
+      "territory": "Victoria",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-araucania-victoria/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
+    },
+    {
+      "name": "Mipleo · Mulchén",
+      "territory": "Mulchén",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-biobio-mulchen/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
+    },
+    {
+      "name": "Mipleo · Nacimiento",
+      "territory": "Nacimiento",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-biobio-nacimiento/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
+    },
+    {
+      "name": "EmpleoVivo · referencias BNE Angol",
+      "territory": "Angol",
+      "url": "https://empleovivo.cl/empleos-en-angol/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
+    },
+    {
+      "name": "EmpleoVivo · referencias BNE Nacimiento",
+      "territory": "Nacimiento",
+      "url": "https://empleovivo.cl/empleos-en-nacimiento/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
+    },
+    {
+      "name": "Kit Empleo · búsqueda Angol",
+      "territory": "Angol",
+      "url": "https://www.kitempleo.cl/search/Angol/",
+      "tag": "territorial_review_only",
+      "note": "Ruta pública observada. Descubrimiento limitado y relectura de originales sin autoaprobación."
     }
   ],
   "employer_prospects": [

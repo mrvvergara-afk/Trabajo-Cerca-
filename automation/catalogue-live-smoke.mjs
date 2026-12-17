@@ -34,6 +34,7 @@ try {
  const firstButton=page.locator('.neoJobsGrid article').first().getByRole('button',{name:/^Ver oferta:/});
  await firstButton.waitFor({state:'visible',timeout:20000});assert(await firstButton.isEnabled());
  report.firstUsableOfferMs=performance.now()-started;
+ report.singleSamplePerformance={targetMs:1500,firstUsableOfferMs:report.firstUsableOfferMs,withinTarget:report.firstUsableOfferMs<1500,certifiesP95:false};
  await firstButton.click();await page.getByRole('button',{name:'Cerrar detalle',exact:true}).waitFor({timeout:10000});await page.getByRole('button',{name:'Cerrar detalle',exact:true}).click();
  const status=page.locator('.tcFeedStatusCompact');
  await status.filter({hasText:/ofertas disponibles/}).waitFor({state:'visible',timeout:40000});
@@ -56,6 +57,15 @@ try {
  const localRows=rows.filter(r=>r.kind==='job_offer'&&(r.workCommunes?.length?r.workCommunes:[r.workLocation]).some(c=>local.has(aliases.get(norm(c))||norm(c))));
  const verified=rows.filter(r=>r.kind==='job_offer'&&r.verified&&!r.review);
  const dates=verified.filter(r=>r.sourcePublishedAt).length;
+ // Report provenance gaps from the exact pages already read; no extra network,
+ // writes, guessed dates, or replacement with ingestion/verification timestamps.
+ const dateEvidenceIssues=verified.flatMap(r=>{
+   const value=typeof r.sourcePublishedAt==='string'?r.sourcePublishedAt.trim():'';
+   const dateMs=value?Date.parse(value):NaN;
+   const reason=!value?'missing_original_publication_date':!Number.isFinite(dateMs)?'unparseable_original_publication_date':dateMs>Date.now()+86400000?'future_original_publication_date':null;
+   return reason?[{id:r.id,source:r.source||null,sourcePublishedAt:value||null,reason}]:[];
+ });
+ report.dateProvenance={verifiedOffers:verified.length,originalDatesPresent:dates,issues:dateEvidenceIssues,allOriginalDatesUsable:dateEvidenceIssues.length===0,policy:'Do not infer publication date from ingestion or verification. Review source evidence independently.'};
  const scopeCounts=Object.fromEntries(primary.map(c=>[c,localRows.filter(r=>(r.workCommunes?.length?r.workCommunes:[r.workLocation]).some(t=>(aliases.get(norm(t))||norm(t))===norm(c))).length]));
  report.checks={completeHome:true,display,publicRows:rows.length,uniqueRows:ids.size,verifiedOffers:verified.length,originalPublicationDatesPresent:dates,localRowsBeforeFinalWorksiteRule:localRows.length,displayedLocalOffers:count,pages:pages.length,scopeCounts,syntheticRows:0,requestCount:requests.length,apiStatusCodes:requests.map(r=>r.status)};
  assert(count<=localRows.length,'Displayed count exceeds catalogue scope');

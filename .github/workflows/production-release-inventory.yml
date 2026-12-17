@@ -1,0 +1,32 @@
+name: Controlled production release inventory
+on:
+  push:
+    branches: [fix/catalogue-live-smoke-20261216]
+    paths:
+      - 'automation/production-release-inventory.mjs'
+      - '.github/workflows/production-release-inventory.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tc-production-release-inventory
+  cancel-in-progress: false
+jobs:
+  read-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    env:
+      EXPLICIT_READONLY_SMOKE: 'yes'
+      RELEASE_STAGE: before
+      DEPLOYMENT_VERSION: '1797460347255'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node automation/production-release-inventory.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-release-inventory
+          path: production-release-inventory.json
+          if-no-files-found: warn

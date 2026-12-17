@@ -73,6 +73,32 @@ class MotorDExpressTests(unittest.TestCase):
             self.assertEqual(result["daily_batch_offers"], 1)
             self.assertEqual(result["review_reasons"]["DESCARTADO"]["registro_invalido"], 1)
 
+    def test_catalog_review_isolated_from_other_valid_candidates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            candidates=[record(1),record(2),record(3)]
+            ids=[engine.classify(x,TODAY)[2]["id_fuente"] for x in candidates]
+            statuses={ids[0]:"source_contains_multiple_roles_review_required",
+                      ids[1]:"not_found_in_complete_feed",
+                      ids[2]:"source_reference_requires_offer_evidence"}
+            report=engine.produce({"candidates":candidates},root,TODAY,statuses)
+            self.assertEqual(report["daily_batch_offers"],1)
+            self.assertEqual(report["pending_catalog_review"],2)
+            manifest=json.loads((root/"index.json").read_text())
+            self.assertEqual(manifest["seen_offer_ids"],[ids[1]])
+            receipt=json.loads((root/"publication_reconciliation.json").read_text())
+            self.assertEqual(receipt["state"],"needs_source_review")
+            self.assertEqual({x["id_fuente"] for x in receipt["pending_catalog_review"]},{ids[0],ids[2]})
+
+    def test_unknown_catalog_state_still_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            candidate=record()
+            id_=engine.classify(candidate,TODAY)[2]["id_fuente"]
+            with self.assertRaisesRegex(ValueError,"unverified_public_catalog_status"):
+                engine.produce({"candidates":[candidate]},root,TODAY,{id_:"unknown"})
+            self.assertFalse((root/"index.json").exists())
+
     def test_non_list_inventory_is_rejected_before_writing(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaisesRegex(ValueError, "lista de candidatos"):

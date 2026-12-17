@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797478878007';
+const SNAPSHOT='1797479468991';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -100,7 +100,7 @@ try{
       tasks.push(r.body().then(body=>scripts.set(url,{bytes:body.length,gzipBytes:gzipSync(body).length})).catch(e=>errors.push('Script body: '+e.message)));
     });
     const start=performance.now();
-    let firstOfferMs=null;
+    let firstOfferMs=null,firstOfferPath=null;
     try{
       await page.goto(HOST,{waitUntil:'commit',timeout:15000});
       const offer=page.locator('.neoJobsGrid article').filter({hasText:'PRUEBA'}).first();
@@ -109,6 +109,7 @@ try{
       await button.waitFor({state:'visible',timeout:15000});
       assert(await button.isEnabled(),'Offer not usable');
       firstOfferMs=performance.now()-start;
+      firstOfferPath=await offer.evaluate(el=>el.closest('#tc-startup.tcEarlyActive')?'genuine-early-view':'full-app').catch(()=> 'handoff');
     }catch(e){errors.push(String(e));}
     collecting=false;await Promise.allSettled(tasks);
     // Verify completion without any click, filter change or manual pagination request.
@@ -125,7 +126,7 @@ try{
     }
     const timing=await page.evaluate(()=>({marks:performance.getEntriesByType('mark').map(x=>({name:x.name,startTime:x.startTime})),navigation:performance.getEntriesByType('navigation').map(x=>x.toJSON()),resources:performance.getEntriesByType('resource').filter(x=>x.name.includes('/assets/')||x.name.includes('/api/listings')).map(x=>({name:x.name,startTime:x.startTime,responseEnd:x.responseEnd,transferSize:x.transferSize,duration:x.duration}))})).catch(()=>null);
     const js=[...scripts].map(([url,sizes])=>({url,...(sizes||{})}));
-    report.samples.push({sample:i+1,firstOfferMs,jsGzipBytes:js.every(x=>Number.isInteger(x.gzipBytes))?js.reduce((n,x)=>n+x.gzipBytes,0):null,js,errors,apiErrors,timing});
+    report.samples.push({sample:i+1,firstOfferMs,firstOfferPath,jsGzipBytes:js.every(x=>Number.isInteger(x.gzipBytes))?js.reduce((n,x)=>n+x.gzipBytes,0):null,js,errors,apiErrors,timing});
     console.log('QA_MOBILE_SAMPLE '+JSON.stringify({sample:i+1,firstOfferMs,jsGzipBytes:report.samples.at(-1).jsGzipBytes,errors:errors.length,apiErrors:apiErrors.length}));
     await context.close();save();
   }

@@ -13,7 +13,7 @@ concurrency:
 env:
   ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
   SYNTHETIC_DATA_CONFIRMED: 'yes'
-  CANDIDATE_VERSION: '1797478878007'
+  CANDIDATE_VERSION: '1797479468991'
 jobs:
   mobile-one:
     runs-on: ubuntu-24.04

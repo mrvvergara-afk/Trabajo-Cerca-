@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {chromium} from 'playwright';
-const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797478878007';
+const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797479468991';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.ISOLATED_APP_ID!==APP||process.env.CANDIDATE_VERSION!==VERSION)throw Error('wrong candidate');
@@ -13,12 +13,15 @@ try{
  const fixture=await fetch(API+'/api/lab/fixture',{redirect:'error',signal:AbortSignal.timeout(15000)}).then(r=>r.json());assert(fixture.synthetic&&fixture.ready&&fixture.count===250);
  browser=await chromium.launch({headless:true});
  context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
- let failPage=false;
- await context.route('**/*',route=>{
+ let failPage=false,delayFullApp=false;
+ const graph=await fetch(HOST+'qa-bundle-report.json',{redirect:'error',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
+ const fullApp=graph.find(chunk=>chunk.modules.includes('App.tsx'));assert(fullApp,'Full App chunk not found');
+ await context.route('**/*',async route=>{
   const r=route.request(),u=new URL(r.url()),allowed=u.origin===new URL(HOST).origin||
    (u.origin==='https://api-v2.appdeploy.ai'&&u.pathname.startsWith('/app/'+APP+'/'));
   if(!allowed||!['GET','HEAD','OPTIONS'].includes(r.method())){if(!['GET','HEAD','OPTIONS'].includes(r.method()))report.blockedWrites++;return route.abort();}
   if(failPage&&u.pathname.endsWith('/api/listings')&&u.searchParams.has('cursor'))return route.abort('failed');
+  if(delayFullApp&&u.origin===new URL(HOST).origin&&u.pathname.endsWith('/'+fullApp.fileName))await new Promise(r=>setTimeout(r,3500));
   return route.continue();
  });
  const page=await context.newPage();page.on('pageerror',e=>report.errors.push(String(e)));
@@ -28,6 +31,20 @@ try{
  const heading=async(name)=>page.getByRole('heading',{name,exact:true}).waitFor({state:'visible',timeout:10000});
  const close=async(name='Cerrar')=>page.getByRole('dialog').getByRole('button',{name,exact:true}).click();
  const full=async()=>counter.filter({hasText:/216\s+ofertas disponibles/}).waitFor({state:'visible',timeout:30000});
+ await record('genuine first offer detail before full application loads',async()=>{
+  delayFullApp=true;await page.goto(HOST,{waitUntil:'commit'});
+  const early=page.locator('#tc-startup.tcEarlyActive .neoJobsGrid article').first();
+  await early.waitFor({state:'visible',timeout:12000});
+  const id=await early.getAttribute('data-offer-id');assert(id?.startsWith('tc-lab-fixture-'));
+  const item=await fetch(API+'/api/listings/'+id,{redirect:'error',signal:AbortSignal.timeout(10000)}).then(r=>r.json());assert.equal(item.item.id,id);
+  await early.getByRole('button',{name:/^Ver oferta:/}).click();
+  const dialog=page.locator('dialog.tcEarlyDetail');await dialog.waitFor({state:'visible'});
+  const text=await dialog.innerText();assert(text.includes(item.item.workLocation));assert(text.includes('Publicación original:'));
+  delayFullApp=false;
+  await dialog.getByRole('button',{name:'Cerrar detalle',exact:true}).click();
+  await page.locator('#tc-startup').waitFor({state:'detached',timeout:15000});await full();
+  await page.evaluate(()=>{localStorage.clear();sessionStorage.clear();});
+ });
  await record('automatic catalogue and pagination',async()=>{
   await page.goto(HOST,{waitUntil:'domcontentloaded'});await full();await page.getByRole('button',{name:'Siguiente página',exact:true}).click();
   await page.locator('.tcResultsPagination').filter({hasText:/Página 2 de/}).waitFor({state:'visible'});

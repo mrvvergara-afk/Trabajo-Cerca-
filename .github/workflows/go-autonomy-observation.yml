@@ -1,0 +1,77 @@
+name: Trabajo Cerca | Certificación autonomía 72h (solo lectura)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 17-28 12 *'
+  push:
+    branches: [main]
+    paths:
+      - 'automation/go_autonomy_observation.py'
+      - 'automation/test_go_autonomy_observation.py'
+      - '.github/workflows/go-autonomy-observation.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'automation/go_autonomy_observation.py'
+      - 'automation/test_go_autonomy_observation.py'
+      - '.github/workflows/go-autonomy-observation.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: go-autonomy-observation-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verificar contratos de evidencia y ventana
+        run: PYTHONPATH=automation python -m unittest discover -s automation -p 'test_go_autonomy_observation.py' -v
+      - name: Leer evidencia y ejecuciones, sin modificar motores
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p output/history
+          if [ "$(date -u +%Y-%m-%d)" \> "2026-12-28" ]; then
+            echo "Observation period ended"; exit 0
+          fi
+          for f in radar motor-d-territorial-daily trabajo-cerca-radar-diario; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$f.yml/runs?branch=main&per_page=100" > "output/$f.json"
+          done
+          jq -n --slurpfile a output/radar.json --slurpfile d output/motor-d-territorial-daily.json --slurpfile r output/trabajo-cerca-radar-diario.json '{a:$a[0].workflow_runs,d:$d[0].workflow_runs,radar:$r[0].workflow_runs}' > output/runs.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/go-autonomy-observation.yml/runs?branch=main&per_page=40" > output/previous.json
+          while read -r id; do
+            [ "$id" = "$GITHUB_RUN_ID" ] && continue
+            mkdir -p "output/history/$id"
+            gh run download "$id" --repo "$GITHUB_REPOSITORY" --name "go-autonomy-$id" --dir "output/history/$id" || echo "::warning::Observation artifact unavailable: $id"
+          done < <(jq -r '.workflow_runs[] | select(.status=="completed" and (.event=="schedule" or .event=="push") and .run_attempt==1) | .id' output/previous.json)
+          git fetch origin main
+          for path in automation/motor_a_review/source_coverage.json automation/motor_d_discovery/producer_heartbeat.json automation/motor_d_discovery/territorial_daily.json automation/motor_d_ready/publication_confirmation.json; do
+            git show "origin/main:$path" > "$path"
+          done
+          # All batch files are immutable; read index and blobs from the same main.
+          git restore --source=origin/main -- automation/motor_d_ready
+          set +e
+          PYTHONPATH=automation python automation/go_autonomy_observation.py --history output/history --runs output/runs.json --output output/observation.json
+          rc=$?
+          set -e
+          if [ -f output/observation.json ]; then
+            jq '{window,errors,coverage_gaps,catalog_count,a_pending,d_sources,d_accessible,d_blocked,historical_pending,territory_mismatches}' output/observation.json >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$rc"
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name != 'pull_request'
+        with:
+          name: go-autonomy-${{ github.run_id }}
+          path: output/observation.json
+          if-no-files-found: warn
+          retention-days: 14

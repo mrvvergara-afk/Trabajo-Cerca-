@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "source_id": "computrabajo-Angol",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol",
+      "status": "blocked",
+      "reason": "Página exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "trabajando-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/collipulli",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "chiletrabajos-Ercilla",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Ercilla",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "opcionempleo-Renaico",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.opcionempleo.cl/empleo-en-renaico.html",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "laborum-Mininco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.laborum.cl/empleos-busqueda-mininco.html",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "linkedin-Nacimiento",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "computrabajo-Negrete",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-negrete",
+      "status": "blocked",
+      "reason": "Página exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-Mulchén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=45",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "trabajando-Mulchén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/mulchen",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "chiletrabajos-Los Sauces",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Los%20Sauces",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "opcionempleo-Purén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.opcionempleo.cl/empleo-en-puren.html",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "laborum-Traiguén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.laborum.cl/empleos-busqueda-traiguen.html",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "linkedin-Lumaco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "computrabajo-Victoria",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-victoria",
+      "status": "blocked",
+      "reason": "Página exige verificación antirrobot; no eludir."
+    },
+    {
+      "source_id": "indeed-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://cl.indeed.com/jobs?q=&l=Los%20%C3%81ngeles&fromage=45",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "trabajando-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.trabajando.cl/trabajo-empleo/los-angeles",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "chiletrabajos-secondary-Temuco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Temuco",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "omil-lumaco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.munilumaco.cl/",
+      "status": "unsupported",
+      "reason": "Portada y sección de afiches accesibles; no índice laboral completo acreditado."
+    },
+    {
+      "source_id": "omil-mulchen",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes.",
+      "alternative_evidence": {
+        "url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+        "result": "Índice alternativo legible: 2 anuncios abiertos y 7 cerrados; no acredita que la URL original funcione."
+      }
+    },
+    {
+      "source_id": "malleco7-ediciones",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
+      "status": "unsupported",
+      "reason": "Índice editorial visible, edición 15/12; documentos no inspeccionados, no afirmar ausencia de vacantes."
+    },
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.bne.gob.cl/ofertas",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "empleos-publicos",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "status": "failed",
+      "reason": "La apertura no devolvió contenido utilizable; no afirmar HTTP 403 ni ausencia de vacantes."
+    },
+    {
+      "source_id": "registry-omil-concepcion",
+      "scan_wave": 1,
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
+      "status": "unsupported",
+      "reason": "Página de inscripción OMIL legible; no índice de vacantes individuales."
+    }
+  ],
+  "discovery": [
+    {
+      "source_id": "motor-territorial-controlled",
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "status": "checked_found",
+      "reason": "Ejecución independiente Motor D 50058357329 verificada: 177 consultadas, 114 accesibles, 232 candidatos brutos, 26 elegibles ya catalogados, 0 publicados; no atribuir al productor ChatGPT.",
+      "evidence_url": "https://github.com/mrvvergara-afk/Trabajo-Cerca-/actions/runs/50058357329"
+    },
+    {
+      "source_id": "chiletrabajos",
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "status": "checked_found",
+      "reason": "Tres fichas individuales 3950128, 3950129, 3950118 legibles, fecha original 16/12/2026 y expiración 01/03/2027. Título Victoria/Collipulli, metadato Angol; empresa anunciada en descripción Wall Partners. Retenidas por contradicción geográfica; otras tres URLs inaccesibles.",
+      "evidence_url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128"
+    },
+    {
+      "source_id": "social-public",
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "status": "unsupported",
+      "reason": "Búsqueda pública devolvió referencias de terceros a OMIL, no publicaciones originales individuales comprobables. No se eludieron accesos."
+    },
+    {
+      "source_id": "millaray-collipulli",
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "status": "failed",
+      "reason": "Búsqueda indexada específica realizada; sin resultado individual atribuible a radio y vigencia verificable."
+    },
+    {
+      "source_id": "cordialisima-sauces",
+      "checked_at": "2026-12-17T10:09:14-03:00",
+      "status": "failed",
+      "reason": "Búsqueda indexada específica realizada; sin resultado individual atribuible a radio y vigencia verificable."
+    }
+  ],
+  "pending": [
+    {
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Atenci%C3%B3n-de-la-Mujer-y-RN-Escuela-de-Salud-y-Bienestar-Campus-Nacimiento-Duoc-UC-CL-4550103/1338755862/",
+      "cargo": "Docente Atención de la Mujer y RN",
+      "fecha_publicacion": "2026-12-02",
+      "empresa": "Duoc UC",
+      "commune": "Nacimiento",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Ficha original legible; ausencia en espejo público de 235 filas 12:59:59 UTC. La vigencia efectiva aún requiere cotejo del índice activo y postulación específica; el botón de la primera ficha redirigió a portada. No aprobar."
+    },
+    {
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Herrmientas-Digitales-para-la-comunicacion-electricidad-Campus-Nacimiento-CL-4550103/1338816462/",
+      "cargo": "Docente herramientas digitales para comunicación en electricidad",
+      "fecha_publicacion": "2026-12-04",
+      "empresa": "Duoc UC",
+      "commune": "Nacimiento",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Ficha original legible; ausencia en espejo público de 235 filas 12:59:59 UTC. La vigencia efectiva aún requiere cotejo del índice activo y postulación específica; el botón de la primera ficha redirigió a portada. No aprobar."
+    },
+    {
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Dise%C3%B1o-de-Mallas-Campus-Nacimiento-CL-4550103/1338577662/",
+      "cargo": "Docente Diseño de Mallas",
+      "fecha_publicacion": "2026-11-26",
+      "empresa": "Duoc UC",
+      "commune": "Nacimiento",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Ficha original legible; ausencia en espejo público de 235 filas 12:59:59 UTC. La vigencia efectiva aún requiere cotejo del índice activo y postulación específica; el botón de la primera ficha redirigió a portada. No aprobar."
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128",
+      "cargo": "Operario de bodega",
+      "empresa": "Wall Partners",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": "2027-03-01",
+      "commune_hint": "Victoria",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Título indica Victoria; campo ubicación Angol. Falta acreditación de lugar real; no cambiar criterio global."
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
+      "cargo": "Reponedor nocturno",
+      "empresa": "Wall Partners",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": "2027-03-01",
+      "commune_hint": "Victoria",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Título indica Victoria; campo ubicación Angol. Falta acreditación de lugar real; no cambiar criterio global."
+    },
+    {
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-3950118",
+      "cargo": "Reponedor nocturno",
+      "empresa": "Wall Partners",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": "2027-03-01",
+      "commune_hint": "Collipulli",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Título indica Collipulli; campo ubicación Angol. Falta acreditación de lugar real; no cambiar criterio global."
+    },
+    {
+      "url": "https://www.bne.gob.cl/ofertas/1598839",
+      "cargo": "Vendedor Verisure",
+      "commune_hint": "Angol",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Referencia secundaria en https://empleovivo.cl/empleos-en-angol/; ficha original devuelve carcasa sin datos. No deduplicación ni aprobación final."
+    },
+    {
+      "url": "https://www.bne.gob.cl/ofertas/1593010",
+      "cargo": "Administrador de huerto CHISA",
+      "commune_hint": "Angol",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Referencia secundaria en https://empleovivo.cl/empleos-en-angol/; ficha original devuelve carcasa sin datos. No deduplicación ni aprobación final."
+    },
+    {
+      "url": "https://www.bne.gob.cl/ofertas/1593009",
+      "cargo": "Supervisor de terreno CHISA",
+      "commune_hint": "Angol",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "reason": "Referencia secundaria en https://empleovivo.cl/empleos-en-angol/; ficha original devuelve carcasa sin datos. No deduplicación ni aprobación final."
+    }
+  ],
+  "publication_confirmed": 0,
+  "run_note": "Primer ciclo manual de recuperación del productor ChatGPT; ola 1. No se inventan lecturas de fuentes inaccesibles. 24 intentos directos, 0 lecturas laborales completas del endpoint, 3 bloqueadas, 18 fallidas, 3 no aptas para comprobar inventario. Alternativas y pendientes separados."
+}

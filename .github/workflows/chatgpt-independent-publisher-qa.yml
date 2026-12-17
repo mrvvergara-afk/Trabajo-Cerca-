@@ -10,6 +10,8 @@ on:
       - 'automation/chatgpt_extraction_contract.py'
       - 'automation/chatgpt_extraction_schema.json'
       - 'automation/test_chatgpt_extraction_contract.py'
+      - 'automation/audit_chatgpt_batch_history.py'
+      - 'automation/test_audit_chatgpt_batch_history.py'
       - 'automation/reconcile_chatgpt_46_live.py'
       - 'automation/chatgpt_20261113_46_urls.txt'
       - 'automation/chatgpt_20261113_missing_metadata.json'
@@ -33,6 +35,8 @@ on:
       - 'automation/chatgpt_extraction_contract.py'
       - 'automation/chatgpt_extraction_schema.json'
       - 'automation/test_chatgpt_extraction_contract.py'
+      - 'automation/audit_chatgpt_batch_history.py'
+      - 'automation/test_audit_chatgpt_batch_history.py'
       - 'automation/reconcile_chatgpt_46_live.py'
       - 'automation/chatgpt_20261113_46_urls.txt'
       - 'automation/chatgpt_20261113_missing_metadata.json'
@@ -55,53 +59,23 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install live-feed probe dependencies
         run: python -m pip install 'requests>=2.31,<3' 'beautifulsoup4>=4.12,<5'
       - name: Strict ChatGPT batch contract tests
-        run: python -m unittest automation.test_stage_chatgpt_handoff automation.test_chatgpt_extraction_contract automation.test_appdeploy_staging_preflight -v
+        run: python -m unittest automation.test_stage_chatgpt_handoff automation.test_chatgpt_extraction_contract automation.test_appdeploy_staging_preflight automation.test_audit_chatgpt_batch_history -v
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify actual approved ChatGPT batch and index are atomic and exact
+      - name: Verify immutable history and current new batches
         env:
-          PYTHONPATH: .
-        run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          from automation.chatgpt_extraction_contract import validate_batch
-          from automation.stage_chatgpt_handoff import prepare
-          root=Path('automation/chatgpt_ready')
-          idx=json.loads((root/'index.json').read_text())
-          seen_ids=set()
-          seen_hashes=set()
-          if not idx.get('batches'): raise SystemExit('NO_APPROVED_CHATGPT_BATCHES')
-          for entry in idx['batches']:
-              batch=json.loads((root/entry['file']).read_text())
-              if batch['producer']!='chatgpt_territorial' or batch['approval']!='approved_for_publication':
-                  raise SystemExit('UNAPPROVED_BATCH')
-              offers=validate_batch(batch['offers'],seen_hashes)
-              assert len(offers)==entry['count'] and batch['batch_id']==entry['batch_id']
-              assert not seen_ids.intersection(x['id_fuente'] for x in offers)
-              seen_ids.update(x['id_fuente'] for x in offers)
-              seen_hashes.update(x['hash_url_sha256'] for x in offers)
-              d=entry['batch_id'].split('-')[1]
-              regenerated=prepare(batch,{"schema_version":1,"producer":"chatgpt_territorial",
-                                         "batches":[],"seen_offer_ids":[],"seen_url_hashes":[]},day=d)
-              if regenerated[1]['batch_id']!=batch['batch_id']:
-                  # Historical hand-edited pre-contract batch: immutable and already catalogued.
-                  # It may be kept only under an explicit known legacy ID, never for new batches.
-                  legacy={'chatgpt-20261116-f915fab77a162d120d'}
-                  if batch['batch_id'] not in legacy: raise SystemExit('CHATGPT_BATCH_HASH_MISMATCH')
-                  print('CHATGPT_KNOWN_LEGACY_HASH_WARNING',batch['batch_id'])
-              print('CHATGPT_BATCH_VERIFIED',batch['batch_id'],'offers',len(offers))
-          assert seen_ids==set(idx['seen_offer_ids'])
-          assert seen_hashes==set(idx['seen_url_hashes'])
-          print('CHATGPT_INDEX_RECONCILED',len(seen_ids),'offers, unique URL hashes',len(seen_hashes))
-          PY
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python -m automation.audit_chatgpt_batch_history --base "$BASE_SHA"
       - name: Parse all modified TypeScript modules without modifying app
         run: |
           npx --yes --package=esbuild@0.25.12 esbuild appdeploy_staging/chatgpt-url-identity.ts --format=esm --platform=node --packages=external --outfile=/tmp/chatgpt-url-identity.mjs

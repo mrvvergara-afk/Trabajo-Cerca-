@@ -38,6 +38,19 @@ def canonical_url(raw):
     except (ValueError,TypeError):
         return None
 
+def instagram_reference_only(raw):
+    """A social profile/landing URL is not an individual job identity."""
+    clean = canonical_url(raw)
+    if not clean:
+        return False
+    parsed = urlsplit(clean)
+    if parsed.hostname != "instagram.com":
+        return False
+    return not bool(re.fullmatch(
+        r"/(?:(?:p|reel|tv)/[A-Za-z0-9_-]+|stories/[A-Za-z0-9_.]+/[0-9]+)",
+        parsed.path.rstrip("/")))
+
+
 def normalize(value):
     raw = unicodedata.normalize("NFD", str(value or "").casefold())
     raw = "".join(ch for ch in raw if unicodedata.category(ch) != "Mn")
@@ -71,6 +84,9 @@ def classify(item, today=None):
         return "DESCARTADO","url_no_segura",None
     if item.get("evidence") != "individual_page_with_job_terms" or item.get("http") != 200:
         return "TERCERA_PASADA","no_hay_ficha_individual_legible",None
+
+    if instagram_reference_only(url):
+        return "TERCERA_PASADA","instagram_sin_enlace_individual",None
 
     if item.get("deadline"):
         try:
@@ -276,6 +292,7 @@ def produce(report,root=None,today=None,publication_statuses=None):
     batch_counts={"daily":0,"recovery":0}
     already_in_public_catalog=0
     historical_missing=[]
+    pending_catalog_review=[]
     released_from_quarantine=[]
     for batch_type,state in (("daily","EXPRESS"),("recovery","RECUPERACION")):
         approved=[]
@@ -286,6 +303,13 @@ def produce(report,root=None,today=None,publication_statuses=None):
                 if public_status in ("already_published_source_identity",
                                      "already_published_semantic"):
                     already_in_public_catalog+=1
+                    continue
+                if public_status in ("source_reference_requires_offer_evidence",
+                                     "source_contains_multiple_roles_review_required"):
+                    pending_catalog_review.append({
+                        "id_fuente":offer["id_fuente"], "cargo":offer["cargo"],
+                        "url_original":offer["url_original"], "reason":public_status,
+                    })
                     continue
                 if public_status!="not_found_in_complete_feed":
                     # Fail closed. Unknown statuses never become new batches.
@@ -366,13 +390,15 @@ def produce(report,root=None,today=None,publication_statuses=None):
         atomic_json_write(root/"publication_reconciliation.json",{
             "schema_version":1,
             "scan_date":today.isoformat(),
-            "state":"needs_receipt_review" if historical_missing else "clear",
+            "state":"needs_receipt_review" if historical_missing else ("needs_source_review" if pending_catalog_review else "clear"),
+            "pending_catalog_review":pending_catalog_review,
             "historical_missing_from_catalog":len(historical_missing),
             "released_from_quarantine":len(released_from_quarantine),
             "released_items":released_from_quarantine,
             "items":historical_missing,
         })
     summary={state:len(items) for state,items in classified.items()}
+    summary["pending_catalog_review"]=len(pending_catalog_review)
     summary["historical_missing_from_catalog"]=len(historical_missing)
     summary["released_from_quarantine"]=len(released_from_quarantine)
     # Preserve actionable reasons for why discovery did not become a publishable offer.
@@ -410,7 +436,7 @@ def validate_inventory_freshness(report, today):
 
 def record_publication_gate(report,local_day,state,eligible=0,
                             checked=0,duplicates=0,staged=0,error=None,
-                            historical_missing=0):
+                            historical_missing=0,pending_catalog_review=0):
     """Persist a truthful per-scan publication decision, even on feed failure."""
     receipt={
         "schema_version":1,
@@ -423,6 +449,7 @@ def record_publication_gate(report,local_day,state,eligible=0,
         "already_published_skipped":duplicates,
         "ready_batch_offers_staged":staged,
         "historical_missing_from_catalog":historical_missing,
+        "pending_catalog_review":pending_catalog_review,
         "feed_error":error,
         "feed_complete":state=="completed",
     }
@@ -470,7 +497,8 @@ def main():
         eligible=len(offers),checked=len(rows),
         duplicates=summary["public_catalog_duplicates_skipped"],
         staged=summary["daily_batch_offers"]+summary["recovery_batch_offers"],
-        historical_missing=summary["historical_missing_from_catalog"])
+        historical_missing=summary["historical_missing_from_catalog"],
+        pending_catalog_review=summary["pending_catalog_review"])
     print("MOTOR_D_EXPRESS "+json.dumps(summary,ensure_ascii=False))
 
 if __name__=="__main__":

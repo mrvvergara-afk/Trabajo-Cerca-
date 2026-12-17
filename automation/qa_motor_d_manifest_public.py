@@ -8,12 +8,12 @@ import argparse
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from motor_d_catalog_probe import URL_FIELDS, read_full_feed, source_identity
-from motor_d_express import normalize
+from motor_d_catalog_probe import URL_FIELDS, read_full_feed, source_identity, municipal_role_identity, MULCHEN_ROLE_ORIGIN
+from motor_d_express import normalize, instagram_reference_only
 
 READY = Path(__file__).resolve().parent / "motor_d_ready"
 BATCH_RE = re.compile(r"^\d{8}/motor-d-\d{8}-[a-f0-9]{18}\.json$")
@@ -66,7 +66,7 @@ def load_batches(root=READY):
     return parsed
 
 
-def reconcile(batches, public_rows, feed_complete, feed_error=None):
+def reconcile(batches, public_rows, feed_complete, feed_error=None, as_of=None):
     """Return exact-source visibility, possible semantic matches and held batches.
 
     'visible_by_id' and 'visible_by_source' show current public presence only;
@@ -74,6 +74,7 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
     """
     if not isinstance(batches, list):
         raise ValueError("invalid_batches")
+    as_of = as_of or datetime.now(ZoneInfo('America/Santiago')).date()
     live, quarantined = [], []
     active_by_source, quarantine_by_source = defaultdict(list), defaultdict(list)
     for batch in batches:
@@ -86,6 +87,9 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
                 "company":str(offer.get("empresa") or ""),
                 "work_communes":list(offer.get("comunas") or []),
                 "original_date":offer.get("fecha_publicacion"),
+                "closing_date":offer.get("fecha_cierre"),
+                "profile_reference_only":instagram_reference_only(offer.get("url_original")),
+                "source_reference":offer.get("url_original"),
                 "batch_quarantined":bool(batch["quarantined"]),
             }
             if batch["quarantined"]:
@@ -134,6 +138,10 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
             public_id_options = (entry["id_fuente"], "chatgpt_" + entry["id_fuente"])
             exact_by_id = [row for id_ in public_id_options for row in public_by_id.get(id_, [])]
             source = public_by_source.get(entry["origin_identity"], []) if entry["origin_identity"] else []
+            # The municipal page is a shared notice: do not attribute a
+            # distinct job to it without exact public ID or semantic evidence.
+            if entry["origin_identity"] == MULCHEN_ROLE_ORIGIN and any(municipal_role_identity(row) for row in source):
+                source = []
             if exact_by_id:
                 matches = exact_by_id
                 how = "visible_by_public_id"
@@ -153,14 +161,42 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
                                if isinstance(row.get("id"), str)})
         results.append({**entry, "status":how, "public_ids":distinct_ids,
                         "multiple_public_ids":len(distinct_ids)>1})
+    profile_gaps = []
+    for entry in results:
+        if not entry["profile_reference_only"]:
+            continue
+        try:
+            expired = date.fromisoformat(entry["closing_date"]) < as_of
+        except (TypeError, ValueError):
+            expired = False
+        # Expired history is preserved; an exact visible ID still needs
+        # withdrawal review, never automatic deletion based on this audit.
+        blocking = not expired or bool(entry["public_ids"])
+        profile_gaps.append({
+            "batch_id":entry["batch_id"], "id_fuente":entry["id_fuente"],
+            "source_reference":entry["source_reference"],
+            "closing_date":entry["closing_date"],
+            "expired_by_recorded_deadline":expired,
+            "catalog_checked":bool(feed_complete),
+            "public_ids":entry["public_ids"],
+            "blocking":blocking,
+            "reason":"profile_is_not_individual_offer_evidence",
+        })
     statuses = Counter(x["status"] for x in results)
-    public_source_duplicates = [
-        {"origin_identity":key,
-         "public_ids":sorted({str(row.get("id")) for row in rows if row.get("id")}),
-         "count":len({row.get("id") for row in rows if row.get("id")})}
-        for key,rows in sorted(public_by_source.items())
-        if len({row.get("id") for row in rows if row.get("id")}) > 1
-    ]
+    public_source_duplicates, public_grouped_role_origins = [], []
+    for key,rows in sorted(public_by_source.items()):
+        unique = {row.get("id"):row for row in rows if row.get("id")}
+        if len(unique) <= 1:
+            continue
+        summary = {"origin_identity":key,"public_ids":sorted(unique),"count":len(unique)}
+        roles = [municipal_role_identity(row) for row in unique.values()]
+        if (key == MULCHEN_ROLE_ORIGIN and all(roles)
+                and len(set(roles)) == len(unique)):
+            public_grouped_role_origins.append({**summary,"role_keys":sorted(roles),
+                "evidence":"deterministic_municipal_role_identity",
+                "source_currently_open_reverified_by_this_audit":False})
+        else:
+            public_source_duplicates.append(summary)
     return {
         "schema":"trabajo-cerca.motor-d-manifest-reconciliation.v1",
         "feed_complete":bool(feed_complete), "feed_error":feed_error,
@@ -170,10 +206,13 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None):
         "manifest_offer_records":len(live)+len(quarantined),
         "active_offer_records":len(live), "quarantined_offer_records":len(quarantined),
         "active_source_overlaps":active_overlaps,
+        "profile_reference_gaps":profile_gaps,
+        "blocking_profile_reference_gaps":[x for x in profile_gaps if x["blocking"]],
         "unexpected_active_source_overlaps":[x for x in active_overlaps if not x["legacy_known"]],
         "held_sources_also_in_active_batches":quarantine_repeats,
         "active_status_counts":dict(sorted(statuses.items())),
         "public_source_duplicate_ids":public_source_duplicates,
+        "public_grouped_role_origins":public_grouped_role_origins,
         "active_records":results,
         "quarantined_records":[{**x,"status":"quarantined_not_authorized_for_import"} for x in quarantined],
         "created_publications_by_this_check":0,
@@ -195,12 +234,14 @@ def main(argv=None):
     summary={key:result[key] for key in ("batch_count","active_offer_records",
         "quarantined_offer_records","feed_complete","public_feed_rows",
         "active_status_counts","active_source_overlaps",
-        "unexpected_active_source_overlaps","public_source_duplicate_ids")}
+        "unexpected_active_source_overlaps","public_source_duplicate_ids",
+        "profile_reference_gaps","blocking_profile_reference_gaps","public_grouped_role_origins")}
     print("MOTOR_D_MANIFEST_RECONCILIATION "+json.dumps(summary,ensure_ascii=False))
     if not complete:
         print("MOTOR_D_RECONCILIATION_BLOCKED: feed incomplete, no missing claims")
         return 2
-    if result["unexpected_active_source_overlaps"] or result["public_source_duplicate_ids"]:
+    if (result["unexpected_active_source_overlaps"] or result["public_source_duplicate_ids"]
+            or result["blocking_profile_reference_gaps"]):
         print("MOTOR_D_RECONCILIATION_ALERT: unexpected multiple publication origins")
         return 3
     return 0

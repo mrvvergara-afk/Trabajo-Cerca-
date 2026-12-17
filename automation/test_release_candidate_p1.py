@@ -23,6 +23,8 @@ EXPECTED = {
 }
 NEW_FILES = {"backend/worksite-semantics.ts", "backend/gemini-verify-scheduler.ts"}
 SNAPSHOT = "1795108368721"
+# RC1 is a frozen historical candidate, not the evolving staging workspace.
+RC1_ARCHIVE = ROOT / "docs/releases/rc1-frozen/appdeploy_staging"
 
 
 def git_blob_sha(text: str) -> str:
@@ -56,7 +58,7 @@ class ReleaseCandidatePreflight(unittest.TestCase):
         blobs = self.manifest["source_file_blobs"]
         self.assertEqual(set(blobs), EXPECTED)
         for name in sorted(EXPECTED):
-            src = ROOT / "appdeploy_staging" / name.removeprefix("backend/")
+            src = RC1_ARCHIVE / name.removeprefix("backend/")
             self.assertTrue(src.is_file(), name)
             content = src.read_text(encoding="utf-8")
             self.assertEqual(git_blob_sha(content), blobs[name], name)
@@ -64,7 +66,7 @@ class ReleaseCandidatePreflight(unittest.TestCase):
     def test_update_diffs_not_fullfile_rewrites(self):
         for name, entry in self.files.items():
             self.assertNotIn("content", entry) if name not in NEW_FILES else self.assertNotIn("diffs", entry)
-            staged = (ROOT / "appdeploy_staging" / name.removeprefix("backend/")).read_text(encoding="utf-8")
+            staged = (RC1_ARCHIVE / name.removeprefix("backend/")).read_text(encoding="utf-8")
             if name in NEW_FILES:
                 self.assertEqual(entry["content"], staged)
                 continue

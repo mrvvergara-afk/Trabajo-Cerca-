@@ -96,6 +96,7 @@ INDEED_SEEDS=[(town,"Indeed · "+town,
 # Integrate all registered permanent source indexes and social references.
 # Individual historical vacancies are NOT permanent search sources.
 from motor_d_employer_portal import employer_sitemap_account, employer_sitemap_links, read_employer_vacancy
+from motor_d_employer_portal import DUOC_INDEX, duoc_review_links, recent_duoc_leads, read_duoc_review
 from motor_d_cmpc_api import source_is_official_cmpc,read_cmpc_requisitions
 from motor_d_safco import allowed_source as official_safco_home, extract_open_safco_cards
 from motor_d_source_registry import plan as source_plan, ranked as ranked_sources, assess as assess_source_coverage, learn as learn_source_performance
@@ -457,6 +458,36 @@ def inspect(seed):
          "details_opened":0,"candidates":[],"errors":[],
          "documents_for_review":[]}
     try:
+        if url.rstrip("/") == DUOC_INDEX:
+            # A bounded original-source reader. No login, no publishing, and
+            # no claim of full coverage from a progressive national index.
+            code,index,reason=request_page(url)
+            out["http"]=code
+            out["source_reader"]="duoc_first_party_review_only"
+            if code!=200 or index is None:
+                out["status"]="http_restricted" if code in (401,403,406,429) else (reason or "http_error")
+                index=BeautifulSoup("", "html.parser")
+            else:
+                out["status"]="scanned_partial_index"
+                out["index_incomplete"]=True
+                out["errors"].append("duoc_progressive_index_not_fully_covered")
+            leads=recent_duoc_leads(ROOT.parent/"chatgpt_coverage",NOW.date())
+            links=duoc_review_links(index,leads)
+            out["links_found"]=len(links)
+            for link in links:
+                detail={"id":key(link),"url":link,"source_scope_commune":town,
+                        "index_status":"not_indicated","evidence":"detail_unavailable",
+                        "http":None,"express_ready":False}
+                try:
+                    status,page,_=request_page(link)
+                    detail["http"]=status
+                    if status==200 and page is not None:
+                        detail.update(read_duoc_review(page,link,NOW.date()) or {})
+                except requests.exceptions.RequestException as exc:
+                    detail["error"]=type(exc).__name__
+                out["candidates"].append(detail)
+            out["details_opened"]=sum(x.get("http")==200 and x.get("evidence")=="individual_page_with_job_terms" for x in out["candidates"])
+            return out
         if source_is_official_cmpc(url):
             # The Cornerstone career homepage is Javascript-only. Query its
             # public, official job-search endpoint (already in AppDeploy).

@@ -114,6 +114,13 @@
       ],
       "url": "https://portal.chiletrabajos.cl/empresa/brayben/rss.xml",
       "tag": "regional_employer"
+    },
+    {
+      "name": "Duoc UC · portal oficial Campus Nacimiento",
+      "territory": "Nacimiento",
+      "url": "https://empleos.duoc.cl/search",
+      "tag": "official_ats_review_only",
+      "note": "Índice nacional de carga progresiva; no certificar cobertura total. Fichas individuales y pistas recientes se releen con fecha y comuna explícitas; no publicar por botón de postulación sin vigencia acreditada."
     }
   ],
   "employer_prospects": [

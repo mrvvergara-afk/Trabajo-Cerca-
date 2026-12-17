@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "chatgpt_territorial",
+  "batch_id": "chatgpt-20261217-b267ec844af3ad6b82",
+  "offers": [
+    {
+      "id_fuente": "cg_e2596ec2e4f75d508172",
+      "cargo": "Auxiliar de Producción - Victoria (Temporada)",
+      "empresa": "Empresas Agrotop",
+      "comunas": [
+        "Victoria"
+      ],
+      "ubicacion_trabajo": "Sector de Victoria, en planta de Agrotop, temporada de verano.",
+      "modalidad": "presencial",
+      "salario": null,
+      "url_original": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "enlace_postulacion": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "fecha_publicacion": "2026-12-10",
+      "fecha_descubrimiento": "2026-12-17",
+      "fecha_cierre": "2027-02-23",
+      "justificacion": "Ficha original Chiletrabajos ID 3946495: la descripción indica trabajo en el sector de Victoria y funciones de planta. Valdivia aparece como ubicación del portal, no como lugar efectivo de trabajo. Empresa y fechas originales visibles; botón Postular en ficha.",
+      "url_canonica": "https://chiletrabajos.cl/trabajo/auxiliar-de-produccion-victoria-temporada-3946495",
+      "hash_url_sha256": "e2596ec2e4f75d50817207ca1f9a0628ea58fafef59151a7dbc85f6f375a4772"
+    }
+  ]
+}

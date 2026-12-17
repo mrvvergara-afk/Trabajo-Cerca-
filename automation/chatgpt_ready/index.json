@@ -31,6 +31,11 @@
       "batch_id": "chatgpt-20261201-ae8012d331767f8b5b",
       "file": "20261201/chatgpt-20261201-ae8012d331767f8b5b.json",
       "count": 1
+    },
+    {
+      "batch_id": "chatgpt-20261217-b267ec844af3ad6b82",
+      "file": "20261217/chatgpt-20261217-b267ec844af3ad6b82.json",
+      "count": 1
     }
   ],
   "seen_offer_ids": [
@@ -45,6 +50,7 @@
     "cg_c7d521f0c88ecb48d3e7",
     "cg_cf56d288bde056a1d0fe",
     "cg_d8bc12a30ccf38753378",
+    "cg_e2596ec2e4f75d508172",
     "cg_f36ac8f4fffee9103214",
     "cg_f915fab77a162d120d84"
   ],
@@ -60,11 +66,13 @@
     "c7d521f0c88ecb48d3e7f335311992256e45e2d2772c0557d2d12c596bb00921",
     "cf56d288bde056a1d0fede3553005a5e7d4f5acfbbb875455ac2e1233731167b",
     "d8bc12a30ccf38753378c2e632d65c8bd776bbca8e1863023ff523d41f86626b",
+    "e2596ec2e4f75d50817207ca1f9a0628ea58fafef59151a7dbc85f6f375a4772",
     "f36ac8f4fffee910321498d1ca6287d24c69f64502da73b3be8a8af70be9df81",
     "f915fab77a162d120d847d6ae48894dd8f489aa55c51f6e95bc36b0a326e8d4a"
   ],
   "seen_source_identities": [
     "ct:3924497",
+    "ct:3946495",
     "https://municipalidadrenaico.cl/wp-content/uploads/2026/11/BASES-CONCURSO-PUBLICO.pdf",
     "https://trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales"
   ]

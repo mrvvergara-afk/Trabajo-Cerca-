@@ -251,12 +251,15 @@ jobs:
   territorial_scan:
     if: github.event_name != 'pull_request'
     concurrency:
-      group: trabajo-cerca-motor-d-territorial
+      # Shared with the reconciliation writer; checkout only after acquiring.
+      group: trabajo-cerca-motor-d-state-writer
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref == 'refs/heads/main' && 'main' || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

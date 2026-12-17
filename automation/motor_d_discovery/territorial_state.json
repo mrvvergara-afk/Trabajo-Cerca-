@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T12:05:21.803632-03:00",
+  "last_run": "2026-12-17T12:25:55.115542-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14424,6 +14424,198 @@
       "first_seen": "2026-12-17T12:05:21.803632-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-a-de-produccion-en-talcahuano-reemplazo-de-vacaciones-3099685.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "42f23509f216bd2cab5c": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedor-trainee-tarjetas-de-credito-full-time-mulchen-3099193.html",
+      "source": "Mipleo · Mulchén",
+      "commune": null
+    },
+    "ef1d33740ac57f8346ac": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reponedor-a-nocturno-para-supermercado-en-nacimiento-viii-region-3094407.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "f0bb91337c7fc1fab6e6": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-mecanico-maq-pesada-nacimiento-3093644.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "8894adb229228a703830": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operador-de-agua-potable-y-aguas-servidas-reemplazo-de-vacaciones-nacimiento-3093025.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "6947df988e89256feb99": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asistente-administrativo-concepcion-3089796.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "63af62f547c9378af01e": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/asistente-administrativo-nacimiento-3084239.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "da664f1d39d8176f9750": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-aseo-industrial-nacimiento-3083251.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "0746f2faa2145ce47a33": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/quimico-farmaceutico-nacimiento-3078833.html",
+      "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "c8fee35bb455fec38f2d": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/117714852/encargado-de-administracion-y-operaciones-de-bases-angol",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "316f3ab464fa9c9e06a3": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/118325242/encargado-de-administracion-y-operaciones-de-bases-angol",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "cde4b9a988ceb15029f0": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119152135/encargado-de-administracion-y-operaciones-de-bases-angol",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "1aaeee7173176855e002": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/118821750/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "de2fb0ee2ccbc70a0b9a": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119013404/reemplazo-analista-contable-proyecto-residencial-angol",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "9a20cbb1ea3104633d4d": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119316427/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "d6a08107e507a86b0a3c": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119423709/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "ff9687fc3e272b6de69f": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119563210/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "b3a6c9242057ea385b97": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119709745/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "ac311b3e0985a3c11ef1": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.kitempleo.cl/empleo/117715982/sucursal-angol-especialista-en-ventas-y-experiencia-cliente-telecomunicaciones",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "206bc57b322c66d1debb": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1600285",
+      "source": "EmpleoVivo · referencias BNE Nacimiento",
+      "commune": null
+    },
+    "faa4ff2f0e0c2770ee04": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1607680",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "72f232e284326128c2ed": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1603655",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "fe06b2fc1930db96214a": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1603646",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "490d95684d0ee305def8": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1605440",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "f65237e358acd9bd03ae": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1598839",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "3bb0cb1684dcf4acd06c": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1593846",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "fddcd27454e08689093f": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1593010",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "3730e73afd389cc0a166": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1593009",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "b078dd8e70a4a6c0c778": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1593008",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "d2802e97c5cd3f6d2630": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1593007",
+      "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "b65c4dcfb0d75a79007b": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3091517.html",
+      "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "438da038a92f875b807e": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/cajera-administrativa-victoria-3089375.html",
+      "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "257879bf65bd425e2f6b": {
+      "first_seen": "2026-12-17T12:25:55.115542-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/ayudante-de-cocina-tienda-pronto-copec-victoria-jornada-full-y-part-time-3084678.html",
+      "source": "Mipleo · Victoria",
       "commune": null
     }
   }

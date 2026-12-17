@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T18:11:07.121234-03:00",
+  "last_run": "2026-12-17T19:54:11.657467-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14682,6 +14682,12 @@
       "first_seen": "2026-12-17T18:11:07.121234-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-para-nacimiento-3100148.html",
       "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "23a57971bd238f8c9dae": {
+      "first_seen": "2026-12-17T19:54:11.657467-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reponedores-nocturnos-para-supermercado-en-mulchen-ingreso-inmediato-3100277.html",
+      "source": "Mipleo · Mulchén",
       "commune": null
     }
   }

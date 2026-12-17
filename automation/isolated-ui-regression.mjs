@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {chromium} from 'playwright';
-const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797479468991';
+const APP='trabajo-cerca-qa-replica-aislada-oc7adn',VERSION='1797501244084';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.ISOLATED_APP_ID!==APP||process.env.CANDIDATE_VERSION!==VERSION)throw Error('wrong candidate');
@@ -37,10 +37,17 @@ try{
   await early.waitFor({state:'visible',timeout:12000});
   const id=await early.getAttribute('data-offer-id');assert(id?.startsWith('tc-lab-fixture-'));
   const item=await fetch(API+'/api/listings/'+id,{redirect:'error',signal:AbortSignal.timeout(10000)}).then(r=>r.json());assert.equal(item.item.id,id);
+  const hasEvidence=[item.item.verificationMethod,item.item.verificationReason,item.item.evidence,...(item.item.evidenceSources||[])].some(x=>typeof x==='string'&&x.trim());
+  const hasDate=[item.item.lastVerifiedAt,item.item.externalVerifiedAt,item.item.verifiedAt].some(x=>typeof x==='string'&&Number.isFinite(Date.parse(x))&&Date.parse(x)<=Date.now());
+  const expectedLabel=hasEvidence&&hasDate&&item.item.verified&&!item.item.review?'Verificada':'Vigencia por confirmar';
+  assert.equal(await early.locator('.tcEarlyBadge').innerText(),expectedLabel,'Early card must preserve evidence policy');
+  assert.match(await page.locator('#tc-startup').innerText(),/LABORATORIO AISLADO/);
   await early.getByRole('button',{name:/^Ver oferta:/}).click();
   const dialog=page.locator('dialog.tcEarlyDetail');await dialog.waitFor({state:'visible'});
   const text=await dialog.innerText();assert(text.includes(item.item.workLocation));assert(text.includes('Publicación original:'));
   delayFullApp=false;
+  await page.locator('#root .tcFeedStatusCompact').filter({hasText:/216\s+ofertas disponibles/}).waitFor({state:'attached',timeout:30000});
+  assert(await dialog.isVisible(),'Early detail must survive full-app handoff');
   await dialog.getByRole('button',{name:'Cerrar detalle',exact:true}).click();
   await page.locator('#tc-startup').waitFor({state:'detached',timeout:15000});await full();
   await page.evaluate(()=>{localStorage.clear();sessionStorage.clear();});

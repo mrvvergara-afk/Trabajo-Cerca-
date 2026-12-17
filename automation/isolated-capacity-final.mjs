@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {performance} from 'node:perf_hooks';
-const APP='trabajo-cerca-qa-replica-aislada-oc7adn', VERSION='1797479468991';
+const APP='trabajo-cerca-qa-replica-aislada-oc7adn', VERSION='1797501244084';
 const BASE='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.ISOLATED_APP_ID!==APP||process.env.CANDIDATE_VERSION!==VERSION||
    process.env.SYNTHETIC_DATA_CONFIRMED!=='yes'||process.env.ISOLATED_LOAD_APPROVED!=='yes')

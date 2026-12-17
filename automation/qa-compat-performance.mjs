@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797479468991';
+const SNAPSHOT='1797501244084';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -132,7 +132,7 @@ try{
   }
   const times=report.samples.map(x=>x.firstOfferMs).filter(Number.isFinite).sort((a,b)=>a-b);
   const sizes=report.samples.map(x=>x.jsGzipBytes).filter(Number.isFinite);
-  report.mobile={samples:times.length,networkProfile:{latencyMs:75,downloadBps:2000000,uploadBps:750000,cpuRate:4},coldCache:true,
+  report.mobile={earlyViewSamples:report.samples.filter(x=>x.firstOfferPath==='genuine-early-view').length,samples:times.length,networkProfile:{latencyMs:75,downloadBps:2000000,uploadBps:750000,cpuRate:4},coldCache:true,
     p95FirstOfferMs:times.length===20?times[Math.ceil(times.length*.95)-1]:null,
     maxInitialJsGzipBytes:sizes.length===20?Math.max(...sizes):null,
     failedSamples:report.samples.filter(x=>x.firstOfferMs===null||x.errors.length||x.apiErrors.length).length};

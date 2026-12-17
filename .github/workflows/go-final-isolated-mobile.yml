@@ -1,0 +1,62 @@
+name: Final GO isolated startup verification
+on:
+  push:
+    branches: [qa/go-final-mobile-20261217]
+    paths:
+      - 'automation/qa-compat-performance.mjs'
+      - 'automation/isolated-ui-regression.mjs'
+      - 'automation/isolated-pwa-evidence.mjs'
+      - '.github/workflows/go-final-isolated-mobile.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tc-isolated-final-acceptance
+  cancel-in-progress: false
+env:
+  ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
+  SYNTHETIC_DATA_CONFIRMED: 'yes'
+  CANDIDATE_VERSION: '1797513521700'
+jobs:
+  performance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/qa-compat-performance.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: startup-performance
+          path: qa-replica-evidence.json
+          if-no-files-found: warn
+  functional:
+    needs: performance
+    if: always() && needs.performance.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/isolated-ui-regression.mjs
+      - name: PWA and safe notification contracts
+        if: always()
+        run: node automation/isolated-pwa-evidence.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: functional-evidence
+          path: |
+            isolated-ui-regression.json
+            isolated-pwa-evidence.json
+          if-no-files-found: warn

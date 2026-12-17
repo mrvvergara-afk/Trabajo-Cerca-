@@ -2,13 +2,13 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-17T15:54:28.751415+00:00",
+  "checked_at": "2026-12-17T20:08:25.043140+00:00",
   "feed_complete": true,
-  "feed_rows": 237,
-  "indexed_batches": 47,
+  "feed_rows": 239,
+  "indexed_batches": 48,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 81,
-  "source_confirmed": 60,
+  "distinct_nonquarantined_offers": 82,
+  "source_confirmed": 61,
   "semantic_only": 0,
   "not_found": 14,
   "source_review_required": 0,
@@ -55,7 +55,7 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261217-102547708605c9263b",
+    "batch_id": "motor-d-20261217-a73420c560db1da5fb",
     "historically_quarantined": false,
     "offer_count": 1,
     "source_confirmed": 1,
@@ -480,6 +480,15 @@
     },
     {
       "batch_id": "motor-d-20261217-102547708605c9263b",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261217-a73420c560db1da5fb",
       "historically_quarantined": false,
       "offer_count": 1,
       "source_confirmed": 1,

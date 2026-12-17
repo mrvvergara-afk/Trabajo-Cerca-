@@ -7,12 +7,14 @@ on:
     branches: [main]
     paths:
       - 'automation/go_autonomy_observation.py'
+      - 'automation/go_historical_adjudication.py'
       - 'automation/test_go_autonomy_observation.py'
       - '.github/workflows/go-autonomy-observation.yml'
   pull_request:
     branches: [main]
     paths:
       - 'automation/go_autonomy_observation.py'
+      - 'automation/go_historical_adjudication.py'
       - 'automation/test_go_autonomy_observation.py'
       - '.github/workflows/go-autonomy-observation.yml'
 permissions:

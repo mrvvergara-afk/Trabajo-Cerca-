@@ -62,4 +62,29 @@ class AutonomyTests(unittest.TestCase):
                      {"totalJobOffers":1,"items":[{"id":"a"}],"provisional":True}):
             with self.assertRaises(ValueError):strict_feed(lambda _:page)
 
+class HistoricalAdjudicationTests(unittest.TestCase):
+    def test_exact_nonlocal_and_conflicting_local_body(self):
+        from go_historical_adjudication import outside_evidence
+        item={"id_fuente":"d_62e23c5d9bc15004ccf2","url_original":"https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247"}
+        raw="<h1>Ayudante Obra Civil</h1><p>Ubicación Santiago</p><h3>Descripción oferta de trabajo</h3><p>Ubicación: La Victoria, comuna de La Granja, Santiago. Buscamos ayudante para la construcción y reposición de infraestructura.</p><h3>Beneficios</h3>"
+        self.assertTrue(outside_evidence(item,[],lambda _:raw))
+        self.assertFalse(outside_evidence(item,[],lambda _:raw.replace("Buscamos","Faena en Angol. Buscamos")))
+        self.assertFalse(outside_evidence(item,[],lambda _:None))
+        self.assertFalse(outside_evidence({**item,"id_fuente":"unknown"},[],lambda _:raw))
+        self.assertFalse(outside_evidence(item,[{"url":item["url_original"]}],lambda _:raw))
+
+    def test_territorial_resolution_requires_exact_live_row_and_original(self):
+        from go_historical_adjudication import territory_evidence
+        item={"id_fuente":"d_1a99f7fd5b8b9d116634","url_original":"https://www.chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867","catalog_id":"free-dfa1f8d173984ff01036feb5981907a7062d1c20","expected_work_communes":["Purén"],"catalog_work_communes":["Collipulli"]}
+        row={"id":item["catalog_id"],"url":item["url_original"],"verified":True,"active":True,"workCommunes":["Collipulli"]}
+        raw="<h1>Analista de Vibraciones - Mininco, Planta Plywood</h1><h3>Descripción oferta de trabajo</h3><p>Condiciones del cargo: Contrato indefinido. Ubicación: Mininco, Planta Plywood.</p><h3>Beneficios</h3>"
+        self.assertTrue(territory_evidence(item,[row],lambda _:raw))
+        self.assertFalse(territory_evidence(item,[{**row,"workCommunes":["Purén"]}],lambda _:raw))
+        self.assertFalse(territory_evidence(item,[row],lambda _:None))
+        self.assertFalse(territory_evidence({**item,"catalog_id":"other"},[row],lambda _:raw))
+
+    def test_conflicting_chanaral_never_exempted(self):
+        from go_historical_adjudication import outside_evidence
+        self.assertFalse(outside_evidence({"id_fuente":"d_65e87d47bbed462ca924","url_original":"https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-aif-chanaral-3933712"},[],lambda _:"Angol"))
+
 if __name__=="__main__":unittest.main()

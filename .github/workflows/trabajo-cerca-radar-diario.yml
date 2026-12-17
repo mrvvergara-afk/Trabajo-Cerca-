@@ -63,7 +63,16 @@ jobs:
         env:
           PYTHONPATH: automation/trabajo_cerca
         run: |
-          python automation/trabajo_cerca/radar_diario.py --batch auto --output resultados
+          batch=auto
+          if [ "${{ github.event_name }}" = schedule ]; then
+            case "${{ github.event.schedule }}" in
+              '17 6 * * *') batch=0 ;;
+              '17 12 * * *') batch=1 ;;
+              '17 19 * * *') batch=2 ;;
+              *) echo "RADAR_UNRECOGNIZED_SCHEDULE"; exit 1 ;;
+            esac
+          fi
+          python automation/trabajo_cerca/radar_diario.py --batch "$batch" --output resultados
           
       # The event SHA can lag behind main after another workflow pushes a
       # signed review. Refresh the durable queue before merging fresh evidence.

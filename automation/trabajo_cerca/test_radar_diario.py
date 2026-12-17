@@ -164,5 +164,55 @@ class DailyRadarTests(unittest.TestCase):
                 self.assertFalse(json.loads((Path(tmp)/'resumen.json').read_text())['feed_complete'])
 
 
+
+    def test_feed_restarts_from_zero_after_incomplete_snapshot(self):
+        first=(set(),False,12,'feed_changed_during_paging')
+        second=({'https://chiletrabajos.cl/trabajo/123456'},True,1,None)
+        with patch.object(radar_diario,'_read_feed_once',side_effect=[first,second]) as reader:
+            self.assertEqual(radar_diario.read_feed(),second)
+            self.assertEqual(reader.call_count,2)
+
+    def test_second_incomplete_snapshot_does_not_approve_absence(self):
+        incomplete=(set(),False,12,'feed_incomplete')
+        with patch.object(radar_diario,'_read_feed_once',side_effect=[incomplete,incomplete]) as reader:
+            self.assertEqual(radar_diario.read_feed(),incomplete)
+            self.assertEqual(reader.call_count,2)
+
+    def test_permanent_forbidden_not_retried_as_new_traversal(self):
+        result=(set(),False,0,'feed_http_403')
+        with patch.object(radar_diario,'_read_feed_once',return_value=result) as reader:
+            self.assertEqual(radar_diario.read_feed(),result)
+            self.assertEqual(reader.call_count,1)
+
+    def test_provisional_or_has_more_without_cursor_not_complete(self):
+        class Response:
+            headers=type('Headers',(),{'get_content_type':lambda self:'application/json'})()
+            def __init__(self,p):self.p=p
+            def __enter__(self):return self
+            def __exit__(self,*_):pass
+            def read(self,*_):return json.dumps(self.p).encode('utf8')
+        for payload in (
+            {'items':[], 'totalJobOffers':0,'provisional':True},
+            {'items':[], 'totalJobOffers':0,'hasMore':True},
+            {'items':[]}):
+            with patch.object(radar_diario,'urlopen',return_value=Response(payload)):
+                keys,complete,_,_=radar_diario.read_feed()
+                self.assertFalse(complete)
+                self.assertEqual(keys,set())
+
+    def test_duplicate_id_across_pages_invalidates_entire_traversal(self):
+        class Response:
+            headers=type('Headers',(),{'get_content_type':lambda self:'application/json'})()
+            def __init__(self,p):self.p=p
+            def __enter__(self):return self
+            def __exit__(self,*_):pass
+            def read(self,*_):return json.dumps(self.p).encode('utf8')
+        row={'id':'same','url':'https://example.cl/oferta'}
+        p1={'items':[row],'totalJobOffers':2,'nextCursor':'next'}
+        p2={'items':[row],'totalJobOffers':2}
+        with patch.object(radar_diario,'urlopen',side_effect=[Response(p1),Response(p2)]):
+            self.assertEqual(radar_diario._read_feed_once(),(set(),False,1,'feed_duplicate_id'))
+
+
 if __name__=='__main__':
     unittest.main()

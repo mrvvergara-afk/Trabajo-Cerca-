@@ -25,6 +25,18 @@ def fetch(path):
         "Accept":"application/json","User-Agent":"TrabajoCerca-A-D-ReadOnlyQA/1.0"}),timeout=18) as r:
         return json.load(r)
 
+A_CLOSED_SOURCE = "https://www.chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963"
+
+def assert_historical_closure(url,matches):
+    """A closure receipt must never become a permanent visibility requirement.
+
+    If the exact previously closed identity reappears, request a fresh source
+    verification rather than silently approving it or deleting anything.
+    """
+    if url==A_CLOSED_SOURCE and matches:
+        raise AssertionError("Previously closed Preunic identity reappeared; reverify original before accepting")
+
+
 def main():
     status=fetch("/api/ops/free-public-sources")
     print("A_SOURCE_STATUS",json.dumps({
@@ -72,14 +84,27 @@ def main():
     cursor=None
     items=[]
     visited=set()
+    ids=set()
+    expected_total=None
     for i in range(80):
         params={"fresh":"1"}
         if cursor:params["cursor"]=cursor
         feed=fetch("/api/listings?"+urllib.parse.urlencode(params))
         assert isinstance(feed.get("items"),list),"Public feed unavailable"
-        items.extend(feed["items"])
+        assert not any(feed.get(k) is True for k in ("feedRebuilding","degraded","provisional")),"Public feed provisional or degraded"
+        total=feed.get("totalJobOffers")
+        assert type(total) is int and total>=0,"Public feed total missing"
+        if expected_total is None:expected_total=total
+        assert total==expected_total,"Public feed changed during pagination"
+        for item in feed["items"]:
+            assert isinstance(item,dict) and isinstance(item.get("id"),str) and item["id"],"Public identity missing"
+            assert item["id"] not in ids,"Duplicate public ID during pagination"
+            ids.add(item["id"]);items.append(item)
         nxt=feed.get("nextCursor")
-        if not nxt:break
+        if not nxt:
+            assert feed.get("hasMore") is not True and len(items)>=expected_total,"Public feed incomplete"
+            break
+        assert isinstance(nxt,str) and len(nxt)<=1500,"Invalid public cursor"
         assert nxt not in visited,"Feed cursor loop"
         visited.add(nxt);cursor=nxt
     else:
@@ -102,7 +127,13 @@ def main():
     print("A_KNOWN_VERIFIED",json.dumps({"url":a_url,"public_visible":bool(a_match),
         "match": [{k:row.get(k) for k in ("title","company","source","verified","review","active")} for row in a_match[:2]]},
         ensure_ascii=False))
-    assert a_match,"Motor A verified known Preunic offer but it is not visible"
+    # A historical verified receipt is not an assertion of current vigency.
+    # Original individual page 3925963 explicitly says expired/deactivated
+    # (independent source observation on 2026-12-17). Never force republish.
+    assert_historical_closure(a_url,a_match)
+    print("A_HISTORICAL_CLOSURE",json.dumps({"url":a_url,
+        "observed_on":"2026-12-17","status":"source_expired_or_deactivated",
+        "public_visible":bool(a_match),"required_visible":False}))
     today_local=datetime.now(ZoneInfo("America/Santiago")).date()
     due_or_expired={
         url for url,date in D_SOURCE_EXPIRIES.items()

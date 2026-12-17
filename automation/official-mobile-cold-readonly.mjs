@@ -8,7 +8,7 @@ const APP='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.EXPLICIT_READONLY_SMOKE!=='yes')throw Error('Read-only authorization missing');
-const report={app:APP,observedSnapshotAtStart:'1797504882070',runId:process.env.GITHUB_RUN_ID,executedAt:new Date().toISOString(),samples:[],maxConcurrentContexts:1,network:{latencyMs:75,downloadBps:2000000,uploadBps:750000,cpuRate:4},coldCache:true,serviceWorkers:'blocked',targetMs:1500,errors:[]};
+const report={app:APP,observedSnapshotAtStart:'1797513852723',runId:process.env.GITHUB_RUN_ID,executedAt:new Date().toISOString(),samples:[],maxConcurrentContexts:1,network:{latencyMs:75,downloadBps:2000000,uploadBps:750000,cpuRate:4},coldCache:true,serviceWorkers:'blocked',targetMs:1500,errors:[]};
 const save=()=>writeFileSync('official-mobile-cold-evidence.json',JSON.stringify(report,null,2));
 let browser;
 try{

@@ -6,7 +6,7 @@ import {gzipSync} from 'node:zlib';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797475023518';
+const SNAPSHOT='1797476394714';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -24,13 +24,14 @@ async function request(path,options={}){
   return response;
 }
 async function json(path){const r=await request(path);if(!r.ok)throw Error('HTTP '+r.status+' '+path);return r.json();}
-async function catalogue(path,identities=false){
+async function catalogue(path,identities=false,observations=[]){
   const records=[],cursors=new Set();let cursor=null,total=null;
   for(let n=0;n<12;n++){
     const data=await json(path+(cursor?'&cursor='+encodeURIComponent(cursor):''));
     assert(Array.isArray(data.items)&&data.items.length>0,'Nonempty catalogue page');
     assert(data.degraded!==true&&data.feedRebuilding!==true&&data.totalsProvisional!==true&&data.provisional!==true,'Complete public response');
     if(total===null)total=data.totalItems;assert.equal(data.totalItems,total);
+    observations.push({rows:data.items.length,bytes:Buffer.byteLength(JSON.stringify(data)),cursor:data.nextCursor||null});
     records.push(...data.items);
     cursor=data.nextCursor;
     if(!cursor){assert.equal(records.length,total);assert.equal(records.length,250);return records;}
@@ -43,7 +44,13 @@ try{
   const init=await json('/api/lab/fixture');
   assert(init.synthetic===true&&init.ready===true&&init.count===250,'Fixture not ready');
   report.fixture=init;report.checks.fixtureReady=true;
-  const rows=await catalogue('/api/listings?limit=40&fresh=1');
+  const defaultPages=[],compactPages=[];
+  const rows=await catalogue('/api/listings?limit=40&fresh=1',false,defaultPages);
+  const compact=await catalogue('/api/listings?limit=40&view=compact-v1',false,compactPages);
+  assert.deepEqual(compact,rows,'Compact path must preserve all original records, in order');
+  assert.equal(compactPages[0].rows,12,'Initial compact window');
+  assert(compactPages.length<defaultPages.length,'Grouped window must reduce requests');
+  report.checks.compactWindow={rows:compact.length,recordsUnchanged:true,defaultRequests:defaultPages.length,compactRequests:compactPages.length,firstRows:compactPages[0].rows,defaultFirstBytes:defaultPages[0].bytes,compactFirstBytes:compactPages[0].bytes};
   const ids=new Set(rows.map(x=>x.id));
   assert.equal(ids.size,250);assert(rows.every(x=>x.synthetic===true&&x.verified===true&&x.review===false&&x.id.startsWith('tc-lab-fixture-')&&x.sourcePublishedAt));
   const actual=new Set(rows.flatMap(x=>x.workCommunes||[]));assert(COMMUNES.every(x=>actual.has(x)));
@@ -113,7 +120,7 @@ try{
         report.checks.automaticHomeCatalogue={expected,completed:true,elapsedAfterFirstMs:performance.now()-started,pagination:true};
       }catch(e){report.checks.automaticHomeCatalogue={expected,completed:false,error:String(e)};errors.push('Automatic catalogue: '+e.message);}
     }
-    const timing=await page.evaluate(()=>({navigation:performance.getEntriesByType('navigation').map(x=>x.toJSON()),resources:performance.getEntriesByType('resource').filter(x=>x.name.includes('/assets/')||x.name.includes('/api/listings')).map(x=>({name:x.name,startTime:x.startTime,responseEnd:x.responseEnd,transferSize:x.transferSize,duration:x.duration}))})).catch(()=>null);
+    const timing=await page.evaluate(()=>({marks:performance.getEntriesByType('mark').map(x=>({name:x.name,startTime:x.startTime})),navigation:performance.getEntriesByType('navigation').map(x=>x.toJSON()),resources:performance.getEntriesByType('resource').filter(x=>x.name.includes('/assets/')||x.name.includes('/api/listings')).map(x=>({name:x.name,startTime:x.startTime,responseEnd:x.responseEnd,transferSize:x.transferSize,duration:x.duration}))})).catch(()=>null);
     const js=[...scripts].map(([url,sizes])=>({url,...(sizes||{})}));
     report.samples.push({sample:i+1,firstOfferMs,jsGzipBytes:js.every(x=>Number.isInteger(x.gzipBytes))?js.reduce((n,x)=>n+x.gzipBytes,0):null,js,errors,apiErrors,timing});
     console.log('QA_MOBILE_SAMPLE '+JSON.stringify({sample:i+1,firstOfferMs,jsGzipBytes:report.samples.at(-1).jsGzipBytes,errors:errors.length,apiErrors:apiErrors.length}));

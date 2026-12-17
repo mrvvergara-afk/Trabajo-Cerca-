@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T09:21:19.891740-03:00",
+  "last_run": "2026-12-17T09:58:52.427813-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14345,6 +14345,12 @@
     "89d27cafd39b2a2331d2": {
       "first_seen": "2026-12-17T09:21:19.891740-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ingresos-semanales-y-pagos-quincenales-on-line-3099404.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "39946d7f2adc3a346f2c": {
+      "first_seen": "2026-12-17T09:58:52.427813-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-comercia-concepcion-3099455.html",
       "source": "Inventario D04",
       "commune": null
     }

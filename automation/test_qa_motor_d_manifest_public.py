@@ -57,6 +57,22 @@ class MotorDPublicationReconciliationTests(unittest.TestCase):
         feed.append({"kind":"job_offer","id":"chatgpt_a","url":url})
         self.assertEqual(len(reconcile([rows],feed,True,as_of=date(2026,12,17))["blocking_profile_reference_gaps"]),1)
 
+    def test_municipal_roles_with_independent_keys_are_not_duplicate_offers(self):
+        from motor_d_catalog_probe import MULCHEN_ROLE_DETAIL
+        common={"kind":"job_offer","url":MULCHEN_ROLE_DETAIL,
+                "company":"Empresa agrícola no identificada (OMIL Mulchén)","workCommunes":["Los Ángeles"]}
+        rows=[{**common,"id":"omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
+               "title":"Operarios de Frigorífico · embalaje de arándanos"},
+              {**common,"id":"omil-role-15c851e634a639328c412553aa09bdeda11e2059",
+               "title":"Analistas de Calidad · embalaje de arándanos"}]
+        snap=reconcile([batch("source",[("d_other","Otro cargo",MULCHEN_ROLE_DETAIL)])],rows,True)
+        self.assertEqual(snap["public_source_duplicate_ids"],[])
+        self.assertEqual(snap["public_grouped_role_origins"][0]["count"],2)
+        self.assertEqual(snap["active_status_counts"],{"not_found_in_complete_public_feed":1})
+        snap=reconcile([],rows+[{**rows[0],"id":"forged"}],True)
+        self.assertEqual(len(snap["public_source_duplicate_ids"]),1)
+        self.assertEqual(snap["public_grouped_role_origins"],[])
+
     def test_distinguishes_public_visibility_from_source_job_with_different_internal_id(self):
         seed="https://www.chiletrabajos.cl/trabajo/tecnico-nacimiento-3923358"
         batches=[batch("batch-1",[("d_a","Mecánico",seed)])]

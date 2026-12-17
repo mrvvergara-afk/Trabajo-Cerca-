@@ -37,6 +37,17 @@ class CatalogProbeTests(unittest.TestCase):
         self.assertEqual(reason,"instagram_sin_enlace_individual")
         self.assertIsNone(item)
 
+    def test_shared_municipal_notice_does_not_authorize_consolidated_reimport(self):
+        from motor_d_catalog_probe import municipal_role_identity, MULCHEN_ROLE_DETAIL
+        row={"kind":"job_offer","id":"omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
+             "url":MULCHEN_ROLE_DETAIL,"title":"Operarios de Frigorífico · embalaje de arándanos",
+             "company":"Empresa agrícola no identificada (OMIL Mulchén)","workCommunes":["Los Ángeles"]}
+        self.assertTrue(municipal_role_identity(row))
+        self.assertEqual(check_ready_offers([offer(MULCHEN_ROLE_DETAIL)],[row],True)["d_12345678"],
+                         "source_contains_multiple_roles_review_required")
+        self.assertIsNone(municipal_role_identity({**row,"id":"arbitrary"}))
+        self.assertIsNone(municipal_role_identity({**row,"workCommunes":["Mulchén"]}))
+
     def test_complete_catalog_recognizes_job_id_even_when_slug_changes(self):
         rows=[{"kind":"job_offer","url":"https://www.chiletrabajos.cl/trabajo/3924463",
                "title":"Different display title","company":"Cultiva",

@@ -3,7 +3,9 @@
 A complete public feed can prove an existing URL/ID or exact semantic match.
 It cannot by itself prove that a listing has been published by this run.
 """
+import hashlib
 import json
+import unicodedata
 import re
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
@@ -32,6 +34,37 @@ def source_identity(raw):
         if number:
             return "chiletrabajos:" + number.group(1)
     return clean
+
+
+# Exact contract of deployed municipal-role-worker.ts, not a general bypass
+# for duplicate source URLs. The public projection may omit private metadata.
+MULCHEN_ROLE_DETAIL = "https://www.munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos/"
+MULCHEN_ROLE_ORIGIN = canonical_url(MULCHEN_ROLE_DETAIL)
+MULCHEN_ROLE_SUFFIX = " · embalaje de arándanos"
+
+def municipal_role_identity(row):
+    """Validate deterministic public role identity independently of URL overlap."""
+    if not isinstance(row, dict) or row.get("kind") not in (None,"job_offer"):
+        return None
+    title = row.get("title")
+    if (canonical_url(row.get("url")) != MULCHEN_ROLE_ORIGIN
+            or not isinstance(title,str) or not title.endswith(MULCHEN_ROLE_SUFFIX)
+            or row.get("workCommunes") != ["Los Ángeles"]
+            or row.get("company") != "Empresa agrícola no identificada (OMIL Mulchén)"):
+        return None
+    role = title[:-len(MULCHEN_ROLE_SUFFIX)]
+    if not role.strip():
+        return None
+    digest = hashlib.sha256((MULCHEN_ROLE_DETAIL+"\n"+unicodedata.normalize("NFC",role).lower()).encode("utf-8")).hexdigest()
+    if row.get("id") != "omil-role-"+digest[:40]:
+        return None
+    if row.get("sourceProducer") not in (None,"omil_mulchen_roles_v1"):
+        return None
+    if row.get("municipalRoleKey") not in (None,digest):
+        return None
+    if row.get("municipalRoleVerified") is False:
+        return None
+    return digest
 
 
 def _fetch_page(cursor):
@@ -84,12 +117,18 @@ def check_ready_offers(offers, public_rows, feed_complete):
     if not feed_complete:
         return {str(x.get("id_fuente")): "catalog_unavailable" for x in offers}
     indexed_urls = set()
+    grouped_origins = set()
     jobs = []
     for row in public_rows:
+        if row.get("kind") not in (None,"job_offer") or row.get("active") is False:
+            continue
+        role_key = municipal_role_identity(row)
+        if role_key:
+            grouped_origins.add(MULCHEN_ROLE_ORIGIN)
         for key in URL_FIELDS:
             if isinstance(row.get(key), str):
                 identity = source_identity(row[key])
-                if identity:
+                if identity and not (role_key and identity == MULCHEN_ROLE_ORIGIN):
                     indexed_urls.add(identity)
         if row.get("kind") not in (None, "job_offer"):
             continue
@@ -108,6 +147,10 @@ def check_ready_offers(offers, public_rows, feed_complete):
         identifier = source_identity(offer.get("url_original"))
         if instagram_reference_only(offer.get("url_original")):
             status = "source_reference_requires_offer_evidence"
+        elif identifier in grouped_origins:
+            # A shared municipal notice is not a single offer. No automated
+            # consolidated re-import while individually keyed roles exist.
+            status = "source_contains_multiple_roles_review_required"
         elif identifier and identifier in indexed_urls:
             status = "already_published_source_identity"
         else:

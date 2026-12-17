@@ -12,7 +12,7 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from motor_d_catalog_probe import URL_FIELDS, read_full_feed, source_identity
+from motor_d_catalog_probe import URL_FIELDS, read_full_feed, source_identity, municipal_role_identity, MULCHEN_ROLE_ORIGIN
 from motor_d_express import normalize, instagram_reference_only
 
 READY = Path(__file__).resolve().parent / "motor_d_ready"
@@ -138,6 +138,10 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None, as_of=None):
             public_id_options = (entry["id_fuente"], "chatgpt_" + entry["id_fuente"])
             exact_by_id = [row for id_ in public_id_options for row in public_by_id.get(id_, [])]
             source = public_by_source.get(entry["origin_identity"], []) if entry["origin_identity"] else []
+            # The municipal page is a shared notice: do not attribute a
+            # distinct job to it without exact public ID or semantic evidence.
+            if entry["origin_identity"] == MULCHEN_ROLE_ORIGIN and any(municipal_role_identity(row) for row in source):
+                source = []
             if exact_by_id:
                 matches = exact_by_id
                 how = "visible_by_public_id"
@@ -179,13 +183,20 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None, as_of=None):
             "reason":"profile_is_not_individual_offer_evidence",
         })
     statuses = Counter(x["status"] for x in results)
-    public_source_duplicates = [
-        {"origin_identity":key,
-         "public_ids":sorted({str(row.get("id")) for row in rows if row.get("id")}),
-         "count":len({row.get("id") for row in rows if row.get("id")})}
-        for key,rows in sorted(public_by_source.items())
-        if len({row.get("id") for row in rows if row.get("id")}) > 1
-    ]
+    public_source_duplicates, public_grouped_role_origins = [], []
+    for key,rows in sorted(public_by_source.items()):
+        unique = {row.get("id"):row for row in rows if row.get("id")}
+        if len(unique) <= 1:
+            continue
+        summary = {"origin_identity":key,"public_ids":sorted(unique),"count":len(unique)}
+        roles = [municipal_role_identity(row) for row in unique.values()]
+        if (key == MULCHEN_ROLE_ORIGIN and all(roles)
+                and len(set(roles)) == len(unique)):
+            public_grouped_role_origins.append({**summary,"role_keys":sorted(roles),
+                "evidence":"deterministic_municipal_role_identity",
+                "source_currently_open_reverified_by_this_audit":False})
+        else:
+            public_source_duplicates.append(summary)
     return {
         "schema":"trabajo-cerca.motor-d-manifest-reconciliation.v1",
         "feed_complete":bool(feed_complete), "feed_error":feed_error,
@@ -201,6 +212,7 @@ def reconcile(batches, public_rows, feed_complete, feed_error=None, as_of=None):
         "held_sources_also_in_active_batches":quarantine_repeats,
         "active_status_counts":dict(sorted(statuses.items())),
         "public_source_duplicate_ids":public_source_duplicates,
+        "public_grouped_role_origins":public_grouped_role_origins,
         "active_records":results,
         "quarantined_records":[{**x,"status":"quarantined_not_authorized_for_import"} for x in quarantined],
         "created_publications_by_this_check":0,
@@ -223,7 +235,7 @@ def main(argv=None):
         "quarantined_offer_records","feed_complete","public_feed_rows",
         "active_status_counts","active_source_overlaps",
         "unexpected_active_source_overlaps","public_source_duplicate_ids",
-        "profile_reference_gaps","blocking_profile_reference_gaps")}
+        "profile_reference_gaps","blocking_profile_reference_gaps","public_grouped_role_origins")}
     print("MOTOR_D_MANIFEST_RECONCILIATION "+json.dumps(summary,ensure_ascii=False))
     if not complete:
         print("MOTOR_D_RECONCILIATION_BLOCKED: feed incomplete, no missing claims")

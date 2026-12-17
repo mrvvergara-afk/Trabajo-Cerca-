@@ -21,7 +21,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: trabajo-cerca-radar-main
+  group: trabajo-cerca-radar-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'main' }}
   cancel-in-progress: false
 jobs:
   motor_a_contract:
@@ -43,14 +43,19 @@ jobs:
           python -m py_compile scripts/radar.py scripts/backfill.py scripts/chiletrabajos_direct.py scripts/verify_candidates.py scripts/motor_a_handoff.py scripts/motor_a_coverage.py automation/motor_a_handoff.py
           python -m unittest discover -s scripts -p 'test_motor_a_*.py' -v
   scan:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     permissions:
       contents: write
       actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      # Scheduled runners and manual reruns can start hours after event SHA.
+      # The sole operational writer must begin from the latest durable queue.
       - uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

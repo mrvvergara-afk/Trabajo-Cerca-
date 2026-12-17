@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-17T17:47:26+00:00",
+  "generated_at": "2026-12-17T19:55:05+00:00",
   "complete": true,
-  "totalItemsReported": 238,
-  "jobIdentityCount": 238,
+  "totalItemsReported": 239,
+  "jobIdentityCount": 239,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 112,
+  "visibleIn12CommunesCount": 113,
   "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "5586ebf0bb7bd910afa3b49ebb308788f7879fb52f512ba096c7612061b17655",
+  "fingerprint": "e2d522ee6537b8810ead72ab42c00ce706d49dae7160cd071a104b26bb6b20b7",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -1171,6 +1171,17 @@
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
     },
     {
+      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
       "title": "ENCUESTADOR EN TERRENO TEMUCO",
       "company": "Metaservicios Spa",
@@ -2225,6 +2236,17 @@
       "urlHashSha256": "1c91d8a97130b19d9460c0c3d6564623821dced4458161614105ff252585dab4"
     },
     {
+      "id": "free-cf762047df0d1ce2e8357958e7bf4ea4e646a0f7",
+      "title": "Promotor/a de Retail – Angol – Turnos rotativos",
+      "company": "Importante empresa",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
+      "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
+    },
+    {
       "id": "free-cfb903b68647af4f8f04a7bca7d52efd6ad7cbfe",
       "title": "LIC2615 - Jefe de la Asesoría AIF - Renaico",
       "company": "Ingeniatura",
@@ -2619,17 +2641,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     }
   ]
 }

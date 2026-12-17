@@ -11,11 +11,12 @@ from zoneinfo import ZoneInfo
 from qa_a_d_public import fetch, original_chiletrabajos_status
 from motor_d_catalog_probe import source_identity, municipal_role_identity, MULCHEN_ROLE_ORIGIN
 from qa_motor_d_manifest_public import load_batches
+from go_historical_adjudication import outside_evidence,territory_evidence
 
 ROOT=Path(__file__).resolve().parent
 TOWNS={"Angol","Collipulli","Ercilla","Lumaco","Los Sauces","Purén","Renaico","Traiguén","Victoria","Mulchén","Negrete","Nacimiento"}
 TZ=ZoneInfo("America/Santiago")
-REVISION="autonomy-20261217-v1"
+REVISION="autonomy-20261217-v2"
 WORKFLOWS={"a":"radar.yml","d":"motor-d-territorial-daily.yml","radar":"trabajo-cerca-radar-diario.yml"}
 LIMITS={"a":4,"d":15,"radar":15}
 
@@ -145,8 +146,13 @@ def assess(now,a,bc,ac,heartbeat,report,report_hash,public,rows,runs,batches,run
     # resolved merely because the current feed or a workflow is healthy.
     missing=public.get("unresolved_active_batches") or []
     historical=recheck_historical_missing(missing,now)
-    require(all(x["closure_confirmed"] for x in historical),"HISTORICAL_PUBLICATION_REVIEW_PENDING")
-    require(public.get("territory_mismatches_count")==0,"TERRITORY_RECONCILIATION_PENDING")
+    for item,result in zip(missing,historical):
+        result["outside_scope_confirmed"]=not result["closure_confirmed"] and outside_evidence(item,rows)
+        result["resolved_for_go"]=result["closure_confirmed"] or result["outside_scope_confirmed"]
+    require(all(x["resolved_for_go"] for x in historical),"HISTORICAL_PUBLICATION_REVIEW_PENDING")
+    mismatches=public.get("territory_mismatches") or []
+    territory=[{**x,"original_supports_public_location":territory_evidence(x,rows)} for x in mismatches]
+    require(public.get("territory_mismatches_count")==len(territory) and all(x["original_supports_public_location"] for x in territory),"TERRITORY_RECONCILIATION_PENDING")
     for k in WORKFLOWS:
         require(runs[k]["fresh_success"],"SCHEDULE_"+k.upper()+"_STALE_OR_FAILED")
     if not heartbeat.get("full_usable_coverage"):gaps.append("D_PARTIAL_EXTERNAL_COVERAGE")
@@ -161,8 +167,8 @@ def assess(now,a,bc,ac,heartbeat,report,report_hash,public,rows,runs,batches,run
             "bc_pdf_pending":(bc.get("lastBatch") or {}).get("remainingPdf"),
             "d_sources":report.get("sources_total"),"d_accessible":report.get("sources_accessible"),
             "d_blocked":report.get("sources_blocked"),"d_pending_coverage":inventory.get("unresolved_total"),
-            "historical_pending":sum(not x["closure_confirmed"] for x in historical),"historical_original_recheck":historical,
-            "territory_mismatches":public.get("territory_mismatches_count"),
+            "historical_pending":sum(not x["resolved_for_go"] for x in historical),"historical_original_recheck":historical,
+            "territory_mismatches":sum(not x["original_supports_public_location"] for x in territory),"territory_original_recheck":territory,
             "publication_changes_by_observer":0}
 
 

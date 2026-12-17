@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-17T15:48:17+00:00",
+  "generated_at": "2026-12-17T17:47:26+00:00",
   "complete": true,
-  "totalItemsReported": 237,
-  "jobIdentityCount": 237,
+  "totalItemsReported": 238,
+  "jobIdentityCount": 238,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 111,
+  "visibleIn12CommunesCount": 112,
   "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "6f516a8dc58a9ae4cf886aaa77373785aab33a8426b70e5e0aabb3ff26ae5fd2",
+  "fingerprint": "5586ebf0bb7bd910afa3b49ebb308788f7879fb52f512ba096c7612061b17655",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -632,6 +632,17 @@
       "urlHashSha256": "2e5d13719312865d3636cee6e7715d9c1eddd2bb502452e07e00d7818d430875"
     },
     {
+      "id": "chatgpt_d_2f73bb35d368992016d4",
+      "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "company": "CMPC",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
+      "urlHashSha256": "fbbc211dad26cedb89d93943d6146b660147e59e626f58d56512acc7dc175afe"
+    },
+    {
       "id": "chatgpt_d_31acc134be48b1637d66",
       "title": "Electricista de área - Planta Santa Fe",
       "company": "CMPC",
@@ -685,17 +696,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-en-faena-antofagasta-100-terreno-jornada-5x2-3933560",
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
-    },
-    {
-      "id": "chatgpt_d_47288eca64242952a501",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
@@ -1334,6 +1334,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/mercaderista-part-time-traiguen-3926111",
       "urlHashSha256": "516926d4f7502adfe04a9499494d50df0b7bd97e0afd2d6d56f32df5b64209b9"
+    },
+    {
+      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -2179,6 +2190,17 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
+      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2608,17 +2630,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
       "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
-      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     }
   ]
 }

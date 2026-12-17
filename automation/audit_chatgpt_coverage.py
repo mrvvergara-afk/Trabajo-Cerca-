@@ -11,6 +11,25 @@ STATES = {"checked_found", "checked_empty", "blocked", "failed", "unsupported", 
 READ = {"checked_found", "checked_empty"}
 COMMUNES = {"Angol", "Collipulli", "Ercilla", "Lumaco", "Los Sauces", "Purén", "Renaico", "Traiguén", "Victoria", "Mulchén", "Negrete", "Nacimiento"}
 
+STRICT_CRON = "35 1 * * *"
+CHILE = ZoneInfo("America/Santiago")
+
+def audit_date(now, scheduled_cron=""):
+    """Resolve the Chile date for the nominal strict UTC slot, not runner start.
+    Reject implausibly delayed strict runs rather than certify an ambiguous day.
+    """
+    if now.tzinfo is None or now.utcoffset() is None:
+        raise ValueError("timezone_aware_clock_required")
+    utc = now.astimezone(dt.timezone.utc)
+    if scheduled_cron != STRICT_CRON:
+        return utc.astimezone(CHILE).date()
+    slot = utc.replace(hour=1, minute=35, second=0, microsecond=0)
+    if slot > utc:
+        slot -= dt.timedelta(days=1)
+    if utc - slot >= dt.timedelta(hours=12):
+        raise ValueError("strict_schedule_delay_ambiguous")
+    return slot.astimezone(CHILE).date()
+
 def audit(inventory, coverage):
     sources = inventory.get("sources", [])
     targets = inventory.get("discovery_targets", [])

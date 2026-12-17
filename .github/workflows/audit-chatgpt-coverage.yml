@@ -26,7 +26,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          chile_date="$(TZ=America/Santiago date +%Y%m%d)"
+          audit_date="$(python3 -c 'import datetime as dt, os; from automation.audit_chatgpt_coverage import audit_date; print(audit_date(dt.datetime.now(dt.timezone.utc), os.environ.get("SCHEDULED_CRON", "")).isoformat())')"
+          chile_date="${audit_date//-/}"
+          echo "Audit coverage date (Chile): $audit_date; schedule: $SCHEDULED_CRON"
           latest="automation/chatgpt_coverage/${chile_date}.json"
           if [ ! -f "$latest" ]; then
             echo "::warning::Coverage not yet available for Chile date ${chile_date}; no successful coverage claim"
@@ -36,7 +38,7 @@ jobs:
             fi
             exit 0
           fi
-          python3 automation/audit_chatgpt_coverage.py --coverage "$latest" --output /tmp/chatgpt-coverage-audit.json
+          python3 automation/audit_chatgpt_coverage.py --coverage "$latest" --chile-date "$audit_date" --output /tmp/chatgpt-coverage-audit.json
           python3 - <<'PY'
           import json
           r=json.load(open('/tmp/chatgpt-coverage-audit.json'))
@@ -48,5 +50,5 @@ jobs:
           PY
           if [ "$SCHEDULED_CRON" = '35 1 * * *' ]; then
             echo 'Checking strict end-of-day source and discovery attempt coverage'
-            python3 automation/audit_chatgpt_coverage.py --coverage "$latest" --require-complete-attempts --output /tmp/chatgpt-coverage-audit-strict.json > /dev/null
+            python3 automation/audit_chatgpt_coverage.py --coverage "$latest" --chile-date "$audit_date" --require-complete-attempts --output /tmp/chatgpt-coverage-audit-strict.json > /dev/null
           fi

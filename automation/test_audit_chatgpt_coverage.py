@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Regression tests for the read-only ChatGPT coverage audit."""
+import datetime as dt
 import importlib.util
 import pathlib
 import unittest
@@ -117,6 +118,33 @@ class AuditTests(unittest.TestCase):
             "discovery": [],
         })
         self.assertIn("a", report["invalid_source_records"])
+
+class AuditDateTests(unittest.TestCase):
+    def date_at(self, stamp, cron=module.STRICT_CRON):
+        return module.audit_date(dt.datetime.fromisoformat(stamp), cron).isoformat()
+
+    def test_summer_delayed_past_local_midnight(self):
+        self.assertEqual(self.date_at("2026-12-17T07:42:00+00:00"), "2026-12-16")
+
+    def test_winter_delayed_past_local_midnight(self):
+        self.assertEqual(self.date_at("2026-07-17T08:00:00+00:00"), "2026-07-16")
+
+    def test_nominal_slot(self):
+        self.assertEqual(self.date_at("2026-12-17T01:35:00+00:00"), "2026-12-16")
+
+    def test_year_boundary(self):
+        self.assertEqual(self.date_at("2027-01-01T04:00:00+00:00"), "2026-12-31")
+
+    def test_regular_audit_uses_current_local_day(self):
+        self.assertEqual(self.date_at("2026-12-17T07:42:00+00:00", "35 0,4,8,12,16,20 * * *"), "2026-12-17")
+
+    def test_ambiguous_delay_fails_closed(self):
+        with self.assertRaisesRegex(ValueError, "strict_schedule_delay_ambiguous"):
+            self.date_at("2026-12-17T20:00:00+00:00")
+
+    def test_naive_clock_rejected(self):
+        with self.assertRaisesRegex(ValueError, "timezone_aware_clock_required"):
+            module.audit_date(dt.datetime(2026, 12, 17, 7, 42), module.STRICT_CRON)
 
 if __name__ == "__main__":
     unittest.main()

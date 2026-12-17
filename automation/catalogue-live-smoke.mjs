@@ -6,7 +6,7 @@ const APP='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
 if(process.env.EXPLICIT_READONLY_SMOKE!=='yes')throw Error('Read-only smoke not authorized');
-const report={deployment:'1797503842191',previousDeployment:'1797460347255',baselinePublicRows:235,executedAt:new Date().toISOString(),checks:{},errors:[]};
+const report={deployment:'1797504882070',previousDeployment:'1797503842191',baselinePublicRows:235,executedAt:new Date().toISOString(),checks:{},errors:[]};
 const primary=['Angol','Collipulli','Ercilla','Lumaco','Los Sauces','Purén','Renaico','Traiguén','Victoria','Mulchén','Negrete','Nacimiento'];
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 const local=new Set(primary.map(norm));
@@ -62,6 +62,28 @@ try {
  const next=page.getByRole('button',{name:'Siguiente página',exact:true});assert(await next.isEnabled());await next.click();
  await page.locator('.tcResultsPagination').filter({hasText:/Página 2 de/}).waitFor({state:'visible',timeout:5000});
  report.checks.pagination=true;
+ report.checks.cityLayout=[];
+ const grid=page.locator('.tcStitchCities .tcExploreCities').first();
+ await page.locator('.tcStitchCities').scrollIntoViewIfNeeded();
+ await grid.waitFor({state:'visible',timeout:15000});
+ for(const width of [320,360,390,430,768,1024]){
+   await page.setViewportSize({width,height:844});
+   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+   const layout=await grid.evaluate(el=>Array.from(el.querySelectorAll(':scope > button')).map(button=>{
+     const text=button.querySelector(':scope > span'),arrow=button.querySelector(':scope > svg:last-child'),title=text.querySelector('strong');
+     const b=button.getBoundingClientRect(),t=text.getBoundingClientRect(),a=arrow.getBoundingClientRect();
+     return {name:title.textContent,button:{x:b.x,y:b.y,w:b.width,h:b.height},gap:a.left-t.right,arrowInside:a.left>=b.left&&a.right<=b.right+1&&a.top>=b.top&&a.bottom<=b.bottom+1,textInside:t.left>=b.left&&t.right<=b.right+1,textWidth:t.width,arrowWidth:a.width};
+   }));
+   assert.equal(layout.length,2);
+   assert(layout.every(r=>r.arrowInside&&r.textInside&&r.gap>=-1&&r.textWidth>=70&&r.arrowWidth>0),'Overlapping city card at '+width+' '+JSON.stringify(layout));
+   if(width>=360&&width<=800)assert(Math.abs(layout[0].button.y-layout[1].button.y)<=2,'City cards must share row at '+width);
+   if(width===320)assert(layout[1].button.y>=layout[0].button.y+layout[0].button.h,'Narrow city layout must stack');
+   report.checks.cityLayout.push({width,layout});
+ }
+ await page.setViewportSize({width:390,height:844});
+ await grid.getByRole('button',{name:/Los Ángeles/}).click();
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('button')).some(b=>b.textContent.includes('Volver a mi zona local'))||document.querySelector('.tcExploreCities button[aria-pressed="true"]')?.textContent.includes('Los Ángeles'),{},{timeout:10000});
+ report.checks.cityNavigation=true;
  const manifest=await fetch(HOST+'manifest.webmanifest',{redirect:'error'}).then(r=>r.json());assert.equal(manifest.display,'standalone');assert.equal(manifest.name,'Trabajo Cerca');report.checks.productionManifest=true;
  const auth=await fetch(API+'/api/admin/session',{redirect:'error'});assert([401,403].includes(auth.status));report.checks.unauthenticatedAdminDenied=true;
  assert(report.errors.length===0,'Browser runtime error');

@@ -3,10 +3,11 @@
 import assert from 'node:assert/strict';
 import {writeFileSync} from 'node:fs';
 import {gzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
 import {performance} from 'node:perf_hooks';
 import {chromium} from 'playwright';
 const APP='trabajo-cerca-qa-replica-aislada-oc7adn';
-const SNAPSHOT='1797476394714';
+const SNAPSHOT='1797478878007';
 const LIVE='trabajo-cerca-laboratorio-3ojgro';
 const HOST='https://'+APP+'.v2.appdeploy.ai/';
 const API='https://api-v2.appdeploy.ai/app/'+APP;
@@ -69,7 +70,9 @@ try{
   report.checks.idempotentFixture=true;
   const bundleResponse=await fetch(HOST+'qa-bundle-report.json',{redirect:'error',signal:AbortSignal.timeout(15000)});
   assert(bundleResponse.ok,'Build graph report unavailable');
-  const bundle=await bundleResponse.json();assert(Array.isArray(bundle)&&bundle.length>0);
+  const bundleText=await bundleResponse.text();
+  report.bundleGraphSHA256=createHash('sha256').update(bundleText).digest('hex');
+  const bundle=JSON.parse(bundleText);assert(Array.isArray(bundle)&&bundle.length>0);
   report.bundleGraph=bundle;
   save();
   browser=await chromium.launch({headless:true});

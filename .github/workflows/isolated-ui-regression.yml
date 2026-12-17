@@ -1,4 +1,4 @@
-name: Isolated public UI regression
+name: Trabajo Cerca isolated final acceptance
 on:
   push:
     branches: [fix/isolated-ui-regression-20261216]
@@ -7,14 +7,17 @@ on:
       - '.github/workflows/isolated-ui-regression.yml'
 permissions:
   contents: read
+concurrency:
+  group: tc-isolated-final-acceptance
+  cancel-in-progress: false
+env:
+  ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
+  SYNTHETIC_DATA_CONFIRMED: 'yes'
+  CANDIDATE_VERSION: '1797478878007'
 jobs:
-  ui:
+  mobile-one:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
-    env:
-      ISOLATED_APP_ID: trabajo-cerca-qa-replica-aislada-oc7adn
-      SYNTHETIC_DATA_CONFIRMED: 'yes'
-      CANDIDATE_VERSION: '1797476394714'
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,16 +26,75 @@ jobs:
       - run: |
           npm install --no-save playwright@1.58.2
           npx playwright install --with-deps chromium
-      - name: Measure cold mobile critical path
-        run: node automation/qa-compat-performance.mjs
-      - name: Run read-only functional regression
-        if: always()
-        run: node automation/isolated-ui-regression.mjs
+      - run: node automation/qa-compat-performance.mjs
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: isolated-ui-regression
+          name: mobile-one
+          path: qa-replica-evidence.json
+          if-no-files-found: warn
+  mobile-two:
+    needs: mobile-one
+    if: always() && needs.mobile-one.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/qa-compat-performance.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-two
+          path: qa-replica-evidence.json
+          if-no-files-found: warn
+  functional:
+    needs: mobile-two
+    if: always() && needs.mobile-two.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node automation/isolated-ui-regression.mjs
+      - name: PWA and safe notification contracts
+        if: always()
+        run: node automation/isolated-pwa-evidence.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: functional-evidence
           path: |
             isolated-ui-regression.json
-            qa-replica-evidence.json
+            isolated-pwa-evidence.json
+          if-no-files-found: warn
+  capacity:
+    needs: [mobile-one, mobile-two, functional]
+    # Do not consume capacity-test resources for a failed launch candidate.
+    if: success()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      ISOLATED_LOAD_APPROVED: 'yes'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node automation/isolated-capacity-final.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: capacity-exact-candidate
+          path: isolated-capacity-raw.json
           if-no-files-found: warn

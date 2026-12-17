@@ -270,6 +270,12 @@
       "file": "20261216/motor-d-20261216-be5f638bf745de1bb1.json",
       "count": 1,
       "batch_type": "daily"
+    },
+    {
+      "batch_id": "motor-d-20261217-102547708605c9263b",
+      "file": "20261217/motor-d-20261217-102547708605c9263b.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
@@ -345,6 +351,7 @@
     "d_d45494ef6c6c2102a759",
     "d_d5b4f7c3b41de14eac84",
     "d_d636c934b959b92e682b",
+    "d_d76981ad1c4a915aa16b",
     "d_ddad4ab0c134985d4f9c",
     "d_e0f58afad664f8f2609d",
     "d_e4d91d5391e4926a52c4",
@@ -404,6 +411,7 @@
     "job:[\"lider de procesos y calidad nacimiento\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"lider prevencion de riesgo y sistema integrado de gestion\", \"recompany\", [\"puren\"]]",
     "job:[\"m1 moldajero obra gruesa hospital de nacimiento contrato a trato\", \"constructora aljo\", [\"nacimiento\"]]",
+    "job:[\"mantenedor mecanico de maquinaria forestal y pesada nacimiento\", \"serfonac\", [\"nacimiento\"]]",
     "job:[\"mecanico a automotriz nacimiento\", \"serfonac\", [\"nacimiento\"]]",
     "job:[\"mecanico a de area nacimiento planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"mecanico a o ayudante de mecanico\", \"empresa local difusion omil traiguen\", [\"traiguen\"]]",
@@ -504,6 +512,7 @@
     "source:chiletrabajos:3940244",
     "source:chiletrabajos:3944317",
     "source:chiletrabajos:3950765",
+    "source:chiletrabajos:3951036",
     "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
     "url:https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
@@ -583,6 +592,7 @@
     "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
     "url:https://instagram.com/omil_traiguen",
     "url:https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
+    "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-contador-auditor-nacimiento-3911316",
     "url:https://trabajando.cl/trabajo/6140552-jefe-de-ventas-pt-18hrs-collipulli",
     "url:https://trabajando.cl/trabajo/6140563-visual-merchandising-collipulli"

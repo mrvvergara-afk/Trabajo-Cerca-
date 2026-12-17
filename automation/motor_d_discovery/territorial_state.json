@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T10:22:54.730849-03:00",
+  "last_run": "2026-12-17T11:52:36.572540-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14365,6 +14365,54 @@
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-limpieza-en-corporativo-570000-liquido-lunes-a-viernes-en-turno-dia-y-noche-aramark-3099514.html",
       "source": "Inventario D04",
       "commune": null
+    },
+    "6aece301a9ac456181f2": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedor-lubricantes-y-serviteca-3099643.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2c805e36ff7a5d506f86": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-maritimo-4x4-rot-hualpen-640000-3099641.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "0b34046e21346e0402c5": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asesor-a-de-ventas-en-diseno-de-interiores-temuco-650000-liquidos-comisiones-sin-tope-3099639.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d76981ad1c4a915aa16b": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "source": "SERFONAC · ofertas del empleador",
+      "commune": "Nacimiento"
+    },
+    "d3bfff38a2b41c7bd84f": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "source": "Portal Chiletrabajos · palabra clave · Nacimiento",
+      "commune": "Nacimiento"
+    },
+    "4f42ccd4a2422b4197d3": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Atenci%C3%B3n-de-la-Mujer-y-RN-Escuela-de-Salud-y-Bienestar-Campus-Nacimiento-Duoc-UC-CL-4550103/1338755862/",
+      "source": "Duoc UC · portal oficial Campus Nacimiento",
+      "commune": "Nacimiento"
+    },
+    "5e0179fcfcb8a84aae91": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Herrmientas-Digitales-para-la-comunicacion-electricidad-Campus-Nacimiento-CL-4550103/1338816462/",
+      "source": "Duoc UC · portal oficial Campus Nacimiento",
+      "commune": "Nacimiento"
+    },
+    "e5bb06a6efbc247822df": {
+      "first_seen": "2026-12-17T11:52:36.572540-03:00",
+      "url": "https://empleos.duoc.cl/job/Nacimiento-Docente-Dise%C3%B1o-de-Mallas-Campus-Nacimiento-CL-4550103/1338577662/",
+      "source": "Duoc UC · portal oficial Campus Nacimiento",
+      "commune": "Nacimiento"
     }
   }
 }

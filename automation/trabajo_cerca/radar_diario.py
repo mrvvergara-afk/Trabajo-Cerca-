@@ -45,11 +45,13 @@ def canonical(url: str) -> str:
         return ''
 
 
-def read_feed(max_pages=12):
+def _read_feed_once(max_pages=20):
     """If feed paging fails, refuse to assert a candidate is absent from the catalog."""
     records = []
     cursor = None
     visited = set()
+    ids = set()
+    expected_total = None
     for page_number in range(max_pages):
         params = {'fresh': '1'}
         if cursor:
@@ -65,7 +67,7 @@ def read_feed(max_pages=12):
                     obj = json.loads(response.read(900_000).decode('utf-8'))
                     break
             except HTTPError as error:
-                if error.code not in (429, 502, 503, 504) or trial == 2:
+                if error.code not in (408, 429, 500, 502, 503, 504) or trial == 2:
                     return set(), False, len(records), 'feed_http_' + str(error.code)
             except (URLError, TimeoutError, OSError, ValueError) as error:
                 if trial == 2:
@@ -73,13 +75,26 @@ def read_feed(max_pages=12):
             time.sleep(2)
         if not isinstance(obj, dict) or not isinstance(obj.get('items'), list):
             return set(), False, len(records), 'feed_invalid'
-        if obj.get('feedRebuilding') is True or obj.get('degraded') is True:
+        if any(obj.get(k) is True for k in ('feedRebuilding','degraded','provisional')):
             return set(), False, len(records), 'feed_rebuilding'
-        records += [row for row in obj['items'] if isinstance(row, dict)]
+        total = obj.get('totalJobOffers')
+        if type(total) is int and total>=0:
+            if expected_total is None:
+                expected_total=total
+            elif expected_total!=total:
+                return set(),False,len(records),'feed_changed_during_paging'
+        for row in obj['items']:
+            if not isinstance(row,dict):
+                return set(),False,len(records),'feed_invalid'
+            identity=row.get('id')
+            if isinstance(identity,str) and identity:
+                if identity in ids:
+                    return set(),False,len(records),'feed_duplicate_id'
+                ids.add(identity)
+            records.append(row)
         nxt = obj.get('nextCursor')
         if not nxt:
-            total = obj.get('totalJobOffers')
-            if isinstance(total, int) and len(records) < total:
+            if obj.get('hasMore') is True or expected_total is None or len(records)<expected_total:
                 return set(), False, len(records), 'feed_incomplete'
             keys = set()
             for row in records:
@@ -96,6 +111,22 @@ def read_feed(max_pages=12):
         visited.add(nxt)
         cursor = nxt
     return set(), False, len(records), 'feed_page_limit'
+
+
+# Recover once from a changing public snapshot. Never combine pages across
+# attempts, and never use a stale GitHub mirror to infer a missing offer.
+def read_feed(max_pages=20):
+    transient={"feed_rebuilding","feed_changed_during_paging","feed_duplicate_id",
+               "feed_incomplete","feed_cursor_loop","feed_http_429","feed_http_500",
+               "feed_http_502","feed_http_503","feed_http_504","feed_TimeoutError",
+               "feed_URLError","feed_OSError"}
+    result=_read_feed_once(max_pages)
+    if not result[1] and result[3] in transient:
+        print("RADAR_FEED_RESTART",result[3],flush=True)
+        # A single fresh, independent traversal; retries inside a page are
+        # already bounded. The caller retains all evidence if this fails.
+        result=_read_feed_once(max_pages)
+    return result
 
 
 def batch_for_time(now=None):

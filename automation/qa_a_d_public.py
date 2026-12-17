@@ -25,6 +25,55 @@ def fetch(path):
         "Accept":"application/json","User-Agent":"TrabajoCerca-A-D-ReadOnlyQA/1.0"}),timeout=18) as r:
         return json.load(r)
 
+A_CLOSED_SOURCE = "https://www.chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963"
+
+def assert_historical_closure(url,matches):
+    """A closure receipt must never become a permanent visibility requirement.
+
+    If the exact previously closed identity reappears, request a fresh source
+    verification rather than silently approving it or deleting anything.
+    """
+    if url==A_CLOSED_SOURCE and matches:
+        raise AssertionError("Previously closed Preunic identity reappeared; reverify original before accepting")
+
+
+
+def original_chiletrabajos_status(url, today, reader=None):
+    """Recheck a known original before treating an absent historical row as a regression."""
+    import re
+    import html
+    parsed=urllib.parse.urlsplit(url)
+    if parsed.scheme!="https" or parsed.netloc!="www.chiletrabajos.cl" or not re.fullmatch(r"/trabajo/[a-z0-9-]+-\d{5,12}",parsed.path):
+        return "unverified"
+    try:
+        if reader is None:
+            request=urllib.request.Request(url,headers={"User-Agent":"TrabajoCerca-A-D-ReadOnlyQA/1.0","Accept":"text/html"})
+            with urllib.request.urlopen(request,timeout=12) as response:
+                if response.status!=200 or urllib.parse.urlsplit(response.geturl()).netloc!=parsed.netloc:
+                    return "unverified"
+                final=urllib.parse.urlsplit(response.geturl()).path
+                identity=parsed.path.rsplit("-",1)[-1]
+                if not (final.rstrip("/")==parsed.path or final.rstrip("/")=="/trabajo/"+identity):
+                    return "unverified"
+                raw=response.read(1_000_000).decode("utf-8","replace")
+        else:
+            raw=reader(url)
+        text=re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",raw)))
+        if re.search(r"este anuncio ha expirado o ha sido desactivado por el empleador",text,re.I):
+            return "closed"
+        expiry=re.search(r"\bExpira\s+(20\d{2}-\d{2}-\d{2})\b",text,re.I)
+        if expiry:
+            try:
+                if datetime.fromisoformat(expiry.group(1)).date()<today:return "expired"
+            except ValueError:
+                return "unverified"
+            if re.search(r"\bPostular\b",text,re.I) and re.search(r"\bBuscado\b",text,re.I):
+                return "open"
+        return "unverified"
+    except (OSError, ValueError, TypeError):
+        return "unverified"
+
+
 def main():
     status=fetch("/api/ops/free-public-sources")
     print("A_SOURCE_STATUS",json.dumps({
@@ -72,14 +121,27 @@ def main():
     cursor=None
     items=[]
     visited=set()
+    ids=set()
+    expected_total=None
     for i in range(80):
         params={"fresh":"1"}
         if cursor:params["cursor"]=cursor
         feed=fetch("/api/listings?"+urllib.parse.urlencode(params))
         assert isinstance(feed.get("items"),list),"Public feed unavailable"
-        items.extend(feed["items"])
+        assert not any(feed.get(k) is True for k in ("feedRebuilding","degraded","provisional")),"Public feed provisional or degraded"
+        total=feed.get("totalJobOffers")
+        assert type(total) is int and total>=0,"Public feed total missing"
+        if expected_total is None:expected_total=total
+        assert total==expected_total,"Public feed changed during pagination"
+        for item in feed["items"]:
+            assert isinstance(item,dict) and isinstance(item.get("id"),str) and item["id"],"Public identity missing"
+            assert item["id"] not in ids,"Duplicate public ID during pagination"
+            ids.add(item["id"]);items.append(item)
         nxt=feed.get("nextCursor")
-        if not nxt:break
+        if not nxt:
+            assert feed.get("hasMore") is not True and len(items)>=expected_total,"Public feed incomplete"
+            break
+        assert isinstance(nxt,str) and len(nxt)<=1500,"Invalid public cursor"
         assert nxt not in visited,"Feed cursor loop"
         visited.add(nxt);cursor=nxt
     else:
@@ -102,7 +164,13 @@ def main():
     print("A_KNOWN_VERIFIED",json.dumps({"url":a_url,"public_visible":bool(a_match),
         "match": [{k:row.get(k) for k in ("title","company","source","verified","review","active")} for row in a_match[:2]]},
         ensure_ascii=False))
-    assert a_match,"Motor A verified known Preunic offer but it is not visible"
+    # A historical verified receipt is not an assertion of current vigency.
+    # Original individual page 3925963 explicitly says expired/deactivated
+    # (independent source observation on 2026-12-17). Never force republish.
+    assert_historical_closure(a_url,a_match)
+    print("A_HISTORICAL_CLOSURE",json.dumps({"url":a_url,
+        "observed_on":"2026-12-17","status":"source_expired_or_deactivated",
+        "public_visible":bool(a_match),"required_visible":False}))
     today_local=datetime.now(ZoneInfo("America/Santiago")).date()
     due_or_expired={
         url for url,date in D_SOURCE_EXPIRIES.items()
@@ -110,6 +178,11 @@ def main():
     }
     required=KNOWN_D-due_or_expired
     missing=sorted(required-urls)
+    # The absent historical identity is only exempted with explicit closure
+    # from a new original page read; a blocked or unknown source stays red.
+    missing_original_status={url:original_chiletrabajos_status(url,today_local) for url in missing}
+    print("D_MISSING_ORIGINAL_RECHECK",json.dumps(missing_original_status,ensure_ascii=False))
+    missing=[url for url in missing if missing_original_status[url] not in ("closed","expired")]
     print("PUBLIC_FEED",json.dumps({"items":len(items),
         "known_D_found":len(KNOWN_D & urls),
         "missing_still_expected_D":missing,

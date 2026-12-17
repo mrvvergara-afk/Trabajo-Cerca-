@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 import sys
 from time import sleep
+from zoneinfo import ZoneInfo
 
 from motor_d_catalog_probe import check_ready_offers, read_full_feed, find_territory_mismatches
 
@@ -48,7 +49,7 @@ def reconcile(index, history, rows, load_offers, checked_at=None):
     if not isinstance(history, dict) or not isinstance(history.get("items", []), list):
         raise ValueError("invalid_history")
     stamp = checked_at or datetime.now(timezone.utc).isoformat()
-    observed_date = datetime.fromisoformat(stamp.replace("Z","+00:00")).date()
+    observed_date = datetime.fromisoformat(stamp.replace("Z","+00:00")).astimezone(ZoneInfo("America/Santiago")).date()
     def expired(item):
         value=item.get("fecha_cierre")
         if not isinstance(value,str):
@@ -90,7 +91,7 @@ def reconcile(index, history, rows, load_offers, checked_at=None):
     mismatches=find_territory_mismatches(candidate_list,rows)
     expired_missing={
         item["id_fuente"] for item in candidate_list
-        if expired(item) and statuses.get(item["id_fuente"])=="not_found_in_complete_feed"
+        if expired(item) and statuses.get(item["id_fuente"]) in ("not_found_in_complete_feed", "source_reference_requires_offer_evidence")
     }
     for item in candidate_list:
         status = statuses.get(item["id_fuente"], "catalog_status_unavailable")
@@ -120,6 +121,9 @@ def reconcile(index, history, rows, load_offers, checked_at=None):
             else:
                 record["catalog_status"] = "not_found_in_complete_feed"
                 legacy_pending.append(record)
+    pending_catalog_review = history.get("pending_catalog_review", [])
+    if not isinstance(pending_catalog_review, list):
+        raise ValueError("invalid_pending_catalog_review")
     counters = Counter(statuses.values())
     unresolved = [
         {"id_fuente": x["id_fuente"], "url_original": x["url_original"],
@@ -135,7 +139,8 @@ def reconcile(index, history, rows, load_offers, checked_at=None):
         "distinct_nonquarantined_offers": len(candidate_list),
         "source_confirmed": counters["already_published_source_identity"],
         "semantic_only": counters["already_published_semantic"],
-        "not_found": counters["not_found_in_complete_feed"]-len(expired_missing),
+        "not_found": counters["not_found_in_complete_feed"]-sum(statuses.get(i)=="not_found_in_complete_feed" for i in expired_missing),
+        "source_review_required": sum(v in ("source_reference_requires_offer_evidence","source_contains_multiple_roles_review_required") and k not in expired_missing for k,v in statuses.items()),
         "expired_not_expected":len(expired_missing),
         "territory_mismatches_count":len(mismatches),
         "territory_mismatches":mismatches,
@@ -152,7 +157,8 @@ def reconcile(index, history, rows, load_offers, checked_at=None):
         "checked_at": stamp, "feed_complete": True,
         "feed_rows": len(rows),
         "state": "needs_receipt_review" if legacy_pending else (
-            "needs_territory_repair" if mismatches else "clear"),
+            "needs_territory_repair" if mismatches else ("needs_source_review" if pending_catalog_review else "clear")),
+        "pending_catalog_review": pending_catalog_review,
         "territory_mismatches_count":len(mismatches),
         "historical_missing_from_catalog": len(legacy_pending),
         "released_from_quarantine": history.get("released_from_quarantine", 0),

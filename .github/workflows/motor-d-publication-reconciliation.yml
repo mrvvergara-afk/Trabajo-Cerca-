@@ -57,7 +57,11 @@ jobs:
 
   confirm_live_publication:
     needs: contract_and_live_probe
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    concurrency:
+      # Both operational writers use the same repository-wide lock.
+      group: trabajo-cerca-motor-d-territorial
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -65,6 +69,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:

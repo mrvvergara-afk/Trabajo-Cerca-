@@ -127,6 +127,33 @@ class PublicReconciliationTests(unittest.TestCase):
         self.assertEqual(confirmation["not_found"],0)
         self.assertEqual(updated["state"],"needs_territory_repair")
 
+    def test_operational_writers_share_lock_and_refresh_checkout(self):
+        root=Path(__file__).resolve().parents[1]/".github"/"workflows"
+        producer=(root/"motor-d-territorial-daily.yml").read_text().split("  territorial_scan:",1)[1]
+        reconciler=(root/"motor-d-publication-reconciliation.yml").read_text().split("  confirm_live_publication:",1)[1]
+        for job in (producer,reconciler):
+            self.assertIn("group: trabajo-cerca-motor-d-territorial",job)
+            self.assertIn("cancel-in-progress: false",job)
+            self.assertLess(job.index("group: trabajo-cerca-motor-d-territorial"),job.index("actions/checkout"))
+            self.assertIn("git rebase --abort",job)
+        self.assertIn("ref: main",reconciler)
+        self.assertIn("github.ref == 'refs/heads/main'",reconciler)
+        self.assertIn("github.ref == 'refs/heads/main' && 'main' || github.sha",producer)
+
+    def test_pending_source_review_survives_reconciliation(self):
+        pending=[{"id_fuente":"d_pending","reason":"source_contains_multiple_roles_review_required"}]
+        c,u=self.compute([feed(self.first),feed(self.second)],history={"items":[],"pending_catalog_review":pending})
+        self.assertEqual(u["pending_catalog_review"],pending)
+        self.assertEqual(u["state"],"needs_source_review")
+
+    def test_expired_instagram_profile_is_not_expected_visible(self):
+        old={**self.first,"url_original":"https://www.instagram.com/omil_traiguen/","fecha_cierre":"2026-11-11"}
+        self.batches[NEW]=[old]
+        c,u=self.compute([],history={"items":[]})
+        self.assertEqual(c["expired_not_expected"],1)
+        self.assertEqual(c["not_found"],0)
+        self.assertEqual(c["unresolved_active_batches"],[])
+
     def test_expired_batch_missing_not_counted_as_active_import_failure(self):
         old={**self.first,"fecha_cierre":"2026-11-11"}
         self.batches[NEW]=[old]

@@ -14,3 +14,6 @@ Dictamen: GO de réplica para el perfil ensayado; NO-GO público integral mientr
 
 Evidencias: https://github.com/mrvvergara-afk/Trabajo-Cerca-/actions/runs/50026818287 ; https://github.com/mrvvergara-afk/Trabajo-Cerca-/actions/runs/50047464639 ; https://github.com/mrvvergara-afk/Trabajo-Cerca-/actions/runs/50003017592 .
 Cierre: validar pruebas del paquete y registrar resultados en #74. No desplegar ni fusionar cambios de UI o bases productivas por este PR.
+
+## Segunda intervención: identidad y RC1 histórica
+Dos cargos de OMIL Traiguén (mecánico y vendedor) del lote 20261203 comparten perfil, no oferta individual; plazo registrado 03/12, no visibles en el espejo 17/12. No modificar lotes ni inventar URL. El auditor conserva las brechas de evidencia, bloquea referencias no vencidas o IDs visibles y no declara duplicación por perfil. El productor regular no admite perfil Instagram como ficha individual. RC1 histórica: seis blobs exactos recuperados de a1f3e2b44f48764237ed84fc7f2f23f5c0ff1114, archivados sin repinear ni restaurar staging; no autoriza despliegue. Controles de staging actuales conservados. Referencia OMIL agregada al anexo.

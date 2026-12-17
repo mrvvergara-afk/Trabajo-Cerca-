@@ -21,6 +21,22 @@ class CatalogProbeTests(unittest.TestCase):
             source_identity("https://www.chiletrabajos.cl/trabajo/3924463"))
         self.assertIsNone(source_identity("http://127.0.0.1/offer"))
 
+    def test_instagram_profile_is_not_job_identity(self):
+        profile="https://www.instagram.com/omil_traiguen/?utm_source=example"
+        self.assertIsNone(source_identity(profile))
+        self.assertEqual(source_identity("https://www.instagram.com/p/Example123/"),
+                         "https://instagram.com/p/Example123")
+        self.assertEqual(check_ready_offers([offer(profile)], [{"kind":"job_offer","url":profile}],True)["d_12345678"],
+                         "source_reference_requires_offer_evidence")
+
+    def test_profile_cannot_enter_express_even_with_false_individual_page_marker(self):
+        from motor_d_express import classify
+        state,reason,item=classify({"url":"https://instagram.com/omil_traiguen",
+            "http":200,"evidence":"individual_page_with_job_terms"})
+        self.assertEqual(state,"TERCERA_PASADA")
+        self.assertEqual(reason,"instagram_sin_enlace_individual")
+        self.assertIsNone(item)
+
     def test_complete_catalog_recognizes_job_id_even_when_slug_changes(self):
         rows=[{"kind":"job_offer","url":"https://www.chiletrabajos.cl/trabajo/3924463",
                "title":"Different display title","company":"Cultiva",

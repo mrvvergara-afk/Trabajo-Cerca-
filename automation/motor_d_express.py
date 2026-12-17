@@ -38,6 +38,19 @@ def canonical_url(raw):
     except (ValueError,TypeError):
         return None
 
+def instagram_reference_only(raw):
+    """A social profile/landing URL is not an individual job identity."""
+    clean = canonical_url(raw)
+    if not clean:
+        return False
+    parsed = urlsplit(clean)
+    if parsed.hostname != "instagram.com":
+        return False
+    return not bool(re.fullmatch(
+        r"/(?:(?:p|reel|tv)/[A-Za-z0-9_-]+|stories/[A-Za-z0-9_.]+/[0-9]+)",
+        parsed.path.rstrip("/")))
+
+
 def normalize(value):
     raw = unicodedata.normalize("NFD", str(value or "").casefold())
     raw = "".join(ch for ch in raw if unicodedata.category(ch) != "Mn")
@@ -71,6 +84,9 @@ def classify(item, today=None):
         return "DESCARTADO","url_no_segura",None
     if item.get("evidence") != "individual_page_with_job_terms" or item.get("http") != 200:
         return "TERCERA_PASADA","no_hay_ficha_individual_legible",None
+
+    if instagram_reference_only(url):
+        return "TERCERA_PASADA","instagram_sin_enlace_individual",None
 
     if item.get("deadline"):
         try:

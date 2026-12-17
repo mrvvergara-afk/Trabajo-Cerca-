@@ -8,7 +8,7 @@ import re
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-from motor_d_express import canonical_url, normalize
+from motor_d_express import canonical_url, normalize, instagram_reference_only
 
 FEED = "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings"
 URL_FIELDS = ("url", "sourceUrl", "originalPosterUrl", "applyUrl", "applicationUrl")
@@ -17,7 +17,7 @@ URL_FIELDS = ("url", "sourceUrl", "originalPosterUrl", "applyUrl", "applicationU
 def source_identity(raw):
     """Unify Chiletrabajos URL slugs and /trabajo/<id> aliases."""
     clean = canonical_url(raw)
-    if not clean:
+    if not clean or instagram_reference_only(clean):
         return None
     parsed = urlsplit(clean)
     host = (parsed.hostname or "").removeprefix("www.")
@@ -106,7 +106,9 @@ def check_ready_offers(offers, public_rows, feed_complete):
     for offer in offers:
         key = str(offer.get("id_fuente"))
         identifier = source_identity(offer.get("url_original"))
-        if identifier and identifier in indexed_urls:
+        if instagram_reference_only(offer.get("url_original")):
+            status = "source_reference_requires_offer_evidence"
+        elif identifier and identifier in indexed_urls:
             status = "already_published_source_identity"
         else:
             sites = {normalize(x) for x in offer.get("comunas", [])}

@@ -27,6 +27,22 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
+      "title": "Data Engineer Senior",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19700?c=cmpc",
+      "title": "Líder Control EPS Perú y México",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19746?c=cmpc",
       "title": "MAESTRO ELÉCTRICO DE MANTENCION - Los Ángeles, Planta Niuform",
       "workplaces": [],
@@ -199,23 +215,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19517?c=cmpc",
       "title": "Práctica: Actualización de estándares y manual de operación Planta de agua - Laja",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19509?c=cmpc",
-      "title": "Práctica: Actualización de estándares y procedimientos de procesos logísticos - Quilicura",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19507?c=cmpc",
-      "title": "Supervisor/a Mantenimiento de Servicios Externos - Puente Alto",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

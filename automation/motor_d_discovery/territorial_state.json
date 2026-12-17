@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-16T22:46:47.651919-03:00",
+  "last_run": "2026-12-17T03:12:01.036748-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14323,6 +14323,12 @@
       "url": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
       "source": "Motor A · ficha original a verificar",
       "commune": "Collipulli"
+    },
+    "96364ed502d65dceacac": {
+      "first_seen": "2026-12-17T03:12:01.036748-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/especialista-en-tratamiento-de-aguas-servicio-sanitario-coigue-negrete-3099374.html",
+      "source": "Inventario D04",
+      "commune": null
     }
   }
 }

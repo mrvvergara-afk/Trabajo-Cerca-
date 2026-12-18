@@ -217,6 +217,222 @@
       "reason": "URL no accesible mediante consulta web",
       "url": "https://temuco.omil.cl/",
       "evidence_url": "https://temuco.omil.cl/"
+    },
+    {
+      "source_id": "linkedin-Angol",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Collipulli",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot explícita; no eludida",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli"
+    },
+    {
+      "source_id": "indeed-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.trabajando.cl/trabajo-empleo/ercilla",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/ercilla"
+    },
+    {
+      "source_id": "chiletrabajos-Renaico",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico"
+    },
+    {
+      "source_id": "opcionempleo-Mininco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.opcionempleo.cl/empleo-en-mininco.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-mininco.html"
+    },
+    {
+      "source_id": "laborum-Nacimiento",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html"
+    },
+    {
+      "source_id": "linkedin-Negrete",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL directa inaccesible; índice alternativo mezcla Los Ángeles y Angol",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://cl.linkedin.com/jobs/empleos-en-negrete"
+    },
+    {
+      "source_id": "computrabajo-Mulchén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot explícita; no eludida",
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-mulchen",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-biobio-en-mulchen"
+    },
+    {
+      "source_id": "indeed-Los Sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL directa inaccesible; índice alternativo contiene empleos de Angol, no confirma Los Sauces",
+      "url": "https://cl.indeed.com/jobs?q=&l=Los%20Sauces&fromage=45",
+      "evidence_url": "https://cl.indeed.com/l-los-sauces%2C-araucan%C3%ADa-empleos.html"
+    },
+    {
+      "source_id": "trabajando-Los Sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.trabajando.cl/trabajo-empleo/los-sauces",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/los-sauces"
+    },
+    {
+      "source_id": "chiletrabajos-Purén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Pur%C3%A9n",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Pur%C3%A9n"
+    },
+    {
+      "source_id": "opcionempleo-Traiguén",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.opcionempleo.cl/empleo-en-traiguen.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-traiguen.html"
+    },
+    {
+      "source_id": "laborum-Lumaco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.laborum.cl/empleos-busqueda-lumaco.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-lumaco.html"
+    },
+    {
+      "source_id": "linkedin-Victoria",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-secondary-Los Ángeles",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot explícita; no eludida",
+      "url": "https://cl.computrabajo.com/empleos-en-biobio-en-los-angeles",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-biobio-en-los-angeles"
+    },
+    {
+      "source_id": "indeed-secondary-Temuco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://cl.indeed.com/jobs?q=&l=Temuco&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Temuco&fromage=45"
+    },
+    {
+      "source_id": "trabajando-secondary-Temuco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante herramienta web",
+      "url": "https://www.trabajando.cl/trabajo-empleo/temuco",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/temuco"
+    },
+    {
+      "source_id": "omil-los-sauces",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Solo indicador de carga",
+      "url": "https://www.munilossauces.cl/noticias",
+      "evidence_url": "https://www.munilossauces.cl/noticias"
+    },
+    {
+      "source_id": "omil-collipulli",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "checked_empty",
+      "reason": "Índice de concursos legible; convocatorias recientes cerradas, última 07/09/2026",
+      "url": "https://municipalidadcollipulli.cl/concursos-publicos/",
+      "evidence_url": "https://municipalidadcollipulli.cl/concursos-publicos/"
+    },
+    {
+      "source_id": "radio-nativa",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Portada de noticias legible, no índice laboral",
+      "url": "https://www.radionativa.cl/",
+      "evidence_url": "https://www.radionativa.cl/"
+    },
+    {
+      "source_id": "radio-viaducto",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Portada de noticias legible, no índice laboral",
+      "url": "https://radioviaducto.cl/",
+      "evidence_url": "https://radioviaducto.cl/"
+    },
+    {
+      "source_id": "registry-portal-empleo-biobio",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Sin líneas extraíbles",
+      "url": "https://portalempleobiobio.cl/",
+      "evidence_url": "https://portalempleobiobio.cl/"
+    },
+    {
+      "source_id": "registry-omil-chillan-ofertas",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "checked_empty",
+      "reason": "Índice municipal legible declara ausencia de ofertas; fuera del territorio objetivo",
+      "url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
+      "evidence_url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php"
     }
   ],
   "discovery": [
@@ -259,6 +475,46 @@
       "status": "failed",
       "reason": "Búsqueda indexada ejecutada, sin evidencia territorial atribuible al objetivo en resultados devueltos",
       "evidence_url": "https://www.google.com/search?q=Millaray%20Radio%20%C2%B7%20Pur%C3%A9n%20%2F%20Los%20Sauces%20ofertas%20laborales%20diciembre%202026"
+    },
+    {
+      "source_id": "los-angeles-bridge",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "checked_found",
+      "reason": "BNE indexada: dos pistas en Mulchén ya conocidas, códigos 2026-175524 y 2026-175520",
+      "evidence_url": "https://www.bne.gob.cl/buscar-empleo"
+    },
+    {
+      "source_id": "aggregators",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "checked_found",
+      "reason": "Indeed lista encuestador EXTERNA Traiguén; fecha individual no verificada",
+      "evidence_url": "https://cl.indeed.com/l-traigu%C3%A9n%2C-araucan%C3%ADa-empleos.html?l=traigu%C3%A9n%2C+araucan%C3%ADa"
+    },
+    {
+      "source_id": "linkedin",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "checked_found",
+      "reason": "Índice Negrete contiene cargos en Angol; no confirma empleo en Negrete ni novedad",
+      "evidence_url": "https://cl.linkedin.com/jobs/empleos-en-negrete"
+    },
+    {
+      "source_id": "radio-ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Búsqueda recupera presentación emisora, no índice laboral",
+      "evidence_url": "https://www.radiodelsur.cl/"
+    },
+    {
+      "source_id": "alfarero-nacimiento",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "unsupported",
+      "reason": "Búsqueda recupera directorio emisora, no índice laboral",
+      "evidence_url": "https://emisoraenvivo.com/cl/el-alfarero-nacimiento-biobio"
     }
   ],
   "publication_confirmed": 0,
@@ -276,6 +532,36 @@
       "comuna": "Angol",
       "url": "https://cl.indeed.com/jobs?l=Angol%2C+Araucan%C3%ADa",
       "reason": "Ficha individual y fecha original pendientes"
+    },
+    {
+      "commune": "Nacimiento",
+      "title": "Auxiliar",
+      "company": "Sodexo Chile SA",
+      "evidence_url": "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-biobio-nacimiento/",
+      "reason": "Índice consultado 18/12 indica hace 3 horas; fecha original y ficha pendientes",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Traiguén",
+      "title": "Encuestador en terreno / rutero",
+      "company": "EXTERNA",
+      "evidence_url": "https://cl.indeed.com/l-traigu%C3%A9n%2C-araucan%C3%ADa-empleos.html?l=traigu%C3%A9n%2C+araucan%C3%ADa",
+      "reason": "Fecha original y ficha pendientes",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Mulchén",
+      "title": "Personal embalaje arándanos y operarios cosecha (100 cupos)",
+      "company": "No verificada",
+      "evidence_url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+      "reason": "Portal municipal indica postulación abierta; verificar empresa, fecha y fichas",
+      "scan_wave": 2,
+      "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "pending_review"
     }
   ]
 }

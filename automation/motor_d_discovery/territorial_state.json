@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-18T06:49:03.336805-03:00",
+  "last_run": "2026-12-18T12:44:25.759720-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14748,6 +14748,42 @@
       "first_seen": "2026-12-18T06:49:03.336805-03:00",
       "url": "https://www.bne.gob.cl/ofertas/1609776",
       "source": "EmpleoVivo · referencias BNE Angol",
+      "commune": null
+    },
+    "e791652a97fd4012eb34": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/consultora-de-belleza-full-time-pucon-pucon-3100820.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "504d13ee09eefabc66cf": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/consultora-de-belleza-full-time-cabrero-cabrero-3100818.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9b1f6f3db4d4b93feabb": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/temuco-ventas-part-time-de-fibra-optica-en-terreno-3100808.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "67525bb1959c3062d3cf": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/ventas-telecomunicaciones-en-jornada-parcial-21-horas-temuco-3100806.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "561f2e6d22b2dac1b48d": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.radionativa.cl/tras-ser-atacado-a-disparos-muere-tio-de-mecanico-asesinado-en-tirua/",
+      "source": "Inventario P06",
+      "commune": null
+    },
+    "f18f2379c031d742d4d0": {
+      "first_seen": "2026-12-18T12:44:25.759720-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tecnico-de-soporte-ti-en-terreno-santa-fe-3100848.html",
+      "source": "Mipleo · Nacimiento",
       "commune": null
     }
   }

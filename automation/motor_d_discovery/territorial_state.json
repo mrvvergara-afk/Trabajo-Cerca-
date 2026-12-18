@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T19:54:11.657467-03:00",
+  "last_run": "2026-12-17T21:32:07.686054-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14688,6 +14688,24 @@
       "first_seen": "2026-12-17T19:54:11.657467-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reponedores-nocturnos-para-supermercado-en-mulchen-ingreso-inmediato-3100277.html",
       "source": "Mipleo · Mulchén",
+      "commune": null
+    },
+    "5cef8edfbf41875ee0d0": {
+      "first_seen": "2026-12-17T21:32:07.686054-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/mercaderista-rutero-part-time-20-hrs-temuco-3100311.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "1950419aece049bcdbbc": {
+      "first_seen": "2026-12-17T21:32:07.686054-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/mercaderista-rutero-part-time-30hrs-concepcion-3100310.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e4284a3c0780bf9d7612": {
+      "first_seen": "2026-12-17T21:32:07.686054-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/mercaderista-rutero-part-time-10-hrs-los-ngeles-3100309.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

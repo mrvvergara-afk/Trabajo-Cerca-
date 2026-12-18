@@ -649,6 +649,222 @@
       "reason": "Portada municipal legible, no índice laboral",
       "url": "https://municipalidadcollipulli.cl/",
       "evidence_url": "https://municipalidadcollipulli.cl/"
+    },
+    {
+      "source_id": "opcionempleo-Angol",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.opcionempleo.cl/empleo-en-angol.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-angol.html"
+    },
+    {
+      "source_id": "laborum-Collipulli",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.laborum.cl/empleos-busqueda-collipulli.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-collipulli.html"
+    },
+    {
+      "source_id": "linkedin-Ercilla",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Renaico",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot JavaScript",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-renaico"
+    },
+    {
+      "source_id": "indeed-Mininco",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Mininco&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Mininco",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.trabajando.cl/trabajo-empleo/mininco",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/mininco"
+    },
+    {
+      "source_id": "chiletrabajos-Nacimiento",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Nacimiento",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Nacimiento"
+    },
+    {
+      "source_id": "opcionempleo-Negrete",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.opcionempleo.cl/empleo-en-negrete.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-negrete.html"
+    },
+    {
+      "source_id": "laborum-Mulchén",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.laborum.cl/empleos-busqueda-mulchen.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-mulchen.html"
+    },
+    {
+      "source_id": "linkedin-Los Sauces",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Purén",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot JavaScript",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-puren",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-puren"
+    },
+    {
+      "source_id": "indeed-Traiguén",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://cl.indeed.com/jobs?q=&l=Traigu%C3%A9n&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Traigu%C3%A9n&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Traiguén",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.trabajando.cl/trabajo-empleo/traiguen",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/traiguen"
+    },
+    {
+      "source_id": "chiletrabajos-Lumaco",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Lumaco",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Lumaco"
+    },
+    {
+      "source_id": "opcionempleo-Victoria",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.opcionempleo.cl/empleo-en-victoria.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-victoria.html"
+    },
+    {
+      "source_id": "laborum-secondary-Los Ángeles",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.laborum.cl/empleos-busqueda-los-angeles.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-los-angeles.html"
+    },
+    {
+      "source_id": "linkedin-secondary-Temuco",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Temuco%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Temuco%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "hospital-angol-concursos",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "checked_found",
+      "reason": "Índice territorial legible; concursos internos de octubre, no se acredita vigencia pública",
+      "url": "https://hospitalangol.cl/concursos/",
+      "evidence_url": "https://hospitalangol.cl/concursos/"
+    },
+    {
+      "source_id": "omil-renaico",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "checked_found",
+      "reason": "Índice territorial legible; convocatorias de noviembre y julio, vigencia no acreditada",
+      "url": "https://municipalidadrenaico.cl/concursos-publicos/",
+      "evidence_url": "https://municipalidadrenaico.cl/concursos-publicos/"
+    },
+    {
+      "source_id": "omil-puren-2026",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "unsupported",
+      "reason": "Índice mensual legible, diciembre sin contenido ni declaración de ausencia",
+      "url": "https://munipuren.cl/llamados-a-concurso-2026/",
+      "evidence_url": "https://munipuren.cl/llamados-a-concurso-2026/"
+    },
+    {
+      "source_id": "cmpc-empleo-trabajando",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "unsupported",
+      "reason": "Portal sin fichas extraíbles",
+      "url": "https://cmpc.trabajando.cl/",
+      "evidence_url": "https://cmpc.trabajando.cl/"
+    },
+    {
+      "source_id": "ssan-indice",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/",
+      "evidence_url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/"
+    },
+    {
+      "source_id": "registry-omil-los-angeles-ofertas",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "unsupported",
+      "reason": "Remite a BNE con ClaveÚnica, sin índice territorial extraíble",
+      "url": "https://sites.google.com/losangeles.cl/omil-losangeles/ofertas-laborales",
+      "evidence_url": "https://sites.google.com/losangeles.cl/omil-losangeles/ofertas-laborales"
+    },
+    {
+      "source_id": "registry-radio-surena-collipulli",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Apertura web no accesible; causa HTTP no confirmada",
+      "url": "https://www.radiodelsur.cl/",
+      "evidence_url": "https://www.radiodelsur.cl/"
     }
   ],
   "discovery": [
@@ -770,6 +986,46 @@
       "status": "unsupported",
       "reason": "Directorio radio, no índice laboral",
       "evidence_url": "https://emisora.cl/dinastia/"
+    },
+    {
+      "source_id": "concepcion-bridge",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "checked_found",
+      "reason": "Ficha Serfonac con Nacimiento en título y Concepción en ubicación; requiere conciliación territorial",
+      "evidence_url": "https://www.chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036"
+    },
+    {
+      "source_id": "trabajando",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Búsqueda indexada específica sin ficha territorial utilizable",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/mininco"
+    },
+    {
+      "source_id": "radio-mininco",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Búsqueda pública sin evidencia laboral pertinente",
+      "evidence_url": null
+    },
+    {
+      "source_id": "radio-victoria",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "failed",
+      "reason": "Búsqueda pública sin evidencia laboral pertinente",
+      "evidence_url": null
+    },
+    {
+      "source_id": "community",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
+      "status": "unsupported",
+      "reason": "Búsqueda pública OMIL recuperó directorios y noticias, sin ficha nueva territorial; WhatsApp privado no consultado",
+      "evidence_url": "https://www.omil.cl/"
     }
   ],
   "publication_confirmed": 0,
@@ -846,6 +1102,16 @@
       "reason": "Agregador indica cierre 20/12 y código 20104627; ficha ATS y conciliación pendientes",
       "scan_wave": 3,
       "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Nacimiento",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada",
+      "company": "Serfonac",
+      "evidence_url": "https://www.chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "reason": "Fecha original 17/12/2026, expira 02/03/2027; título Nacimiento pero ubicación Concepción; conciliación y validadores pendientes",
+      "scan_wave": 4,
+      "checked_at": "2026-12-18T21:02:04.839Z",
       "status": "pending_review"
     }
   ]

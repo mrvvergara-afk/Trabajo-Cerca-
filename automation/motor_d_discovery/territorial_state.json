@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T23:29:20.537498-03:00",
+  "last_run": "2026-12-18T06:49:03.336805-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14706,6 +14706,48 @@
       "first_seen": "2026-12-17T21:32:07.686054-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/mercaderista-rutero-part-time-10-hrs-los-ngeles-3100309.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "09361f84147211f960c1": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliares-de-casino-6x1-arauco-3100418.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6ba80ada93c63a5ea215": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tens-upc-cuarto-turno-concepcion-3100412.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "471d065a348ae65b9a32": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tecnico-en-enfermeria-en-dialisis-para-concepcion-3100409.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "59bfda4cc522ff342154": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutiva-o-secretaria-centro-medico-en-concepcion-3100408.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "812f4a496f2b6671d228": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.kitempleo.cl/empleo/119854229/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "196a186c437b896c7134": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1609877",
+      "source": "EmpleoVivo · referencias BNE Nacimiento",
+      "commune": null
+    },
+    "6f8c5c1921bf0fb8c67c": {
+      "first_seen": "2026-12-18T06:49:03.336805-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1609776",
+      "source": "EmpleoVivo · referencias BNE Angol",
       "commune": null
     }
   }

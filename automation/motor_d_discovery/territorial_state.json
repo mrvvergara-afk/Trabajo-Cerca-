@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-18T12:44:25.759720-03:00",
+  "last_run": "2026-12-18T13:22:25.400496-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14784,6 +14784,12 @@
       "first_seen": "2026-12-18T12:44:25.759720-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tecnico-de-soporte-ti-en-terreno-santa-fe-3100848.html",
       "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "365e1e422c3171883332": {
+      "first_seen": "2026-12-18T13:22:25.400496-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/maestro-de-cocina-3100871.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

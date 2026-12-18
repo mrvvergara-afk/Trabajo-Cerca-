@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-17T23:30:00+00:00",
+  "generated_at": "2026-12-18T00:33:12+00:00",
   "complete": true,
   "totalItemsReported": 239,
   "jobIdentityCount": 239,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 113,
   "outside12CommuneScopeCount": 126,
   "pagesChecked": 13,
-  "fingerprint": "87d851fe2d84af3f29be273c267f0c945ff1c4e2983d9e0746bbccc3afcf27e2",
+  "fingerprint": "fd7634a772add5d2d9ebdab7fac91549fb823bd3d4aa42519ee4b24031b528f8",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -784,17 +784,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19129?c=cmpc",
       "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
-    },
-    {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -1673,6 +1662,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160436-ayudante-alarife-victoria",
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
+    },
+    {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",

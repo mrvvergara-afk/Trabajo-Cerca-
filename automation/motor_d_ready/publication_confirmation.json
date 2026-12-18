@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-18T02:48:56.001846+00:00",
+  "checked_at": "2026-12-18T08:55:03.954735+00:00",
   "feed_complete": true,
-  "feed_rows": 238,
+  "feed_rows": 236,
   "indexed_batches": 48,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 82,
-  "source_confirmed": 61,
+  "source_confirmed": 60,
   "semantic_only": 0,
-  "not_found": 14,
+  "not_found": 15,
   "source_review_required": 0,
   "expired_not_expected": 7,
   "territory_mismatches_count": 3,
@@ -95,9 +95,9 @@
       "batch_id": "motor-d-20261106-384c775569886e2a51",
       "historically_quarantined": false,
       "offer_count": 2,
-      "source_confirmed": 2,
+      "source_confirmed": 1,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -514,6 +514,12 @@
       "id_fuente": "d_a6c5ab75b47d129e5ebb",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-nacimiento-3926105",
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_2e5d13719312865d3636",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/mecanico-a-soldador-a-de-maquinaria-nacimiento-3923358",
+      "batch_id": "motor-d-20261106-384c775569886e2a51",
       "status": "not_found_in_complete_feed"
     },
     {

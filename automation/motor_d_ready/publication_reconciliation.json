@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scan_date": "2026-12-17",
-  "checked_at": "2026-12-18T02:48:56.001846+00:00",
+  "checked_at": "2026-12-18T08:55:03.954735+00:00",
   "feed_complete": true,
-  "feed_rows": 238,
+  "feed_rows": 236,
   "state": "needs_territory_repair",
   "pending_catalog_review": [],
   "territory_mismatches_count": 3,

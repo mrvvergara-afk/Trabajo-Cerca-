@@ -433,6 +433,222 @@
       "reason": "Índice municipal legible declara ausencia de ofertas; fuera del territorio objetivo",
       "url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php",
       "evidence_url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/ofertas-laborales.php"
+    },
+    {
+      "source_id": "laborum-Angol",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.laborum.cl/empleos-busqueda-angol.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-angol.html"
+    },
+    {
+      "source_id": "linkedin-Collipulli",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Ercilla",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot, sin elusión",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla"
+    },
+    {
+      "source_id": "indeed-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.trabajando.cl/trabajo-empleo/renaico",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/renaico"
+    },
+    {
+      "source_id": "chiletrabajos-Mininco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco"
+    },
+    {
+      "source_id": "opcionempleo-Nacimiento",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.opcionempleo.cl/empleo-en-nacimiento.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-nacimiento.html"
+    },
+    {
+      "source_id": "laborum-Negrete",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.laborum.cl/empleos-busqueda-negrete.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-negrete.html"
+    },
+    {
+      "source_id": "linkedin-Mulchén",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Los Sauces",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot, sin elusión",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-los-sauces",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-los-sauces"
+    },
+    {
+      "source_id": "indeed-Purén",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://cl.indeed.com/jobs?q=&l=Pur%C3%A9n&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Pur%C3%A9n&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Purén",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.trabajando.cl/trabajo-empleo/puren",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/puren"
+    },
+    {
+      "source_id": "chiletrabajos-Traiguén",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Traigu%C3%A9n",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Traigu%C3%A9n"
+    },
+    {
+      "source_id": "opcionempleo-Lumaco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.opcionempleo.cl/empleo-en-lumaco.html",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-lumaco.html"
+    },
+    {
+      "source_id": "laborum-Victoria",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.laborum.cl/empleos-busqueda-victoria.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-victoria.html"
+    },
+    {
+      "source_id": "linkedin-secondary-Los Ángeles",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20%C3%81ngeles%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20%C3%81ngeles%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-secondary-Temuco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot, sin elusión",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-temuco",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-temuco"
+    },
+    {
+      "source_id": "omil-angol",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://noticias.angol.cl/index.php/noticias",
+      "evidence_url": "https://noticias.angol.cl/index.php/noticias"
+    },
+    {
+      "source_id": "omil-traiguen",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://mtraiguen.cl/direccion-de-fomento-productivo/",
+      "evidence_url": "https://mtraiguen.cl/direccion-de-fomento-productivo/"
+    },
+    {
+      "source_id": "omil-victoria-news",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "unsupported",
+      "reason": "Categoría OMIL legible, no se acredita índice de vacantes",
+      "url": "https://victoriachile.cl/category/omil/",
+      "evidence_url": "https://victoriachile.cl/category/omil/"
+    },
+    {
+      "source_id": "cmpc-empleo-csod",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "unsupported",
+      "reason": "ATS sin líneas legibles",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
+      "evidence_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc"
+    },
+    {
+      "source_id": "las-noticias-malleco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://lasnoticiasdemalleco.cl/",
+      "evidence_url": "https://lasnoticiasdemalleco.cl/"
+    },
+    {
+      "source_id": "registry-cvtrabajos-los-angeles",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante consulta web",
+      "url": "https://cvtrabajos.github.io/trabajo-en-los-angeles/",
+      "evidence_url": "https://cvtrabajos.github.io/trabajo-en-los-angeles/"
+    },
+    {
+      "source_id": "registry-collipulli-web",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "unsupported",
+      "reason": "Portada municipal legible, no índice laboral",
+      "url": "https://municipalidadcollipulli.cl/",
+      "evidence_url": "https://municipalidadcollipulli.cl/"
     }
   ],
   "discovery": [
@@ -515,6 +731,45 @@
       "status": "unsupported",
       "reason": "Búsqueda recupera directorio emisora, no índice laboral",
       "evidence_url": "https://emisoraenvivo.com/cl/el-alfarero-nacimiento-biobio"
+    },
+    {
+      "source_id": "temuco-bridge",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "checked_found",
+      "reason": "Búsqueda indexada regional recuperó ficha Sodexo Mininco; pendiente vigencia y conciliación",
+      "evidence_url": "https://cl.indeed.com/viewjob?jk=3f5df7f812125206"
+    },
+    {
+      "source_id": "laborum",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "Búsqueda indexada Laborum sin evidencia territorial utilizable",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-angol.html"
+    },
+    {
+      "source_id": "mi-mininco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "failed",
+      "reason": "Búsqueda Mi Mininco sin evidencia laboral atribuible"
+    },
+    {
+      "source_id": "renaico-fm",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "unsupported",
+      "reason": "Directorio radio, no índice laboral",
+      "evidence_url": "https://emisora.cl/renaico-fm/"
+    },
+    {
+      "source_id": "dinastia-mulchen",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "unsupported",
+      "reason": "Directorio radio, no índice laboral",
+      "evidence_url": "https://emisora.cl/dinastia/"
     }
   ],
   "publication_confirmed": 0,
@@ -561,6 +816,36 @@
       "reason": "Portal municipal indica postulación abierta; verificar empresa, fecha y fichas",
       "scan_wave": 2,
       "checked_at": "2026-12-18T15:04:40.338+00:00",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Collipulli",
+      "title": "Asesor(a) en prevención de riesgos / Mininco",
+      "company": "Sodexo Chile",
+      "evidence_url": "https://cl.indeed.com/viewjob?jk=3f5df7f812125206",
+      "reason": "Ficha indexada con lugar efectivo Mininco y botón postular; rastreo de ficha de hace tres semanas, fecha original y vigencia actual no certificadas",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Traiguén",
+      "title": "Cosechero Frutales (250 vacantes)",
+      "company": "ALTO TRAIGUEN SA",
+      "evidence_url": "https://cl.indeed.com/l-traigu%C3%A9n%2C-araucan%C3%ADa-empleos.html",
+      "reason": "Índice reproduce BNE código 2026-125384, fechas 19/10–31/12; ficha original y vigencia pendientes",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
+      "status": "pending_review"
+    },
+    {
+      "commune": "Renaico",
+      "title": "Soporte Administrativo Almacén – Externo",
+      "company": "ACCIONA",
+      "evidence_url": "https://cl.jooble.org/trabajo-reponedor-de-ruta/Nacimiento",
+      "reason": "Agregador indica cierre 20/12 y código 20104627; ficha ATS y conciliación pendientes",
+      "scan_wave": 3,
+      "checked_at": "2026-12-18T18:02:10.690Z",
       "status": "pending_review"
     }
   ]

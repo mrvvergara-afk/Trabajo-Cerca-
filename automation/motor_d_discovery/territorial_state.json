@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-18T18:08:14.081144-03:00",
+  "last_run": "2026-12-18T18:14:08.035432-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14820,6 +14820,12 @@
       "first_seen": "2026-12-18T18:08:14.081144-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/analista-de-retail-digital-concepcion-3101166.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "caf36330385812d4d534": {
+      "first_seen": "2026-12-18T18:14:08.035432-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
+      "source": "Motor A · ficha original a verificar",
       "commune": null
     }
   }

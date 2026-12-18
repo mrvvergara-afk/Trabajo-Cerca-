@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-18T18:08:14.081144-03:00",
+  "source_scan_date": "2026-12-18T18:14:08.035432-03:00",
   "registered_total": 212,
   "total_pending": 91,
   "group_counts": {
@@ -15,7 +15,7 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 28,
+      "pending": 29,
       "high_priority": 7
     },
     "Collipulli": {
@@ -23,11 +23,11 @@
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 15,
+      "pending": 17,
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 15,
+      "pending": 16,
       "high_priority": 5
     },
     "Los Sauces": {
@@ -35,31 +35,31 @@
       "high_priority": 5
     },
     "Purén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Renaico": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Victoria": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 6
     },
     "Mulchén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 7
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 20,
+      "pending": 21,
       "high_priority": 8
     }
   },
@@ -369,6 +369,20 @@
       "recovered": false
     },
     {
+      "id": "361f692c40d13907f684",
+      "name": "Portal LinkedIn · Ercilla",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Ercilla"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "4330eac222635c780d2a",
       "name": "CMPC empleo",
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
@@ -385,34 +399,6 @@
         "Victoria",
         "Mulchén",
         "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "5bc54af1a733786aeb73",
-      "name": "Portal LinkedIn · Los Sauces",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Los Sauces"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "790f1e381e46e12ce81f",
-      "name": "Portal LinkedIn · Collipulli",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Collipulli"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -492,6 +478,31 @@
       "id": "c05b2d111aa2c3f8c36f",
       "name": "Inventario D03",
       "url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "communes": [
+        "Angol",
+        "Collipulli",
+        "Ercilla",
+        "Lumaco",
+        "Los Sauces",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Mulchén",
+        "Negrete",
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "e1ac49d0990a460d16fc",
+      "name": "Inventario D01",
+      "url": "https://sence.gob.cl/personas/omil",
       "communes": [
         "Angol",
         "Collipulli",

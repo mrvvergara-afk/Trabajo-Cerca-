@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-18T00:33:12+00:00",
+  "generated_at": "2026-12-18T02:40:56+00:00",
   "complete": true,
-  "totalItemsReported": 239,
-  "jobIdentityCount": 239,
+  "totalItemsReported": 238,
+  "jobIdentityCount": 238,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 113,
-  "outside12CommuneScopeCount": 126,
+  "outside12CommuneScopeCount": 125,
   "pagesChecked": 13,
-  "fingerprint": "fd7634a772add5d2d9ebdab7fac91549fb823bd3d4aa42519ee4b24031b528f8",
+  "fingerprint": "baf927091851fca8572f18a09e465e8fdf42ae37045fa3a0450de14a4c0ad9f8",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -254,17 +254,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-optica-karun-temuco-3655890",
       "urlHashSha256": "9edf33b25c83addd0f40f6417db62d9c326b947f03be58455eea8923e6d8eb2f"
-    },
-    {
-      "id": "7b8347d4-99eb-4768-8be3-2ddcd1ce8c7e",
-      "title": "VENDEDOR MESÓN REPUESTOS AUTOMOTRICES",
-      "company": "ZUÑIGA REPUESTOS",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-meson-repuestos-automotrices-3350680",
-      "urlHashSha256": "3c190da94f42cd18386703cc133641216e06b55600d40d024b8157da2237358a"
     },
     {
       "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
@@ -610,17 +599,6 @@
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
     },
     {
-      "id": "chatgpt_d_286a02fa884ea7ea2859",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "chatgpt_d_2e5d13719312865d3636",
       "title": "Mecánico/a Soldador/a de Maquinaria – Nacimiento",
       "company": "Serfonac",
@@ -718,17 +696,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_57c752c04a80f7d8fb75",
@@ -2058,6 +2025,17 @@
       "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
     },
     {
+      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
       "title": "Vendedor en terreno",
       "company": "Pitch Marketing Ltda",
@@ -2300,6 +2278,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
+    },
+    {
+      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",

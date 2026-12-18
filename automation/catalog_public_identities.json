@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-18T21:09:30+00:00",
+  "generated_at": "2026-12-18T23:51:14+00:00",
   "complete": true,
   "totalItemsReported": 239,
   "jobIdentityCount": 237,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 113,
   "outside12CommuneScopeCount": 124,
   "pagesChecked": 13,
-  "fingerprint": "ef2f6f630a766c04a3e8c81de0e9dd9c15c55df86ef2eef010be8f10646d0784",
+  "fingerprint": "19d07b3180b40c7d5bc80aada3a2806fb386732d0fe083d9a17b11077bd9fb48",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -421,17 +421,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/3915323",
       "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
-    },
-    {
-      "id": "chatgpt_3923364",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "chatgpt_3923758",
@@ -1257,6 +1246,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
+    },
+    {
+      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-327ec5a62ab6a602a4a86044a63a08e9b92b15ae",

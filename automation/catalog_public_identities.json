@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T14:58:51+00:00",
+  "generated_at": "2026-12-19T15:47:29+00:00",
   "complete": true,
   "totalItemsReported": 238,
   "jobIdentityCount": 236,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 112,
   "outside12CommuneScopeCount": 124,
   "pagesChecked": 13,
-  "fingerprint": "3411d1eb4ad8d749f5c9ecaa4e641acbecf2c4d055f635fe4671ae36039c27da",
+  "fingerprint": "05463025f8b081d7bb19c73c4f5b67dedfa8cec848481447b13ef5e65feeef35",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -685,17 +685,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -2276,6 +2265,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
+    },
+    {
+      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-18T18:14:08.035432-03:00",
+  "last_run": "2026-12-18T21:27:21.280034-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14826,6 +14826,18 @@
       "first_seen": "2026-12-18T18:14:08.035432-03:00",
       "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
       "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "bd73b92a3fc6d8208f08": {
+      "first_seen": "2026-12-18T21:27:21.280034-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-a-de-admision-educacion-continua-3101374.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "3e29d9c6b3404ce42687": {
+      "first_seen": "2026-12-18T21:27:21.280034-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/chofer-repartidor-de-encomiendas-licencia-a4-temporada-antofagasta-3101359.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T09:01:45+00:00",
+  "generated_at": "2026-12-19T10:36:54+00:00",
   "complete": true,
-  "totalItemsReported": 239,
-  "jobIdentityCount": 237,
+  "totalItemsReported": 238,
+  "jobIdentityCount": 236,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 113,
-  "outside12CommuneScopeCount": 124,
+  "outside12CommuneScopeCount": 123,
   "pagesChecked": 13,
-  "fingerprint": "f3535a3e0e9002594069737f5ee564c83c970592f9b496c709c59a7b254b18d0",
+  "fingerprint": "f5edfb8057c9b63773e051efb945dec99a532287fe2907894169bd136e8d4d45",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -1475,17 +1475,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedora-part-time-easton-temuco-3929739",
       "urlHashSha256": "84b799edebdb0290d6402c3f620b09c7ad8e7eb16194a3d73d3c654ed18e7b3f"
-    },
-    {
-      "id": "free-537992c8372d0b477f72c67255af3c7bea9f1700",
-      "title": "Ejecutivo Atención Público Sucursal Temuco",
-      "company": "Isapre Banmedica",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-atencion-publico-sucursal-temuco-3928272",
-      "urlHashSha256": "a076cf5993fd714ea4f39f417025ea4bd4b458315911d23c4571811994b4da9e"
     },
     {
       "id": "free-589441136ce7e47f314798250dbee5583189fbff",

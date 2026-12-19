@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T00:01:57+00:00",
+  "generated_at": "2026-12-19T00:28:18+00:00",
   "complete": true,
-  "totalItemsReported": 239,
-  "jobIdentityCount": 237,
+  "totalItemsReported": 240,
+  "jobIdentityCount": 238,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 113,
+  "visibleIn12CommunesCount": 114,
   "outside12CommuneScopeCount": 124,
   "pagesChecked": 13,
-  "fingerprint": "19d07b3180b40c7d5bc80aada3a2806fb386732d0fe083d9a17b11077bd9fb48",
+  "fingerprint": "88e189ddc9cf8005d983c3d0db87a3f276b7dda7d70cb15820d7c18152b99f4c",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -2267,6 +2267,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
+    },
+    {
+      "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",
+      "title": "Promotora 15 hrs - Collipulli",
+      "company": "INTIME",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
+      "urlHashSha256": "fee25eada7e282c19cac1923084b488e04b2b64b81491bd5dca426da1b106e90"
     },
     {
       "id": "free-d7f6ee114c2cc3abaa27c06dc78f258bcab386a6",

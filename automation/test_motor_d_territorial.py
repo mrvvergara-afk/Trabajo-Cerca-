@@ -1109,6 +1109,15 @@ class TerritorialReviewIndexesTests(unittest.TestCase):
         self.assertEqual(engine.review_index_links(p,self.B,"Angol"),
                          [("https://www.bne.gob.cl/ofertas/1593010","Administrador")])
 
+    def test_bne_current_domain_and_duplicate_alias(self):
+        p=self.page('<h1>Empleos en Angol</h1>'
+                    '<a href="https://www.bne.cl/ofertas/1609776">Promotor</a>'
+                    '<a href="https://bne.gob.cl/ofertas/1609776">Misma oferta</a>'
+                    '<a href="https://www.bne.cl.example.org/ofertas/1609777">Falsa</a>'
+                    '<a href="https://www.bne.cl/ofertas/1609778?token=x">Token</a>')
+        self.assertEqual(engine.review_index_links(p,self.B,"Angol"),
+                         [("https://www.bne.cl/ofertas/1609776","Promotor")])
+
     def test_original_bne_shell_not_approved(self):
         from unittest.mock import patch
         from motor_d_express import classify

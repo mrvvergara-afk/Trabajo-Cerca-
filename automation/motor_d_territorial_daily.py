@@ -480,7 +480,7 @@ def review_index_links(soup, url, town):
             valid=target.netloc=="www.mipleo.cl"
             match=re.fullmatch(r"/ofertas-de-trabajo/oferta-de-trabajo-en-(?:araucania|biobio)/[^/]+-(\d{5,12})\.html",target.path)
         elif family=="bne":
-            valid=target.netloc in ("www.bne.gob.cl","bne.gob.cl")
+            valid=target.netloc in ("www.bne.gob.cl","bne.gob.cl","www.bne.cl","bne.cl")
             match=re.fullmatch(r"/ofertas/(\d{5,12})/?",target.path)
         else:
             valid=target.netloc=="www.kitempleo.cl"

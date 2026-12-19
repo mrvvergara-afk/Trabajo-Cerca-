@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-18T21:40:45.454845-03:00",
+  "last_run": "2026-12-19T03:26:16.194491-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14838,6 +14838,24 @@
       "first_seen": "2026-12-18T21:27:21.280034-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/chofer-repartidor-de-encomiendas-licencia-a4-temporada-antofagasta-3101359.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "d975a5c60f337e3924e9": {
+      "first_seen": "2026-12-19T03:26:16.194491-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/promotor-de-perfumeria-rabe-campana-navidad-ripley-los-ngeles-3101413.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e5a4c124c7f0035d3382": {
+      "first_seen": "2026-12-19T03:26:16.194491-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/promotor-de-perfumeria-rabe-campana-navidad-falabella-pucon-3101409.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "d59743e3805c05a0dbe6": {
+      "first_seen": "2026-12-19T03:26:16.194491-03:00",
+      "url": "https://www.kitempleo.cl/empleo/120014562/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

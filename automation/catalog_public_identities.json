@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T12:02:14+00:00",
+  "generated_at": "2026-12-19T14:58:51+00:00",
   "complete": true,
   "totalItemsReported": 238,
   "jobIdentityCount": 236,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 113,
-  "outside12CommuneScopeCount": 123,
+  "visibleIn12CommunesCount": 112,
+  "outside12CommuneScopeCount": 124,
   "pagesChecked": 13,
-  "fingerprint": "e624a36c9e3ed7e2bc44fcd8b7877e5215de532fdac2b2b04f49f981d95e9157",
+  "fingerprint": "3411d1eb4ad8d749f5c9ecaa4e641acbecf2c4d055f635fe4671ae36039c27da",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -599,17 +599,6 @@
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
     },
     {
-      "id": "chatgpt_d_286a02fa884ea7ea2859",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "chatgpt_d_2f73bb35d368992016d4",
       "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
       "company": "CMPC",
@@ -773,17 +762,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19129?c=cmpc",
       "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
-    },
-    {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -1642,6 +1620,17 @@
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
     },
     {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
+    },
+    {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
       "title": "Representante de Ventas",
       "company": "Empresa Confidencial",
@@ -2025,6 +2014,17 @@
       "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
     },
     {
+      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
       "title": "Vendedor en terreno",
       "company": "Pitch Marketing Ltda",
@@ -2261,10 +2261,8 @@
       "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",
       "title": "Promotora 15 hrs - Collipulli",
       "company": "INTIME",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
+      "workCommunes": [],
+      "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
       "urlHashSha256": "fee25eada7e282c19cac1923084b488e04b2b64b81491bd5dca426da1b106e90"
     },

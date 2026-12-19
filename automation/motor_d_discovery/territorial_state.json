@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-19T10:22:53.604699-03:00",
+  "last_run": "2026-12-19T11:58:00.237948-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14862,6 +14862,12 @@
       "first_seen": "2026-12-19T10:22:53.604699-03:00",
       "url": "https://www.kitempleo.cl/empleo/120069859/panolero-a-sede-angol-con-posibilidad-de-contrato-indefinido",
       "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "b17f2262020a1b68841f": {
+      "first_seen": "2026-12-19T11:58:00.237948-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/analista-de-gestion-operacional-concepcion-3101442.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

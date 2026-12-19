@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T15:47:29+00:00",
+  "generated_at": "2026-12-19T19:43:04+00:00",
   "complete": true,
-  "totalItemsReported": 238,
-  "jobIdentityCount": 236,
+  "totalItemsReported": 236,
+  "jobIdentityCount": 234,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 112,
-  "outside12CommuneScopeCount": 124,
+  "outside12CommuneScopeCount": 122,
   "pagesChecked": 13,
-  "fingerprint": "05463025f8b081d7bb19c73c4f5b67dedfa8cec848481447b13ef5e65feeef35",
+  "fingerprint": "ca7fca6e41364756cf44c57db08ecc5404b3f18b455e8ed2e5bc272b028c14ed",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -111,17 +111,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",
       "urlHashSha256": "f8c638c4c0a09a8a987984799d0cb13765b79df21d7664f45ed294e39657501f"
-    },
-    {
-      "id": "13f73a9d-65e3-45bc-8158-ba9097ff91ff",
-      "title": "Técnico en Telecomunicaciones Temuco",
-      "company": "emetel",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-temuco-3882863",
-      "urlHashSha256": "f42031d6137b988055c7e25182c90664847a7233961d429ffaa054cb5f8e4155"
     },
     {
       "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
@@ -665,6 +654,17 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -982,17 +982,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/encargado-a-de-sala-nacimiento-formato-superbodega-acuenta-walmart-chile-s.a.-1118349826.html",
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
-    },
-    {
-      "id": "f33b614f-626c-4c26-8d83-d9d982d21979",
-      "title": "AYUDANTE MECANICO AUTOMOTRIZ",
-      "company": "TRANSPORTES TRANS-CAVALIERI",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ayudante-mecanico-automotriz-3909253",
-      "urlHashSha256": "1b5f9a9eb0bce00392c71f8633a47c1fe64f44ceb7afa469d6b0bb95bd8185ab"
     },
     {
       "id": "faf70fdd-81c8-4c29-a966-7b14c547cf43",
@@ -2146,17 +2135,6 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2247,6 +2225,17 @@
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
     },
     {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
+    },
+    {
       "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",
       "title": "Promotora 15 hrs - Collipulli",
       "company": "INTIME",
@@ -2265,17 +2254,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
-    },
-    {
-      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",

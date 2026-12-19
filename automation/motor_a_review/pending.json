@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:33:15.084519+00:00",
+  "updated_at": "2026-12-19T22:16:48.185130+00:00",
   "items_total": 19,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-19T18:33:15.084519+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,12 +33,80 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-19T18:33:15.084519+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_b0f7a04470328c83f5eb",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Traiguén - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:35",
+      "deadline_hint": "2027-03-01T09:51:35",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_dfa1f8d173984ff01036",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Analista de Vibraciones - Mininco, Planta Plywood - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-18 17:27:54",
+      "deadline_hint": "2027-02-01T17:27:54",
+      "first_discovered_at": "2026-11-20T03:30:27.014799+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location",
+      "catalog_territory_mismatch": true,
+      "catalog_work_communes": [
+        "Collipulli"
+      ]
+    },
+    {
+      "id": "a_26f868e36ef66de066a2",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Collipulli - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:32",
+      "deadline_hint": "2027-03-01T09:51:32",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_caf36330385812d4d534",
+      "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Nacimiento",
+      "title_hint": "Encargado de Puentes (Ciudad de Nacimiento) - Concepción | Chiletrabajos",
+      "date_source_hint": "2026-12-18 14:39:56",
+      "deadline_hint": "2027-03-03T14:39:56",
+      "first_discovered_at": "2026-12-18T21:13:49.502127+00:00",
+      "last_checked_at": "2026-12-19T22:16:48.185130+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_b5ba3957f4525c1661b0",
@@ -66,22 +134,6 @@
       "deadline_hint": "2027-03-01T09:53:05",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
       "last_checked_at": "2026-12-19T18:33:15.084519+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_b0f7a04470328c83f5eb",
-      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Traiguén - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:51:35",
-      "deadline_hint": "2027-03-01T09:51:35",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-19T13:22:28.850394+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -169,42 +221,6 @@
       "review_reason": "explicit_worksite_in_original_description"
     },
     {
-      "id": "a_dfa1f8d173984ff01036",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Analista de Vibraciones - Mininco, Planta Plywood - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-18 17:27:54",
-      "deadline_hint": "2027-02-01T17:27:54",
-      "first_discovered_at": "2026-11-20T03:30:27.014799+00:00",
-      "last_checked_at": "2026-12-19T06:25:35.454127+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location",
-      "catalog_territory_mismatch": true,
-      "catalog_work_communes": [
-        "Collipulli"
-      ]
-    },
-    {
-      "id": "a_26f868e36ef66de066a2",
-      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Collipulli - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:51:32",
-      "deadline_hint": "2027-03-01T09:51:32",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-19T06:25:35.454127+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_b1765c567fca8e01bf6b",
       "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-3950118",
       "source": "Motor A Chiletrabajos",
@@ -219,22 +235,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_caf36330385812d4d534",
-      "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Nacimiento",
-      "title_hint": "Encargado de Puentes (Ciudad de Nacimiento) - Concepción | Chiletrabajos",
-      "date_source_hint": "2026-12-18 14:39:56",
-      "deadline_hint": "2027-03-03T14:39:56",
-      "first_discovered_at": "2026-12-18T21:13:49.502127+00:00",
-      "last_checked_at": "2026-12-18T21:13:49.502127+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_607782f8a7f4f6383b57",
@@ -330,12 +330,12 @@
     }
   ],
   "metrics": {
-    "added": 19,
-    "updated": 4,
+    "added": 16,
+    "updated": 6,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 19,
+    "published_reconciled": 16,
     "territory_mismatch": 5
   }
 }

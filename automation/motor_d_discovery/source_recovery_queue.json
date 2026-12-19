@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-19T19:17:19.507331-03:00",
+  "source_scan_date": "2026-12-19T20:51:50.671503-03:00",
   "registered_total": 212,
-  "total_pending": 121,
+  "total_pending": 120,
   "group_counts": {
-    "failed_public_source": 42,
-    "partial_index": 8,
+    "failed_public_source": 40,
+    "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
     "social_reference": 28,
@@ -23,11 +23,11 @@
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 17,
+      "pending": 18,
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 17,
+      "pending": 18,
       "high_priority": 5
     },
     "Los Sauces": {
@@ -35,7 +35,7 @@
       "high_priority": 5
     },
     "Purén": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 5
     },
     "Renaico": {
@@ -51,8 +51,8 @@
       "high_priority": 6
     },
     "Mulchén": {
-      "pending": 21,
-      "high_priority": 6
+      "pending": 19,
+      "high_priority": 7
     },
     "Negrete": {
       "pending": 19,
@@ -232,6 +232,20 @@
       "recovered": false
     },
     {
+      "id": "6a1f646aeeab2be90424",
+      "name": "Mulchén · empleos búsqueda",
+      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "communes": [
+        "Mulchén"
+      ],
+      "status": "index_pagination_required",
+      "recovery_group": "partial_index",
+      "priority_tier": 2,
+      "previously_verified_job_count": 0,
+      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
+      "recovered": false
+    },
+    {
       "id": "8d3533f730dce8043869",
       "name": "Kit Empleo · búsqueda Angol",
       "url": "https://www.kitempleo.cl/search/Angol/",
@@ -302,20 +316,6 @@
       "recovered": false
     },
     {
-      "id": "2d5d4c42877c5ccbd055",
-      "name": "Municipio Mulchén empleos",
-      "url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
-      "communes": [
-        "Mulchén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 1,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "00a5c7f9f6e6458a4663",
       "name": "Portal Opción Empleo · Ercilla",
       "url": "https://www.opcionempleo.cl/empleo-en-ercilla.html",
@@ -363,20 +363,6 @@
       "url": "https://www.laborum.cl/empleos-busqueda-renaico.html",
       "communes": [
         "Renaico"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "178f8b8a9c2565ee9c9a",
-      "name": "Portal LinkedIn · Purén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Purén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -509,6 +495,20 @@
       "recovered": false
     },
     {
+      "id": "361f692c40d13907f684",
+      "name": "Portal LinkedIn · Ercilla",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Ercilla"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "4330eac222635c780d2a",
       "name": "CMPC empleo",
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
@@ -604,34 +604,6 @@
       "recovered": false
     },
     {
-      "id": "6a1f646aeeab2be90424",
-      "name": "Mulchén · empleos búsqueda",
-      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
-      "communes": [
-        "Mulchén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "72ba1768ba0e8e28c55f",
-      "name": "OMIL Mulchén temporada",
-      "url": "https://www.munimulchen.cl/oferta-laboral-personal-temporada-agricola-packing-y-cosecha-de-arandanos/",
-      "communes": [
-        "Mulchén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "78903755478202667606",
       "name": "Portal Opción Empleo · Lumaco",
       "url": "https://www.opcionempleo.cl/empleo-en-lumaco.html",
@@ -651,20 +623,6 @@
       "url": "https://www.laborum.cl/empleos-busqueda-victoria.html",
       "communes": [
         "Victoria"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "804147d121803488cbfa",
-      "name": "OMIL Mulchén arándanos 100 cupos",
-      "url": "https://www.munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos/",
-      "communes": [
-        "Mulchén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -811,11 +769,39 @@
       "recovered": false
     },
     {
+      "id": "ac864a211d99933b8ef1",
+      "name": "Portal LinkedIn · Lumaco",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Lumaco"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "af025b403ad9c22727cc",
       "name": "Portal Opción Empleo · Nacimiento",
       "url": "https://www.opcionempleo.cl/empleo-en-nacimiento.html",
       "communes": [
         "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "b6fdcc3d375d283f4f7b",
+      "name": "Portal LinkedIn · Mulchén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Mulchén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

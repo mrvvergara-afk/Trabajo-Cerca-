@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-19T14:45:36.598282+00:00",
+  "checked_at": "2026-12-19T18:56:27.888388+00:00",
   "feed_complete": true,
   "feed_rows": 238,
   "indexed_batches": 48,

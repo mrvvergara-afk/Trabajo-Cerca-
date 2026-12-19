@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-19T19:43:04+00:00",
+  "generated_at": "2026-12-19T20:15:59+00:00",
   "complete": true,
-  "totalItemsReported": 236,
-  "jobIdentityCount": 234,
+  "totalItemsReported": 235,
+  "jobIdentityCount": 233,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 112,
-  "outside12CommuneScopeCount": 122,
+  "outside12CommuneScopeCount": 121,
   "pagesChecked": 13,
-  "fingerprint": "ca7fca6e41364756cf44c57db08ecc5404b3f18b455e8ed2e5bc272b028c14ed",
+  "fingerprint": "02300ca38398fb3b90a5eea7b747da3d722023c38e04ed2acc9d4687572347bd",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -188,17 +188,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/operador-para-sucursal-|-angol-1118369173.html",
       "urlHashSha256": "7eb75d07be5ac90de3b00e566a7dd520ca7900b44232748bceb245df0e42d159"
-    },
-    {
-      "id": "607909b5-0d18-4480-a4f1-4292dc073dd6",
-      "title": "Operador planta de Riles - Los Angeles (reemplazo vacaciones)",
-      "company": "Aguas Andinas S.A",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-planta-de-riles-los-angeles-reemplazo-vacaciones-3909246",
-      "urlHashSha256": "8ef3c6570f86e955345128f8e73c3b82e51cfacaa6d9fe65d2e69bf42034d0d2"
     },
     {
       "id": "688c0421-4ed4-46e5-9592-694a2669fad7",

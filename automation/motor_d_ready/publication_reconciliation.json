@@ -1,17 +1,10 @@
 {
   "schema_version": 1,
-  "scan_date": "2026-12-19",
-  "checked_at": "2026-12-20T05:22:41.982477+00:00",
-  "feed_complete": true,
-  "feed_rows": 233,
-  "state": "needs_territory_repair",
+  "scan_date": "2026-12-20",
+  "state": "clear",
   "pending_catalog_review": [],
-  "territory_mismatches_count": 3,
   "historical_missing_from_catalog": 0,
   "released_from_quarantine": 0,
   "released_items": [],
-  "items": [],
-  "resolved_published_items": [],
-  "confirmation_file": "publication_confirmation.json",
-  "semantic_only_requires_receipt": []
+  "items": []
 }

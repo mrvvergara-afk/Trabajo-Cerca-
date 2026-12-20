@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-19T22:10:06.204933-03:00",
+  "source_scan_date": "2026-12-20T03:32:43.409329-03:00",
   "registered_total": 212,
-  "total_pending": 88,
+  "total_pending": 93,
   "group_counts": {
-    "failed_public_source": 9,
-    "partial_index": 8,
+    "failed_public_source": 13,
+    "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
     "social_reference": 28,
@@ -19,7 +19,7 @@
       "high_priority": 7
     },
     "Collipulli": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 6
     },
     "Ercilla": {
@@ -31,11 +31,11 @@
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Purén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Renaico": {
@@ -47,12 +47,12 @@
       "high_priority": 5
     },
     "Victoria": {
-      "pending": 18,
+      "pending": 19,
       "high_priority": 6
     },
     "Mulchén": {
-      "pending": 15,
-      "high_priority": 6
+      "pending": 16,
+      "high_priority": 7
     },
     "Negrete": {
       "pending": 16,
@@ -232,6 +232,20 @@
       "recovered": false
     },
     {
+      "id": "6a1f646aeeab2be90424",
+      "name": "Mulchén · empleos búsqueda",
+      "url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "communes": [
+        "Mulchén"
+      ],
+      "status": "index_pagination_required",
+      "recovery_group": "partial_index",
+      "priority_tier": 2,
+      "previously_verified_job_count": 0,
+      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
+      "recovered": false
+    },
+    {
       "id": "8d3533f730dce8043869",
       "name": "Kit Empleo · búsqueda Angol",
       "url": "https://www.kitempleo.cl/search/Angol/",
@@ -299,6 +313,20 @@
       "priority_tier": 2,
       "previously_verified_job_count": 0,
       "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
+      "recovered": false
+    },
+    {
+      "id": "178f8b8a9c2565ee9c9a",
+      "name": "Portal LinkedIn · Purén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Purén"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
       "recovered": false
     },
     {
@@ -371,6 +399,34 @@
         "Victoria",
         "Mulchén",
         "Negrete"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "5bc54af1a733786aeb73",
+      "name": "Portal LinkedIn · Los Sauces",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Los Sauces"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "790f1e381e46e12ce81f",
+      "name": "Portal LinkedIn · Collipulli",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Collipulli"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -463,6 +519,20 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "d0dff4fb4776a3a53f1e",
+      "name": "Portal LinkedIn · Victoria",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Victoria"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

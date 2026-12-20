@@ -1,36 +1,12 @@
 {
-  "approved": [
-    {
-      "id_fuente": "cmpc_19764",
-      "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
-      "empresa": "CMPC",
-      "comunas": [
-        "Nacimiento"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
-      "fecha_publicacion": "2026-12-16",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    },
-    {
-      "id_fuente": "cmpc_19756",
-      "cargo": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
-      "empresa": "CMPC",
-      "comunas": [
-        "Collipulli"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
-      "fecha_publicacion": "2026-12-16",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    }
-  ],
+  "approved": [],
   "pending": [
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
       "title": "Data Engineer Senior",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -39,7 +15,28 @@
       "title": "Líder Control EPS Perú y México",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
+      "workplaces": [
+        "Nacimiento"
+      ],
+      "reason": [
+        "detail_unavailable"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
+      "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "workplaces": [
+        "Collipulli"
+      ],
+      "reason": [
+        "detail_unavailable"
       ]
     },
     {
@@ -47,6 +44,7 @@
       "title": "MAESTRO ELÉCTRICO DE MANTENCION - Los Ángeles, Planta Niuform",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -55,6 +53,7 @@
       "title": "Jefe/a de Proyectos - Planta Los Angeles",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -63,6 +62,7 @@
       "title": "Analista Operaciones Financieras",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -71,6 +71,7 @@
       "title": "Técnico Administrativo",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -79,6 +80,7 @@
       "title": "Encargado/a patio - Pudahuel",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -87,6 +89,7 @@
       "title": "Apilador/a - Osorno",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -95,6 +98,7 @@
       "title": "Especialista Mecánico Generación - Los Ángeles",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -112,6 +116,7 @@
       "title": "Práctica: Apoyo Estandarización Procesos MP20 - Puente Alto",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -138,6 +143,7 @@
       "title": "Práctica: Gestión de Datos Maestros de Activos Electromecánicos - Puente Alto",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -155,6 +161,7 @@
       "title": "Práctica: Prevención de riesgos y gestión de seguridad operacional - Puente Alto",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -181,17 +188,17 @@
       "title": "Práctica: Prevención de Riesgos - Quilicura",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19552?c=cmpc",
       "title": "Práctica: Evaluación sistema de depuración área secado - Planta Pacifico",
-      "workplaces": [
-        "Collipulli"
-      ],
+      "workplaces": [],
       "reason": [
-        "detail_unavailable"
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
       ]
     },
     {
@@ -217,6 +224,7 @@
       "title": "Práctica: Actualización de estándares y manual de operación Planta de agua - Laja",
       "workplaces": [],
       "reason": [
+        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     }

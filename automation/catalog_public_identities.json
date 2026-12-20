@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-20T18:45:13+00:00",
+  "generated_at": "2026-12-20T20:35:30+00:00",
   "complete": true,
-  "totalItemsReported": 231,
-  "jobIdentityCount": 229,
+  "totalItemsReported": 230,
+  "jobIdentityCount": 228,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
   "visibleIn12CommunesCount": 112,
-  "outside12CommuneScopeCount": 117,
+  "outside12CommuneScopeCount": 116,
   "pagesChecked": 13,
-  "fingerprint": "e4f89a762849f40a8f230df9acf1b2abb00e157d8383fe29a38cf80db4786eb0",
+  "fingerprint": "69de91531e90706506fbf57e16c254ec487be93491866d7e4eb83cf6b4b3b7f1",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -34,17 +34,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/practica-profesional-ingenieria-civil-industrial-masso-nacimiento-3915394",
       "urlHashSha256": "053a7f9decb729c76382b14a83e7d1a2c5f1a37dc174ad9fa062a73bf3fb15dd"
-    },
-    {
-      "id": "0483e7f7-009e-4b47-bbe3-e5ae0205d0db",
-      "title": "VENDEDOR-PROMOTOR RETAIL /PART TIME/ LOS ANGELES",
-      "company": "FESTINA GROUP CHILE",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-promotor-retail-part-time-los-angeles-3910101",
-      "urlHashSha256": "78546828589c6a0115024c27662dbe4b014e7a1b195fefec5733313cafd063e9"
     },
     {
       "id": "0b79c530-f4cd-4b5a-90df-a9479324ea7e",

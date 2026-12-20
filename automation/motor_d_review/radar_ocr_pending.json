@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-19T22:14:03.878428+00:00",
+  "updated_at": "2026-12-20T00:00:50.206907+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -541,7 +541,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-13",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -566,7 +566,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -696,7 +696,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -721,7 +721,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -746,7 +746,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -771,7 +771,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -796,7 +796,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -821,7 +821,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -846,7 +846,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -871,7 +871,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {
@@ -957,7 +957,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-10",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "text_excerpt": null
     },
     {

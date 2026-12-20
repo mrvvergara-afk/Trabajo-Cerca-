@@ -11,6 +11,18 @@
       "fecha_publicacion": "2026-12-16",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19756",
+      "cargo": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
     }
   ],
   "pending": [
@@ -19,7 +31,6 @@
       "title": "Data Engineer Senior",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -28,18 +39,7 @@
       "title": "Líder Control EPS Perú y México",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
-      "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
-      "workplaces": [
-        "Collipulli"
-      ],
-      "reason": [
-        "detail_unavailable"
       ]
     },
     {
@@ -63,7 +63,6 @@
       "title": "Analista Operaciones Financieras",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -72,7 +71,6 @@
       "title": "Técnico Administrativo",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -81,7 +79,6 @@
       "title": "Encargado/a patio - Pudahuel",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -90,7 +87,6 @@
       "title": "Apilador/a - Osorno",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -116,7 +112,6 @@
       "title": "Práctica: Apoyo Estandarización Procesos MP20 - Puente Alto",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     },
@@ -192,10 +187,11 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19552?c=cmpc",
       "title": "Práctica: Evaluación sistema de depuración área secado - Planta Pacifico",
-      "workplaces": [],
+      "workplaces": [
+        "Collipulli"
+      ],
       "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
+        "detail_unavailable"
       ]
     },
     {
@@ -221,7 +217,6 @@
       "title": "Práctica: Actualización de estándares y manual de operación Planta de agua - Laja",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
         "workplace_not_single_confirmed"
       ]
     }

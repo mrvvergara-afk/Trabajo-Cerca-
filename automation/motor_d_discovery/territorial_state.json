@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-20T10:30:26.872805-03:00",
+  "last_run": "2026-12-20T12:14:20.236151-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14880,6 +14880,24 @@
       "first_seen": "2026-12-19T19:13:42.783483-03:00",
       "url": "https://www.chiletrabajos.cl/trabajo/trabajo-en-parcela-para-dos-personas-preferiblemente-pareja-o-matrimonio-3952275",
       "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "3e22d29700d0c7e1e2d1": {
+      "first_seen": "2026-12-20T12:14:20.236151-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reemplazo-maestro-a-de-cocina-5x2-concepcion-3101549.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "2930792ac31501631bc3": {
+      "first_seen": "2026-12-20T12:14:20.236151-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reemplazo-auxiliar-de-cocina-6x1-talcahuano-3101548.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "7af9e2c6d9f78168c36b": {
+      "first_seen": "2026-12-20T12:14:20.236151-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reemplazo-auxiliar-de-casino-6x1-los-angeles-3101547.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

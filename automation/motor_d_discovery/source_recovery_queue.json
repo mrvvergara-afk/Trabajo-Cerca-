@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-20T15:34:52.216642-03:00",
+  "source_scan_date": "2026-12-20T17:34:30.573011-03:00",
   "registered_total": 212,
   "total_pending": 92,
   "group_counts": {
@@ -19,7 +19,7 @@
       "high_priority": 7
     },
     "Collipulli": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 6
     },
     "Ercilla": {
@@ -31,7 +31,7 @@
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Purén": {
@@ -43,11 +43,11 @@
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Victoria": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 6
     },
     "Mulchén": {
@@ -316,6 +316,20 @@
       "recovered": false
     },
     {
+      "id": "0f4e53d2dc697db34210",
+      "name": "Portal LinkedIn · Traiguén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Traiguén"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "178f8b8a9c2565ee9c9a",
       "name": "Portal LinkedIn · Purén",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
@@ -408,11 +422,11 @@
       "recovered": false
     },
     {
-      "id": "790f1e381e46e12ce81f",
-      "name": "Portal LinkedIn · Collipulli",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "id": "5bc54af1a733786aeb73",
+      "name": "Portal LinkedIn · Los Sauces",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Collipulli"
+        "Los Sauces"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -505,20 +519,6 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "d0dff4fb4776a3a53f1e",
-      "name": "Portal LinkedIn · Victoria",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Victoria"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

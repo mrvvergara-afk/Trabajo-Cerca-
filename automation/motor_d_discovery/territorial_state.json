@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-20T15:34:52.216642-03:00",
+  "last_run": "2026-12-20T17:34:30.573011-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14909,6 +14909,12 @@
     "6a26607dead5b051dfe4": {
       "first_seen": "2026-12-20T15:34:52.216642-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operadores-de-tienda-en-los-angeles-los-carreras-con-experiencia-en-caja-lider-o-acuenta-3101555.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "b2bed2a327185c898bdc": {
+      "first_seen": "2026-12-20T17:34:30.573011-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/por-apertura-de-nuevas-zonas-concepcion-3101573.html",
       "source": "Inventario D04",
       "commune": null
     }

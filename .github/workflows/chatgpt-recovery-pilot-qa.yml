@@ -1,0 +1,23 @@
+name: ChatGPT territorial recovery pilot (read only)
+on:
+  pull_request:
+    paths:
+      - 'automation/chatgpt_recovery.py'
+      - 'automation/test_chatgpt_recovery.py'
+      - '.github/workflows/chatgpt-recovery-pilot-qa.yml'
+      - 'docs/CHATGPT_RECOVERY_PILOT_20261220.md'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'jsonschema>=4.23,<5'
+      - run: python -m unittest automation.test_chatgpt_extraction_contract automation.test_stage_chatgpt_handoff automation.test_audit_chatgpt_coverage automation.test_chatgpt_recovery -v

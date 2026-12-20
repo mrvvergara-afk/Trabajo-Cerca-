@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-20T12:14:20.236151-03:00",
+  "last_run": "2026-12-20T15:34:52.216642-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14897,6 +14897,18 @@
     "7af9e2c6d9f78168c36b": {
       "first_seen": "2026-12-20T12:14:20.236151-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/reemplazo-auxiliar-de-casino-6x1-los-angeles-3101547.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "5291599781c18e3d32d9": {
+      "first_seen": "2026-12-20T15:34:52.216642-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ejecutivo-venta-seguros-de-salud-concepcion-3101557.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6a26607dead5b051dfe4": {
+      "first_seen": "2026-12-20T15:34:52.216642-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operadores-de-tienda-en-los-angeles-los-carreras-con-experiencia-en-caja-lider-o-acuenta-3101555.html",
       "source": "Inventario D04",
       "commune": null
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:29:59.790646+00:00",
+  "updated_at": "2026-12-20T18:34:34.131807+00:00",
   "items_total": 20,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-20T13:29:59.790646+00:00",
+      "last_checked_at": "2026-12-20T18:34:34.131807+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,55 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-20T13:29:59.790646+00:00",
+      "last_checked_at": "2026-12-20T18:34:34.131807+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_b0f7a04470328c83f5eb",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Traiguén - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:35",
+      "deadline_hint": "2027-03-01T09:51:35",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-20T18:34:34.131807+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_d7d4a271f434c8a4037d",
+      "url": "https://www.chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Promotora 15 hrs - Collipulli - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-10 12:38:19",
+      "deadline_hint": "2027-02-23T12:38:19",
+      "first_discovered_at": "2026-12-20T01:09:47.640480+00:00",
+      "last_checked_at": "2026-12-20T18:34:34.131807+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_097506125c48f9951ead",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Victoria - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:53:05",
+      "deadline_hint": "2027-03-01T09:53:05",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-20T18:34:34.131807+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -121,22 +169,6 @@
       "review_reason": "explicit_worksite_in_original_description"
     },
     {
-      "id": "a_b0f7a04470328c83f5eb",
-      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-traiguen-3950121",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Traiguén - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:51:35",
-      "deadline_hint": "2027-03-01T09:51:35",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-20T06:32:24.300359+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_dfa1f8d173984ff01036",
       "url": "https://www.chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
       "source": "Motor A Chiletrabajos",
@@ -205,22 +237,6 @@
       "review_reason": "explicit_worksite_in_original_description"
     },
     {
-      "id": "a_d7d4a271f434c8a4037d",
-      "url": "https://www.chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Promotora 15 hrs - Collipulli - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-10 12:38:19",
-      "deadline_hint": "2027-02-23T12:38:19",
-      "first_discovered_at": "2026-12-20T01:09:47.640480+00:00",
-      "last_checked_at": "2026-12-20T01:09:47.640480+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_caf36330385812d4d534",
       "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
       "source": "Motor A Chiletrabajos",
@@ -235,22 +251,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_097506125c48f9951ead",
-      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Victoria - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:53:05",
-      "deadline_hint": "2027-03-01T09:53:05",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-19T18:33:15.084519+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_607782f8a7f4f6383b57",
@@ -346,12 +346,12 @@
     }
   ],
   "metrics": {
-    "added": 19,
-    "updated": 7,
+    "added": 17,
+    "updated": 5,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 19,
+    "published_reconciled": 17,
     "territory_mismatch": 5
   }
 }

@@ -326,6 +326,62 @@ def matching(candidate, rows):
     return None
 
 
+def schema_matches(value, schema):
+    """Dependency-free validator for the exact vocabulary of our offer schema.
+    Unknown constraints fail closed. The dedicated QA also uses JSON Schema 2020-12.
+    """
+    supported = {"$schema", "$id", "title", "description", "type", "properties",
+                 "additionalProperties", "required", "minLength", "maxLength", "pattern",
+                 "format", "enum", "items", "minItems", "maxItems", "uniqueItems",
+                 "allOf", "if", "then"}
+    if set(schema) - supported:
+        raise ValueError("unsupported_schema_keyword")
+    types = {"object": dict, "array": list, "string": str, "null": type(None)}
+    allowed = schema.get("type")
+    if allowed:
+        allowed = [allowed] if isinstance(allowed, str) else allowed
+        if any(name not in types for name in allowed):
+            raise ValueError("unsupported_schema_type")
+        if not any(isinstance(value, types[name]) for name in allowed):
+            return False
+    if "enum" in schema and value not in schema["enum"]:
+        return False
+    if isinstance(value, dict):
+        if not set(schema.get("required", [])) <= set(value):
+            return False
+        props = schema.get("properties", {})
+        if schema.get("additionalProperties") is False and set(value) - set(props):
+            return False
+        if any(not schema_matches(value[key], item) for key, item in props.items() if key in value):
+            return False
+    if isinstance(value, str):
+        if not schema.get("minLength", 0) <= len(value) <= schema.get("maxLength", len(value)):
+            return False
+        if "pattern" in schema and not re.search(schema["pattern"], value):
+            return False
+        if schema.get("format"):
+            if schema["format"] != "date":
+                raise ValueError("unsupported_schema_format")
+            try:
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+                    return False
+                dt.date.fromisoformat(value)
+            except ValueError:
+                return False
+    if isinstance(value, list):
+        if not schema.get("minItems", 0) <= len(value) <= schema.get("maxItems", len(value)):
+            return False
+        if schema.get("uniqueItems") and len({json.dumps(x, sort_keys=True) for x in value}) != len(value):
+            return False
+        if "items" in schema and any(not schema_matches(x, schema["items"]) for x in value):
+            return False
+    if any(not schema_matches(value, x) for x in schema.get("allOf", [])):
+        return False
+    if "if" in schema and schema_matches(value, schema["if"]) and "then" in schema:
+        return schema_matches(value, schema["then"])
+    return True
+
+
 def review(candidates, catalog, index, root, now, *, stage=False):
     """Require individual original, fresh application evidence and explicit dates.
     Stage only reviewed evidence, never publish or mutate any repository files.
@@ -340,9 +396,8 @@ def review(candidates, catalog, index, root, now, *, stage=False):
             offer = validate_offer(proposed["offer"], today=day)
             require_individual(offer["url_original"])
             # Explicit, format-aware schema validation in addition to Python rules.
-            from jsonschema import Draft202012Validator, FormatChecker
             schema = json.loads(Path(__file__).with_name("chatgpt_extraction_schema.json").read_text())
-            if not Draft202012Validator(schema, format_checker=FormatChecker()).is_valid(offer):
+            if not schema_matches(offer, schema):
                 raise ValueError("strict_json_schema_failed")
             observed = aware(proposed.get("verified_at"))
             if observed > now or now - observed > dt.timedelta(hours=48):

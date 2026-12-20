@@ -8,7 +8,7 @@ from pathlib import Path
 
 from automation.chatgpt_recovery import (
     atomic_json, canonical_portal_id, empty, make_plan, merge_checkpoint, mirror_rows, review,
-    history_rows, day_for, persist_checkpoint, CheckpointConflict,
+    history_rows, day_for, persist_checkpoint, CheckpointConflict, schema_matches,
 )
 from automation.test_chatgpt_extraction_contract import offer
 
@@ -148,6 +148,22 @@ class RecoveryTests(unittest.TestCase):
         result = review([item], catalog([current_row()]), EMPTY_INDEX, ROOT, NOW, stage=True)
         self.assertEqual(result["validated"], 0)
         self.assertNotIn("staged", result)
+
+    def test_schema_vocabulary_and_crosscheck(self):
+        schema = json.loads((ROOT / "chatgpt_extraction_schema.json").read_text())
+        base = proposed()["offer"]
+        cases = [base, {**base, "date_unknown": True}, {**base, "fecha_cierre":"2026-02-30"},
+                 {**base, "modalidad":"otro"}, {**base, "fecha_publicacion":None},
+                 {**base, "fecha_publicacion":None,"vigencia_fuente":"postulacion_abierta_verificada",
+                  "fecha_verificacion":"2026-12-20"}]
+        expected = [True, False, False, False, False, True]
+        self.assertEqual([schema_matches(x, schema) for x in cases], expected)
+        try:
+            from jsonschema import Draft202012Validator, FormatChecker
+        except ImportError:
+            return  # Existing repository-wide QA has no third-party schema library.
+        validator = Draft202012Validator(schema, format_checker=FormatChecker())
+        self.assertEqual([validator.is_valid(x) for x in cases], expected)
 
     def test_atomic_local_file(self):
         with tempfile.TemporaryDirectory() as tmp:

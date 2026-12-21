@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-21T14:11:44+00:00",
+  "generated_at": "2026-12-21T18:50:02+00:00",
   "complete": true,
   "totalItemsReported": 230,
   "jobIdentityCount": 228,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 112,
   "outside12CommuneScopeCount": 116,
   "pagesChecked": 13,
-  "fingerprint": "820c7a4b7c2593ed0b9f982c498b41c6a3b4fbca2e02ee23cdc17c11ba98c2a8",
+  "fingerprint": "595abf4cfcca6ac6898a5d3c2fbec4de420ef16cfb667a314c0b4b88b3185753",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -630,17 +630,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-asistente-integral-temporada-navidad-angol-3915270",
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
-    },
-    {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
       "id": "chatgpt_d_5241af5f68d396e67450",
@@ -1858,6 +1847,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-cocina-3920361",
       "urlHashSha256": "de417f1d5ff82b36f1199aa67580ba2ae71abc60cf6213a2fef7ea255cffe61c"
+    },
+    {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",

@@ -563,6 +563,70 @@
       "reason": "Recuperación supervisada de ola anterior, consulta real hoy: lector no pudo abrir URL; búsqueda indexada solicitada. No se certifica ausencia de ofertas.",
       "evidence_url": "https://www.opcionempleo.cl/empleo-en-ercilla.html",
       "alternatives": []
+    },
+    {
+      "source_id": "linkedin-Angol",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Collipulli",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "blocked",
+      "reason": "Verificación antirrobot visible; sin elusión.",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-collipulli"
+    },
+    {
+      "source_id": "indeed-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Ercilla&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Ercilla",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/ercilla"
+    },
+    {
+      "source_id": "chiletrabajos-Renaico",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Renaico"
+    },
+    {
+      "source_id": "opcionempleo-Mininco",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-mininco.html"
+    },
+    {
+      "source_id": "laborum-Nacimiento",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-nacimiento.html"
+    },
+    {
+      "source_id": "linkedin-Negrete",
+      "scan_wave": 2,
+      "checked_at": "2026-12-21T15:00:40.815Z",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público.",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000"
     }
   ],
   "discovery": [

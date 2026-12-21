@@ -134,6 +134,49 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(len(result["coverage"]["sources"]), 2)
         self.assertEqual(persist_checkpoint(INV, delta, NOW, read, write)["status"], "unchanged")
 
+    def test_same_wave_resumes_fallback_without_reopening_direct(self):
+        data = empty(DAY)
+        data["sources"] = [checkpoint_row(status="blocked")]
+        row = next(x for x in make_plan(INV, data, NOW)["current"] if x["source_id"] == SOURCE["key"])
+        self.assertTrue(row["resume_fallback_only"])
+        self.assertIsNone(row["direct_url"])
+        data["sources"].append(checkpoint_row(status="blocked", fallback_attempted=True, alternatives=[]))
+        self.assertNotIn(SOURCE["key"], [x["source_id"] for x in make_plan(INV, data, NOW)["current"]])
+
+    def test_post_write_stale_read_is_retried_without_duplicate_write(self):
+        delta = empty(DAY)
+        delta["sources"] = [checkpoint_row()]
+        base = empty(DAY)
+        state = {"writes":0, "reads":0, "data":base}
+        def read():
+            state["reads"] += 1
+            if state["reads"] <= 2:
+                return base, "old"
+            return state["data"], "new"
+        def write(data, sha):
+            self.assertEqual(sha, "old")
+            state["data"] = data
+            state["writes"] += 1
+            return "new"
+        result = persist_checkpoint(INV, delta, NOW, read, write)
+        self.assertEqual(result["status"], "verified")
+        self.assertEqual(state["writes"], 1)
+
+    def test_post_write_concurrent_append_is_preserved(self):
+        delta = empty(DAY)
+        delta["sources"] = [checkpoint_row()]
+        base = empty(DAY)
+        state = {"data":base, "sha":"old"}
+        other = next(r for r in INV["sources"] if r["scan_wave"] == 0)
+        def read():
+            return state["data"], state["sha"]
+        def write(data, sha):
+            state.update(data={**data, "sources":data["sources"]+[checkpoint_row(other)]},sha="later")
+            return "written"
+        out = persist_checkpoint(INV, delta, NOW, read, write)
+        self.assertEqual(out["status"], "verified_concurrent")
+        self.assertEqual(len(out["coverage"]["sources"]), 2)
+
     def test_remote_conflict_budget_fails_closed(self):
         delta = empty(DAY)
         delta["sources"] = [checkpoint_row()]

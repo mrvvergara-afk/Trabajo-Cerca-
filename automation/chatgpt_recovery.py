@@ -87,14 +87,22 @@ def make_plan(inventory, coverage, now, recovery_budget=4):
                 continue
             # Missing/not-attempted work precedes retries. Never repeat a blocked
             # direct route. Alternative results must remain distinct from direct.
-            if old and w == wave and status != "not_attempted":
+            # A direct checkpoint is purposely persisted before fallback. Resume
+            # unfinished fallback in the SAME wave after a credit/time interruption.
+            # Legacy entries recorded an alternatives list when their search ran.
+            fallback_done = bool(old and (old.get("fallback_attempted") is True
+                                           or "alternatives" in old))
+            resume_fallback = bool(old and w == wave and status in
+                                   {"failed", "blocked", "unsupported"} and not fallback_done)
+            if old and w == wave and status != "not_attempted" and not resume_fallback:
                 continue
             url = source.get("url")
             host = urlsplit(url).hostname if url else None
             place = source.get("territory") or " ".join(source.get("territories", []))
             item = {"kind": kind, "source_id": key, "scan_wave": w,
-                    "direct_url": url if status not in {"blocked", "unsupported"} else None,
+                    "direct_url": url if not resume_fallback and status not in {"blocked", "unsupported"} else None,
                     "previous_status": status,
+                    "resume_fallback_only": resume_fallback,
                     "fallback_query": f"{source['name']} {place} ofertas empleo ficha individual Chile" if kind == "sources" else f"{place} ofertas empleo ficha individual empleador municipalidad OMIL Chile",
                     "fallback_domain": host,
                     "fallback_required_on_failure": True,
@@ -189,11 +197,26 @@ def persist_checkpoint(inventory, delta, now, read_remote, compare_and_write, at
             continue
         if not written:
             raise ValueError("missing_written_sha")
-        observed, observed_sha = read_remote()
-        if observed_sha == written and observed == updated:
-            return {"status": "verified", "sha": written, "coverage": observed}
-        # Another writer may already have appended evidence. Re-read and merge;
-        # never trust missing or different content as verified.
+        # Contents reads can briefly return the pre-write SHA. Retry the
+        # read before initiating another write (observed on 2026-12-21).
+        for _verify in range(3):
+            observed, observed_sha = read_remote()
+            if observed_sha == written and observed == updated:
+                return {"status": "verified", "sha": written, "coverage": observed}
+            if observed_sha not in (None, sha, written):
+                # A concurrent append may already contain all our observations.
+                # Confirm full preservation before declaring success.
+                if (isinstance(observed, dict)
+                        and observed.get("schema_version") == 1
+                        and observed.get("date") == updated["date"]
+                        and all(isinstance(observed.get(k), list)
+                                and all(row in observed[k] for row in updated[k])
+                                for k in ("sources", "discovery"))
+                        and isinstance(observed.get("publication_confirmed"), int)
+                        and observed["publication_confirmed"] >= updated["publication_confirmed"]):
+                    return {"status": "verified_concurrent", "sha": observed_sha, "coverage": observed}
+                break
+        # Re-read and merge under a new SHA; never force a stale write.
     raise CheckpointConflict("checkpoint_retry_budget_exhausted")
 
 

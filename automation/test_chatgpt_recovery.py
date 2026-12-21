@@ -9,6 +9,7 @@ from pathlib import Path
 from automation.chatgpt_recovery import (
     atomic_json, canonical_portal_id, empty, make_plan, merge_checkpoint, mirror_rows, review,
     history_rows, day_for, persist_checkpoint, CheckpointConflict, schema_matches,
+    portal_search_plan, require_individual, matching, identity,
 )
 from automation.test_chatgpt_extraction_contract import offer
 
@@ -55,6 +56,86 @@ EMPTY_INDEX = {"schema_version": 1, "producer": "chatgpt_territorial", "batches"
 
 
 class RecoveryTests(unittest.TestCase):
+    def test_six_portal_fallbacks_are_domain_scoped_and_bounded(self):
+        keys = {"bne", "laborum-Angol", "indeed-Angol", "computrabajo-Angol",
+                "linkedin-Angol", "opcionempleo-Angol"}
+        rows = [s for s in INV["sources"] if s["key"] in keys]
+        self.assertEqual(len(rows), 6)
+        for row in rows:
+            p = portal_search_plan(row, "sources")
+            self.assertTrue(p["index_evidence_only"])
+            self.assertTrue(p["prefer_employer_ats_if_portal_limited"])
+            self.assertTrue(p["require_original_and_current_application"])
+            self.assertTrue(1 <= len(p["fallback_queries"]) <= 4)
+            self.assertTrue(all(q.startswith("site:") for q in p["fallback_queries"]))
+            if p["provider"] == "bne":
+                self.assertTrue(all(f'"{c}"' in " ".join(p["fallback_queries"]) for c in INV["target_communes"]))
+            else:
+                self.assertIn('"Angol"', p["fallback_query"])
+            self.assertEqual(p["aggregator_discovery_only"], p["provider"] == "opcionempleo")
+
+    def test_nacimiento_search_disambiguates_birth_word(self):
+        row = next(s for s in INV["sources"] if s["key"] == "laborum-Nacimiento")
+        p = portal_search_plan(row, "sources")
+        self.assertIn('"Nacimiento"', p["fallback_query"])
+        self.assertIn('"Biobío"', p["fallback_query"])
+
+    def test_portal_ids_survive_tracking_and_slug_changes(self):
+        pairs = [
+            ("https://bne.gob.cl/ofertas/1609574", "https://www.bne.gob.cl/ofertas/1609574?utm_source=x", "bne:1609574"),
+            ("https://laborum.cl/empleos/operador-1118456156.html", "https://www.laborum.cl/empleos/operador-planta-1118456156.html?utm_source=x", "laborum:1118456156"),
+            ("https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-3C05BF8570D6297461373E686DCF3405", "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajero-nuevo-3c05bf8570d6297461373e686dcf3405", "computrabajo:3c05bf8570d6297461373e686dcf3405"),
+            ("https://cl.indeed.com/viewjob?jk=99226efd36581d23", "https://www.indeed.com/viewjob?utm_source=x&jk=99226efd36581d23", "indeed:99226efd36581d23"),
+            ("https://cl.linkedin.com/jobs/view/puesto-4460504467", "https://www.linkedin.com/jobs/view/4460504467/", "linkedin:4460504467"),
+            ("https://sodexochile.pandape.computrabajo.com/Detail/14477258", "https://sodexochile.pandape.computrabajo.com/detail/14477258?utm_source=x", "pandape:sodexochile.pandape.computrabajo.com:14477258"),
+        ]
+        for a, b, expected in pairs:
+            with self.subTest(expected=expected):
+                self.assertEqual(canonical_portal_id(a), expected)
+                self.assertEqual(canonical_portal_id(b), expected)
+                require_individual(a)
+                require_individual(b)
+
+    def test_generic_portal_and_aggregator_urls_cannot_be_original(self):
+        for url in ["https://bne.gob.cl/ofertas", "https://laborum.cl/empleos-busqueda-angol.html",
+                    "https://cl.computrabajo.com/empleos-en-biobio-en-nacimiento",
+                    "https://cl.indeed.com/jobs?jk=99226efd36581d23",
+                    "https://cl.indeed.com/viewjob?jk=abc&jk=def", "https://linkedin.com/jobs/search/",
+                    "https://opcionempleo.cl/trabajo-sotraser", "https://opcionempleo.cl/job/1234",
+                    "https://sodexochile.pandape.computrabajo.com/Jobs"]:
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                require_individual(url)
+
+    def test_same_title_confidential_cross_portal_is_review_not_duplicate_publication(self):
+        listed = current_row(title="Promotor/a de Retail – Angol – Turnos rotativos", company="Importante empresa",
+                             workCommunes=["Angol"], url="https://chiletrabajos.cl/trabajo/promotor-3951339")
+        offer_row = {**proposed()["offer"], "cargo": listed["title"], "empresa": "Confidencial",
+                     "comunas": ["Angol"], "ubicacion_trabajo": "Angol, Araucanía",
+                     "url_original": "https://bne.gob.cl/ofertas/1609776", "hash_url_sha256": "other"}
+        result = matching(offer_row, [identity(listed)])
+        self.assertEqual(result["status"], "possible_duplicate_review")
+        self.assertEqual(result["existing_id"], listed["id"])
+        self.assertIsNone(matching({**offer_row, "comunas": ["Victoria"]}, [identity(listed)]))
+
+    def test_index_only_evidence_cannot_be_promoted_even_with_true_flags(self):
+        item = proposed(evidence_kind="indexed_search")
+        result = review([item], catalog([current_row()]), EMPTY_INDEX, ROOT, NOW, stage=True)
+        self.assertEqual(result["validated"], 0)
+        self.assertIn("discovery_only", result["decisions"][0]["reason"])
+        self.assertNotIn("staged", result)
+
+    def test_alternate_original_tracks_discovery_without_using_index_as_application(self):
+        item = proposed(discovered_via=["https://www.bne.gob.cl/ofertas/1609574", "https://opcionempleo.cl/trabajo-sotraser"])
+        item["offer"].update(cargo="Acompañante terapéutico familiar", empresa="Fundación Mi Casa",
+                             comunas=["Victoria"], ubicacion_trabajo="Proyecto en Victoria",
+                             url_original="https://chiletrabajos.cl/trabajo/3950844",
+                             enlace_postulacion="https://chiletrabajos.cl/trabajo/3950844")
+        item["evidence_url"] = item["offer"]["url_original"]
+        result = review([item], catalog([current_row()]), EMPTY_INDEX, ROOT, NOW)
+        self.assertEqual(result["validated"], 1)
+        self.assertEqual(result["publication_confirmed"], 0)
+        self.assertEqual(result["decisions"][0]["discovered_via"], ["https://bne.gob.cl/ofertas/1609574", "https://opcionempleo.cl/trabajo-sotraser"])
+
     def test_plan_current_deterministic_and_bounded(self):
         plan = make_plan(INV, empty(DAY), NOW, 4)
         self.assertEqual(plan["wave"], 2)

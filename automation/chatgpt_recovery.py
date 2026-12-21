@@ -25,6 +25,63 @@ CHILE = ZoneInfo("America/Santiago")
 RETRY = {"failed", "blocked", "unsupported", "not_attempted"}
 CYCLES = (6, 9, 12, 15, 18, 21)
 
+# Public search hints, not scraping adapters. Index results are leads only.
+PORTAL_SEARCH = {
+    "bne": "site:bne.gob.cl/ofertas/",
+    "laborum": "site:laborum.cl/empleos/",
+    "indeed": "site:cl.indeed.com/viewjob",
+    "computrabajo": "site:cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo",
+    "linkedin": "site:linkedin.com/jobs/view",
+    "opcionempleo": "site:opcionempleo.cl",
+}
+BIOBIO = {"Mulchén", "Negrete", "Nacimiento", "Los Ángeles", "Coihue", "Coigüe"}
+ANONYMOUS_EMPLOYERS = {"confidencial", "empresaconfidencial", "importanteempresa",
+                       "importanteempresadelsector", "empresadelsector", "norevelado",
+                       "reservado", "empresareservada"}
+
+
+def portal_provider(url):
+    h = urlsplit(canonical_source_url(url)).hostname or ""
+    if h in {"bne.gob.cl", "bne.cl"}:
+        return "bne"
+    if h == "laborum.cl":
+        return "laborum"
+    if h == "indeed.com" or h.endswith(".indeed.com"):
+        return "indeed"
+    if h == "computrabajo.com" or h.endswith(".computrabajo.com"):
+        if h.endswith(".pandape.computrabajo.com"):
+            return "pandape_employer"
+        return "computrabajo"
+    if h == "linkedin.com" or h.endswith(".linkedin.com"):
+        return "linkedin"
+    if h == "opcionempleo.cl" or h.endswith(".opcionempleo.cl"):
+        return "opcionempleo"
+    return None
+
+
+def portal_search_plan(source, kind):
+    """Plan bounded, territorial public discovery; never synthesize apply URLs."""
+    provider = source.get("provider") or (portal_provider(source["url"]) if source.get("url") else source.get("key"))
+    if provider not in PORTAL_SEARCH:
+        return None
+    place = source.get("territory")
+    if place and place != "territorio piloto":
+        # Disambiguate Nacimiento (birth), Victoria (name/brand), and aliases.
+        region = "Biobío" if place in BIOBIO else "Araucanía"
+        queries = [f'{PORTAL_SEARCH[provider]} "{place}" "{region}" empleo']
+    else:
+        places = source.get("territories") or list(COMMUNES)
+        # One deterministic query per group, at most four for the 12 communes.
+        places = list(dict.fromkeys(places))[:12]
+        queries = [PORTAL_SEARCH[provider] + " (" + " OR ".join(f'"{p}"' for p in places[i:i+3]) + ") empleo Chile"
+                   for i in range(0, len(places), 3)]
+    return {"provider": provider, "fallback_queries": queries,
+            "fallback_query": queries[0],
+            "index_evidence_only": True, "aggregator_discovery_only": provider == "opcionempleo",
+            "employer_query_template": '"<cargo>" "<empresa>" "<comuna>" empleo postular',
+            "require_original_and_current_application": True,
+            "prefer_employer_ats_if_portal_limited": True}
+
 
 def aware(value):
     if not isinstance(value, str):
@@ -107,6 +164,9 @@ def make_plan(inventory, coverage, now, recovery_budget=4):
                     "fallback_domain": host,
                     "fallback_required_on_failure": True,
                     "direct_blocked_do_not_retry": status == "blocked"}
+            portal = portal_search_plan(source, kind)
+            if portal:
+                item.update(portal)
             if w == wave:
                 current.append(item)
             elif status in (None, *RETRY):
@@ -225,16 +285,28 @@ def canonical_portal_id(url):
     u = urlsplit(canonical)
     h = u.hostname or ""
     p = u.path
-    match = None
-    if h in {"bne.gob.cl", "www.bne.gob.cl"}:
+    provider = portal_provider(canonical)
+    if provider == "bne":
         match = re.fullmatch(r"/ofertas/(\d+)", p)
         if match:
             return "bne:" + match[1]
-    if h.endswith(".linkedin.com") or h == "linkedin.com":
+    if provider == "laborum":
+        match = re.fullmatch(r"/empleos/[^/]+-(\d{8,16})\.html", p)
+        if match:
+            return "laborum:" + match[1]
+    if provider == "computrabajo":
+        match = re.fullmatch(r"/ofertas-de-trabajo/oferta-de-trabajo(?:-[^/]+)?-([0-9a-fA-F]{32})", p)
+        if match:
+            return "computrabajo:" + match[1].lower()
+    if provider == "pandape_employer":
+        match = re.fullmatch(r"/detail/(\d+)", p, flags=re.I)
+        if match:
+            return "pandape:" + h + ":" + match[1]
+    if provider == "linkedin":
         match = re.fullmatch(r"/jobs/view/(?:[^/]*-)?(\d+)", p)
         if match:
             return "linkedin:" + match[1]
-    if h.endswith(".indeed.com") or h == "indeed.com":
+    if provider == "indeed" and p == "/viewjob":
         jk = parse_qs(u.query).get("jk", [])
         if len(jk) == 1 and re.fullmatch(r"[a-fA-F0-9]+", jk[0]):
             return "indeed:" + jk[0].lower()
@@ -251,14 +323,15 @@ def require_individual(url):
     path = u.path.lower()
     if path == "/" or re.search(r"/(?:buscar-empleo|encuentra-un-empleo|jobs/search|trabajo-empleo|empleos-busqueda)(?:/|$)", path):
         raise ValueError("generic_source_not_individual")
-    if host == "bne.gob.cl" and not re.fullmatch(r"/ofertas/\d+", path):
-        raise ValueError("bne_individual_id_required")
+    provider = portal_provider(url)
+    if provider == "opcionempleo":
+        raise ValueError("aggregator_discovery_only_find_individual_original")
+    prefixes = {"bne": "bne:", "laborum": "laborum:", "computrabajo": "computrabajo:",
+                "pandape_employer": "pandape:", "indeed": "indeed:", "linkedin": "linkedin:"}
+    if provider in prefixes and not canonical_portal_id(url).startswith(prefixes[provider]):
+        raise ValueError(provider + "_individual_id_required")
     if host == "chiletrabajos.cl" and not canonical_portal_id(url).startswith("ct:"):
         raise ValueError("chiletrabajos_individual_id_required")
-    if (host.endswith(".indeed.com") or host == "indeed.com") and not canonical_portal_id(url).startswith("indeed:"):
-        raise ValueError("indeed_individual_id_required")
-    if (host.endswith(".linkedin.com") or host == "linkedin.com") and not canonical_portal_id(url).startswith("linkedin:"):
-        raise ValueError("linkedin_individual_id_required")
     if host == "trabajando.cl" and not canonical_portal_id(url).startswith("trabajando:"):
         raise ValueError("trabajando_individual_id_required")
 
@@ -331,6 +404,7 @@ def identity(row, historical=False):
 def matching(candidate, rows):
     cid = canonical_portal_id(candidate["url_original"])
     communes = set(candidate["comunas"])
+    potential = None
     for row in rows:
         same = bool(row["hash"] and row["hash"] == candidate["hash_url_sha256"])
         if row["url"]:
@@ -339,14 +413,23 @@ def matching(candidate, rows):
             except ValueError:
                 # Public catalog sometimes contains no safe external URL.
                 pass
-        semantic = (norm(row["title"]) == norm(candidate["cargo"])
-                    and norm(row["company"]) == norm(candidate["empresa"]))
+        title_match = norm(row["title"]) == norm(candidate["cargo"])
+        company_match = norm(row["company"]) == norm(candidate["empresa"])
+        anonymous = (norm(row["company"]) in ANONYMOUS_EMPLOYERS or
+                     norm(candidate["empresa"]) in ANONYMOUS_EMPLOYERS)
+        semantic = title_match and company_match and not anonymous
         if same or (semantic and communes & row["communes"]):
             missing = sorted(communes - row["communes"])
             return {"status": "territorial_review" if missing else "duplicate",
                     "existing_id": row["id"], "missing_communes": missing,
                     "match": "source_identity" if same else "semantic_overlap"}
-    return None
+        # Confidential labels are not stable employer identities. Exact title
+        # + territory is a review signal, not proof or permission to merge.
+        if title_match and anonymous and communes & row["communes"] and potential is None:
+            potential = {"status": "possible_duplicate_review", "existing_id": row["id"],
+                         "missing_communes": sorted(communes - row["communes"]),
+                         "match": "anonymous_title_territory"}
+    return potential
 
 
 def schema_matches(value, schema):
@@ -428,8 +511,14 @@ def review(candidates, catalog, index, root, now, *, stage=False):
             if (proposed.get("original_read") is not True or proposed.get("application_open") is not True
                     or not str(proposed.get("evidence_excerpt", "")).strip()):
                 raise ValueError("original_and_open_application_evidence_required")
+            if proposed.get("evidence_kind", "direct_original") not in {"direct_original", "employer_ats"}:
+                raise ValueError("indexed_or_aggregator_evidence_is_discovery_only")
             if canonical_portal_id(proposed["evidence_url"]) != canonical_portal_id(offer["url_original"]):
                 raise ValueError("evidence_not_individual_original")
+            discovered_via = proposed.get("discovered_via", [])
+            if not isinstance(discovered_via, list) or len(discovered_via) > 8:
+                raise ValueError("invalid_discovery_provenance")
+            discovered_via = list(dict.fromkeys(canonical_source_url(u) for u in discovered_via))
             if offer["fecha_publicacion"] is None:
                 raise ValueError("undated_pending_compatible_route")
             if offer.get("fecha_cierre") and offer["fecha_cierre"] < offer["fecha_publicacion"]:
@@ -440,13 +529,13 @@ def review(candidates, catalog, index, root, now, *, stage=False):
                 raise ValueError("duplicate_chatgpt_id")
             duplicate = matching(offer, rows)
             if duplicate:
-                decisions.append({"id": label, **duplicate})
+                decisions.append({"id": label, **duplicate, **({"discovered_via": discovered_via} if discovered_via else {})})
                 continue
             if any(x["id_fuente"] == offer["id_fuente"] for x in good):
                 raise ValueError("duplicate_chatgpt_id_in_review")
             good.append(offer)
             rows.append(identity(offer, True))
-            decisions.append({"id": label, "status": "validated_not_published"})
+            decisions.append({"id": label, "status": "validated_not_published", **({"discovered_via": discovered_via} if discovered_via else {})})
         except (KeyError, ValueError, TypeError) as exc:
             decisions.append({"id": label, "status": "pending_or_rejected", "reason": str(exc)})
     output = {"decisions": decisions, "validated": len(good), "publication_confirmed": 0,

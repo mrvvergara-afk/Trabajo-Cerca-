@@ -515,6 +515,54 @@
           "reason": "Noticia de feria pasada fuera de las 12 comunas."
         }
       ]
+    },
+    {
+      "source_id": "indeed-Angol",
+      "scan_wave": 0,
+      "checked_at": "2026-12-21T10:33:36-03:00",
+      "status": "failed",
+      "reason": "Recuperación supervisada de ola anterior, consulta real hoy: lector no pudo abrir URL; búsqueda indexada solicitada. No se certifica ausencia de ofertas.",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Angol&fromage=45",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://cl.indeed.com/viewjob?jk=c47f0c269fbec816",
+          "reason": "Vendedor en terreno Verisure, fechas originales informadas; pendiente original y catálogo live."
+        }
+      ]
+    },
+    {
+      "source_id": "trabajando-Angol",
+      "scan_wave": 0,
+      "checked_at": "2026-12-21T10:33:36-03:00",
+      "status": "failed",
+      "reason": "Recuperación supervisada de ola anterior, consulta real hoy: lector no pudo abrir URL; búsqueda indexada solicitada. No se certifica ausencia de ofertas.",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/angol",
+      "alternatives": []
+    },
+    {
+      "source_id": "chiletrabajos-Collipulli",
+      "scan_wave": 0,
+      "checked_at": "2026-12-21T10:33:36-03:00",
+      "status": "failed",
+      "reason": "Recuperación supervisada de ola anterior, consulta real hoy: lector no pudo abrir URL; búsqueda indexada solicitada. No se certifica ausencia de ofertas.",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Collipulli",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.chiletrabajos.cl/trabajo/promotora-15-hrs-collipulli-3946761",
+          "reason": "Pista INTIME, ubicación del encabezado Angol vs título Collipulli; requiere aclaración."
+        }
+      ]
+    },
+    {
+      "source_id": "opcionempleo-Ercilla",
+      "scan_wave": 0,
+      "checked_at": "2026-12-21T10:33:36-03:00",
+      "status": "failed",
+      "reason": "Recuperación supervisada de ola anterior, consulta real hoy: lector no pudo abrir URL; búsqueda indexada solicitada. No se certifica ausencia de ofertas.",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-ercilla.html",
+      "alternatives": []
     }
   ],
   "discovery": [

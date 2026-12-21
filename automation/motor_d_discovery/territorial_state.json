@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-21T06:14:22.158867-03:00",
+  "last_run": "2026-12-21T15:54:20.841961-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14916,6 +14916,42 @@
       "first_seen": "2026-12-20T17:34:30.573011-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/por-apertura-de-nuevas-zonas-concepcion-3101573.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "4e8f0f30ad5255cc0e70": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tecnico-refrigeracion-talcahuano-3102294.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "be5d5658a786087254cc": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/tecnico-refrigeracion-talcahuano-3102276.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "62802fdc4aa2e986853e": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://munilumaco.cl/noticias/municipalidad-de-lumaco-prepara-la-temporada-estival-y-realizo-cogrid-comunal-preparatorio-del-riesgo-de-incendios-forestales",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "72a0882ce84c1091c742": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/convocatoria-pago-de-la-segunda-cuota-del-permiso-de-circulacion-2026",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "e38c7a44b9e636641705": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/concurso-publico-extensionista-tecnico-prodesal",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "3de18016e179f3ec3b06": {
+      "first_seen": "2026-12-21T15:54:20.841961-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/concurso-publico-profesional-programa-mujeres-jefas-de-hogar",
+      "source": "Municipio Lumaco",
       "commune": null
     }
   }

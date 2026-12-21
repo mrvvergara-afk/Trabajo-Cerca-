@@ -193,8 +193,371 @@
       "status": "unsupported",
       "reason": "Página de inscripción legible, sin índice de vacantes de las 12 comunas.",
       "evidence_url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/"
+    },
+    {
+      "source_id": "computrabajo-Angol",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot visible; sin elusión. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol",
+      "alternatives": []
+    },
+    {
+      "source_id": "indeed-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://cl.indeed.com/jobs?q=Collipulli",
+          "reason": "Índice alternativo con ruido de otras regiones y avisos ya conocidos."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://cl.indeed.com/jobs?fromage=7&q=fundacion+integra",
+          "reason": "Pista reemplazo educadora Mininco; sin ficha individual verificada."
+        }
+      ]
+    },
+    {
+      "source_id": "trabajando-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/collipulli",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.trabajando.cl/trabajo/6157708-administrativa-angol-mininco",
+          "reason": "Ficha individual abierta; fecha relativa inconsistente, pendiente de fecha absoluta y conciliación."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.trabajando.cl/trabajo/6140552-jefe-de-ventas-pt-18hrs-collipulli",
+          "reason": "Pista indexada; cierre original no acreditado."
+        }
+      ]
+    },
+    {
+      "source_id": "chiletrabajos-Ercilla",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Ercilla",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.chiletrabajos.cl/trabajo/inspector-comercial-victoria-ercilla-3934905",
+          "reason": "Ya presente en espejo solo Victoria; Ercilla requiere revisión territorial, sin duplicar."
+        }
+      ]
+    },
+    {
+      "source_id": "opcionempleo-Renaico",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-renaico.html",
+      "alternatives": []
+    },
+    {
+      "source_id": "laborum-Mininco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-mininco.html",
+      "alternatives": []
+    },
+    {
+      "source_id": "linkedin-Nacimiento",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://cl.linkedin.com/jobs/view/inspector-a-de-muestreo-ft-%E2%80%93-negrete-nacimiento-temporada-de-vacaciones-at-biodiversa-4501034563",
+          "reason": "Pista de muestreo Nacimiento y Negrete; sin fecha original absoluta ni postulación confirmada."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://cl.linkedin.com/jobs/view/coordinador-a-materias-primas-nacimiento-at-cmpc-4503220789",
+          "reason": "Coincidencia semántica con CMPC ya presente en espejo."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://cl.linkedin.com/jobs/view/mantenedor-mec%C3%A1nico-de-maquinaria-forestal-y-pesada-%E2%80%93-nacimiento-at-serfonac-4504153687",
+          "reason": "Pista individual indexada; falta verificar ubicación y vigencia actuales."
+        }
+      ]
+    },
+    {
+      "source_id": "computrabajo-Negrete",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot visible; sin elusión. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-biobio-en-negrete",
+      "alternatives": []
+    },
+    {
+      "source_id": "indeed-Mulchén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Mulch%C3%A9n&fromage=45",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://cl.indeed.com/Empleos-en-Mulch%C3%A9n%2C-Biob%C3%ADo",
+          "reason": "Índice recuperado, no ficha original completa."
+        }
+      ]
+    },
+    {
+      "source_id": "trabajando-Mulchén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/mulchen",
+      "alternatives": []
+    },
+    {
+      "source_id": "chiletrabajos-Los Sauces",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Los%20Sauces",
+      "alternatives": []
+    },
+    {
+      "source_id": "opcionempleo-Purén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.opcionempleo.cl/empleo-en-puren.html",
+      "alternatives": []
+    },
+    {
+      "source_id": "laborum-Traiguén",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-traiguen.html",
+      "alternatives": []
+    },
+    {
+      "source_id": "linkedin-Lumaco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
+      "alternatives": []
+    },
+    {
+      "source_id": "computrabajo-Victoria",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "blocked",
+      "reason": "Verificación antirrobot visible; sin elusión. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-victoria",
+      "alternatives": []
+    },
+    {
+      "source_id": "indeed-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Los%20%C3%81ngeles&fromage=45",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://cl.indeed.com/l-los-angeles%2C-biob%C3%ADo-empleos.html",
+          "reason": "Índice complementario, no se acredita vacante nueva territorial."
+        }
+      ]
+    },
+    {
+      "source_id": "trabajando-secondary-Los Ángeles",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/los-angeles",
+      "alternatives": []
+    },
+    {
+      "source_id": "chiletrabajos-secondary-Temuco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Temuco",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.chiletrabajos.cl/trabajo/3951335",
+          "reason": "Oferta ubicada en Temuco; fuera de alcance territorial."
+        }
+      ]
+    },
+    {
+      "source_id": "omil-lumaco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported",
+      "reason": "Portada institucional legible sin índice de vacantes; remite a afiches/OMIL. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.munilumaco.cl/",
+      "alternatives": []
+    },
+    {
+      "source_id": "omil-mulchen",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.munimulchen.cl/?s=oferta+laboral",
+      "alternatives": [
+        {
+          "method": "official_public_page",
+          "url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+          "reason": "Índice municipal original legible: dos convocatorias abiertas y varias cerradas."
+        },
+        {
+          "method": "official_public_page",
+          "url": "https://www.munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos/",
+          "reason": "Original abierto, 100 cupos, ya presente en espejo; fecha original no informada."
+        },
+        {
+          "method": "official_public_page",
+          "url": "https://www.munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos/",
+          "reason": "Original abierto, empresa de Los Ángeles; roles en espejo fuera de 12 comunas."
+        }
+      ]
+    },
+    {
+      "source_id": "malleco7-ediciones",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "blocked",
+      "reason": "Pantalla de verificación; sin elusión. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.malleco7.cl/ediciones-digitales-malleco7/",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.malleco7.cl/cerca-de-300-puestos-de-trabajo-ofrecera-feria-laboral-organizada-por-cmpc-en-mininco/",
+          "reason": "Convocatoria feria 15 de diciembre ya concluida; no publicar."
+        }
+      ]
+    },
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://www.bne.gob.cl/ofertas",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609235",
+          "reason": "Ficha indexada psicólogo, cierre publicado 21/12; apertura solo cabecera, canal no comprobado."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609236",
+          "reason": "Ficha indexada trabajador social, cierre publicado 21/12; apertura solo cabecera."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609776",
+          "reason": "Pista promotor Angol; requiere verificación individual y conciliación."
+        }
+      ]
+    },
+    {
+      "source_id": "empleos-publicos",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "failed",
+      "reason": "El lector público informó URL no accesible. Consulta indexada solicitada; no recuperé ficha individual territorial verificable para esta fuente.",
+      "evidence_url": "https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx",
+      "alternatives": []
+    },
+    {
+      "source_id": "registry-omil-concepcion",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported",
+      "reason": "Página de inscripción legible, sin índice de vacantes de las 12 comunas. Búsqueda alternativa efectuada; resultados adjuntos, no acreditan publicación.",
+      "evidence_url": "https://concepcion.cl/informacion-e-inscripciones-en-linea-omil/",
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://concepcion.cl/feria-laboral-de-concepcion-ofrecio-mas-de-1-200-puestos-de-trabajo/",
+          "reason": "Noticia de feria pasada fuera de las 12 comunas."
+        }
+      ]
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "source_id": "motor-territorial-controlled",
+      "evidence_url": "https://municipalidadrenaico.cl/concursos-publicos/",
+      "reason": "Búsqueda web pública de brechas realizada por lector actual, no ejecución del motor externo; convocatoria encontrada de noviembre, no vigente comprobada.",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported"
+    },
+    {
+      "source_id": "chiletrabajos",
+      "evidence_url": "https://www.chiletrabajos.cl/trabajo/inspector-comercial-victoria-ercilla-3934905",
+      "reason": "Búsqueda indexada Ercilla/Victoria/Angol; pista existente PeopleGo con brecha territorial; original abierto no acreditado.",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported"
+    },
+    {
+      "source_id": "social-public",
+      "evidence_url": "https://www.omil.cl/",
+      "reason": "Búsqueda pública complementaria OMIL Nacimiento; no original social vigente verificable. Ninguna fila ni publicación social guardada.",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported"
+    },
+    {
+      "source_id": "millaray-collipulli",
+      "evidence_url": "https://www.clave9.cl/2026/12/12/feria-laboral-en-mininco-ofrecera-cerca-de-300-puestos-de-trabajo-con-participacion-de-20-empresas/",
+      "reason": "Búsqueda por Radio Millaray: resultados de otros medios, feria concluida del 15/12; sin índice laboral original de la radio.",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported"
+    },
+    {
+      "source_id": "cordialisima-sauces",
+      "evidence_url": "https://fondodemedios.gob.cl/wp-content/uploads/2023/07/Planilla-araucania-1.pdf",
+      "reason": "Búsqueda por Radio Cordialísima: referencia institucional histórica, sin convocatoria laboral original actual.",
+      "scan_wave": 1,
+      "checked_at": "2026-12-21T10:32:59-03:00",
+      "status": "unsupported"
+    }
+  ],
   "publication_confirmed": 0
 }

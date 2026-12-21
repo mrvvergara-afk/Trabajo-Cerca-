@@ -23,9 +23,69 @@
       "fecha_publicacion": "2026-12-16",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19458",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "fecha_publicacion": "2026-12-09",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19182",
+      "cargo": "ANALISTA LABORATORIO I",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
+      "fecha_publicacion": "2026-11-18",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_18859",
+      "cargo": "Ingeniero/a Procesos y Excelencia Sr",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
+      "fecha_publicacion": "2026-10-13",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
     }
   ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19787?c=cmpc",
+      "title": "Staff Engineer Soluciones Digitales",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
+      "title": "Instrumentista de Turno - Puente Alto",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19439?c=cmpc",
+      "title": "KAM INDUSTRIAL",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
       "title": "Data Engineer Senior",
@@ -99,8 +159,32 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19640?c=cmpc",
-      "title": "Práctica: Excelencia operacional - Laja",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
+      "title": "Analista de Planificacion y Dibujo",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
+      "title": "Ingeniero/a de Proyectos - Holding Los Angeles",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
+      "title": "Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles",
       "workplaces": [],
       "reason": [
         "detail_unavailable",
@@ -108,116 +192,36 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19626?c=cmpc",
-      "title": "Práctica: Apoyo Estandarización Procesos MP20 - Puente Alto",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
+      "title": "INGENIERO/A PROGRAMACION Y CONTROL - Puente Alto",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19603?c=cmpc",
-      "title": "Práctica: Proyectos de automatización de reportes - Quilicura",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19594?c=cmpc",
-      "title": "Práctica: Analista de control de operaciones - Puente Alto",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19593?c=cmpc",
-      "title": "Práctica: Gestión de Datos Maestros de Activos Electromecánicos - Puente Alto",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19246?c=cmpc",
+      "title": "Ayudante Bodega (Plazo Fijo) - Temuco",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19589?c=cmpc",
-      "title": "Práctica: Mejora Sistema Gestión Documental para Cumplimiento de Normas ISO 9001, ISO 22000 e ISO 45",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19586?c=cmpc",
-      "title": "Práctica: Prevención de riesgos y gestión de seguridad operacional - Puente Alto",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
+      "title": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19582?c=cmpc",
-      "title": "Práctica: Evaluar y revisar implementación del proyecto de Armado Automático - Puente Alto",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
+      "title": "Analista de Contabilidad",
       "workplaces": [],
       "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19570?c=cmpc",
-      "title": "Práctica: Generación de Nuevos Estándares de Control Operacional - Laja",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19568?c=cmpc",
-      "title": "Práctica: Prevención de Riesgos - Quilicura",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19552?c=cmpc",
-      "title": "Práctica: Evaluación sistema de depuración área secado - Planta Pacifico",
-      "workplaces": [
-        "Collipulli"
-      ],
-      "reason": [
-        "detail_unavailable"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19539?c=cmpc",
-      "title": "Práctica: Gestion Comercial \"Ventas\" - Osorno",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19535?c=cmpc",
-      "title": "Práctica: Apoyo a la Gestión de Higiene Industrial y Salud en el Trabajo - Laja",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19517?c=cmpc",
-      "title": "Práctica: Actualización de estándares y manual de operación Planta de agua - Laja",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
       ]
     }
   ]

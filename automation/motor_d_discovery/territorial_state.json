@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-21T22:35:49.345570-03:00",
+  "last_run": "2026-12-21T23:39:47.172772-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14963,6 +14963,12 @@
     "3bb60ca470040246cb9f": {
       "first_seen": "2026-12-21T22:35:49.345570-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/guardia-de-seguridad-concepcion-4x4-rotativo-600000-liquidos-3102830.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "81aa58e97d1d90415724": {
+      "first_seen": "2026-12-21T23:39:47.172772-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-aseo-6x1-talcahuano-565000-liquidos-3102834.html",
       "source": "Inventario D04",
       "commune": null
     }

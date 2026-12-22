@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:56:43.728740+00:00",
+  "updated_at": "2026-12-22T22:08:00.669856+00:00",
   "items_total": 19,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-22T16:56:43.728740+00:00",
+      "last_checked_at": "2026-12-22T22:08:00.669856+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,7 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-22T16:56:43.728740+00:00",
+      "last_checked_at": "2026-12-22T22:08:00.669856+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -49,12 +49,28 @@
       "date_source_hint": "2026-12-16 09:51:35",
       "deadline_hint": "2027-03-01T09:51:35",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-22T16:56:43.728740+00:00",
+      "last_checked_at": "2026-12-22T22:08:00.669856+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_b5ba3957f4525c1661b0",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-3937254",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Victoria",
+      "title_hint": "Analista Tecnico - Santiago | Chiletrabajos",
+      "date_source_hint": "2026-11-23 16:20:06",
+      "deadline_hint": "2027-02-06T16:20:06",
+      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
+      "last_checked_at": "2026-12-22T22:08:00.669856+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description"
     },
     {
       "id": "a_6d438f92b60768acf3ef",
@@ -162,22 +178,6 @@
       "deadline_hint": "2027-02-05T22:55:57",
       "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
       "last_checked_at": "2026-12-22T01:35:26.030136+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_b5ba3957f4525c1661b0",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-3937254",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Victoria",
-      "title_hint": "Analista Tecnico - Santiago | Chiletrabajos",
-      "date_source_hint": "2026-11-23 16:20:06",
-      "deadline_hint": "2027-02-06T16:20:06",
-      "first_discovered_at": "2026-11-24T01:00:48.123256+00:00",
-      "last_checked_at": "2026-12-21T19:12:30.016816+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -330,12 +330,12 @@
     }
   ],
   "metrics": {
-    "added": 12,
-    "updated": 5,
+    "added": 15,
+    "updated": 4,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 12,
+    "published_reconciled": 15,
     "territory_mismatch": 5
   }
 }

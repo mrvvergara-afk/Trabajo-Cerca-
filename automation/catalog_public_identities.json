@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-22T16:44:16+00:00",
+  "generated_at": "2026-12-22T21:22:06+00:00",
   "complete": true,
-  "totalItemsReported": 231,
-  "jobIdentityCount": 229,
+  "totalItemsReported": 229,
+  "jobIdentityCount": 227,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 113,
-  "outside12CommuneScopeCount": 116,
+  "visibleIn12CommunesCount": 112,
+  "outside12CommuneScopeCount": 115,
   "pagesChecked": 13,
-  "fingerprint": "0b2700ac9c36e424a7dc363728074f374a6083013c8f2282ba8c9ea210ec59d2",
+  "fingerprint": "09fee98497ed5f73cf20669eea69dae48b00df0fceefd26bc2bce3c82b72b6d6",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -232,17 +232,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-de-geomensura-efe-3764121",
       "urlHashSha256": "a99602e3a43b388206b25b476e5dacc9d07a198f73ed065a2ad85b40b1a6a787"
-    },
-    {
-      "id": "983ce383-900b-4d74-b202-06236d349641",
-      "title": "Representante de Ventas Los Ángeles",
-      "company": "Artemisa Direct",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/representante-de-ventas-los-angeles-3682741",
-      "urlHashSha256": "41bb7b86c88c1853e0303c5fd82da23278b6e7f72ee6c96a2642df0a5338444e"
     },
     {
       "id": "9e30fb6a-c41e-4b8a-814c-440f0da08ca1",
@@ -533,17 +522,6 @@
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
     },
     {
-      "id": "chatgpt_d_286a02fa884ea7ea2859",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "chatgpt_d_2f73bb35d368992016d4",
       "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
       "company": "CMPC",
@@ -610,6 +588,17 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -630,17 +619,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -874,6 +852,17 @@
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
     },
     {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
+    },
+    {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
       "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
       "company": "CMPC",
@@ -973,17 +962,6 @@
       "urlHashSha256": "a605df6421276c0744a59f17bb21875e604361e5fe1d7f09049276e58b4300b5"
     },
     {
-      "id": "free-03a47bf3f20985f7a374487783228faa75a11b91",
-      "title": "LIC2615 - Arquitecto Asesor a la Inspección Fiscal - Renaico",
-      "company": "Ingeniatura",
-      "workCommunes": [
-        "Renaico"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/lic2615-arquitecto-asesor-a-la-inspeccion-fiscal-renaico-3941864",
-      "urlHashSha256": "6aef988a9b2acfba8444486b014f96b06dc689f6c11c4f31ae3db646fb0ebb84"
-    },
-    {
       "id": "free-04989dfe39410fce4f53d87b2738221797eae6a4",
       "title": "Lavador de Vehículos - Temuco",
       "company": "People Match",
@@ -1048,17 +1026,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -1937,6 +1904,17 @@
       "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
     },
     {
+      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
       "title": "Vendedor en terreno",
       "company": "Pitch Marketing Ltda",
@@ -2069,17 +2047,6 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2126,17 +2093,6 @@
       "urlHashSha256": "7de8964b2186b68d5b1b0cc4b606672b870248f929386b1272a599af091be463"
     },
     {
-      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
-    },
-    {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
       "title": "Jefe de Línea - Temuco",
       "company": "Empresa Distribuidora e Importadora",
@@ -2179,6 +2135,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
+    },
+    {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",
@@ -2507,6 +2474,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

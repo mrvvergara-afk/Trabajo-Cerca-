@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-22T06:06:45.977853-03:00",
+  "last_run": "2026-12-22T13:43:00.856778-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -14976,6 +14976,66 @@
       "first_seen": "2026-12-22T06:06:45.977853-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/medico-hualpen-3102859.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "95ea4285d3c3f126ace0": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/se-busca-dibujante-tecnico-arquitectura-3953596",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "f68da348c55c17233a97": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/reponedor-full-time-experiencia-en-perfumeria-y-o-articulos-de-aseo-personal-600000-liquido-mensual-temuco-reemplazo-vacaciones-3103407.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6a89a6b54c07d7f1f63e": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/reponedor-part-time-experiencia-en-perfumeria-y-o-articulos-de-aseo-personal-483000-liquido-mensual-temuco-reemplazo-vacaciones-3103400.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "bf0b8d42579e5c81f69b": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b2a79f260f246c2af988952",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": "Victoria"
+    },
+    "46afec9bead3b8433521": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/convocatoria-pago-del-permiso-de-circulacion-2026",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "24a76af7d37b3c8a22c7": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/convocatoria-inscripcion-de-alojamientos-temporales-para-la-sagra-carretada-2026",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "30cc2be5ebc4b7fd471f": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/concurso-publico-coordinador-a-pdti",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "51fa6ab2dda3a7d475ea": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.muninegrete.cl/disponibles-las-bases-y-formulario-para-el-concurso-de-rey-y-reina-del-festival-aguas-del-biobio-2027/",
+      "source": "Negrete · municipio",
+      "commune": null
+    },
+    "66f3fa8b15e4b66043a8": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operador-tienda-de-supermercado-en-mulchen-turnos-continuos-horario-rotativos-am-pm-3102896.html",
+      "source": "Mipleo · Mulchén",
+      "commune": null
+    },
+    "8256d596e65d0122fd60": {
+      "first_seen": "2026-12-22T13:43:00.856778-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/supervisor-a-de-administracion-y-ventas-tienda-victoria-3102991.html",
+      "source": "Mipleo · Victoria",
       "commune": null
     }
   }

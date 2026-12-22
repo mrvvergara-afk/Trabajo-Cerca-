@@ -49,6 +49,54 @@
       "status": "failed",
       "reason": "URL no accesible mediante lector público",
       "url": "https://www.laborum.cl/empleos-busqueda-mininco.html"
+    },
+    {
+      "source_id": "laborum-Angol",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.laborum.cl/empleos-busqueda-angol.html"
+    },
+    {
+      "source_id": "linkedin-Collipulli",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000"
+    },
+    {
+      "source_id": "computrabajo-Ercilla",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "blocked",
+      "reason": "Verificación robot JavaScript; no eludida",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla"
+    },
+    {
+      "source_id": "indeed-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.trabajando.cl/trabajo-empleo/renaico"
+    },
+    {
+      "source_id": "chiletrabajos-Mininco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-22T15:04:49-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco"
     }
   ],
   "discovery": [],

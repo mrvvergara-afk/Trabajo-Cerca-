@@ -1,1 +1,56 @@
-{"schema_version":1,"date":"2026-12-22","sources":[],"discovery":[],"publication_confirmed":0}
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "source_id": "computrabajo-Angol",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "blocked",
+      "reason": "Verificación robot JavaScript; no eludida",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-angol"
+    },
+    {
+      "source_id": "indeed-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://cl.indeed.com/jobs?q=&l=Collipulli&fromage=45"
+    },
+    {
+      "source_id": "trabajando-Collipulli",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.trabajando.cl/trabajo-empleo/collipulli"
+    },
+    {
+      "source_id": "chiletrabajos-Ercilla",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Ercilla"
+    },
+    {
+      "source_id": "opcionempleo-Renaico",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.opcionempleo.cl/empleo-en-renaico.html"
+    },
+    {
+      "source_id": "laborum-Mininco",
+      "scan_wave": 1,
+      "checked_at": "2026-12-22T08:58:14-03:00",
+      "status": "failed",
+      "reason": "URL no accesible mediante lector público",
+      "url": "https://www.laborum.cl/empleos-busqueda-mininco.html"
+    }
+  ],
+  "discovery": [],
+  "publication_confirmed": 0
+}

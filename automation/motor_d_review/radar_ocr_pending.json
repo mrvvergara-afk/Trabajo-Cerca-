@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-22T02:52:13.409897+00:00",
+  "updated_at": "2026-12-22T03:19:42.620532+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -16,17 +16,17 @@
       ],
       "possible_communes": [
         "Traiguén",
-        "Lumaco"
+        "Victoria"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "c853426809b585de1e74c07d8186d48911f237caf30e2bc1fc5b811559a23931",
+      "document_sha256": "d79d38001b24d542e9093cbf4a21467bc7eca8147f9d987157945d0b21ee7d7e",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-20",
+      "date_discovered": "2026-12-22",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -35,7 +35,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "review_signature": null
     },
     {
@@ -627,10 +627,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "35c9c11e06bca0e638b55228b7b64f6b0b4807bfe4abc861e6d118705600852c",
+      "document_sha256": "d1964004e0f52cdd9096f9188e6df5567f28a96d1aaa68064ec9a1dea5d9a4dc",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-20",
+      "date_discovered": "2026-12-22",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -639,7 +639,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "review_signature": null
     },
     {
@@ -1154,6 +1154,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

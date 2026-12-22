@@ -184,7 +184,7 @@
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
-      "title": "Ingeniero/a Gestión Base de Datos - Corporativo Los Ángeles",
+      "title": "INGENIERO GESTION BASE DATOS",
       "workplaces": [],
       "reason": [
         "detail_unavailable",
@@ -194,6 +194,14 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
       "title": "INGENIERO/A PROGRAMACION Y CONTROL - Puente Alto",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19328?c=cmpc",
+      "title": "Subgerente Técnico SSO",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -213,15 +221,6 @@
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
-      "title": "Analista de Contabilidad",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
       ]
     }
   ]

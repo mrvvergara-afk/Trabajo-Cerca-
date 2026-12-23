@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-23T00:53:05.831855+00:00",
+  "checked_at": "2026-12-23T06:40:27.809270+00:00",
   "feed_complete": true,
-  "feed_rows": 230,
+  "feed_rows": 227,
   "indexed_batches": 48,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 82,
-  "source_confirmed": 60,
+  "source_confirmed": 58,
   "semantic_only": 0,
-  "not_found": 15,
+  "not_found": 14,
   "source_review_required": 0,
-  "expired_not_expected": 7,
+  "expired_not_expected": 10,
   "territory_mismatches_count": 3,
   "territory_mismatches": [
     {
@@ -160,8 +160,8 @@
       "offer_count": 4,
       "source_confirmed": 1,
       "semantic_only": 0,
-      "not_found": 1,
-      "expired_not_expected": 2
+      "not_found": 0,
+      "expired_not_expected": 3
     },
     {
       "batch_id": "motor-d-20261111-53b485c2b77b7f7fae",
@@ -401,19 +401,19 @@
       "batch_id": "motor-d-20261130-4010b1a17e5a2fc2d1",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
       "not_found": 0,
-      "expired_not_expected": 0
+      "expired_not_expected": 1
     },
     {
       "batch_id": "motor-d-20261130-291125de7c03824486",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
       "not_found": 0,
-      "expired_not_expected": 0
+      "expired_not_expected": 1
     },
     {
       "batch_id": "motor-d-20261203-f44904b8e85d949158",
@@ -526,12 +526,6 @@
       "id_fuente": "d_5813016bef2debcf1ea2",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_930e3ffa3ba2344bd643",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/tens-enfermera-administrativa-angol-3911374",
-      "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
       "status": "not_found_in_complete_feed"
     },
     {

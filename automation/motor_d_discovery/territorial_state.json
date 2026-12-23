@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-23T07:22:06.042860-03:00",
+  "last_run": "2026-12-23T13:35:01.044073-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15102,6 +15102,24 @@
       "first_seen": "2026-12-23T07:22:06.042860-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/supervisor-a-canal-moderno-temuco-3105567.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "19cb6e21e37a2f021f20": {
+      "first_seen": "2026-12-23T13:35:01.044073-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/ayudante-de-reparto-por-temporada-angol-3954185",
+      "source": "Chiletrabajos · Angol",
+      "commune": "Angol"
+    },
+    "792a8f06ea030889edfa": {
+      "first_seen": "2026-12-23T13:35:01.044073-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Niederweningen-Bi-de-Chile-Operador-Excavadora-Zona-Chill%C3%A1n-BI/1461005100/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "dc269e0501a20569d057": {
+      "first_seen": "2026-12-23T13:35:01.044073-03:00",
+      "url": "https://www.angolnoticiasnew.cl/regional/autoridades-inspeccionan-en-terreno-equipamiento-de-conaf-para-enfrentar-la-temporada-de-incendios-forestales-en-la-araucania/",
+      "source": "Inventario P03",
       "commune": null
     }
   }

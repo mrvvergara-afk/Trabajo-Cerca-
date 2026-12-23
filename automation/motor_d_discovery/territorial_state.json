@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-22T19:08:21.858732-03:00",
+  "last_run": "2026-12-22T23:33:56.973668-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15072,6 +15072,30 @@
       "first_seen": "2026-12-22T19:08:21.858732-03:00",
       "url": "https://www.conaf.cl/wp-content/uploads/2026/12/Resultado-824.doc",
       "source": "Inventario D06",
+      "commune": null
+    },
+    "18420a007b3ac2690198": {
+      "first_seen": "2026-12-22T23:33:56.973668-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/vendedor-ruta-3954010",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "9f9495addc2a9ea19933": {
+      "first_seen": "2026-12-22T23:33:56.973668-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/especialista-en-social-selling-y-ecommerce-latam-3105552.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c814212f823a2bf4ed7c": {
+      "first_seen": "2026-12-22T23:33:56.973668-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/practica-administracion-victoria-3104490.html",
+      "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "1e5e93710a88dbf92bd6": {
+      "first_seen": "2026-12-22T23:33:56.973668-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/cajero-a-con-experiencia-full-time-unimarc-victoria-3103963.html",
+      "source": "Mipleo · Victoria",
       "commune": null
     }
   }

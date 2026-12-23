@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-22T19:08:21.858732-03:00",
+  "source_scan_date": "2026-12-22T23:33:56.973668-03:00",
   "registered_total": 212,
-  "total_pending": 98,
+  "total_pending": 95,
   "group_counts": {
-    "failed_public_source": 18,
+    "failed_public_source": 15,
     "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -15,7 +15,7 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 31,
+      "pending": 28,
       "high_priority": 7
     },
     "Collipulli": {
@@ -27,7 +27,7 @@
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     },
     "Los Sauces": {
@@ -35,7 +35,7 @@
       "high_priority": 5
     },
     "Purén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Renaico": {
@@ -316,6 +316,20 @@
       "recovered": false
     },
     {
+      "id": "178f8b8a9c2565ee9c9a",
+      "name": "Portal LinkedIn · Purén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Purén"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "26e7f4c16c97f94e0cb9",
       "name": "Auditoría Empleos Públicos - Enfermera Diálisis Hospital Angol",
       "url": "https://www.empleospublicos.cl/pub/convocatorias/avisopizarronficha.aspx?i=125294",
@@ -346,20 +360,6 @@
         "Mulchén",
         "Negrete",
         "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "2c349ab327d03b2c8a2e",
-      "name": "Auditoría Hospital de Angol - bolsa de trabajo",
-      "url": "https://hospitalangol.cl/enlaces/",
-      "communes": [
-        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -408,20 +408,6 @@
       "recovered": false
     },
     {
-      "id": "57486d0f6b5ff6d11e2f",
-      "name": "Hospital Angol concursos",
-      "url": "https://hospitalangol.cl/concursos/",
-      "communes": [
-        "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "5bc54af1a733786aeb73",
       "name": "Portal LinkedIn · Los Sauces",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
@@ -461,20 +447,6 @@
       "recovered": false
     },
     {
-      "id": "90ed7065a3d5398edd54",
-      "name": "Hospital Angol estado postulaciones",
-      "url": "https://hospitalangol.cl/estado/postulacion/",
-      "communes": [
-        "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "969b55f5567c29d5114e",
       "name": "Salud Araucanía Norte",
       "url": "https://ssan.redsalud.gob.cl/trabaje-con-nosotros/",
@@ -494,20 +466,6 @@
       "url": "https://muevete.falabella.com/",
       "communes": [
         "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "ac864a211d99933b8ef1",
-      "name": "Portal LinkedIn · Lumaco",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Lumaco"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

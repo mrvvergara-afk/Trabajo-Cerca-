@@ -77,6 +77,28 @@
       "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
       "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
       "reason": "Lector público: URL no accesible (Internal Error)."
+    },
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "checked_at": "2026-12-23T20:57:32-03:00",
+      "status": "failed",
+      "url": "https://www.bne.gob.cl/ofertas",
+      "evidence_url": "https://www.bne.gob.cl/ofertas/1609776",
+      "reason": "Fichas individuales 1609776 y 1607680 muestran solo navegación e inicio de sesión, sin contenido laboral. 1609776 permanece posible duplicado; 1607680 pendiente de fecha y postulación.",
+      "fallback_attempted": true,
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
+          "reason": "Ficha indexada: Angol, promotor retail, empresa genérica, 17/12/2026; posible duplicado, no aprobado."
+        },
+        {
+          "method": "official_public_page",
+          "url": "https://www.bne.gob.cl/ofertas/1607680",
+          "reason": "Ficha sin datos laborales visibles."
+        }
+      ]
     }
   ],
   "discovery": [],

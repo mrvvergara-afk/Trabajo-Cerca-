@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-22T22:27:58.890932+00:00",
+  "updated_at": "2026-12-23T02:17:53.748934+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -23,7 +23,7 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d79d38001b24d542e9093cbf4a21467bc7eca8147f9d987157945d0b21ee7d7e",
+      "document_sha256": "d9b2d1fa1b0e1149358d8a9f8ae2989a19f75f3e764c1e69a120b79be1575662",
       "original_classification": null,
       "date_source": "2026-10-17",
       "date_discovered": "2026-12-22",
@@ -35,7 +35,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -620,14 +620,16 @@
         "Angol"
       ],
       "possible_communes": [
-        "Angol"
+        "Angol",
+        "Collipulli",
+        "Traiguén"
       ],
       "reader_status": "candidato_fecha_pendiente",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d1964004e0f52cdd9096f9188e6df5567f28a96d1aaa68064ec9a1dea5d9a4dc",
+      "document_sha256": "25e35ad7672b14125083d501242ead24aac2dce3e1a1db481605bad68f9bca25",
       "original_classification": null,
       "date_source": null,
       "date_discovered": "2026-12-22",
@@ -639,7 +641,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -1154,6 +1156,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

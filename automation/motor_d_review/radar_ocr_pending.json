@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-23T16:52:37.880924+00:00",
+  "updated_at": "2026-12-23T20:47:28.903459+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -48,18 +48,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "7b31f15c99febf98f39a14e0a7bdf316b63f51ecd0220d252f3b139aa1d8d360",
+      "document_sha256": "22c22dac2d88877026a565331c4c62b96bee35292beb4cf638d430ae955bb767",
       "original_classification": null,
       "date_source": "2026-10-18",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -68,7 +67,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -88,10 +87,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "0e973ca9adda69fd9da3b20fd36536255116fd275bff544559206338b9ee9fc2",
+      "document_sha256": "0a12b86ac2ec53037cf0a9ad9441e70688a3cd4eee13455140261dcd1e7dbf8c",
       "original_classification": null,
       "date_source": "2026-09-14",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -100,7 +99,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -144,18 +143,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "9ffe83996d54242687ace41277098fd8cc91851a7bec3a67fc439b52a14d307d",
+      "document_sha256": "eab9bd5ddab2900d556a60b6eb2a186c9be2f620a0b2b26c03e01aefad170105",
       "original_classification": null,
       "date_source": "2026-08-20",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -164,7 +162,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -187,7 +185,7 @@
       "document_sha256": "a1a889d657913e233cb2ba50aa44e6bd55b42dc1e669078f0bee00693d19318f",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -196,7 +194,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "review_id": "ocr_76cd72bb547dc17ab5549e27",
@@ -218,7 +216,7 @@
       "document_sha256": "d316f49c88e5488f2c14f38114e77514bb5800d4e886715933bf4eb56bba72f2",
       "original_classification": "sin_evidencia_suficiente",
       "date_source": null,
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -227,7 +225,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "review_id": "ocr_97e8413102668b765208abc5",
@@ -342,10 +340,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "6c08d131ee5745ec2de4cabc405b4110bb3dfba89db0ffa7c92f554d1f7d9267",
+      "document_sha256": "a9d888b2961b8be3f74707ac37f2a19640f9f85774fd664f4cb13e20b100923f",
       "original_classification": null,
       "date_source": "2026-10-01",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -354,7 +352,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -367,18 +365,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "734171a5e62d75059b2b49898fd98459d1544359e781d186d60f95b79a962da1",
+      "document_sha256": "0dc1221ced9817aed1d8f3bcf50e11079948a833971bb67b8703221496f7a118",
       "original_classification": null,
       "date_source": "2026-10-23",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -387,7 +384,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -410,7 +407,7 @@
       "document_sha256": "0e89aac045e8bbfdcc21adc5efa287d98f03f41df0db9fbf0e315034d7f4ad1a",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -419,7 +416,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "review_id": "ocr_ef6727c7fda5d3729f4bf6db",
@@ -471,10 +468,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "21d4361101557679fcbcda1a8dbad72e557e14fedc418448a23c970e8dc493fe",
+      "document_sha256": "b60d261292e6e1db3c39a0a86aa70d8bdf34e9daa1e83df0d1f5551bbc9aeefb",
       "original_classification": null,
       "date_source": "2026-08-24",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -483,7 +480,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -496,18 +493,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "4eb1d459d19586bb9b6f748114f305dcbde7015736e252add49cfd151c5e5d5b",
+      "document_sha256": "ab9f37736cca72db55c2aa3b364a348c01f5dfe881b58ba0e92ecd62fcb5a854",
       "original_classification": null,
       "date_source": "2026-10-22",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": "2026-10-26",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -516,7 +512,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-12",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -557,7 +553,7 @@
       "review_reason": "documento_parcial_revision_obligatoria",
       "document_sha256": "5494c1a01f41f0af7d58fd6c34358a6c6419fbadc2735f3d0fbb188b2834590e",
       "date_source": "2026-11-12",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "publication_date_confirmed": false,
       "work_location_verified": false,
       "employer_verified": false,
@@ -587,18 +583,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "80dd6425110fbdb43e75e57476e7851fb8c46e6008018384589898293f9e4f5f",
+      "document_sha256": "35822f946dacce77da8499b385003c6ac74eccf5626b2be620fa9878d3104a41",
       "original_classification": null,
       "date_source": "2026-11-04",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -607,7 +602,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-28",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "review_signature": null
     },
     {
@@ -1156,6 +1151,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

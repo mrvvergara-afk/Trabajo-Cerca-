@@ -95,14 +95,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19700?c=cmpc",
-      "title": "Líder Control EPS Perú y México",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19746?c=cmpc",
       "title": "MAESTRO ELÉCTRICO DE MANTENCION - Los Ángeles, Planta Niuform",
       "workplaces": [],
@@ -113,14 +105,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19739?c=cmpc",
       "title": "Jefe/a de Proyectos - Planta Los Angeles",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19839?c=cmpc",
-      "title": "Analista Operaciones Financieras",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -208,19 +192,38 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19246?c=cmpc",
-      "title": "Ayudante Bodega (Plazo Fijo) - Temuco",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
+      "title": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
-      "title": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
+      "title": "Analista de Contabilidad",
       "workplaces": [],
       "reason": [
-        "workplace_not_single_confirmed"
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/13847?c=cmpc",
+      "title": "Ingeniero Especialista de Diseño de empaque",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3524?c=cmpc",
+      "title": "Técnico/a de mantenimiento eléctrico y mecánico",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed",
+        "source_publication_date_not_confirmed"
       ]
     }
   ]

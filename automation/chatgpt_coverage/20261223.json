@@ -23,6 +23,60 @@
           "reason": "Angol, técnico en climatización. Falta verificación de ficha original y vigencia."
         }
       ]
+    },
+    {
+      "source_id": "laborum-Angol",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "failed",
+      "url": "https://www.laborum.cl/empleos-busqueda-angol.html",
+      "evidence_url": "https://www.laborum.cl/empleos-busqueda-angol.html",
+      "reason": "Lector público: URL no accesible (Internal Error)."
+    },
+    {
+      "source_id": "linkedin-Collipulli",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "failed",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "evidence_url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
+      "reason": "Lector público: URL no accesible (Internal Error)."
+    },
+    {
+      "source_id": "computrabajo-Ercilla",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "blocked",
+      "url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla",
+      "evidence_url": "https://cl.computrabajo.com/empleos-en-araucania-en-ercilla",
+      "reason": "Lector público devolvió verificación antirrobot con JavaScript."
+    },
+    {
+      "source_id": "indeed-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "failed",
+      "url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45",
+      "evidence_url": "https://cl.indeed.com/jobs?q=&l=Renaico&fromage=45",
+      "reason": "Lector público: URL no accesible (Internal Error)."
+    },
+    {
+      "source_id": "trabajando-Renaico",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "failed",
+      "url": "https://www.trabajando.cl/trabajo-empleo/renaico",
+      "evidence_url": "https://www.trabajando.cl/trabajo-empleo/renaico",
+      "reason": "Lector público: URL no accesible (Internal Error)."
+    },
+    {
+      "source_id": "chiletrabajos-Mininco",
+      "scan_wave": 3,
+      "checked_at": "2026-12-23T15:04:59-03:00",
+      "status": "failed",
+      "url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
+      "evidence_url": "https://www.chiletrabajos.cl/encuentra-un-empleo/?2=Mininco",
+      "reason": "Lector público: URL no accesible (Internal Error)."
     }
   ],
   "discovery": [],

@@ -1,6 +1,18 @@
 {
   "approved": [
     {
+      "id_fuente": "cmpc_19838",
+      "cargo": "LIDER PROCESOS Y CALIDAD - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
       "id_fuente": "cmpc_19764",
       "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
       "empresa": "CMPC",
@@ -47,21 +59,33 @@
       "fecha_publicacion": "2026-11-18",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    },
-    {
-      "id_fuente": "cmpc_18859",
-      "cargo": "Ingeniero/a Procesos y Excelencia Sr",
-      "empresa": "CMPC",
-      "comunas": [
-        "Collipulli"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
-      "fecha_publicacion": "2026-10-13",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
     }
   ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
+      "title": "Supervisor Almacen de MP",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19845?c=cmpc",
+      "title": "SUPERVISOR DE PRODUCCIÓN",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19880?c=cmpc",
+      "title": "ELECTRICO",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19787?c=cmpc",
       "title": "Staff Engineer Soluciones Digitales",
@@ -197,33 +221,6 @@
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/16530?c=cmpc",
-      "title": "Analista de Contabilidad",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/13847?c=cmpc",
-      "title": "Ingeniero Especialista de Diseño de empaque",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/3524?c=cmpc",
-      "title": "Técnico/a de mantenimiento eléctrico y mecánico",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed",
-        "source_publication_date_not_confirmed"
       ]
     }
   ]

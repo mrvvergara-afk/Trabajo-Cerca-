@@ -2,8 +2,20 @@
   "schema_version": 1,
   "approval": "approved_for_publication",
   "producer": "motor_d_cmpc_browser",
-  "batch_id": "motor-d-cmpc-cee8bb380eea1327",
+  "batch_id": "motor-d-cmpc-142e5c40abb51b7c",
   "offers": [
+    {
+      "id_fuente": "cmpc_19838",
+      "cargo": "LIDER PROCESOS Y CALIDAD - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
     {
       "id_fuente": "cmpc_19764",
       "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
@@ -49,18 +61,6 @@
       ],
       "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
       "fecha_publicacion": "2026-11-18",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    },
-    {
-      "id_fuente": "cmpc_18859",
-      "cargo": "Ingeniero/a Procesos y Excelencia Sr",
-      "empresa": "CMPC",
-      "comunas": [
-        "Collipulli"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
-      "fecha_publicacion": "2026-10-13",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
     }

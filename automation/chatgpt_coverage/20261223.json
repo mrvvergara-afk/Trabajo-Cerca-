@@ -1,1 +1,30 @@
-{"schema_version":1,"date":"2026-12-23","sources":[],"discovery":[],"publication_confirmed":0}
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "checked_at": "2026-12-23T15:55:20.872Z",
+      "status": "failed",
+      "url": "https://www.bne.gob.cl/ofertas",
+      "evidence_url": "https://www.bne.gob.cl/ofertas",
+      "reason": "El lector público no pudo abrir el listado original. El índice devolvió fichas de Angol como pistas sin validación de postulación.",
+      "fallback_attempted": true,
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609776",
+          "reason": "Angol, promotor retail. Posible duplicado de ChileTrabajos 3951339."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1607680",
+          "reason": "Angol, técnico en climatización. Falta verificación de ficha original y vigencia."
+        }
+      ]
+    }
+  ],
+  "discovery": [],
+  "publication_confirmed": 0
+}

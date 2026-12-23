@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-22T21:57:13+00:00",
+  "generated_at": "2026-12-23T01:39:45+00:00",
   "complete": true,
-  "totalItemsReported": 229,
-  "jobIdentityCount": 227,
+  "totalItemsReported": 230,
+  "jobIdentityCount": 228,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 112,
+  "visibleIn12CommunesCount": 113,
   "outside12CommuneScopeCount": 115,
   "pagesChecked": 13,
-  "fingerprint": "09fee98497ed5f73cf20669eea69dae48b00df0fceefd26bc2bce3c82b72b6d6",
+  "fingerprint": "f4549933fce00b7c7c66265f0a17e0956a51e78dadacfa34c2c24f8802e94201",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -1037,6 +1037,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-temuco-3907224",
       "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
+    },
+    {
+      "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
+      "title": "vendedor Ruta",
+      "company": "distribuidora",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-ruta-3954010",
+      "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",

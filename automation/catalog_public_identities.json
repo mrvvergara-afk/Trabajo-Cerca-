@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-24T16:28:31+00:00",
+  "generated_at": "2026-12-24T21:25:51+00:00",
   "complete": true,
-  "totalItemsReported": 229,
-  "jobIdentityCount": 227,
+  "totalItemsReported": 231,
+  "jobIdentityCount": 229,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 112,
+  "visibleIn12CommunesCount": 114,
   "outside12CommuneScopeCount": 115,
   "pagesChecked": 13,
-  "fingerprint": "957cedaa78f9aa5f67abfa0d357982a0604da56761b7f773699ff211fc1d207d",
+  "fingerprint": "37ece399902c8e4c619e15f4361f285f463b23663c5f4a8ca4704213aed79dba",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -511,6 +511,17 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
+      "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
+      "title": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "company": "CMPC",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "urlHashSha256": "4e2465ef20381cd05634032ffc97fdf1d07bafec2c79de0c4fd990fce7d28de6"
+    },
+    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -619,17 +630,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-asistente-integral-temporada-navidad-angol-3915270",
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
-    },
-    {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -874,6 +874,17 @@
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
     },
     {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
+    },
+    {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
       "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
       "company": "CMPC",
@@ -883,6 +894,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
       "urlHashSha256": "e13c48c2cc1d6cad9f4d67e7f42397fbee4ba37fe91af5166b082a47443ce32c"
+    },
+    {
+      "id": "chatgpt_d_eac31fee22cb17e5e460",
+      "title": "OPERADOR TERRENO EFLUENTES",
+      "company": "CMPC",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "urlHashSha256": "08aaff18f160b3b64ee2d906340884adb1566b35c00530f433444c071d663ea9"
     },
     {
       "id": "d119233d-199d-47c1-a189-b546bd1f5f14",
@@ -1871,6 +1893,17 @@
       "urlHashSha256": "de417f1d5ff82b36f1199aa67580ba2ae71abc60cf6213a2fef7ea255cffe61c"
     },
     {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2091,17 +2124,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
-    },
-    {
-      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
     },
     {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-24T08:40:50.054501-03:00",
+  "source_scan_date": "2026-12-24T13:27:25.303239-03:00",
   "registered_total": 212,
   "total_pending": 96,
   "group_counts": {
@@ -15,7 +15,7 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 28,
+      "pending": 29,
       "high_priority": 7
     },
     "Collipulli": {
@@ -23,7 +23,7 @@
       "high_priority": 6
     },
     "Ercilla": {
-      "pending": 16,
+      "pending": 15,
       "high_priority": 5
     },
     "Lumaco": {
@@ -55,11 +55,11 @@
       "high_priority": 7
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 21,
+      "pending": 20,
       "high_priority": 8
     }
   },
@@ -355,20 +355,6 @@
       "recovered": false
     },
     {
-      "id": "2d62de66c62bb79d6e4c",
-      "name": "Portal LinkedIn · Nacimiento",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Nacimiento"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "33d40f93bf9432db64cd",
       "name": "Inventario M08",
       "url": "https://noticias.angol.cl/index.php/noticias",
@@ -383,11 +369,11 @@
       "recovered": false
     },
     {
-      "id": "361f692c40d13907f684",
-      "name": "Portal LinkedIn · Ercilla",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Ercilla%2C%20Chile&f_TPR=r3888000",
+      "id": "41ee43e2357d46fe9d44",
+      "name": "Portal LinkedIn · Angol",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Ercilla"
+        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -466,6 +452,20 @@
       "url": "https://muevete.falabella.com/",
       "communes": [
         "Angol"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Negrete"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

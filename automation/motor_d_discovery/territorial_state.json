@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-24T08:40:50.054501-03:00",
+  "last_run": "2026-12-24T13:27:25.303239-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15156,6 +15156,24 @@
       "first_seen": "2026-12-24T08:40:50.054501-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/educador-a-de-parvulos-3107148.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "26101ef371e667a44106": {
+      "first_seen": "2026-12-24T13:27:25.303239-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/se-busca-encargado-de-adquisiciones-3107550.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "e9fd53515b5f1d8ef720": {
+      "first_seen": "2026-12-24T13:27:25.303239-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/aseador-a-taller-equipos-mulchen-3107620.html",
+      "source": "Mipleo · Mulchén",
+      "commune": null
+    },
+    "14af3cbc8b524208ea6d": {
+      "first_seen": "2026-12-24T13:27:25.303239-03:00",
+      "url": "https://www.kitempleo.cl/empleo/120882910/encargado-de-administracion-y-operaciones-de-bases-angol",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-24T18:58:06.888430-03:00",
+  "source_scan_date": "2026-12-24T20:34:56.541795-03:00",
   "registered_total": 212,
   "total_pending": 94,
   "group_counts": {
@@ -31,7 +31,7 @@
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Purén": {
@@ -47,7 +47,7 @@
       "high_priority": 5
     },
     "Victoria": {
-      "pending": 19,
+      "pending": 18,
       "high_priority": 6
     },
     "Mulchén": {
@@ -408,6 +408,20 @@
       "recovered": false
     },
     {
+      "id": "5bc54af1a733786aeb73",
+      "name": "Portal LinkedIn · Los Sauces",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Los Sauces"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "8116faf5be99996dde3b",
       "name": "Auditoría Empleos Públicos - convocatoria individual",
       "url": "https://empleospublicos.cl/pub/convocatorias/avisotrabajoficha.aspx?i=143787",
@@ -533,20 +547,6 @@
       "url": "https://www.munilumaco.cl/index.php/sala-de-prensa/98-concursos-publicos-municipalidad-de-lumaco",
       "communes": [
         "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "d0dff4fb4776a3a53f1e",
-      "name": "Portal LinkedIn · Victoria",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Victoria"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

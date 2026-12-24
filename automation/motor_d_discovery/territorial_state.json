@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-24T18:58:06.888430-03:00",
+  "last_run": "2026-12-24T20:34:56.541795-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15180,6 +15180,12 @@
       "first_seen": "2026-12-24T18:58:06.888430-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/auxiliar-de-cocina-para-angol-reemplazo-1-mes-3107773.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "2ee46e5e3293f655ba64": {
+      "first_seen": "2026-12-24T20:34:56.541795-03:00",
+      "url": "https://www.munimulchen.cl/concurso-publico-para-food-trucks-en-salto-rehuen/",
+      "source": "Mulchén · empleos búsqueda",
       "commune": null
     }
   }

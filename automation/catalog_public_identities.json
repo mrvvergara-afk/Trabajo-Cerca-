@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-24T01:50:13+00:00",
+  "generated_at": "2026-12-24T08:39:19+00:00",
   "complete": true,
   "totalItemsReported": 229,
   "jobIdentityCount": 227,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 112,
   "outside12CommuneScopeCount": 115,
   "pagesChecked": 13,
-  "fingerprint": "d39f230cc21739b929b0a4670a64e694603c7192248a89c0fb6eac9ad7e1d085",
+  "fingerprint": "3cb16569ccf01a26fd5daea4c9a91052e6c3de0777b19b601d6dbffa09d721fd",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -478,6 +478,17 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
+      "id": "chatgpt_d_000ee049f91cba301df5",
+      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
+      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+    },
+    {
       "id": "chatgpt_d_06be2b623b31c335001a",
       "title": "Cajero/a Bancario/a ANGOL",
       "company": "SERVICIOS HELPBANK S.A",
@@ -621,6 +632,17 @@
       "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
+      "id": "chatgpt_d_561f393870110fb67e2a",
+      "title": "Técnico Telecomunicaciones - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
       "id": "chatgpt_d_57c752c04a80f7d8fb75",
       "title": "Analista de Procesos y Medioambiente",
       "company": "Empresa de Servicios",
@@ -674,17 +696,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
       "urlHashSha256": "1531a1381d58fe80ee29a4464ab0b74afb49d4b00be21a213b8ddada7e495b55"
-    },
-    {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -1323,17 +1334,6 @@
       "urlHashSha256": "e31caf6da07a16c32a52e57d04db1f8626b1916257c190de75e2d8e1fd9d6971"
     },
     {
-      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
-    },
-    {
       "id": "free-4ce3e39af3dfe15996b0a91c160c8d2dc9f61516",
       "title": "Cajero/a Bancario/a TEMUCO",
       "company": "SERVICIOS HELPBANK S.A",
@@ -1541,6 +1541,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160436-ayudante-alarife-victoria",
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
+    },
+    {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
@@ -2386,17 +2397,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/asistente-de-bodega-3928688",
       "urlHashSha256": "c608665d95efdc7f352375205edc905c82915eb3db64660f4e8699ded50bf32e"
-    },
-    {
-      "id": "free-f852b8ae8a782bcf9f2225998ee470f367c5b26e",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
-      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
       "id": "free-fd4be2d984eeb293eae095a9c3819eb8b9a3df02",

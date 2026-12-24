@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-23T20:11:14.836776-03:00",
+  "last_run": "2026-12-24T00:27:17.770282-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15144,6 +15144,12 @@
       "first_seen": "2026-12-23T18:55:31.628211-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/auxiliar-de-limpieza-lunes-a-sabado-520000-liq-nacimiento-aramark-3106531.html",
       "source": "Mipleo · Nacimiento",
+      "commune": null
+    },
+    "1839e3646f9c95158ea3": {
+      "first_seen": "2026-12-24T00:27:17.770282-03:00",
+      "url": "https://lasnoticiasdemalleco.cl/entrevistas/directora-nacional-de-conaf-aborda-prevencion-de-incendios-en-la-araucania-seguridad-y-desafios-de-sernafor/",
+      "source": "Las Noticias de Malleco",
       "commune": null
     }
   }

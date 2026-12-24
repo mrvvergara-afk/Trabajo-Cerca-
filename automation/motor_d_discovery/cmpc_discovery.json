@@ -1,9 +1,29 @@
 {
   "fuente": "CMPC Cornerstone",
-  "checked_at": "2026-12-23T22:08:27.211737+00:00",
+  "checked_at": "2026-12-24T16:50:00.660032+00:00",
   "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "state": "individual_links_found",
   "individual_urls": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
+      "cargo": "MAESTRO MANTENCION TURNO",
+      "evidencia_tarjeta": "MAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19844?c=cmpc",
+      "cargo": "MAESTRO MANTENCION TURNO",
+      "evidencia_tarjeta": "MAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "evidencia_tarjeta": "Operador/a Electrocontrol Turno - Planta Santa Fe\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n24/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "cargo": "OPERADOR TERRENO EFLUENTES",
+      "evidencia_tarjeta": "OPERADOR TERRENO EFLUENTES\n\nNacimiento, Bio Bio, Chile\n\n24/12/2026"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
       "cargo": "Supervisor Almacen de MP",
@@ -33,16 +53,6 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
       "cargo": "Instrumentista de Turno - Puente Alto",
       "evidencia_tarjeta": "Instrumentista de Turno - Puente Alto\n\nPuente Alto, Metropolitana, Chile\n\n21/12/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19439?c=cmpc",
-      "cargo": "KAM INDUSTRIAL",
-      "evidencia_tarjeta": "KAM INDUSTRIAL\n\nSantiago, Metropolitana, Chile\n\n20/12/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
-      "cargo": "Data Engineer Senior",
-      "evidencia_tarjeta": "Data Engineer Senior\n\nSantiago, Metropolitana, Chile\n\n17/12/2026"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
@@ -118,23 +128,53 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
       "cargo": "ANALISTA LABORATORIO I",
       "evidencia_tarjeta": "ANALISTA LABORATORIO I\n\nCollipulli, REGIÓN DE LA ARAUCANÍA, Chile\n\n18/11/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19328?c=cmpc",
-      "cargo": "Subgerente Técnico SSO",
-      "evidencia_tarjeta": "Subgerente Técnico SSO\n\nSantiago, Metropolitana, Chile\n\n15/11/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
-      "cargo": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
-      "evidencia_tarjeta": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"\n\nSantiago, REGION METROPOLITANA, Chile\n\n13/10/2026"
     }
   ],
   "errors": [],
   "final_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "title": "Vacantes actuales - cmpc",
-  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (24)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nBio Bio (8)\nMetropolitana (5)\nJalisco (4)\nRegión De La Araucanía (4)\nBuenos Aires (2)\nRegion Del Biobio (2)\nRegion Metropolitana (2)\nNuevo León (1)\nPuebla (1)\nRegión Metropolitana (1)\nCiudad\nLos Angeles (7)\nSantiago (5)\nCollipulli (4)\nTlajomulco (4)\nNacimiento (2)\nPuente Alto (2)\nZarate (2)\nCoronel (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nOsorno (1)\nSan Andres Cholula, Puebla (1)\nTil Til (1)\nFecha colocada\nDentro de 1 día (4)\nDentro de 3 días (6)\nDentro de 7 días (8)\nDentro de 15 días (20)\nDentro de 30 días (22)\nCualquier momento (41)\nUnidad de Negocio\nCMPC Celulosa (14)\nCMPC BioPackaging (9)\nSoftys (15)\nEmpresas CMPC (3)\nVacantes actuales\n Crear una alerta\n\nSupervisor Almacen de MP\n\nTLAJOMULCO, JALISCO, México\n\n23/12/2026\n\nSUPERVISOR DE PRODUCCIÓN\n\nPerú\n\n23/12/2026\n\nELECTRICO\n\nTil Til, REGIÓN METROPOLITANA, Chile\n\n23/12/2026\n\nLIDER PROCESOS Y CALIDAD - Nacimiento\n\nNacimiento, Bio Bio, Chile\n\n23/12/2026\n\nStaff Engineer Soluciones Digitales\n\nSantiago, REGION METROPOLITANA, Chile\n\n21/12/2026\n\nInstrumentista de Turno - Puente Al",
+  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (26)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nBio Bio (11)\nJalisco (4)\nRegión De La Araucanía (4)\nMetropolitana (3)\nRegion Del Biobio (3)\nBuenos Aires (2)\nRegion Metropolitana (2)\nNuevo León (1)\nPuebla (1)\nRegión Metropolitana (1)\nCiudad\nLos Angeles (7)\nCollipulli (4)\nNacimiento (4)\nTlajomulco (4)\nSantiago (3)\nCabrero (2)\nPuente Alto (2)\nZarate (2)\nCoronel (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nOsorno (1)\nSan Andres Cholula, Puebla (1)\nTil Til (1)\nFecha colocada\nDentro de 1 día (4)\nDentro de 3 días (8)\nDentro de 7 días (10)\nDentro de 15 días (19)\nDentro de 30 días (23)\nCualquier momento (43)\nUnidad de Negocio\nCMPC Celulosa (18)\nCMPC BioPackaging (8)\nSoftys (15)\nEmpresas CMPC (2)\nVacantes actuales\n Crear una alerta\n\nMAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026\n\nMAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026\n\nOperador/a Electrocontrol Turno - Planta Santa Fe\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n24/12/2026\n\nOPERADOR TERRENO EFLUENTES\n\nNacimiento, Bio Bio, Chile\n\n24/12/2026\n\nSupervisor Almacen de MP\n\nTLAJOMULCO, JALISCO, México\n\n23/12/2026",
   "individual_details": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
+      "cargo": "MAESTRO MANTENCION TURNO",
+      "evidencia_tarjeta": "MAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026",
+      "ficha_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nMAESTRO MANTENCION TURNO\nCabrero, Bio Bio, Chile\n|\nreq19857\nSolicitar ahora\nCompartir\n Guardar trabajo\nPublicado el: 24/12/2026\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEjecutar trabajos de mantenimiento preventivo y correctivo asignados durante el turno, asegurando su desarrollo en condiciones de seguridad y cuidado ambiental, atendiendo con prontitud y eficacia las solicitudes del área, resolviendo fallas en el menor tiempo posible y contribuyendo a la continuidad y fluidez de la operación, mediante una utilización óptima de los activos.\nEjecutar trabajos de mantenimiento correctivo, atendiendo y resolviendo fallas operativas en equipos, e informando oportunamente anomalías y desviaciones a supervisores y planificadores. Asegurar la continuidad operacional, la disponibilidad de los equipos y reducir tiempos de detención.\nInspeccionar equipos y realizar ruteos de mantenimiento preventivo de acuerdo con la planificación de la planta, verificando su estado y funcionamiento. Contribuir a la detección temprana de fallas y a la confiabilidad de los equipos.\nAsesorar y colaborar técnicamente a operadores y personal en temas de operación y mantención de equipos, participando en reuniones de turno y promoviendo buenas prácticas operacionales. Mejorar el desempeño operativo, prevenir fallas asociadas al uso de equipos y contribuir a la continuidad operativa.\n\nMantener el orden, limpieza y condiciones del área intervenida, cuidando las herramientas asignadas y retirando repuestos en desuso y elementos de limpieza. Garantizar condiciones seguras de trabajo y el adecuado resguardo de herramientas y equipos.\nCumplir la normativa de seguridad y medio ambiente en la ejecución de los trabajos, utilizando permanentemente los EPP y aplicando procedimientos de seguridad operacional, incluyendo bloqueo, señalización e instalación de tarjeta de “no operar” en equipos intervenidos, manteniéndose actualizado en procedimientos y reportando condiciones de riesgo. Garantizar intervenciones seguras, el cumplimiento normativo y la prevención de incidentes, resguardando la integridad de las personas y los equipos.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": false,
+      "ficha_content_length": 3346,
+      "ficha_contenido_laboral": false,
+      "ficha_checked_at": "2026-12-24T16:50:20.788869+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19844?c=cmpc",
+      "cargo": "MAESTRO MANTENCION TURNO",
+      "evidencia_tarjeta": "MAESTRO MANTENCION TURNO\n\nCabrero, Bio Bio, Chile\n\n24/12/2026",
+      "ficha_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nMAESTRO MANTENCION TURNO\nCabrero, Bio Bio, Chile\n|\nreq19844\nSolicitar ahora\nCompartir\n Guardar trabajo\nPublicado el: 24/12/2026\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\n\nEjecutar trabajos de mantenimiento preventivo y correctivo asignados durante el turno, asegurando su desarrollo en condiciones de seguridad y cuidado ambiental, atendiendo con prontitud y eficacia las solicitudes del área, resolviendo fallas en el menor tiempo posible y contribuyendo a la continuidad y fluidez de la operación, mediante una utilización óptima de los activos.\n\n\nEjecutar trabajos de mantenimiento correctivo, atendiendo y resolviendo fallas operativas en equipos, e informando oportunamente anomalías y desviaciones a supervisores y planificadores. Asegurar la continuidad operacional, la disponibilidad de los equipos y reducir tiempos de detención.\nInspeccionar equipos y realizar ruteos de mantenimiento preventivo de acuerdo con la planificación de la planta, verificando su estado y funcionamiento. Contribuir a la detección temprana de fallas y a la confiabilidad de los equipos.\nAsesorar y colaborar técnicamente a operadores y personal en temas de operación y mantención de equipos, participando en reuniones de turno y promoviendo buenas prácticas operacionales. Mejorar el desempeño operativo, prevenir fallas asociadas al uso de equipos y contribuir a la continuidad operativa.\n\nMantener el orden, limpieza y condiciones del área intervenida, cuidando las herramientas asignadas y retirando repuestos en desuso y elementos de limpieza. Garantizar condiciones seguras de trabajo y el adecuado resguardo de herramientas y equipos.\nCumplir la normativa de seguridad y medio ambiente en la ejecución de los trabajos, utilizando permanentemente los EPP y aplicando procedimientos de seguridad operacional, incluyendo bloqueo, señalización e instalación de tarjeta de “no operar” en equipos intervenidos, manteniéndose actualizado en procedimientos y reportando condiciones de riesgo. Garantizar intervenciones seguras, el cumplimiento normativo y la prevención de incidentes, resguardando la integridad de las personas y los equipos.\n\n\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": false,
+      "ficha_content_length": 3352,
+      "ficha_contenido_laboral": false,
+      "ficha_checked_at": "2026-12-24T16:50:32.961894+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "evidencia_tarjeta": "Operador/a Electrocontrol Turno - Planta Santa Fe\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n24/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nOperador/a Electrocontrol Turno - Planta Santa Fe\nNacimiento, REGION DEL BIOBIO, Chile\n|\nreq19736\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nAportar al logro de las metas de Planta Santa Fe y contribuir a la sostenibilidad del negocio, dando continuidad al proceso operacional de planta, mediante la capacidad de analizar y solucionar problemas en equipos eléctricos y de instrumentación, desarrollando actividades de mantenimiento correctivo y preventivo de manera segura y ágil, evitando eventos ambientales y asegurando calidad mediante el uso de estándares, en cumplimiento con nuestras políticas de Seguridad y Salud Ocupacional, Medio Ambiente, Calidad, Energía, además de los compromisos asumidos con las Comunidades locales.\n\n\n\n\nConseguir la disponibilidad ofrecida a planta mediante la optimización del tiempo de reparación de fallas.\nIdentificar todos los equipos que presenten síntoma de falla antes de la avería.\nRealizar los respectivos análisis de causa raíz de todas las fallas que cumplen con las condiciones para ser analizadas.\nIncentivar y apoyar  el cumplimiento de compromisos en el mantenimiento de equipos.\n\nFormación:\n\n \n\nIngeniería o técnico nivel superior en el área eléctrica, automatización o instrumentación (excluyente).\nContar con certificación SEC.\n\nExperiencia\n\nContar con al menos 3 años de experiencia en mantenimiento (excluyente).\n\nConocimiento específico deseable:\n\nManejo de instrumentos: multitester, megóhmetro, cámara termográfica, simulador de lazos, comunicador HART, patrones multifuncional (ej: BEAMEX).  \n Interpretación de planos eléctricos, control y neumáticos.  \n Conocimiento de técnicas de análisis de causa raíz de fallas. \n Conocimiento en motores eléctricos, VDF y partidores eléctricos. \nConocimiento de instrumentación de campo y válvulas de control.  \nConocimiento en seguridad industrial y seguridad eléctrica \nManejo de SAP\n\nContrato: Indefinido\nUbicación: Nacimiento, Planta Santa Fe\nDisponibilidad para realizar turnos rotativos de lunes a domingo, de día, tarde y noche.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3145,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-24T16:50:35.128790+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "cargo": "OPERADOR TERRENO EFLUENTES",
+      "evidencia_tarjeta": "OPERADOR TERRENO EFLUENTES\n\nNacimiento, Bio Bio, Chile\n\n24/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nOPERADOR TERRENO EFLUENTES\nNacimiento, Bio Bio, Chile\n|\nreq19681\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nOperar, monitorear y controlar en terreno las distintas etapas del proceso de tratamiento de efluentes industriales, asegurando la continuidad operacional, el correcto funcionamiento de los equipos y el cumplimiento de los estándares ambientales, operacionales y de seguridad establecidos por la compañía.\n\n\n\n\n- Monitorear, Neutralizar y Controlar continuamente la cantidad y calidad del efluente proveniente de las distintas áreas, informando las anormalidades, para que se tomen las acciones tendientes a normalizar los efluentes en el origen. \n- Actuar para evitar la emisión al río de efluentes con características fuera de las normas. \n- Chequeo de equipos e instrumentación en terreno. \n- Realizar limpiezas periódicas a los filtros de los equipos del área. \n- Manejo en terreno de equipos, válvulas y elementos complementarios a la operación del área. \n- Reponer los insumos y aditivos necesarios para el perfecto funcionamiento de las áreas. \n- Verificar en terreno que todos los trabajos activos por parte de personal externo al área de tratamiento de efluentes, sean realizados de acuerdo a procedimientos y respetando los aspectos de seguridad y medioambientales involucrados. \n- Entregar el área, indicando en forma clara y completa, todos los detalles pertinentes para que el turno entrante continúe la operación de la mejor forma. \n- Aplicar procedimientos e instructivos de trabajo. \n- Mantener buenas comunicaciones y relaciones con el personal de la Unidades y otras Áreas, en ocasiones coordinando con ellos el abastecimiento y calidad de productos químicos y otros insumos de la Operación. \n- Ser responsable de su seguridad y colaborar con el cumplimiento de ésta. \n- Cumplir con todos los protocolos, estándares de operación, seguridad y medio ambiente. \n- En su quehacer diario hacer uso de las herramientas best. \n- Identificar fallas en los equipos y notificar a su jefatura. \n- Proponer ideas para la optimización de los procesos, desempeño medio ambiental y seguridad, que aporten a la mejora continua. \n- Realizar inspección microbiológica y análisis básicos en laboratorio. \n\nFormación: \n\nTítulo Técnico de Nivel Superior o Medio del Área Industrial o similar (excluyente). \n\nExperiencia:\n\nAl menos 1 año en operación de equipos industriales. \n\nCompetencias Técnicas:\n\nConocimientos Básicos en computación y MS Office (excluyente). \nConocimientos en química, métodos de análisis de laboratorio y microbiológico, en adición y control de aditivos (deseable). \nConocimiento SGEn, Según matriz de habilidades (deseable). \n\nOtros:\n\nContar con licencia de conducción clase B Vigente. \n\n\n\nContrato: Indefinido \nUbicación: Planta Santa Fe, Nacimiento\nDisponibilidad para trabajar en turnos rotativos de lunes a domingo, en turno de día, tarde y noche.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3990,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-24T16:50:37.662105+00:00"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
       "cargo": "Supervisor Almacen de MP",
@@ -143,7 +183,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3537,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:38.378340+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:39.778030+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19845?c=cmpc",
@@ -153,7 +193,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3132,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:41.571045+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:42.593490+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19880?c=cmpc",
@@ -163,7 +203,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3186,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:44.740490+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:45.172265+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
@@ -173,7 +213,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3154,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:47.758611+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:47.203783+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19787?c=cmpc",
@@ -183,7 +223,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5122,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:50.372607+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:49.356639+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
@@ -193,27 +233,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2819,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:53.708771+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19439?c=cmpc",
-      "cargo": "KAM INDUSTRIAL",
-      "evidencia_tarjeta": "KAM INDUSTRIAL\n\nSantiago, Metropolitana, Chile\n\n20/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nKAM INDUSTRIAL\nSantiago, Metropolitana, Chile\n|\nreq19439\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nAdministrar integralmente una serie cuentas de clientes industriales en el país, correspondientes a diferentes segmentos de negocio, garantizando altos niveles de satisfacción en cuanto a las entregas de sacos en tiempo y forma, asegurar el logro de los objetivos de venta establecidos, en cuanto a cantidad vendida, nivel de precios, margen y contribución, venta de productos de innovación, así como también garantizar el cumplimiento de las metas de OTIF y Calidad en el mercado interno. Debe gestionar oportunamente todos los aspectos del ciclo comercial, desde las negociaciones, colocación de pedidos, habilitación de línea de crédito, seguimiento y gestión productiva, coordinación logística, recuperación de pagos y todo otro aspecto relacionado con el ciclo de venta, de principio a fin. Debe realizar un trabajo con visión de mediano y largo plazo, que nos asegure sostener y aumentar la participación de mercado actual de Forsac.\n\n\n\n\nRealizar visitas permanentes a clientes, en sus oficinas, fábricas y otras dependencias, de acuerdo a la necesidad que surja y según programa de trabajo acordado con su jefatura, elaborar los informes que sean requeridos.\nIngresar o gestionar ingreso al sistema, los pedidos de clientes, cumpliendo balanceadamente con los lead times productivos necesarios, las expectativas del cliente, asegurar el correcto ingreso en cuanto a códigos de productos y precios. Contando siempre con las órdenes de compra o documentación oficial, formal de pedido de cliente.\nProporcionar al área de desarrollo, los datos e informaciones necesarios, cuando se requiera un nuevo diseño o modificación de producto.\nCotizar oportunamente, gestionar, revisar y entregar muestras a clientes, cuando sea pertinente, ya sean nuevos o antiguos, cuando surjan negocios potenciales.\nMantener una estrecha comunicación y coordinación con los equipos de logística y bodega. Participar activa y propositivamente de las reuniones semanales y las adicionales que sean necesarias, de manera enfocada y efectiva.               \nExplorar y estudiar de manera permanente, nuevos y distintos mercados y clientes, con la finalidad de  detectar oportunidades de negocio y tendencias.\nAtender los reclamos de clientes, ingresar ágilmente las solicitudes de atención en el formato y plataforma respectivos, gestionar una oportuna y satisfactoria respuesta, consensuar con su jefatura y canalizar respuesta al cliente.\nRevisar permanentemente, al menos de manera mensual, la situación competitiva, importaciones. Detectar oportunidades y riesgos.\nSupervisar y monitorear semanalmente la generación de productos no conformes o retenidos, con la debida canalización, escalamiento y formalidad.\nCumplir con las normas y documentación establecida en todos nuestros protocolos y sistemas de gestión, en lo referente procedimientos, inocuidad, calidad, salud y seguridad ocupacional, medio ambiente.\nElaborar estadísticas e informes de resultados y desempeño del negocio y los que sean requeridos con alguna finalidad particular.\nParticipar activamente en los procesos anuales de auditoría interna, preparar la información que sea requerida y hacerse cargo de los planes de acción e implementaciones que deriven de dicho proceso.\nParticipar en el desarrollo de negocios complementarios para la filial de Chile.\nParticipar de manera puntual, activa y propositiva, en las reuniones comerciales, ya sea daily, otra frecuencia que se determine y las que sucedan de manera puntual, llegando con la debida y completa preparación de informaciones y datos.\n\nFormación: Ingeniería Industrial, Mecánica, Química, Construcción, o carr",
-      "ficha_accessible": true,
-      "ficha_content_length": 5363,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:56.840103+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
-      "cargo": "Data Engineer Senior",
-      "evidencia_tarjeta": "Data Engineer Senior\n\nSantiago, Metropolitana, Chile\n\n17/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nData Engineer Senior\nSantiago, Metropolitana, Chile\n|\nreq19840\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nResponsable del desarrollo de proyectos y soluciones de ingeniería de datos, teniendo foco en la velocidad de entrega, garantizando altos niveles de calidad e integridad de la información. Con una fuerte orientación de trabajo en equipo, colabora junto a Ingenieros de Datos, Arquitectos, Product Managers, Líderes Técnicos, Científicos de Datos, Ingenieros de Machine Learning y profesionales del negocio, en el desarrollo de los programas, proyectos e iniciativas de la Gerencia.\n\n \n\nSer responsable del desarrollo de soluciones de datos para los proyectos e iniciativas de la Gerencia, asegurando la adherencia de la estrategia técnica y la arquitectura de datos, monitoreando la aplicación de los estándares definidos y garantizando altos niveles de calidad e integridad de la información\nAnalizar e implementar modelos, integraciones y pipelines de datos en tecnologías de bases de datos, cloud, big data, datalake, grafos y vectorial, enfocados en la calidad y oportunidad de la información.\nLlevar múltiples proyectos en paralelo.\nAgilizar transformación, adquisición, limpieza, homologación, clasificación, y catalogación de datos con herramientas ETL y creación de pipeline robustos para datos estructurados y no estructurados.\nGestionar técnicamente con proveedores externos, los servicios de consultoría requeridos para el desarrollo y entrega de soluciones de ingeniería de datos.\nContribuir a la definición de políticas, estándares y prácticas para la ingeniería de datos.\n\nFORMACIÓN: Ingeniero de Ejecución Informático, Ingeniero Civil Informático o equivalente, deseable Diplomado en Big Data o equivalente.\n\nEXPERIENCIA: 5 años o más como Ingeniero de Datos o equivalente.\n\nHABILIDADES:\n\nAutonomía.\nTrabajo en equipo.\nFlexibilidad para el aprendizaje.\nResolución de conflictos.\nCapacidad de adaptación al cambio y manejo de incertidumbre.\nSer Hands-on y problem solver.\n\nCONOCIMIENTOS TÉCNICOS:\n\nMetodologías agiles (Scrum, Kanban).\nLenguaje Programación: Python, SQL.\nHerramientas Cloud para Ingeniería de Datos, de preferencia en Google Cloud.\nAlguna de estas bases de datos: PostgreSQL, SQL Server u Oracle.\nPower BI.\nDocker, Unit Testing, Test Driven Development.\nGit / Gitlab.\nClaude Code.\nInglés escrito y hablado, nivel intermedio o avanzado.\nCertificación Professional Data Engineer de Google Cloud.\nLenguaje de programación C#.\nAecorsoft.\nElastic.\nNeo4j o AuraDB.\n\n\n\nContrato: Indefinido. Híbrido 4x1. \nUbicación: Corporativo Santiago.\n\n🔷 #LI-DNI\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 3689,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:08:59.395370+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:51.864878+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
@@ -223,7 +243,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2705,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:01.929497+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:54.333644+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
@@ -233,7 +253,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 6920,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:05.371013+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:56.407200+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19746?c=cmpc",
@@ -243,7 +263,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2674,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:08.713071+00:00"
+      "ficha_checked_at": "2026-12-24T16:50:58.905849+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19739?c=cmpc",
@@ -253,7 +273,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5772,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:11.480180+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:01.472862+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19734?c=cmpc",
@@ -263,7 +283,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3075,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:14.201394+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:05.348615+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19715?c=cmpc",
@@ -273,7 +293,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3593,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:16.898326+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:07.440901+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19714?c=cmpc",
@@ -283,7 +303,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3075,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:19.843217+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:09.565998+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
@@ -293,7 +313,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3039,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:22.243112+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:11.560132+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
@@ -303,7 +323,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3722,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:25.044359+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:13.914736+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
@@ -313,7 +333,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3184,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:27.504106+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:16.207648+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
@@ -323,7 +343,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2638,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:29.878791+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:18.253500+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
@@ -333,7 +353,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4833,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:32.266453+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:20.407446+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
@@ -343,7 +363,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 2761,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-23T22:09:44.448971+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:32.692033+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
@@ -353,7 +373,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 4599,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:47.313883+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:35.251274+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
@@ -363,27 +383,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3990,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:49.928367+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19328?c=cmpc",
-      "cargo": "Subgerente Técnico SSO",
-      "evidencia_tarjeta": "Subgerente Técnico SSO\n\nSantiago, Metropolitana, Chile\n\n15/11/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nSubgerente Técnico SSO\nSantiago, Metropolitana, Chile\n|\nreq19328\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nLiderar el Centro de Excelencia Técnico de Seguridad como dueño del marco técnico corporativo. Definir y estandarizar metodologías, herramientas, estándares de desempeño, KPI técnicos y criterios de aseguramiento; desarrollar las competencias internas de la función y proporcionar soporte experto, sin asumir el despliegue ni la gestión cotidiana de las operaciones\n\n• Definir y mantener estándares, metodologías, procedimientos, herramientas y criterios técnicos corporativos.\n• Establecer criterios para riesgos críticos, controles críticos y estándares de desempeño.\n• Integrar seguridad de procesos, integridad de activos y gestión del cambio al marco técnico.\n• Definir el marco técnico para la gestión de contratistas y alcances con potencial fatal.\n• Mantener la metodología corporativa de reportabilidad, investigación y aprendizaje.\n• Definir KPI, protocolos de verificación, criterios de calidad y planes de aseguramiento.\n• Definir criterios técnicos para preparación y respuesta ante emergencias.\n• Diseñar perfiles de competencia, mallas, formación y certificación de la función de Seguridad.\n• Emitir criterios y recomendaciones expertas para riesgos complejos, proyectos, inversiones, excepciones y desviaciones técnicas, a solicitud del Gerente de Seguridad o de la gobernanza definida.\n• Gestionar comunidades de práctica, redes de expertise e incorporación de mejores prácticas.\n\nFormación: Ingeniero Civil, Ingeniero en Prevención de Riesgos o carrera afín (titulado). Deseable postgrado en gestión de riesgos o seguridad de procesos.\n\nConocimiento específico: Diseño de estándares (metodología); riesgos y controles críticos; seguridad de procesos; integridad; gestión del cambio; contratistas; investigación; aseguramiento; emergencias.\n\nExperiencia: Experiencia demostrable en cargos de liderazgo (subgerente, superintendente) desplegando estrategias de seguridad y gestión de riesgos en industrias de alto riesgo.\n\nContrato: Indefinido\nUbicación: Agustinas\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 3198,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:52.677231+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
-      "cargo": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
-      "evidencia_tarjeta": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"\n\nSantiago, REGION METROPOLITANA, Chile\n\n13/10/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nPrograma de Prácticas y Memorias 2027: \"Mi Primer Papel\"\nSantiago, REGION METROPOLITANA, Chile\n|\nreq19080\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\n¡Vive tu primera gran experiencia profesional en CMPC! 🌱\n\n¿Buscas una oportunidad para impulsar tu desarrollo y dejar tu huella?\nTe invitamos a ser parte de nuestro Programa de Prácticas y Memorias: Mi Primer Papel.\n\nEn CMPC, líder global en sustentabilidad, valoramos tu talento y te acompañamos para que crezcas aprendiendo de proyectos reales y equipos inspiradores.\n\nAl unirte, podrás acceder a:\n\n* 💰 Asignación económica y almuerzo (si tu práctica es presencial).\n* 🎁 Kit de bienvenida para integrarte a nuestra fibra desde el primer día.\n* 🚌 Transporte en caso de plantas (Sujeto a disponibilidad*)\n* 📚 Capacitaciones y cursos online para fortalecer tu formación.\n* 🤝 Acompañamiento constante y desafíos reales para aplicar tus conocimientos.\n\nPara postular a nuestro programa, es indispensable que cumplas con los siguientes requisitos:\n\n- Ser estudiante de una carrera técnica o profesional.\n- Presentar tu certificado de alumno/a regular.\n- Contar con seguro escolar vigente, emitido por tu casa de estudios.\n- Disponer de un mínimo de 3 meses para la realización de tu práctica o memoria.\n\n¡No esperes más y postula!\nSúmate a la compañía forestal y papelera más sustentable del mundo y da tu primer paso en CMPC 🌍💚\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 2485,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-23T22:09:55.313714+00:00"
+      "ficha_checked_at": "2026-12-24T16:51:37.465441+00:00"
     }
   ]
 }

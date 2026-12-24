@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261224-85cdc631d830dc7db5",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_26c0fbcbcc9596a3dae2",
+      "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_descubrimiento": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    },
+    {
+      "id_fuente": "d_eac31fee22cb17e5e460",
+      "cargo": "OPERADOR TERRENO EFLUENTES",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_descubrimiento": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    }
+  ]
+}

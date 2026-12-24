@@ -1,6 +1,30 @@
 {
   "approved": [
     {
+      "id_fuente": "cmpc_19736",
+      "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19681",
+      "cargo": "OPERADOR TERRENO EFLUENTES",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
       "id_fuente": "cmpc_19838",
       "cargo": "LIDER PROCESOS Y CALIDAD - Nacimiento",
       "empresa": "CMPC",
@@ -63,6 +87,24 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
+      "title": "MAESTRO MANTENCION TURNO",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19844?c=cmpc",
+      "title": "MAESTRO MANTENCION TURNO",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
       "title": "Supervisor Almacen de MP",
       "workplaces": [],
@@ -97,22 +139,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
       "title": "Instrumentista de Turno - Puente Alto",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19439?c=cmpc",
-      "title": "KAM INDUSTRIAL",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19840?c=cmpc",
-      "title": "Data Engineer Senior",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"
@@ -202,22 +228,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
       "title": "INGENIERO/A PROGRAMACION Y CONTROL - Puente Alto",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19328?c=cmpc",
-      "title": "Subgerente Técnico SSO",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19080?c=cmpc",
-      "title": "Programa de Prácticas y Memorias 2027: \"Mi Primer Papel\"",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

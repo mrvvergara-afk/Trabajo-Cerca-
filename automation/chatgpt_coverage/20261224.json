@@ -9,7 +9,7 @@
       "status": "failed",
       "url": "https://www.bne.cl/buscar-empleo",
       "evidence_url": "https://www.bne.cl/buscar-empleo",
-      "reason": "Verificación manual de reparación TC v1798084713599. Ruta de listado vigente entrega solo navegación/inicio de sesión en lector público; no permite determinar si hay ofertas nuevas. Consultas indexadas de los cuatro grupos de las doce comunas produjeron pistas; apertura de fichas directas no corroboró datos laborales ni postulación. No se afirma bloqueo por IP, no se eluden controles y no se aprueba publicación.",
+      "reason": "Verificación manual de reparación TC v1798084713599. Ruta de listado vigente entrega solo navegación/inicio de sesión en lector público; no permite determinar si hay ofertas nuevas. Consultas indexadas de los cuatro grupos de las doce comunas produjeron pistas; apertura de fichas directas no corroboró datos laborales ni postulación. No se afirma bloqueo por IP, no se eluden controles y no se aprueba publicación. Revisión asistida posterior: anclaje de DOM renderizado en ficha 1608134 comprobado; se mantiene pendiente la cobertura automática del listado. Una ficha verificada se prepara por el puente ChatGPT, sin confirmar publicación.",
       "fallback_attempted": true,
       "alternatives": [
         {
@@ -25,7 +25,7 @@
         {
           "method": "indexed_search",
           "url": "https://www.bne.gob.cl/ofertas/1608134",
-          "reason": "Pista indexada de profesional de calidad para obra vial en Negrete; ficha original abierta solo muestra navegación, sin datos laborales ni postulación comprobable."
+          "reason": "Verificación pública de DOM renderizado 24/12/2026: PROFESIONAL DE CALIDAD, SICOMAQ SPA, Bío Bío, Negrete, presencial, 1 vacante, publicación 09/12/2026 y cierre 30/12/2026, dos controles Postular habilitados. Código BNE 2026-171212 (distinto del ID). Sin credenciales, sin CAPTCHA ni pulsar Postular. Lote chatgpt-20261224-64eb6632e8bf39084a; pendiente de recibo y visibilidad."
         },
         {
           "method": "indexed_search",

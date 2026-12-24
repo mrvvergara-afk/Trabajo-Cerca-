@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "chatgpt_territorial",
+  "batch_id": "chatgpt-20261224-64eb6632e8bf39084a",
+  "offers": [
+    {
+      "id_fuente": "cg_be5ac853c5cf807ef425",
+      "cargo": "PROFESIONAL DE CALIDAD",
+      "empresa": "SICOMAQ SPA",
+      "comunas": [
+        "Negrete"
+      ],
+      "ubicacion_trabajo": "Bío Bío, Negrete",
+      "modalidad": "presencial",
+      "salario": null,
+      "url_original": "https://www.bne.gob.cl/ofertas/1608134",
+      "enlace_postulacion": "https://www.bne.gob.cl/ofertas/1608134",
+      "fecha_publicacion": "2026-12-09",
+      "fecha_descubrimiento": "2026-12-24",
+      "fecha_cierre": "2026-12-30",
+      "vigencia_fuente": "postulacion_abierta_verificada",
+      "fecha_verificacion": "2026-12-24",
+      "justificacion": "Ficha BNE original individual renderizada públicamente y revisada el 24/12/2026: código 2026-171212, empresa corroborada en cabecera y sección, 1 vacante presencial en Negrete (obra vial), fechas explícitas y controles Postular habilitados. Renta reservada.",
+      "url_canonica": "https://bne.gob.cl/ofertas/1608134",
+      "hash_url_sha256": "be5ac853c5cf807ef425cd7402c6030698dcef60f0f2fdccc4e877a37e442b3e"
+    }
+  ]
+}

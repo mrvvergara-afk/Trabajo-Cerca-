@@ -1275,7 +1275,7 @@
     {
       "key": "bne",
       "name": "Bolsa Nacional de Empleo",
-      "url": "https://www.bne.gob.cl/ofertas",
+      "url": "https://www.bne.cl/buscar-empleo",
       "territory": "territorio piloto",
       "kind": "extra",
       "scan_wave": 1

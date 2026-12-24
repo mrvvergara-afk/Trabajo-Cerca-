@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "source_id": "bne",
+      "scan_wave": 1,
+      "checked_at": "2026-12-24T04:01:19.360Z",
+      "status": "failed",
+      "url": "https://www.bne.cl/buscar-empleo",
+      "evidence_url": "https://www.bne.cl/buscar-empleo",
+      "reason": "Verificación manual de reparación TC v1798084713599. Ruta de listado vigente entrega solo navegación/inicio de sesión en lector público; no permite determinar si hay ofertas nuevas. Consultas indexadas de los cuatro grupos de las doce comunas produjeron pistas; apertura de fichas directas no corroboró datos laborales ni postulación. No se afirma bloqueo por IP, no se eluden controles y no se aprueba publicación.",
+      "fallback_attempted": true,
+      "alternatives": [
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609776",
+          "reason": "Promoción retail Angol: posible duplicado de Chiletrabajos 3951339. El resultado indexado muestra código BNE 2026-177686, distinto del ID numérico; la ficha abierta no contiene datos laborales."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1607680",
+          "reason": "Técnico en climatización Angol: resultado indexado, ficha abierta solo con navegación e inicio de sesión; vigencia y postulación no comprobadas."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1608134",
+          "reason": "Pista indexada de profesional de calidad para obra vial en Negrete; ficha original abierta solo muestra navegación, sin datos laborales ni postulación comprobable."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609674",
+          "reason": "Pista indexada de oferta con localidad Collipulli; ficha original abierta sin contenido laboral; título, empleador, comuna efectiva y postulación pendientes."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609682",
+          "reason": "Pista indexada de mantenimiento industrial con localidad Collipulli; ficha directa solo navegación, no publicación."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1606880",
+          "reason": "Pista indexada de cosecha de arándanos; la comuna efectiva, vigencia y postulación requieren verificación. Ficha abierta solo navegación."
+        },
+        {
+          "method": "indexed_search",
+          "url": "https://www.bne.gob.cl/ofertas/1609373",
+          "reason": "Pista indexada de cargo agrícola/fitosanitario; comuna efectiva y postulación no confirmadas. Ficha original abierta solo navegación."
+        }
+      ]
+    }
+  ],
+  "discovery": [],
+  "publication_confirmed": 0
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-24T00:27:17.770282-03:00",
+  "last_run": "2026-12-24T08:40:50.054501-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15150,6 +15150,12 @@
       "first_seen": "2026-12-24T00:27:17.770282-03:00",
       "url": "https://lasnoticiasdemalleco.cl/entrevistas/directora-nacional-de-conaf-aborda-prevencion-de-incendios-en-la-araucania-seguridad-y-desafios-de-sernafor/",
       "source": "Las Noticias de Malleco",
+      "commune": null
+    },
+    "31268b86b2eff5564886": {
+      "first_seen": "2026-12-24T08:40:50.054501-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/educador-a-de-parvulos-3107148.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

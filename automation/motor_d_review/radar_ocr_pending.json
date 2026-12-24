@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-23T22:12:05.431562+00:00",
+  "updated_at": "2026-12-24T02:36:30.846995+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -15,18 +15,17 @@
         "Traiguén"
       ],
       "possible_communes": [
-        "Traiguén",
-        "Victoria"
+        "Traiguén"
       ],
       "reader_status": "documento_antiguo_revision_vigencia",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d9b2d1fa1b0e1149358d8a9f8ae2989a19f75f3e764c1e69a120b79be1575662",
+      "document_sha256": "aca5142b08369b08d8fcfd77c7d55fff558bd7d2be2a1c861fc9be9da2b35546",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -35,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "review_signature": null
     },
     {
@@ -615,19 +614,17 @@
         "Angol"
       ],
       "possible_communes": [
-        "Angol",
-        "Collipulli",
-        "Traiguén"
+        "Angol"
       ],
       "reader_status": "candidato_fecha_pendiente",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "25e35ad7672b14125083d501242ead24aac2dce3e1a1db481605bad68f9bca25",
+      "document_sha256": "bb6d16552253f0f35cfa68ca533292a263bfb0f21b2bac2a660c76452b72da04",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-22",
+      "date_discovered": "2026-12-23",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -636,7 +633,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "review_signature": null
     },
     {
@@ -1151,6 +1148,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

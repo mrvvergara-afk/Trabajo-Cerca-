@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-24T10:20:21+00:00",
+  "generated_at": "2026-12-24T16:19:23+00:00",
   "complete": true,
-  "totalItemsReported": 230,
-  "jobIdentityCount": 228,
+  "totalItemsReported": 229,
+  "jobIdentityCount": 227,
   "nonJobItemsExcluded": 2,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 113,
+  "visibleIn12CommunesCount": 112,
   "outside12CommuneScopeCount": 115,
   "pagesChecked": 13,
-  "fingerprint": "659b8403454ed0f24d36d51821c1c7abd017e9c2dc515d41cda1a01d45c2588c",
+  "fingerprint": "957cedaa78f9aa5f67abfa0d357982a0604da56761b7f773699ff211fc1d207d",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -511,17 +511,6 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
       "id": "chatgpt_d_2795b5d75320388ba141",
       "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
       "company": "FUNDACION CIUDAD DEL NIÑO",
@@ -663,17 +652,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
       "urlHashSha256": "57c752c04a80f7d8fb753c66ae8403f7c3e861611dc0a8a372220a703e8c4eb7"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -1059,6 +1037,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-ruta-3954010",
       "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
+    },
+    {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
@@ -2069,6 +2058,17 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
+    },
+    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2080,17 +2080,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
       "urlHashSha256": "bef43ecfd4d8417f1770e7caa761d4c2f34a69613fde842f953a77ae69568c86"
-    },
-    {
-      "id": "free-cca9a53f14fc7bd8e8c603a17c9ff6e695e94a45",
-      "title": "Profesionales de Salud para Cuidados Pacientes Domiciliarios/ Region Araucania",
-      "company": "Layner",
-      "workCommunes": [
-        "Lumaco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/profesionales-de-salud-para-cuidados-pacientes-domiciliarios-region-araucania-3913134",
-      "urlHashSha256": "1c91d8a97130b19d9460c0c3d6564623821dced4458161614105ff252585dab4"
     },
     {
       "id": "free-cf762047df0d1ce2e8357958e7bf4ea4e646a0f7",

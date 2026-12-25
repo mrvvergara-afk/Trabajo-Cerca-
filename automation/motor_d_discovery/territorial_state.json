@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-25T03:21:35.391628-03:00",
+  "last_run": "2026-12-25T10:01:53.164831-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15186,6 +15186,12 @@
       "first_seen": "2026-12-24T20:34:56.541795-03:00",
       "url": "https://www.munimulchen.cl/concurso-publico-para-food-trucks-en-salto-rehuen/",
       "source": "Mulchén · empleos búsqueda",
+      "commune": null
+    },
+    "db3f47361ba7975765a7": {
+      "first_seen": "2026-12-25T10:01:53.164831-03:00",
+      "url": "https://www.kitempleo.cl/empleo/121118388/mercaderista-de-ruta-part-time-angol",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

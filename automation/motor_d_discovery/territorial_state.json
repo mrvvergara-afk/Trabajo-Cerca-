@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-25T13:32:23.359873-03:00",
+  "last_run": "2026-12-25T17:38:40.024279-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15198,6 +15198,30 @@
       "first_seen": "2026-12-25T11:52:59.371120-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/trabajo-online-19-00-a-22-00-hrs-3107801.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "a3bd716f482df3a76f22": {
+      "first_seen": "2026-12-25T17:38:40.024279-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/salvavidas-part-time-las-mellizas-los-ngeles-3107810.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "991c9e98286560ae1be6": {
+      "first_seen": "2026-12-25T17:38:40.024279-03:00",
+      "url": "https://munilumaco.cl/avisos-municipales/convocatoria-postulacion-y-renovacion-de-becas-junaeb",
+      "source": "Municipio Lumaco",
+      "commune": null
+    },
+    "45820ebe46b0e682711a": {
+      "first_seen": "2026-12-25T17:38:40.024279-03:00",
+      "url": "https://radioviaducto.cl/2026/12/25/sostener-la-ayuda-cuando-mas-se-necesita-la-apuesta-solidaria-de-cruz-roja-collipulli/",
+      "source": "Radio Viaducto",
+      "commune": null
+    },
+    "90d40de56cd28f14d9a9": {
+      "first_seen": "2026-12-25T17:38:40.024279-03:00",
+      "url": "https://radioviaducto.cl/2026/12/25/temporada-de-arana-de-rincon/",
+      "source": "Radio Viaducto",
       "commune": null
     }
   }

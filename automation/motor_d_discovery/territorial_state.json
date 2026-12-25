@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-25T10:01:53.164831-03:00",
+  "last_run": "2026-12-25T11:52:59.371120-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15192,6 +15192,12 @@
       "first_seen": "2026-12-25T10:01:53.164831-03:00",
       "url": "https://www.kitempleo.cl/empleo/121118388/mercaderista-de-ruta-part-time-angol",
       "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "eef71a912bcfca304c41": {
+      "first_seen": "2026-12-25T11:52:59.371120-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/trabajo-online-19-00-a-22-00-hrs-3107801.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "scan_date": "2026-12-24T20:34:56.541795-03:00",
-  "checked_at": "2026-12-24T20:35:47.801257-03:00",
-  "run_local_date": "2026-12-24",
+  "scan_date": "2026-12-25T01:36:29.785496-03:00",
+  "checked_at": "2026-12-25T01:37:16.795511-03:00",
+  "run_local_date": "2026-12-25",
   "state": "completed",
   "eligible_before_catalog": 25,
   "public_catalog_records_checked": 231,

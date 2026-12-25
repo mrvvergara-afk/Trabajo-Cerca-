@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-25T02:32:42.958308+00:00",
+  "updated_at": "2026-12-25T16:41:02.529033+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -243,10 +243,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "02c7736e39fed7d3d305c4395f3e85b3950e8f16a43cbcebf6f08058a3220214",
+      "document_sha256": "77037125a7842ad467f200c0f76d36ef878381d31344f84035e392d04f57d1c2",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-24",
+      "date_discovered": "2026-12-25",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -255,7 +255,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "review_signature": null
     },
     {
@@ -275,10 +275,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "55151cb2798bf86b3fa1126abb7085e3c60697467a1bca1084ac91437ce27d94",
+      "document_sha256": "7bef3e3dea92ba9619e7be745b281939ad723eec59a45a5f2ed5a703dafcb85d",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-24",
+      "date_discovered": "2026-12-25",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -287,7 +287,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "review_signature": null
     },
     {
@@ -435,10 +435,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "eab0a651cab3f37da8d4d739a4bc9419a35ee26b3598397533199c6f6891534c",
+      "document_sha256": "8fa5a3cfc732939c1a92d5ef225ac733bd4971bd4535f6b56601599c5d44054e",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-24",
+      "date_discovered": "2026-12-25",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -447,7 +447,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "review_signature": null
     },
     {

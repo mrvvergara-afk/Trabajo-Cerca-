@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T07:26:31.795160+00:00",
-  "local_discovery_at": "2026-12-26T07:26:25.837166+00:00",
+  "checked_at": "2026-12-26T14:58:15.379939+00:00",
+  "local_discovery_at": "2026-12-26T14:58:09.069130+00:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -52,20 +52,13 @@
   "chiletrabajos_queries_attempted": 15,
   "chiletrabajos_candidates": 138,
   "job_details_checked": 60,
-  "ready_for_d_review": 21,
+  "ready_for_d_review": 18,
   "publication_confirmed": false,
   "coverage_complete": false,
   "source_failures": [
     {
       "source": "Municipio Angol",
       "commune": "Angol",
-      "pages_scanned": 1,
-      "status": "partial",
-      "errors": 1
-    },
-    {
-      "source": "Municipio Purén",
-      "commune": "Purén",
       "pages_scanned": 1,
       "status": "partial",
       "errors": 1

@@ -1,0 +1,48 @@
+:is(.tcxModal,.tcxAd),:is(.tcxModal,.tcxAd) *{box-sizing:border-box;min-width:0;white-space:normal;overflow-wrap:anywhere}
+dialog.tcxModal{width:min(700px,96vw);padding:0 14px 18px;max-width:96vw;max-height:94dvh;margin:auto;border:none;border-radius:18px;background:white;color:#17392e;font:inherit;overflow:auto;overscroll-behavior:contain}
+dialog.tcxModal::backdrop{background:#071f1ccc}
+.tcxTop,.tcxBand,.tcxBand span,.tcxButtons,.tcxInfo>div,.tcxModal .tcxRow{display:flex;align-items:center;gap:7px}
+.tcxTop,.tcxBand{justify-content:space-between}
+.tcxTop{background:white;position:sticky;top:0;padding:10px 0;z-index:4}
+.tcxAd{container-type:inline-size;background:white;color:#153b2c;border:1px solid #cfdfd6;border-radius:18px;box-shadow:0 3px 10px #113d2410;overflow:hidden;margin:10px auto;width:100%;text-align:left;line-height:1.35}
+.tcxAd svg,.tcxButtons svg{width:16px;height:16px;flex:none}
+.tcxBand{background:#116342;color:white;padding:9px 13px;font-size:13px;font-weight:700}
+.tcxBand b{background:#e1f7df;color:#164b32;font-size:12px;border-radius:20px;padding:4px 10px}
+.tcxBody{display:flex;gap:10px;padding:12px;align-items:stretch}
+.tcxCopy{flex:1;align-self:center}
+.tcxCopy small,.tcxDetail small{color:#23684c;font-weight:700;font-size:12px}
+.tcxAd .tcxCopy h3{font-size:clamp(17px,5cqi,24px);letter-spacing:-.025em;color:#103d2c;line-height:1.12;margin:5px 0}
+.tcxAd .tcxCopy p{font-size:clamp(13px,3.6cqi,16px);margin:0;color:#32493d}
+.tcxGallery,.tcxEmpty,.tcxLogo,.tcxLarge{background:#f6f4ed;border-radius:12px;overflow:hidden;position:relative;flex:0 0 46%}
+.tcxGallery,.tcxEmpty{min-height:clamp(135px,40cqi,214px)}
+.tcxEmpty{display:grid;place-content:center;justify-items:center;font-size:12px;color:#526057}
+.tcxLogo{width:80px;height:48px;background:#fafaf7;margin-bottom:6px}
+.tcxLarge{height:min(48dvh,400px);margin:12px 0}
+:is(.tcxAd,.tcxDetail) :is(.tcxGallery,.tcxLogo,.tcxLarge) img{position:absolute;inset:0;width:100%;height:100%;max-height:none;animation:tcxFade .32s ease-out}
+@keyframes tcxFade{from{opacity:.5}}
+@media(prefers-reduced-motion:reduce){:is(.tcxAd,.tcxDetail) :is(.tcxGallery,.tcxLogo,.tcxLarge) img{animation:none}}
+.tcxInfo>div{font-size:13px;color:#405c50;align-items:flex-start;margin:4px 12px}
+.tcxInfo svg{width:15px;height:15px;flex:none}
+.tcxButtons,.tcxModal .tcxRow{flex-wrap:wrap}
+.tcxButtons{padding:10px 12px 12px}
+.tcxModal button,.tcxButtons :is(a,button),.tcxLaunch{border:1px solid #18734a;border-radius:10px;padding:8px;background:white;color:#105232;font-weight:600;font-size:14px;line-height:1.25;cursor:pointer;min-height:40px}
+.tcxButtons :is(a,button){display:flex;align-items:center;justify-content:center;text-decoration:none;flex:1 1 auto;font-size:14px;gap:4px;font-weight:bold}
+.tcxButtons a,.tcxModal button.tcxSubmit{background:#117143;color:white}
+.tcxDots{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);display:flex;border-radius:20px;background:#16231fcc;max-width:100%;width:max-content}
+.tcxDots button{display:grid;place-content:center;padding:0;color:white;background:none;border:none;min-height:24px;width:24px;font-size:11px}
+.tcxDots button[aria-pressed]:before{content:'';width:6px;height:6px;border:1px solid white;border-radius:50%}
+.tcxDots button[aria-pressed=true]:before{background:white}
+.tcxModal .tcxFields,.tcxModal fieldset{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0}
+.tcxModal fieldset{border:1px solid #cdded5;border-radius:12px;padding:12px}
+.tcxModal legend{font-weight:bold;padding:6px;max-width:100%}
+.tcxModal label{display:grid;gap:5px;font-size:14px;color:#183e30}
+.tcxModal :is(input:not([type=checkbox]),textarea,select){display:block;width:100%;max-width:100%;font-size:16px;min-height:42px;padding:7px;border:1px solid #91ab9e;border-radius:8px;background:white;color:#143728}
+.tcxModal label.tcxCheck{display:flex;align-items:center;min-height:32px}
+.tcxModal input[type=checkbox]{width:18px;height:18px;flex:none}
+.tcxOptions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(128px,100%),1fr));gap:4px}
+.tcxModal .tcxAsset{border-top:1px solid #dae5df;padding:10px 0;display:grid;gap:8px}
+.tcxAsset img{width:100%;height:150px;object-fit:contain;background:#fafaf7}
+.tcxModal button:disabled{cursor:default;opacity:.55}
+.tcxModal [role=alert]{color:#8f2316}
+.tcxDetail p{white-space:pre-line}
+@container (max-width:310px){.tcxBody{padding:9px;gap:7px}.tcxButtons{padding:8px}.tcxButtons :is(a,button){font-size:13px;padding:6px}.tcxGallery,.tcxEmpty{flex-basis:43%}}

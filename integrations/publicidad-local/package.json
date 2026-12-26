@@ -1,0 +1,1 @@
+{"name":"trabajo-cerca-publicidad-local","private":true,"type":"module","scripts":{"test":"node tests.mjs && node transaction-tests.mjs"}}

@@ -1,0 +1,10 @@
+export function clean(raw:unknown,places:string[],parents:Record<string,string>):Record<string,any>;
+export function frame(item:unknown):{x:number;y:number;fit:'contain'|'cover'};
+export function privateData(raw:unknown):{manager:string;email:string;contact:string};
+export function publish(draft:unknown,at:string):Record<string,unknown>;
+export function presented(ad:unknown):Record<string,unknown>;
+export const slots:string[],pages:string[],days:string[];
+export function phone(value:unknown,whatsapp?:boolean):string;
+export function web(value:unknown):string;
+export function schedule(value:unknown):unknown;
+export function lines(value:unknown):string[];

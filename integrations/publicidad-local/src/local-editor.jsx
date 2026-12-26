@@ -1,8 +1,8 @@
-import React,{useState} from 'react';
+import React,{useState,useRef,useId,useLayoutEffect} from 'react';
 import {api} from '@appdeploy/client';
 import {analyticsId} from './public-panel-support';
 import {COMMERCIAL_PLACES as places,COMMERCIAL_LOCALITY_PARENT as parents} from '../shared/commercial-policy';
-import {clean,privateData,presented,days,slots,pages,frame} from '../shared/local-ad.js';
+import {clean,privateData,phone,schedule,web,presented,days,slots,pages,frame} from '../shared/local-ad.js';
 import {LocalCard,Modal} from './local-card';
 
 const draftKey='tc.local-ad.draft.1';
@@ -38,7 +38,18 @@ async function optimize(file){
   if(!/^image\/(jpeg|png|webp)$/.test(file.type)||file.size>8*1024*1024)throw Error('Selecciona JPG, PNG o WebP de hasta 8 MB.');
   const url=URL.createObjectURL(file);
   try{
-    const image=new Image();image.src=url;await image.decode();
+    const image=new Image();
+    image.src=url;
+    try{await image.decode()}catch{
+      // Some mobile WebViews cannot decode a temporary blob URL.
+      image.src=await new Promise((resolve,reject)=>{
+        const reader=new FileReader();
+        reader.onload=()=>resolve(reader.result);
+        reader.onerror=()=>reject(Error('No se pudo leer el archivo. Elige otra foto.'));
+        reader.readAsDataURL(file);
+      });
+      try{await image.decode()}catch{throw Error('No se pudo abrir la foto. Intenta con JPG o PNG.')}
+    }
     if(image.naturalWidth*image.naturalHeight>36000000)throw Error('La imagen excede 36 megapíxeles.');
     const canvas=document.createElement('canvas');
     for(const edge of [1440,1152,960,800,640,512]){
@@ -59,13 +70,46 @@ async function optimize(file){
     throw Error('La imagen es demasiado grande.');
   }finally{URL.revokeObjectURL(url)}
 }
+const tips={
+ businessName:'Escribe el nombre que tus clientes reconocen en el letrero de tu negocio.',
+ category:'Indica a qué te dedicas. Por ejemplo, frutería, ferretería o transporte.',
+ headline:'Es la frase junto a tu foto. Cuenta en una línea qué ofreces o qué te distingue. Máximo 120 caracteres.',
+ detail:'Explica qué ofreces y cómo hacer un pedido. Este texto se ve al pulsar Ver detalle.',
+ products:'Enumera tus principales productos o servicios separados por comas.',
+ commune:'Elige la comuna donde está tu negocio, aunque atiendas otras comunas.',
+ locality:'Elige la localidad dentro de tu comuna. Para Mininco, selecciona primero Collipulli.',
+ sector:'Si tu localidad no está en la lista, escribe tu barrio, sector o referencia rural.',
+ address:'Escribe solo una dirección que quieras mostrar públicamente en el detalle.',
+ communes:'Una comuna incluye sus localidades. Si eliges solo Mininco, el aviso no se extenderá al resto de Collipulli.',
+ hours:'Puedes informar solo días, definir apertura y cierre por día o elegir atención con cita. Usa Añadir tramo si cierras al mediodía.',
+ manager:'Persona con quien coordinaremos la revisión. Este nombre se mantiene privado.',
+ email:'Usa un correo que revises con frecuencia. No aparecerá en la publicidad.',
+ contact:'Este teléfono es privado. Para celulares chilenos escribe 9 y ocho cifras.',
+ whatsapp:'En Chile escribe 9 y ocho cifras, con o sin +56. Para otros países empieza con + y el código de país. Verifica el número y autoriza su publicación.',
+ tel:'Teléfono público para llamadas. Incluye el código de área si es fijo. Puedes dejarlo vacío.',
+ site:'Pega la dirección completa de tu sitio o perfil, empezando por https://. Usa el campo WhatsApp para ese contacto.',
+ logo:'Usa el símbolo de tu marca. Se verá completo y separado de las fotos.',
+ photo:'Elige una foto horizontal de tu negocio o producto. La primera será la portada. Puedes moverla, ajustar el encuadre o reemplazarla.',
+ placements:'Búsqueda aparece junto al buscador. Listado aparece entre resultados. Destacado y formularios usan espacios específicos.',
+ pages:'Selecciona las secciones donde quieres mostrar tu publicidad. Inicio incluye las ofertas de trabajo.',
+ preview:'Abre Ver detalle para revisar tu anuncio completo. Los datos de gestión son privados.'
+};
+function Help({name,label}){
+ const [open,set]=useState(false),id=useId();
+ return <><button type="button" className="tcxHint" aria-label={'Ayuda sobre '+label} aria-expanded={open} aria-controls={id} onClick={()=>set(!open)}>?</button>
+ <span className="tcxTip" id={id} hidden={!open}>{tips[name]}</span></>;
+}
+function Caption({name,children}){
+ return <div className="tcxCaption"><b>{children}</b><Help name={name} label={children}/></div>;
+}
+const stages=['Negocio','Ubicación y horario','Contactos','Fotos y difusión','Vista previa'];
 function Hours({value,change}){
   const week=value.week?.length?value.week:blank();
   const update=(i,ranges)=>change({mode:'weekly',week:week.map((a,j)=>i===j?ranges:a)});
-  return <><label>Modalidad<select value={value.mode} onChange={e=>change({mode:e.target.value,week,selected:value.selected||[]})}>
+  return <><div className="tcxCaption"><label>Modalidad<select name="hours" value={value.mode} onChange={e=>change({mode:e.target.value,week,selected:value.selected||[]})}>
     <option value="none">Sin informar</option><option value="days">Solo días, sin horas confirmadas</option><option value="weekly">Días y horas</option>
     <option value="appointment">Atención con cita previa</option><option value="variable">Horario variable</option>
-  </select></label>
+  </select></label><Help name="hours" label="horario"/></div>
   {value.mode==='days'&&<div className="tcxOptions">{days.map((day,i)=><label key={day} className="tcxCheck">
     <input type="checkbox" checked={value.selected.includes(i)} onChange={e=>change({...value,selected:e.target.checked?[...value.selected,i]:value.selected.filter(x=>x!==i)})}/>{day}
   </label>)}</div>}
@@ -89,11 +133,11 @@ function Media({d,update,working,error}){
     };
     const title=logo?'Logotipo':i===0?'Foto principal':'Foto adicional '+i;
     return <div className="tcxAsset" key={i}>
-      <label>{title}{m?' · Reemplazar':''}<input type="file" accept="image/jpeg,image/png,image/webp" onChange={async e=>{
+      <div className="tcxCaption"><label>{title}{m?' · Reemplazar':''}<input type="file" accept="image/jpeg,image/png,image/webp" onChange={async e=>{
         const file=e.target.files?.[0];e.target.value='';if(!file)return;
         working(true);
         try{save(await optimize(file));error('')}catch(ex){error(ex.message)}finally{working(false)}
-      }}/></label>
+      }}/></label><Help name={logo?'logo':'photo'} label={title}/></div>
       {m&&<>
         {m.src?<img alt={title} src={m.src} style={{objectFit:logo?'contain':frame(m).fit,objectPosition:frame(m).x+'% '+frame(m).y+'%'}}/>:<span>No se recuperó esta imagen. Reemplázala o quítala.</span>}
         {!logo&&<><label className="tcxCheck"><input type="checkbox" checked={m.fit==='cover'} onChange={e=>save({...m,fit:e.target.checked?'cover':'contain'})}/>Rellenar con recorte</label>
@@ -128,13 +172,58 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
   const [status,statusTo]=useState(lead?.status||campaign?.status);
   const admin=!!(lead||campaign);
   const update=patch=>{confirm(false);error('');set(old=>({...old,...patch}))};
+  const [step,move]=useState(0),form=useRef(null);
+  const number=phone(d.whatsapp,true),hasNumber=!!d.whatsapp?.trim();
+  const waError=!hasNumber?'':!number?'En Chile escribe 9 y ocho cifras. Para otro país, usa + y su código.':!d.authorized?'Marca la autorización para mostrar este WhatsApp o borra el número.':'';
+  useLayoutEffect(()=>{
+    if(admin)return;
+    const dialog=form.current?.closest('dialog');
+    if(dialog)dialog.scrollTop=0;
+    form.current?.querySelector('.tcxStep')?.focus({preventScroll:true});
+  },[step,admin]);
+  function go(n){move(n);error('')}
+  function problem(name,msg){
+    error(msg);
+    const target=form.current?.querySelector('[name="'+name+'"]');
+    if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'center'})}
+  }
+  function advance(){
+    if(step===0){
+      for(const [key,label] of Object.entries({businessName:'nombre comercial',category:'rubro',headline:'mensaje principal',detail:'descripción ampliada'})){
+        if(!d[key]?.trim())return problem(key,'Completa el campo de '+label+'.');
+      }
+    }
+    if(step===1){
+      if(!d.commune)return problem('commune','Selecciona la comuna del negocio.');
+      if(!d.communes.length)return problem('communes','Elige al menos una zona para mostrar el anuncio.');
+      try{schedule(d.hours)}catch(e){return problem('hours',e.message)}
+    }
+    if(step===2){
+      if(!d.manager?.trim())return problem('manager','Indica el nombre del responsable.');
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email?.trim()||''))return problem('email','Revisa el correo de gestión.');
+      if(!phone(d.contact))return problem('contact','Revisa el teléfono privado de gestión.');
+      if(waError)return problem(number?'authorized':'whatsapp',waError);
+      if(d.tel?.trim()&&!phone(d.tel))return problem('tel','Revisa el teléfono para llamadas o déjalo vacío.');
+      if(d.site?.trim()&&!web(d.site))return problem('site','Usa un enlace https:// distinto de WhatsApp.');
+    }
+    if(step===3){
+      if(!d.placements.length||!d.pages.length)return problem(!d.placements.length?'placements':'pages','Selecciona al menos un espacio y una sección.');
+      try{clean(d,places,parents);privateData(d)}catch(e){error(e.message);return}
+    }
+    go(step+1);
+  }
   const field=(key,title,max,type='text')=>{
-    const props={value:d[key]??'',maxLength:max,onChange:e=>update({[key]:e.target.value,...(key==='whatsapp'?{authorized:false}:{})})};
-    return <label>{title}{type==='area'?<textarea rows={3} {...props}/>:<input type={type} {...props}/>}</label>;
+    const props={name:key,value:d[key]??'',maxLength:max,onChange:e=>{
+      const value=e.target.value;
+      update({[key]:value,...(key==='whatsapp'&&(!number||number!==phone(value,true))?{authorized:false}:{})});
+    }};
+    return <div className="tcxField"><div className="tcxCaption"><label htmlFor={'tcx-'+key}>{title}</label>
+      <Help name={key} label={title}/></div>
+      {type==='area'?<textarea id={'tcx-'+key} rows={2} {...props}/>:<input id={'tcx-'+key} type={type} placeholder={key==='whatsapp'?'9 XXXX XXXX':undefined} {...props}/>}</div>;
   };
   function options(key,values){
     return <div className="tcxOptions">{values.map(v=><label className="tcxCheck" key={v}>
-      <input type="checkbox" checked={d[key].includes(v)} onChange={e=>{
+      <input type="checkbox" name={key} checked={d[key].includes(v)} onChange={e=>{
         const add=e.target.checked;
         const toggle=(list,item)=>add?[...new Set([...list,item])]:list.filter(z=>z!==item);
         const next=toggle(d[key],v);
@@ -149,7 +238,7 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       if(action==='restore'){
         const stored=localStorage.getItem(draftKey);
         if(!stored)throw Error();
-        set(JSON.parse(stored));confirm(false);
+        set(JSON.parse(stored));confirm(false);go(0);
       }
       if(action==='clear')localStorage.removeItem(draftKey);
       error(action==='restore'?'Borrador recuperado.':action==='clear'?'Borrador eliminado.':'Borrador guardado en este dispositivo.');
@@ -190,46 +279,55 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       onSaved(d);
     }catch(ex){error(ex.message||'No se pudo confirmar. Conservamos el formulario.')}finally{working(false)}
   }
-  const block=(title,content)=><fieldset disabled={busy}><legend>{title}</legend>{content}</fieldset>;
+  const block=(title,content)=><fieldset hidden={!admin&&[0,0,1,1,2,3,3,4][Number(title[0])-1]!==step} disabled={busy}>
+      <legend>{admin?title:title.slice(3)}</legend>{content}</fieldset>;
   return <Modal title={admin?'Revisión publicitaria':'Publicita con nosotros'} close={()=>{if(!busy)onClose()}}>
-    <form className="tcxFields" onSubmit={e=>e.preventDefault()}>
+    <form noValidate ref={form} className="tcxFields" onSubmit={e=>e.preventDefault()}>
       {lead&&<details><summary>Solicitud original y datos privados</summary>
         <Original lead={lead}/>
       </details>}
-      {!admin&&<><small>El borrador incluye datos privados y fotos. Guárdalo solo en un dispositivo propio.</small>
+      {!admin&&<>
+        <div className="tcxProgress"><div className="tcxStep" tabIndex={-1} aria-live="polite">Paso {step+1} de 5 · {stages[step]}</div>
+        <progress max="5" value={step+1} aria-label="Avance de la solicitud"/></div>
+        <details className="tcxDraft"><summary>Borradores</summary><small>El borrador incluye datos privados y fotos. Guárdalo solo en un dispositivo propio.</small>
         <div className="tcxRow"><button disabled={busy} type="button" onClick={()=>draft('restore')}>Recuperar borrador</button>
         <button type="button" disabled={busy} onClick={()=>draft('clear')}>Eliminar borrador local</button></div>
+        <button type="button" disabled={busy} onClick={()=>draft('save')}>Guardar borrador local</button></details>
         <input hidden aria-hidden="true" autoComplete="off" tabIndex={-1} value={d.website||''} onChange={e=>update({website:e.target.value})}/></>}
       {block('1. Datos del negocio',<>{field('businessName','Nombre comercial',120)}{field('category','Rubro o categoría',80)}</>)}
       {block('2. Mensaje y descripción',<>{field('headline','Mensaje principal para la tarjeta',120,'area')}
         {field('detail','Descripción ampliada para Ver detalle',300,'area')}{field('products','Productos o servicios destacados · opcional',450,'area')}</>)}
       {block('3. Ubicación y segmentación',<>
-        <label>Comuna del negocio<select value={d.commune} onChange={e=>update({commune:e.target.value,locality:''})}>
-          <option value="">Selecciona comuna</option>{base.map(x=><option key={x}>{x}</option>)}</select></label>
-        <label>Localidad<select value={d.locality} onChange={e=>update({locality:e.target.value})}>
-          <option value="">Sin especificar</option>{places.filter(x=>parents[x]===d.commune).map(x=><option key={x}>{x}</option>)}</select></label>
+        <div className="tcxCaption"><label>Comuna del negocio<select name="commune" value={d.commune} onChange={e=>update({commune:e.target.value,locality:''})}>
+          <option value="">Selecciona comuna</option>{base.map(x=><option key={x}>{x}</option>)}</select></label><Help name="commune" label="Comuna del negocio"/></div>
+        <div className="tcxCaption"><label>Localidad<select name="locality" value={d.locality} onChange={e=>update({locality:e.target.value})}>
+          <option value="">Sin especificar</option>{places.filter(x=>parents[x]===d.commune).map(x=><option key={x}>{x}</option>)}</select></label><Help name="locality" label="Localidad"/></div>
         {field('sector','Otro sector · opcional',90)}{field('address','Dirección comercial · opcional',160)}
-        <b>Dónde mostrar el anuncio</b><small>Esta selección es independiente de la dirección del negocio.</small>
+        <Caption name="communes">Dónde mostrar el anuncio</Caption><small>Esta selección es independiente de la dirección del negocio.</small>
         {options('communes',[...places,'Todas'])}
       </>)}
       {block('4. Días y horarios',<>{d.legacyHours&&<small>Horario anterior para transcribir: {d.legacyHours}</small>}<Hours value={d.hours} change={hours=>update({hours,legacyHours:''})}/></>)}
       {block('5. Contactos',<>
         {!campaign&&<><b>Privados · solo para gestionar la solicitud</b>{field('manager','Nombre del responsable',90)}
           {field('email','Correo de gestión',160,'email')}{field('contact','Teléfono de gestión',30,'tel')}</>}
-        <b>Públicos · opcionales</b>{field('whatsapp','WhatsApp comercial con código de país',28,'tel')}
-        <label className="tcxCheck"><input type="checkbox" checked={!!d.authorized} onChange={e=>update({authorized:e.target.checked})}/>Autorización expresa para publicar este WhatsApp</label>
+        <b>Públicos · opcionales</b>{field('whatsapp','WhatsApp comercial · opcional',28,'tel')}
+        {hasNumber&&<div className="tcxWa">{number&&<><small>WhatsApp que se mostrará</small><strong>+{number}</strong>
+        <label className="tcxCheck"><input type="checkbox" name="authorized" checked={!!d.authorized} onChange={e=>update({authorized:e.target.checked})}/>Autorizo publicar este WhatsApp</label></>}
+        {waError&&<small aria-live="polite">{waError}</small>}
+        <button type="button" onClick={()=>update({whatsapp:'',authorized:false})}>Continuar sin WhatsApp</button></div>}
         {field('tel','Teléfono comercial',28,'tel')}{field('site','Sitio o enlace HTTPS',500,'url')}
       </>)}
       {block('6. Fotografías y logotipo',<Media {...{d,update,working,error}}/>)}
-      {block('7. Configuración de campaña',<><b>Espacios</b>{options('placements',slots)}<b>Secciones</b>{options('pages',pages)}
+      {block('7. Configuración de campaña',<><Caption name="placements">Espacios</Caption>{options('placements',slots)}<Caption name="pages">Secciones</Caption>{options('pages',pages)}
         {admin&&<><label>Prioridad (0–100)<input type="number" min="0" max="100" value={d.priority} onChange={e=>update({priority:+e.target.value})}/></label>
           <label>Formato<select value={d.format} onChange={e=>update({format:e.target.value})}><option value="compact">Compacto</option><option value="featured">Destacado</option></select></label></>}
         {campaign&&<p>{campaign.status} · {campaign.startAt} – {campaign.endAt}</p>}</>)}
       {block('8. Vista previa y aprobación',<>
-        <LocalCard data={d}/>
+        <Caption name="preview">Revisa tu anuncio</Caption>
+        {(admin||step===4)&&<LocalCard data={d}/>}
         {!admin&&<><label className="tcxCheck"><input type="checkbox" checked={!!d.consent} onChange={e=>update({consent:e.target.checked})}/>Acepto el aviso de privacidad y el contacto para gestionar la solicitud.</label>
           <label className="tcxCheck"><input type="checkbox" checked={!!d.advertisingConsent} onChange={e=>update({advertisingConsent:e.target.checked})}/>Represento al negocio y autorizo su publicidad sin cobros.</label>
-          <button type="button" onClick={()=>draft('save')}>Guardar borrador local</button></>}
+          </>}
         {lead&&<><button disabled={!!reason.trim()} type="button" onClick={()=>submit('save')}>Guardar revisión sin publicar</button>
           <label>Correcciones requeridas<textarea maxLength={600} value={reason} onChange={e=>{confirm(false);explain(e.target.value)}}/></label>
           <small>Vacía el motivo cuando se resuelva. Registra la solicitud y comunícala al responsable por el canal privado. No se envían mensajes automáticos.</small>
@@ -239,6 +337,10 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
         <button className="tcxSubmit" type="button" disabled={!confirmed||!!reason.trim()||(!admin&&(!d.consent||!d.advertisingConsent))}
           onClick={()=>submit(lead?'approve':'send')}>{lead?'Aprobar y activar promoción':campaign?'Aprobar cambios y guardar':'Enviar solicitud'}</button>
       </>)}
+      {!admin&&<div className="tcxNav">
+        {step>0&&<button disabled={busy} type="button" onClick={()=>go(step-1)}>Atrás</button>}
+        {step<4&&<button className="tcxSubmit" disabled={busy} type="button" onClick={advance}>{step===3?'Ver vista previa':'Siguiente'}</button>}
+      </div>}
       <div role="alert">{busy?'Procesando…':message}</div>
     </form>
   </Modal>;

@@ -3,9 +3,11 @@ export const days = ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado',
 export const slots = ['search','listing','featured','form'];
 export const pages = ['home','people','needs','services','forms'];
 export function phone(value, whatsapp=false) {
-  const raw=String(value||'').trim();
+  const raw=String(value||'').normalize('NFKC').trim().replace(/[\u200B-\u200F\u2060\uFEFF]/g,'').replace(/[‐‑‒–—−]/g,'-').replace(/^00\s*/,'+');
   if(!/^\+?[\d\s().-]+$/.test(raw))return '';
   let n=raw.replace(/\D/g,'');
+  if(!raw.startsWith('+')&&/^09\d{8}$/.test(n))n=n.slice(1);
+  if(/^5609\d{8}$/.test(n))n='56'+n.slice(3);
   if(!raw.startsWith('+')&&n.length===9)n='56'+n;
   if(/^([0-9])\1+$/.test(n))return '';
   if(n.startsWith('56'))return (whatsapp?/^569(?!([0-9])\1{7}$)\d{8}$/:/^56[2-9]\d{8}$/).test(n)?n:'';
@@ -100,9 +102,11 @@ export function clean(raw,places,parents){
   const selectedPages=choices(raw.pages,pages);
   assert(selectedPages.includes('forms')===placements.includes('form'),'Formularios debe coincidir con su espacio');
   const wa=phone(raw.whatsapp,true),tel=phone(raw.tel),site=web(raw.site);
-  assert(!raw.whatsapp||(wa&&raw.authorized===true),'Revisa el WhatsApp y su autorización');
-  assert(!raw.tel||tel,'Teléfono público inválido');
-  assert(!raw.site||(site&&site.length<=500),'Usa un enlace comercial HTTPS distinto de WhatsApp');
+  const hasWA=!!String(raw.whatsapp||'').trim();
+  assert(!hasWA||wa,'WhatsApp requiere el 9 y ocho cifras en Chile, o + y el código de otro país.');
+  assert(!hasWA||raw.authorized===true,'Autoriza la publicación del WhatsApp o deja el campo vacío.');
+  assert(!String(raw.tel||'').trim()||tel,'Teléfono público inválido');
+  assert(!String(raw.site||'').trim()||(site&&site.length<=500),'Usa un enlace comercial HTTPS distinto de WhatsApp');
   assert(Number.isInteger(raw.priority)&&raw.priority>=0&&raw.priority<=100,'Prioridad de 0 a 100');
   assert(['compact','featured'].includes(raw.format),'Formato inválido');
   return {businessName,category,headline,detail,products,commune,locality,sector,address,communes,placements,pages:selectedPages,

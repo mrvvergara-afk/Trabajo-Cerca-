@@ -51,6 +51,12 @@ ok(lines(schedule({mode:'days',selected:[0,2,3,6]}),true)[0]==='Lun, Mié a Jue,
 fails({hours:{mode:'days',selected:[]}},'sin días elegidos');
 fails({hours:{mode:'days',selected:[1,1]}},'días duplicados');
 fails({hours:{mode:'days',selected:[7]}},'día inválido');
+for(const number of ['09 8765 4321','0056 9 8765 4321','+56 9 8765‑4321','+56 (0)9 8765 4321','56987654321','9 8765 4321']){
+  ok(validate({whatsapp:number}).whatsapp==='+56987654321','formato chileno '+number);
+}
+ok(!validate({whatsapp:'   ',authorized:false}).whatsapp,'WhatsApp vacío');
+fails({whatsapp:'12345678',authorized:true},'número móvil incompleto');
+fails({whatsapp:'+56911111111',authorized:true},'número repetitivo');
 if(typeof URL!=='undefined'){
   ok(web('https://example.org')==='https://example.org/','sitio seguro');
   for(const site of ['javascript:alert(1)','https://wa.me/123','https://api.whatsapp.com/send','https://foo:bar@example.org'])fails({site},'sitio inseguro');

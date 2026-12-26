@@ -19,11 +19,21 @@ export function Modal({title,close,children}){
   </dialog>,document.body);
 }
 
+function Curve(){return <svg className="tcxCurve" viewBox="0 0 324 216" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="white" d="M0 0H125C9 32 57 137 0 216Z"/>
+      <path fill="#75ac0b" d="M0 216C40 159 0 43 115 2C17 45 53 161 0 216Z"/>
+      <path fill="#84bb12" d="M17 165C-12 161 -12 143 -27 132Q14 125 15 154Q4 143 -10 139Q10 149 17 165Z"/>
+    </svg>}
 function Gallery({items,alt,logo=false,large=false}){
   const [failed,fail]=useState([]);
   const [current,select]=useState('');
   const [pause,stop]=useState(false);
   const valid=items.map(m=>({...m,url:[m.src,m.fallback].find(url=>url&&!failed.includes(url)&&(/^(data:image\/(jpeg|webp|png);base64,|blob:)/.test(url)||safeAdImage(url)))})).filter(m=>m.url);
+  useEffect(()=>{
+    if(!large&&!logo&&valid.length>1){
+      for(const {url} of valid.slice(1)){const image=new Image();image.src=url}
+    }
+  },[items.map(m=>m.src).join('|'),large,logo]);
   const index=Math.max(0,valid.findIndex(m=>m.url===current));
   const item=valid[index],next=valid[(index+1)%valid.length]?.url;
   useEffect(()=>{
@@ -34,17 +44,13 @@ function Gallery({items,alt,logo=false,large=false}){
   },[next,valid.length,pause,large]);
   if(!item)return logo?null:<div className="tcxEmpty" aria-label="Sin fotografía"><Megaphone aria-hidden="true"/>Sin fotografía</div>;
   const {fit,x,y}=frame(item);
-  return <div data-fit={fit} className={logo?'tcxLogo':large?'tcxLarge':'tcxGallery'} onPointerEnter={()=>stop(true)} onFocus={()=>stop(true)}>
+  return <div data-fit={fit} className={logo?'tcxLogo':large?'tcxLarge':'tcxGallery'} onPointerEnter={e=>{if(e.pointerType==='mouse')stop(true)}}>
     <img key={item.url} src={item.url} alt={alt} style={{objectFit:logo||large?'contain':fit,objectPosition:logo||large?'center':x+'% '+y+'%'}}
       onError={()=>fail(list=>list.concat(item.url))}/>
-    {!logo&&!large&&<svg className="tcxCurve" viewBox="0 0 324 216" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="white" d="M0 0H125C9 32 57 137 0 216Z"/>
-      <path fill="#75ac0b" d="M0 216C40 159 0 43 115 2C17 45 53 161 0 216Z"/>
-      <path fill="#84bb12" d="M17 165C-12 161 -12 143 -27 132Q14 125 15 154Q4 143 -10 139Q10 149 17 165Z"/>
-    </svg>}
+    {!logo&&!large&&<Curve/>}
     {valid.length>1&&<div className="tcxDots">{valid.map((m,i)=><button key={i} type="button"
       aria-label={'Fotografía '+(i+1)} aria-pressed={i===index} onClick={()=>{stop(true);select(m.url)}}/>)}
-      {!large&&<button type="button" aria-label={pause?'Reanudar':'Pausar'} onClick={()=>stop(!pause)}>{pause?'▶':'Ⅱ'}</button>}</div>}
+      {!large&&<button type="button" aria-label={pause?'Reanudar':'Pausar'} onClick={()=>stop(!pause)}><span aria-hidden="true" className={pause?'tcxPlay':'tcxPause'}/></button>}</div>}
   </div>;
 }
 
@@ -69,7 +75,7 @@ export function LocalCard({ad,data,onAction,children}){
     <div className="tcxBody"><div className="tcxCopy">{photos.length>0&&logo}
       {d.category&&<small><Store aria-hidden="true"/>{d.category}</small>}
       <h3>{d.businessName}</h3><p>{d.headline}</p></div>
-      {photos.length?<Gallery items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand">{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
+      {photos.length?<Gallery items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand"><Curve/>{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
     <div className="tcxFoot">
       {(where||compactHours.length>0)&&<div className="tcxInfo">
         {where&&<div><MapPin aria-hidden="true"/>{where}</div>}

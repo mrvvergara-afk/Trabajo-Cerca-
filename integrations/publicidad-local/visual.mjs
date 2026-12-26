@@ -23,7 +23,7 @@ const server=await createServer({root:resolve(root),configFile:false,resolve:{al
     });
   },
   resolveId(id){if(id==='virtual:visual-api')return id;if(id==='/local-test.js')return id},
-  load(id){if(id==='virtual:visual-api')return 'export const api={}';if(id==='/local-test.js')return `
+  load(id){if(id==='virtual:visual-api')return 'export const api={post:async(url,body)=>{window.lead=body;return {data:{id:1}}}}';if(id==='/local-test.js')return `
     import React from 'react';
     import {createRoot} from 'react-dom/client';
     import {LocalCard} from '/src/local-card.jsx';
@@ -87,8 +87,40 @@ try{
           if(await page.locator('fieldset').count()!==8)throw Error('Secciones');
           await check();
           for(let i=0;i<8;i++){
+            if(!await page.locator('fieldset').nth(i).isVisible())continue;
             await page.locator('fieldset').nth(i).scrollIntoViewIfNeeded();
             await page.screenshot({path:name+(admin?'-admin-':'-publico-')+i+'.png'});
+          }
+          if(!admin){
+            const click=label=>page.getByText(label,{exact:true}).first().click();
+            const field=key=>page.locator('[name="'+key+'"]').first();
+            if(await page.getByText('Recuperar borrador').isVisible())throw Error('draft open');
+            await page.locator('.tcxHint').first().click();
+            await page.locator('.tcxTip:visible').waitFor();await check();
+            for(const [k,v] of Object.entries({businessName:'Ensayo aislado',category:'Frutería',headline:'Texto de ensayo',detail:'Descripción de prueba'}))await field(k).fill(v);
+            await click('Borradores');await click('Guardar borrador local');
+            await field('businessName').fill('Otra');await click('Recuperar borrador');
+            if(await field('businessName').inputValue()!=='Ensayo aislado')throw Error('draft');
+            await click('Borradores');await click('Siguiente');await check();
+            await field('hours').selectOption('days');await page.getByLabel('Lunes',{exact:true}).check();await click('Siguiente');
+            for(const [k,v] of Object.entries({manager:'Privado',email:'test@example.invalid',contact:'09 1234 5678'}))await field(k).fill(v);
+            const wa=field('whatsapp'),permission=field('authorized');
+            await wa.fill('95');await click('Siguiente');if(!await wa.isVisible())throw Error('invalid');
+            await wa.fill('09 8765 4321');await click('Siguiente');if(!await permission.isVisible())throw Error('consent');
+            await permission.check();await wa.fill('+56 9 8765‑4321');
+            if(!await permission.isChecked())throw Error('format cleared permission');
+            await wa.fill('+56 9 8765 4322');if(await permission.isChecked())throw Error('wrong consent');
+            if(width===320)await click('Continuar sin WhatsApp');
+            else {await wa.fill('0056 9 8765 4321');await permission.check()}
+            await check();await page.screenshot({path:name+'-contactos.png'});
+            await click('Siguiente');await check();
+            await page.getByText("Paso 4 de 5",{exact:false}).waitFor();await page.locator("input[type=file]").nth(1).setInputFiles(photo);await page.locator('.tcxAsset img').first().waitFor();
+            await click('Ver vista previa');await check();
+            if(await page.locator('.tcxAd a[href="https://wa.me/56987654321"]').count()!==(width===320?0:1))throw Error('wrong preview')
+            for(let name of ['Acepto el aviso','Represento al negocio','He revisado'])await page.getByText(name).first().click();
+            await click('Enviar solicitud');await page.waitForFunction(()=>window.lead);
+            let body=await page.evaluate(()=>window.lead);
+            if(body.submission.whatsapp!==(width===320?'':'+56987654321'))throw Error('incorrect request');
           }
         }
         await page.close();

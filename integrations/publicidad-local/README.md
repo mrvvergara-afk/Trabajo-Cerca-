@@ -1,6 +1,6 @@
 # Trabajo Cerca · Publicidad local
 
-**Actualización oficial 1798315680416. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
+**Actualización de publicidad 1798324630824. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
 
 ## Causas y puntos modificados por install.mjs
 
@@ -37,7 +37,17 @@ Para la inspección visual, usar Playwright con Chromium y WebKit disponibles en
 node visual.mjs /ruta/privada/copia-publicidad /ruta/foto.jpg /ruta/logo.png /ruta/capturas-nuevas
 ```
 
-## Verificación de la publicación
+## Formulario y galerías 1798324630824
+
+La solicitud pública avanza en cinco pasos. Borradores agrupa guardar, recuperar y eliminar en el dispositivo. La ayuda se abre con el signo de interrogación de cada campo. La administración conserva su edición completa.
+
+WhatsApp es optativo. Se muestra el número normalizado antes de autorizar. Al cambiar de número se vuelve a pedir autorización. Modificar únicamente espacios o separadores conserva la decisión. Se admiten números móviles chilenos con 9, 09, 569, +56 9 o 0056 9 y formatos internacionales con +. No se confirma la titularidad ni la existencia de una cuenta mediante el formato.
+
+Las tarjetas con marca única comparten el corte curvo de las fotos. La galería de detalle conserva una proporción estable. Se probó el cambio entre tres fotografías en ambos motores de navegador. Se incorporó una ruta de lectura alternativa si la decodificación de una foto local falla.
+
+Se ejecutaron 48 controles de modelo y 14 de servicio aislados, compilación, revisión visual en seis anchos y envíos sin escritura real en Chromium y WebKit a 320, 390 y 768 píxeles. Para revertir esta actualización, la versión de código anterior es 1798315680416. No restaurar tablas de datos.
+
+## Verificación anterior de 1798315680416
 
 - Instalación sobre copia del origen, compilación Vite y scripts previos correctos. AppDeploy rechazó inicialmente una referencia a hasGallery antes de publicar. Se eliminó en el estado vacío y pasó la validación.
 - 39 controles de modelo y 14 de servicio con almacenamiento aislado. Prueba adicional con entrada del formulario, borrador, imagen, revisión, doble aprobación idempotente, edición y lectura de inventario con sustitutos locales de base y almacenamiento.

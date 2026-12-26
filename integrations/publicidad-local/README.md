@@ -1,6 +1,16 @@
 # Trabajo Cerca · Publicidad local
 
-**Actualización de publicidad 1798328107733. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
+**Formulario simplificado sobre 1798328107733. Paquete de código para revisión.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
+
+## Solicitud pública en tres pasos
+
+1. Tu negocio. Nombre, categoría, mensaje y ubicación. Descripción, productos, dirección, cobertura y horarios se despliegan a petición. La zona sigue la ubicación hasta que se elige una cobertura diferente.
+2. Contacto y fotos. Los datos privados se separan de los públicos opcionales. Se pueden añadir imágenes, WhatsApp autorizado, teléfono y sitio web.
+3. Revisa y envía. La ficha comparte el componente público. Sin descripción adicional se guarda el mensaje como detalle por compatibilidad y se muestra una sola vez.
+
+La edición administrativa conserva las ocho secciones. Espacios y secciones quedan en administración. Para nuevas solicitudes se conservan los valores iniciales de inicio y búsqueda. Los borradores con selecciones anteriores válidas mantienen su configuración.
+
+Verificación local con compilación, 50 controles del modelo, 14 de servicio y solicitudes aisladas en Chromium y WebKit en seis anchos de 320 a 768 px. Flujo de recepción, revisión, aprobación, edición y lectura con almacenamiento de prueba. Sin escrituras en producción. Para actualizar desde 1798328107733 comparar únicamente src/local-editor.jsx, src/local-card.jsx, src/local-ad.css y tests/tests.json. Conservar la versión anterior para reversión de código sin restaurar tablas.
 
 ## Causas y puntos modificados por install.mjs
 
@@ -45,7 +55,7 @@ Pruebas aisladas de la nueva combinación de logo, foto, días con horas replica
 
 ## Formulario y galerías 1798324630824
 
-La solicitud pública avanza en cinco pasos. Borradores agrupa guardar, recuperar y eliminar en el dispositivo. La ayuda se abre con el signo de interrogación de cada campo. La administración conserva su edición completa.
+En esa versión, la solicitud pública avanzaba en cinco pasos. Borradores agrupa guardar, recuperar y eliminar en el dispositivo. La ayuda se abre con el signo de interrogación de cada campo. La administración conserva su edición completa.
 
 WhatsApp es optativo. Se muestra el número normalizado antes de autorizar. Al cambiar de número se vuelve a pedir autorización. Modificar únicamente espacios o separadores conserva la decisión. Se admiten números móviles chilenos con 9, 09, 569, +56 9 o 0056 9 y formatos internacionales con +. No se confirma la titularidad ni la existencia de una cuenta mediante el formato.
 

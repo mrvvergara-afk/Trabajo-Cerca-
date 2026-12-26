@@ -118,3 +118,22 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
 .tcxModal .tcxTimeNote{display:block;color:#844600;margin:4px 0}
 .tcxModal .tcxCopyHours{background:#f0f8e9;font-size:14px;line-height:1.35}
 .tcxModal .tcxRow:has(input[type=time]){margin:6px 0}
+
+.tcxModal form.tcxSimple,.tcxModal .tcxSimple fieldset{gap:9px}
+.tcxModal .tcxSimple fieldset{padding:0;border:0}
+.tcxSimple .tcxExtra{border:1px solid #d9e4dc;border-radius:10px}
+.tcxExtra summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;font-size:14px;font-weight:600}
+.tcxExtra summary::-webkit-details-marker{display:none}
+.tcxExtra summary::after{content:'+';font-size:18px;color:#176440}
+.tcxExtra[open] summary::after{content:'−'}
+.tcxExtra[open]>div{display:grid;gap:10px;padding:0 12px 12px}
+.tcxSimple .tcxCaption{gap:2px}
+.tcxSimple .tcxField{gap:2px}
+.tcxModal .tcxSimple textarea{min-height:60px;resize:vertical}
+.tcxSimple .tcxLocation{display:grid;gap:8px}
+.tcxSimple .tcxLocation .tcxCaption{align-items:start}
+.tcxSimple .tcxLocation .tcxCaption select{grid-column:1/-1}
+.tcxSimple .tcxZone{color:#236041}
+.tcxSimple .tcxDraft{padding:6px 10px}
+.tcxSimple .tcxNav{padding:5px 0}
+@media(min-width:380px){.tcxLocation:has(>div:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))}}

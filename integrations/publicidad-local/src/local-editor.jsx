@@ -102,7 +102,7 @@ function Help({name,label}){
 function Caption({name,children}){
  return <div className="tcxCaption"><b>{children}</b><Help name={name} label={children}/></div>;
 }
-const stages=['Negocio','Ubicación y horario','Contactos','Fotos y difusión','Vista previa'];
+const stages=['Tu negocio','Contacto y fotos','Revisa y envía'];
 function Hours({value,change}){
   const week=value.week?.length?value.week:blank();
   function validDay(ranges){
@@ -184,6 +184,12 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
   const admin=!!(lead||campaign);
   const update=patch=>{confirm(false);error('');set(old=>({...old,...patch}))};
   const [step,move]=useState(0),form=useRef(null);
+  const submissionData=admin?d:{...d,detail:d.detail?.trim()||d.headline};
+  function locationChange(commune,locality){
+    const target=locality||commune;
+    const auto=!admin&&!d.customCoverage;
+    update({commune,locality,...(auto?{communes:target?[target]:[]}:{} )});
+  }
   const number=phone(d.whatsapp,true),hasNumber=!!d.whatsapp?.trim();
   const waError=!hasNumber?'':!number?'En Chile escribe 9 y ocho cifras. Para otro país, usa + y su código.':!d.authorized?'Marca la autorización para mostrar este WhatsApp o borra el número.':'';
   useLayoutEffect(()=>{
@@ -196,15 +202,13 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
   function problem(name,msg){
     error(msg);
     const target=form.current?.querySelector('[name="'+name+'"]');
-    if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'center'})}
+    if(target){const group=target.closest("details");if(group)group.open=true;target.focus({preventScroll:true});target.scrollIntoView({block:'center'})}
   }
   function advance(){
     if(step===0){
-      for(const [key,label] of Object.entries({businessName:'nombre comercial',category:'rubro',headline:'mensaje principal',detail:'descripción ampliada'})){
+      for(const [key,label] of Object.entries({businessName:'nombre comercial',category:'rubro',headline:'mensaje principal'})){
         if(!d[key]?.trim())return problem(key,'Completa el campo de '+label+'.');
       }
-    }
-    if(step===1){
       if(!d.commune)return problem('commune','Selecciona la comuna del negocio.');
       if(!d.communes.length)return problem('communes','Elige al menos una zona para mostrar el anuncio.');
       try{schedule(d.hours)}catch(e){
@@ -213,17 +217,14 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
         return problem((inputs.find(i=>!i.value)||inputs[0])?.name||'hours',e.message);
       }
     }
-    if(step===2){
+    if(step===1){
       if(!d.manager?.trim())return problem('manager','Indica el nombre del responsable.');
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email?.trim()||''))return problem('email','Revisa el correo de gestión.');
       if(!phone(d.contact))return problem('contact','Revisa el teléfono privado de gestión.');
       if(waError)return problem(number?'authorized':'whatsapp',waError);
       if(d.tel?.trim()&&!phone(d.tel))return problem('tel','Revisa el teléfono para llamadas o déjalo vacío.');
       if(d.site?.trim()&&!web(d.site))return problem('site','Usa un enlace https:// distinto de WhatsApp.');
-    }
-    if(step===3){
-      if(!d.placements.length||!d.pages.length)return problem(!d.placements.length?'placements':'pages','Selecciona al menos un espacio y una sección.');
-      try{clean(d,places,parents);privateData(d)}catch(e){error(e.message);return}
+      try{clean(submissionData,places,parents);privateData(d)}catch(e){error(e.message);return}
     }
     go(step+1);
   }
@@ -242,7 +243,7 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
         const add=e.target.checked;
         const toggle=(list,item)=>add?[...new Set([...list,item])]:list.filter(z=>z!==item);
         const next=toggle(d[key],v);
-        if(key==='communes')update({communes:v==='Todas'&&add?['Todas']:next.filter(x=>x!=='Todas')});
+        if(key==='communes')update({customCoverage:true,communes:v==='Todas'&&add?['Todas']:next.filter(x=>x!=='Todas')});
         else if(v==='form'||v==='forms')update({pages:toggle(d.pages,'forms'),placements:toggle(d.placements,'form')});
         else update({[key]:next});
       }}/>{captions[v]||v}</label>)}</div>;
@@ -253,7 +254,13 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       if(action==='restore'){
         const stored=localStorage.getItem(draftKey);
         if(!stored)throw Error();
-        set(JSON.parse(stored));confirm(false);go(0);
+        const restored=JSON.parse(stored);
+        const target=restored.locality||restored.commune;
+        const different=restored.communes?.length!==1||restored.communes[0]!==target;
+        const slotsOK=restored.placements?.length&&restored.pages?.length;
+        set({...restored,customCoverage:restored.customCoverage??different,
+          ...(!slotsOK?{pages:['home'],placements:['search']}:{})});
+        confirm(false);go(0);
       }
       if(action==='clear')localStorage.removeItem(draftKey);
       error(action==='restore'?'Borrador recuperado.':action==='clear'?'Borrador eliminado.':'Borrador guardado en este dispositivo.');
@@ -265,7 +272,7 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       if(action!=='correct'&&d.legacyHours)throw Error('Transcribe el horario anterior o selecciona otra modalidad antes de guardar.');
       if(action==='correct'&&!reason.trim())throw Error('Indica qué información debe corregirse.');
       const pack=m=>m?.path?{path:m.path,...frame(m)}:m;
-      const submission=action==='correct'?{}:{...clean(d,places,parents),...(!campaign?privateData(d):{}),
+      const submission=action==='correct'?{}:{...clean(submissionData,places,parents),...(!campaign?privateData(d):{}),
         photos:d.photos.map(pack),logo:pack(d.logo)};
       if(action!=='correct'){
         for(const m of [...d.photos,d.logo].filter(Boolean)){
@@ -294,52 +301,63 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       onSaved(d);
     }catch(ex){error(ex.message||'No se pudo confirmar. Conservamos el formulario.')}finally{working(false)}
   }
-  const block=(title,content)=><fieldset hidden={!admin&&[0,0,1,1,2,3,3,4][Number(title[0])-1]!==step} disabled={busy}>
-      <legend>{admin?title:title.slice(3)}</legend>{content}</fieldset>;
+  const optional=(label,content)=>admin?content:<details className="tcxExtra">
+    <summary>{label}</summary><div>{content}</div></details>;
+  const block=(title,content)=>{
+    const id=Number(title[0]);
+    if(!admin&&[0,0,0,0,1,1,-1,2][id-1]!==step)return null;
+    return <fieldset key={id} disabled={busy}>{admin&&<legend>{title}</legend>}{content}</fieldset>;
+  };
   return <Modal title={admin?'Revisión publicitaria':'Publicita con nosotros'} close={()=>{if(!busy)onClose()}}>
-    <form noValidate ref={form} className="tcxFields" onSubmit={e=>e.preventDefault()}>
+    <form noValidate ref={form} className={admin?"tcxFields":"tcxFields tcxSimple"} onSubmit={e=>e.preventDefault()}>
       {lead&&<details><summary>Solicitud original y datos privados</summary>
         <Original lead={lead}/>
       </details>}
       {!admin&&<>
-        <div className="tcxProgress"><div className="tcxStep" tabIndex={-1} aria-live="polite">Paso {step+1} de 5 · {stages[step]}</div>
-        <progress max="5" value={step+1} aria-label="Avance de la solicitud"/></div>
+        <div className="tcxProgress"><div className="tcxStep" tabIndex={-1} aria-live="polite">Paso {step+1} de 3 · {stages[step]}</div>
+        <progress max="3" value={step+1} aria-label="Avance de la solicitud"/></div>
         <details className="tcxDraft"><summary>Borradores</summary><small>El borrador incluye datos privados y fotos. Guárdalo solo en un dispositivo propio.</small>
         <div className="tcxRow"><button disabled={busy} type="button" onClick={()=>draft('restore')}>Recuperar borrador</button>
         <button type="button" disabled={busy} onClick={()=>draft('clear')}>Eliminar borrador local</button></div>
         <button type="button" disabled={busy} onClick={()=>draft('save')}>Guardar borrador local</button></details>
         <input hidden aria-hidden="true" autoComplete="off" tabIndex={-1} value={d.website||''} onChange={e=>update({website:e.target.value})}/></>}
       {block('1. Datos del negocio',<>{field('businessName','Nombre comercial',120)}{field('category','Rubro o categoría',80)}</>)}
-      {block('2. Mensaje y descripción',<>{field('headline','Mensaje principal para la tarjeta',120,'area')}
-        {field('detail','Descripción ampliada para Ver detalle',300,'area')}{field('products','Productos o servicios destacados · opcional',450,'area')}</>)}
+      {block('2. Mensaje y descripción',<>{field('headline','Mensaje del anuncio',120,'area')}
+        {optional('Descripción y productos',<>{field('detail','Descripción ampliada',300,'area')}{field('products','Productos o servicios',450,'area')}</>)}</>)}
       {block('3. Ubicación y segmentación',<>
-        <div className="tcxCaption"><label>Comuna del negocio<select name="commune" value={d.commune} onChange={e=>update({commune:e.target.value,locality:''})}>
+        <div className="tcxLocation"><div className="tcxCaption"><label>Comuna<select name="commune" value={d.commune} onChange={e=>locationChange(e.target.value,'')}>
           <option value="">Selecciona comuna</option>{base.map(x=><option key={x}>{x}</option>)}</select></label><Help name="commune" label="Comuna del negocio"/></div>
-        <div className="tcxCaption"><label>Localidad<select name="locality" value={d.locality} onChange={e=>update({locality:e.target.value})}>
-          <option value="">Sin especificar</option>{places.filter(x=>parents[x]===d.commune).map(x=><option key={x}>{x}</option>)}</select></label><Help name="locality" label="Localidad"/></div>
+        {(admin||places.some(x=>parents[x]===d.commune))&&<div className="tcxCaption"><label>Localidad<select name="locality" value={d.locality} onChange={e=>locationChange(d.commune,e.target.value)}>
+          <option value="">Sin especificar</option>{places.filter(x=>parents[x]===d.commune).map(x=><option key={x}>{x}</option>)}</select></label><Help name="locality" label="Localidad"/></div>}</div>
+        {optional('Dirección y cobertura',<>
         {field('sector','Otro sector · opcional',90)}{field('address','Dirección comercial · opcional',160)}
         <Caption name="communes">Dónde mostrar el anuncio</Caption><small>Esta selección es independiente de la dirección del negocio.</small>
         {options('communes',[...places,'Todas'])}
+        {!admin&&d.customCoverage&&<button type="button" onClick={()=>update({customCoverage:false,communes:d.commune?[d.locality||d.commune]:[]})}>Usar la zona del negocio</button>}
+        </>)}
+        {!admin&&d.commune&&<small className="tcxZone">Se mostrará en {d.communes.map(v=>captions[v]||v).join(', ')||'una zona por elegir'}</small>}
       </>)}
-      {block('4. Días y horarios',<>{d.legacyHours&&<small>Horario anterior para transcribir: {d.legacyHours}</small>}<Hours value={d.hours} change={hours=>update({hours,legacyHours:''})}/></>)}
+      {block('4. Días y horarios',optional(d.hours.mode==='none'?'Agregar horario':'Editar horario',<>{d.legacyHours&&<small>Horario anterior para transcribir: {d.legacyHours}</small>}<Hours value={d.hours} change={hours=>update({hours,legacyHours:''})}/></>))}
       {block('5. Contactos',<>
-        {!campaign&&<><b>Privados · solo para gestionar la solicitud</b>{field('manager','Nombre del responsable',90)}
+        {!campaign&&<><b>Datos privados de contacto</b>{field('manager','Nombre del responsable',90)}
           {field('email','Correo de gestión',160,'email')}{field('contact','Teléfono de gestión',30,'tel')}</>}
-        <b>Públicos · opcionales</b>{field('whatsapp','WhatsApp comercial · opcional',28,'tel')}
+        <b>Contacto público opcional</b>
+        {field('whatsapp','WhatsApp comercial',28,'tel')}
         {hasNumber&&<div className="tcxWa">{number&&<><small>WhatsApp que se mostrará</small><strong>+{number}</strong>
         <label className="tcxCheck"><input type="checkbox" name="authorized" checked={!!d.authorized} onChange={e=>update({authorized:e.target.checked})}/>Autorizo publicar este WhatsApp</label></>}
         {waError&&<small aria-live="polite">{waError}</small>}
         <button type="button" onClick={()=>update({whatsapp:'',authorized:false})}>Continuar sin WhatsApp</button></div>}
-        {field('tel','Teléfono comercial',28,'tel')}{field('site','Sitio o enlace HTTPS',500,'url')}
+        {optional('Teléfono público y sitio web',<>{field('tel','Teléfono comercial',28,'tel')}{field('site','Sitio o enlace HTTPS',500,'url')}</>)}
       </>)}
-      {block('6. Fotografías y logotipo',<Media {...{d,update,working,error}}/>)}
+      {block('6. Fotografías y logotipo',optional('Fotos y logotipo'+(d.photos.length||d.logo?' ('+(d.photos.length+Number(!!d.logo))+')':''),<Media {...{d,update,working,error}}/>))}
       {block('7. Configuración de campaña',<><Caption name="placements">Espacios</Caption>{options('placements',slots)}<Caption name="pages">Secciones</Caption>{options('pages',pages)}
         {admin&&<><label>Prioridad (0–100)<input type="number" min="0" max="100" value={d.priority} onChange={e=>update({priority:+e.target.value})}/></label>
           <label>Formato<select value={d.format} onChange={e=>update({format:e.target.value})}><option value="compact">Compacto</option><option value="featured">Destacado</option></select></label></>}
         {campaign&&<p>{campaign.status} · {campaign.startAt} – {campaign.endAt}</p>}</>)}
       {block('8. Vista previa y aprobación',<>
         <Caption name="preview">Revisa tu anuncio</Caption>
-        {(admin||step===4)&&<LocalCard data={d}/>}
+        <LocalCard data={submissionData}/>
+        {!admin&&<small>Zona del anuncio · {d.communes.map(v=>captions[v]||v).join(', ')}</small>}
         {!admin&&<><label className="tcxCheck"><input type="checkbox" checked={!!d.consent} onChange={e=>update({consent:e.target.checked})}/>Acepto el aviso de privacidad y el contacto para gestionar la solicitud.</label>
           <label className="tcxCheck"><input type="checkbox" checked={!!d.advertisingConsent} onChange={e=>update({advertisingConsent:e.target.checked})}/>Represento al negocio y autorizo su publicidad sin cobros.</label>
           </>}
@@ -354,7 +372,7 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
       </>)}
       {!admin&&<div className="tcxNav">
         {step>0&&<button disabled={busy} type="button" onClick={()=>go(step-1)}>Atrás</button>}
-        {step<4&&<button className="tcxSubmit" disabled={busy} type="button" onClick={advance}>{step===3?'Ver vista previa':'Siguiente'}</button>}
+        {step<2&&<button className="tcxSubmit" disabled={busy} type="button" onClick={advance}>{step===1?'Revisar anuncio':'Siguiente'}</button>}
       </div>}
       <div role="alert">{busy?'Procesando…':message}</div>
     </form>

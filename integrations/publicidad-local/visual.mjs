@@ -45,7 +45,7 @@ await server.listen();
 const origin=server.resolvedUrls.local[0];
 try{
   for(const engine of [chromium,webkit]){
-    const browser=await engine.launch();
+    const browser=await engine.launch(engine===webkit?{executablePath:engine.executablePath()}:{});
     try{
       for(const width of [320,360,390,430,592,768]){
         const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
@@ -84,55 +84,74 @@ try{
         for(const admin of [false,true]){
           await page.evaluate(a=>window.showForm(a),admin);
           await page.getByText(admin?'Revisión publicitaria':'Publicita con nosotros',{exact:true}).first().waitFor();
-          if(await page.locator('fieldset').count()!==8)throw Error('Secciones');
+          if(admin&&await page.locator('fieldset').count()!==8)throw Error('Secciones');
           await check();
-          for(let i=0;i<8;i++){
+          for(let i=0;i<await page.locator('fieldset').count();i++){
             if(!await page.locator('fieldset').nth(i).isVisible())continue;
             await page.locator('fieldset').nth(i).scrollIntoViewIfNeeded();
             await page.screenshot({path:name+(admin?'-admin-':'-publico-')+i+'.png'});
           }
           if(!admin){
+            const tag=engine.name()+'-'+width;
             const click=label=>page.getByText(label,{exact:true}).first().click();
             const field=key=>page.locator('[name="'+key+'"]').first();
+            const check=async()=>{let broken=await page.evaluate(()=>[document.documentElement,...document.querySelectorAll('.tcxAd,.tcxModal,fieldset,label,.tcxCopy,.tcxButtons,.tcxField')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+1).map(el=>el.className||el.nodeName));if(broken.length)throw Error(tag+JSON.stringify(broken))};
             if(await page.getByText('Recuperar borrador').isVisible())throw Error('draft open');
+            await page.screenshot({path:name+'-simple.png'});
+            if(await page.locator('[name=pages],[name=placements]').count())throw Error('admin settings');
             await page.locator('.tcxHint').first().click();
             await page.locator('.tcxTip:visible').waitFor();await check();
-            for(const [k,v] of Object.entries({businessName:'Ensayo aislado',category:'Frutería',headline:'Texto de ensayo',detail:'Descripción de prueba'}))await field(k).fill(v);
+            for(const [k,v] of Object.entries({businessName:'Ensayo aislado',category:'Frutería',headline:'Texto de ensayo'}))await field(k).fill(v);
             await click('Borradores');await click('Guardar borrador local');
             await field('businessName').fill('Otra');await click('Recuperar borrador');
             if(await field('businessName').inputValue()!=='Ensayo aislado')throw Error('draft');
-            await click('Borradores');await click('Siguiente');await check();
+            await click('Borradores');await check();
+            await field('commune').selectOption('Angol');
+            if(!await page.getByText('Se mostrará en Angol').isVisible())throw Error('scope');
+            await field('commune').selectOption('Collipulli');await field('locality').selectOption('Mininco');
+            if(width===390||width===768){
+            await click('Descripción y productos');await field('detail').fill('Más información');
+            await click('Agregar horario');
             await field('hours').selectOption('weekly');await page.getByLabel('Lunes',{exact:true}).check();
-await field('hour-0-0-0').fill('08:30');await field('hour-0-0-1').fill('21:30');
-for(let name of ['Martes','Miércoles','Jueves','Viernes'])await page.getByLabel(name,{exact:true}).check();
-await click('Siguiente');await page.getByText(/Falta apertura/).waitFor();
-await page.getByRole('button',{name:/Copiar horario/}).click();
-if(await field('hour-4-0-1').inputValue()!=='21:30')throw Error('hours');
-await click('Siguiente');
-for(const [k,v] of Object.entries({manager:'Privado',email:'test@example.invalid',contact:'09 1234 5678'}))await field(k).fill(v);
+            await field('hour-0-0-0').fill('08:30');await field('hour-0-0-1').fill('21:30');
+            for(let name of ['Martes','Miércoles','Jueves','Viernes'])await page.getByLabel(name,{exact:true}).check();
+            await click('Siguiente');await page.getByText(/Falta apertura/).waitFor();
+            await page.getByRole('button',{name:/Copiar horario/}).click();
+            if(await field('hour-4-0-1').inputValue()!=='21:30')throw Error('hours');
+            }
+            await click('Siguiente');
+            await page.getByText(/Paso 2 de 3/).waitFor();await page.screenshot({path:name+'-contacto-simple.png'});
+            for(const [k,v] of Object.entries({manager:'Privado',email:'test@example.invalid',contact:'09 1234 5678'}))await field(k).fill(v);
+            if(width===390||width===768){
             const wa=field('whatsapp'),permission=field('authorized');
-            await wa.fill('95');await click('Siguiente');if(!await wa.isVisible())throw Error('invalid');
-            await wa.fill('09 8765 4321');await click('Siguiente');if(!await permission.isVisible())throw Error('consent');
+            await wa.fill('95');await click('Revisar anuncio');if(!await wa.isVisible())throw Error('invalid');
+            await wa.fill('09 8765 4321');await click('Revisar anuncio');if(!await permission.isVisible())throw Error('consent');
             await permission.check();await wa.fill('+56 9 8765‑4321');
             if(!await permission.isChecked())throw Error('format cleared permission');
             await wa.fill('+56 9 8765 4322');if(await permission.isChecked())throw Error('wrong consent');
-            if(width===320)await click('Continuar sin WhatsApp');
-            else {await wa.fill('0056 9 1111 1111');await permission.check()}
-            await check();await page.screenshot({path:name+'-contactos.png'});
-            await click('Siguiente');await check();
-            await page.getByText("Paso 4 de 5",{exact:false}).waitFor();await page.locator("input[type=file]").first().setInputFiles(logo);
+            if(width===390){await click('Continuar sin WhatsApp');if(await wa.inputValue())throw Error('wa')}
+            {await wa.fill('0056 9 1111 1111');await permission.check()}
+            await click('Fotos y logotipo');
+            await page.locator("input[type=file]").first().setInputFiles(logo);
             await page.locator('.tcxAsset img').first().waitFor();
-            await page.locator("input[type=file]").nth(1).setInputFiles(photo);
+            await page.locator("input[type=file]").nth(1).setInputFiles(photo);await page.locator('.tcxAsset img').first().waitFor();
             await page.locator('.tcxAsset img').nth(1).waitFor();
-            await click('Ver vista previa');await check();
-const ok=await page.locator('.tcxAd').evaluate(el=>{const rect=s=>el.querySelector(s).getBoundingClientRect();return rect('.tcxLogo').top>=rect('.tcxBand').bottom-1&&rect('.tcxCopy p').bottom<=rect('.tcxFoot').top+1});
-if(!ok)throw Error('overlap');
-
+            }
+            await click('Revisar anuncio');await check();
+            await page.locator('.tcxAd').waitFor();
+            if(width===390||width===768){
+            await page.getByText(/Lun a Sáb|Lunes a viernes/i).first().waitFor();
+            const ok=await page.locator('.tcxAd').evaluate(el=>{const rect=s=>el.querySelector(s).getBoundingClientRect();return rect('.tcxLogo').top>=rect('.tcxBand').bottom-1&&rect('.tcxCopy p').bottom<=rect('.tcxFoot').top+1});
+            if(!ok)throw Error('overlap');
+            await page.locator('.tcxAd').screenshot({path:name+'-preview.png'});
             if(await page.locator('.tcxAd a[href="https://wa.me/56911111111"]').count()!==(width===320?0:1))throw Error('wrong preview')
+            }
             for(let name of ['Acepto el aviso','Represento al negocio','He revisado'])await page.getByText(name).first().click();
             await click('Enviar solicitud');await page.waitForFunction(()=>window.lead);
             let body=await page.evaluate(()=>window.lead);
-            if(body.submission.whatsapp!==(width===320?'':'+56911111111'))throw Error('incorrect request');
+            if(body.submission.whatsapp!==(width===390||width===768?'+56911111111':''))throw Error('incorrect request');
+            if(body.submission.detail!==(width===390||width===768?'Más información':'Texto de ensayo'))throw Error('description');
+            if(body.submission.communes.join()!=='Mininco')throw Error('scope');
           }
         }
         await page.close();

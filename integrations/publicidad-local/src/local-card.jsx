@@ -86,7 +86,7 @@ export function LocalCard({ad,data,onAction,children}){
     {open&&<Modal title="Publicidad local" close={()=>set(false)}>
       <div className="tcxDetail">{logo}<small>{d.category}</small><h2>{d.businessName}</h2>
         {photos.length>0&&<Gallery large items={photos} alt={d.businessName}/>}
-        <strong>{d.headline}</strong><p>{d.detail}</p>
+        <strong>{d.headline}</strong>{d.detail&&d.detail!==d.headline&&<p>{d.detail}</p>}
         {d.products&&<p><b>Productos y servicios</b><br/>{d.products}</p>}{info}
         <div className="tcxButtons">{contact}{tel&&<a href={'tel:+'+tel} onClick={onAction}>Llamar +{tel}</a>}
           {site&&<a href={site} target="_blank" rel="noopener noreferrer" onClick={onAction}>Sitio comercial</a>}</div>{children}

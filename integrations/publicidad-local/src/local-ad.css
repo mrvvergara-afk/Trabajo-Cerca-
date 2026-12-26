@@ -80,3 +80,8 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
   .tcxFoot .tcxButtons :is(a,button){font-size:12px;padding:5px}
   .tcxBody .tcxGallery .tcxDots button{width:20px}
 }
+
+.tcxBrand{flex:0 0 49%;position:relative;min-height:145px}
+.tcxBrand .tcxLogo{position:absolute;inset:0;width:100%;height:100%;background:#fff}
+
+.tcxModal .tcxFields input[hidden]{display:none}

@@ -14,7 +14,7 @@ const media=[photo,logo].map(p=>{
   return 'data:image/'+ext+';base64,'+readFileSync(p).toString('base64');
 });
 mkdirSync(out);
-const server=await createServer({root:resolve(root),configFile:false,server:{host:'127.0.0.1',port:0,hmr:false},plugins:[{
+const server=await createServer({root:resolve(root),configFile:false,resolve:{alias:{'@appdeploy/client':'virtual:visual-api'}},server:{host:'127.0.0.1',port:0,hmr:false},plugins:[{
   name:'local-test',
   configureServer(server){
     server.middlewares.use('/local-test.html',(_req,res)=>{
@@ -22,8 +22,8 @@ const server=await createServer({root:resolve(root),configFile:false,server:{hos
       res.end('<style>body{margin:0}</style><meta name="viewport" content="width=device-width,initial-scale=1"><div id="app"></div><script type="module" src="/local-test.js"></script>');
     });
   },
-  resolveId(id){if(id==='/local-test.js')return id},
-  load(id){if(id==='/local-test.js')return `
+  resolveId(id){if(id==='virtual:visual-api')return id;if(id==='/local-test.js')return id},
+  load(id){if(id==='virtual:visual-api')return 'export const api={}';if(id==='/local-test.js')return `
     import React from 'react';
     import {createRoot} from 'react-dom/client';
     import {LocalCard} from '/src/local-card.jsx';
@@ -57,7 +57,8 @@ try{
           if(problems.length)throw Error(name+' desborde '+problems);
         };
         await page.goto(origin+'local-test.html');
-        await page.waitForFunction(()=>document.querySelectorAll('.tcxAd img').length===3&&[...document.querySelectorAll('.tcxAd img')].every(i=>i.naturalWidth>0));
+        await page.waitForFunction(()=>document.querySelectorAll('.tcxAd img').length===3&&[...document.querySelectorAll('.tcxAd img')].every(i=>i.complete&&i.naturalWidth>0));
+        await page.evaluate(()=>Promise.all([...document.images].map(img=>img.decode())));
         await check();
         const card=page.locator('.tcxAd').first();
         await card.getByText('Lun a Sáb',{exact:true}).waitFor();

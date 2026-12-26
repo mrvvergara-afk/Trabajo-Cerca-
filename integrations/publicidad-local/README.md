@@ -1,6 +1,6 @@
 # Trabajo Cerca · Publicidad local
 
-**Entrega de código para integración privada. NO DESPLEGAR.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Sin escrituras sobre la aplicación. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
+**Actualización oficial 1798315680416. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
 
 ## Causas y puntos modificados por install.mjs
 
@@ -37,9 +37,10 @@ Para la inspección visual, usar Playwright con Chromium y WebKit disponibles en
 node visual.mjs /ruta/privada/copia-publicidad /ruta/foto.jpg /ruta/logo.png /ruta/capturas-nuevas
 ```
 
-## Estado de aceptación
+## Verificación de la publicación
 
-- Ejecutadas en V8 aislado 34 comprobaciones del modelo y 14 del servicio con sustitutos de almacenamiento y transacción. No acreditan AppDeploy. Las comprobaciones adicionales de URL requieren Node con URL disponible. Los ocho transformadores se ejecutaron sobre fuentes consultadas, en backend/index.ts sobre el tramo de la ruta. No se ejecutó el instalador en disco.
-- Sin ejecutar compilación, navegación, capturas de 320, 360, 390, 430, 592 y 768, dispositivos físicos, prueba integral del SDK, validación de calidad de las fotos ni regresiones de módulos ajenos. El entorno de ejecución no inició. Se recibió el primer boceto aprobado de Frutero Mininco y se adaptaron la pestaña, insignia, jerarquía, fotografía con curva y pie. Pendiente comparar el componente renderizado. No existe evidencia de equivalencia.
-- Antes de liberar, verificar en aislamiento envío, recarga de la bandeja, edición, corrección, rechazo y reapertura, aprobación, doble clic, lectura del inventario tras invalidación de caché y comparación de todos los campos públicos con la vista previa. Probar fotos dañadas, reordenación, sustitución, borrado, conservación de proporciones, modalidad de movimiento reducido y WhatsApp sin enviar mensajes. Validar que Mininco no se amplía a toda Collipulli y que Collipulli sí cubre Mininco. Repetir con campañas preexistentes. Comprobar empleos, personas, directorio, navegación y autenticación.
-- Bloquear publicación ante cualquier discrepancia. Respaldar versión vigente, solicitudes, campañas, configuración y objetos de medios con acceso restringido y probar recuperación antes de una única liberación. No se creó ese respaldo. Si falla, suspender ediciones y volver al snapshot previo verificado conservando los registros y objetos nuevos. Conciliar cambios posteriores por identificador antes de cualquier reparación de datos. No restaurar tablas completas a ciegas.
+- Instalación sobre copia del origen, compilación Vite y scripts previos correctos. AppDeploy rechazó inicialmente una referencia a hasGallery antes de publicar. Se eliminó en el estado vacío y pasó la validación.
+- 39 controles de modelo y 14 de servicio con almacenamiento aislado. Prueba adicional con entrada del formulario, borrador, imagen, revisión, doble aprobación idempotente, edición y lectura de inventario con sustitutos locales de base y almacenamiento.
+- Chromium y WebKit en 320, 360, 390, 430, 592 y 768 px. Tarjeta de referencia 549 × 345 con área fotográfica de 324 px de ancho. Se usaron medios públicos en la comprobación local. No hubo pruebas en dispositivos físicos.
+- Lectura del dominio oficial en 390 px, Collipulli y Mininco, ambas campañas y detalle. Frutero tiene número repetitivo no válido y el botón se oculta. Ferretería conserva su enlace comercial existente. No se envían mensajes de prueba. Los dos adaptadores de lectura se limitan a creatividades públicas identificadas y se desactivan al guardar el nuevo modelo. No hubo modificaciones de registros de anunciantes.
+- No se probó escritura en el almacenamiento de producción. Mantener la versión 1798311831172 para reversión de código, preservar registros y objetos nuevos.

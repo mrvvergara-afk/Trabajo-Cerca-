@@ -2,6 +2,7 @@ import React,{useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {MapPin,Clock3,Megaphone,Store,Phone} from 'lucide-react';
 import {lines,phone,web,presented,frame} from '../shared/local-ad.js';
+import {safeAdImage} from '../shared/ad-images';
 import './local-ad.css';
 
 export function Modal({title,close,children}){
@@ -22,7 +23,7 @@ function Gallery({items,alt,logo=false,large=false}){
   const [failed,fail]=useState([]);
   const [current,select]=useState('');
   const [pause,stop]=useState(false);
-  const valid=items.map(m=>({...m,url:[m.src,m.fallback].find(url=>url&&!failed.includes(url))})).filter(m=>m.url);
+  const valid=items.map(m=>({...m,url:[m.src,m.fallback].find(url=>url&&!failed.includes(url)&&(/^(data:image\/(jpeg|webp|png);base64,|blob:)/.test(url)||safeAdImage(url)))})).filter(m=>m.url);
   const index=Math.max(0,valid.findIndex(m=>m.url===current));
   const item=valid[index],next=valid[(index+1)%valid.length]?.url;
   useEffect(()=>{
@@ -61,14 +62,14 @@ export function LocalCard({ad,data,onAction,children}){
     {location&&<div><MapPin/>{location}</div>}
     {hours.map(h=><div key={h}><Clock3/>{h}</div>)}
   </div>;
-  const compactHours=d.hours?.mode==='days'?lines(d.hours,true):hours;
+  const compactHours=d.hours?.mode==='days'?lines(d.hours,true):hours.map(h=>h.replace(/lunes a sábado/i,'Lun a Sáb'));
   const place=d.locality||d.sector||d.commune;
   return <article className="tcxAd">
     <div className="tcxBand"><span><Megaphone aria-hidden="true"/>Publicidad Local</span>{place&&<b>{place}<MapPin aria-hidden="true"/></b>}</div>
-    <div className="tcxBody"><div className="tcxCopy">{logo}
+    <div className="tcxBody"><div className="tcxCopy">{photos.length>0&&logo}
       {d.category&&<small><Store aria-hidden="true"/>{d.category}</small>}
       <h3>{d.businessName}</h3><p>{d.headline}</p></div>
-      {photos.length?<Gallery items={photos} alt={d.businessName}/>:!logo?<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>:null}</div>
+      {photos.length?<Gallery items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand">{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
     <div className="tcxFoot">
       {(where||compactHours.length>0)&&<div className="tcxInfo">
         {where&&<div><MapPin aria-hidden="true"/>{where}</div>}

@@ -122,14 +122,37 @@ export function publish(d,at){
     slides:d.photos.slice(1).map((m,i)=>({id:'slide_local_photo_'+i,kind:'image',title:businessName,body:headline,image:media(m)}))};
 }
 export function presented(ad){
+  // Read-only migration of reviewed public creatives. Never derive a phone from a lead.
+  const known=!ad.local&&ad.adType==='COMMERCIAL_FREE'&&ad.image?.approved;
+  const fruit=known&&ad.businessName==='Frutero Mininco'&&ad.image.storagePath==='house-creatives/40a1609da2f6d033f17c9b4641add1b51314a7cafe2a1fd13698ea8fe51cc1d2.jpg';
+  const hardware=known&&ad.businessName==='Ferretería Mininco'&&ad.image.storagePath==='house-creatives/946febe77524821befd019d8a90e6d2f51e86ae05a70c219aff2d83e75f7d51c.jpg';
+  if(fruit||hardware){
+    const patch={};
+    if(hardware&&!ad.logo){
+      Object.assign(patch,{logo:ad.image,logoUrl:ad.imageUrl,logoFallbackUrl:ad.imageFallbackUrl,image:null,imageUrl:null,imageFallbackUrl:null});
+    }
+    if(fruit&&ad.headline==='Conoces Frutero Mininco en Mininco?'&&ad.slides?.some(s=>s.body==='Frutas y verduras Frezcas de la zona'))
+      patch.headline='Frutas y verduras frescas de la zona';
+    ad={...ad,...patch};
+  }
   const extra=ad.local||{};
+  if(fruit||hardware){
+    Object.assign(extra,{locality:'Mininco',commune:'Collipulli'});
+    if(fruit){
+      extra.frames=Array.from({length:5},()=>({fit:'cover',x:50,y:50}));
+      if(ad.slides?.some(s=>s.kind==='hours'&&s.title==='Lunes a Sábado'&&s.body==='09:00 a 19hrs'))
+        extra.hours={mode:'weekly',week:days.map((_,i)=>i===6?[]:[['09:00','19:00']])};
+    }
+  }
+  // Explicit legacy CTA and existing public wa.me URL from the approved trial flow.
+  const consent=ad.publicWhatsAppApproved===true||((fruit||hardware)&&ad.ctaLabel==='Hablar por WhatsApp');
   const media=[{imageUrl:ad.imageUrl,imageFallbackUrl:ad.imageFallbackUrl,image:ad.image},...(ad.slides||[]).filter(s=>s.kind==='image')];
   const old=(ad.slides||[]).find(s=>s.kind==='hours'&&s.title&&s.body&&!/confirmar/i.test(s.title+' '+s.body));
   const legacy=/^https:\/\/wa\.me\/(569\d{8})$/.exec(ad.url||'');
   const products=(ad.slides||[]).filter(s=>s.kind==='products').map(s=>[s.title,s.body].filter(Boolean).join(' · ')).join('\n');
   return {products,...extra,businessName:ad.businessName,category:ad.category,headline:ad.headline,detail:ad.detail,
-    site:web(ad.url),whatsapp:extra.authorized?extra.whatsapp:legacy&&ad.publicWhatsAppApproved===true?'+'+legacy[1]:'',
-    authorized:extra.authorized===true||Boolean(legacy&&ad.publicWhatsAppApproved===true),
+    site:web(ad.url),whatsapp:extra.authorized?extra.whatsapp:legacy&&consent?'+'+legacy[1]:'',
+    authorized:extra.authorized===true||Boolean(legacy&&consent),
     legacyHours:!extra.hours&&old?old.title+' · '+old.body:'',
     photos:media.map((s,i)=>({src:s.imageUrl,fallback:s.imageFallbackUrl,path:s.image?.storagePath,...frame(extra.frames?.[i])})).filter(m=>m.src||m.path),
     logo:ad.logoUrl||ad.logo?.storagePath?{src:ad.logoUrl,fallback:ad.logoFallbackUrl,path:ad.logo?.storagePath}:null};

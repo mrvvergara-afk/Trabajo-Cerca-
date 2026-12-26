@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-26T17:50:19.925057-03:00",
+  "last_run": "2026-12-26T20:46:08.521719-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15253,6 +15253,12 @@
       "url": "https://www.kitempleo.cl/empleo/121280417/encargado-de-administracion-y-operaciones-de-bases-angol",
       "source": "Kit Empleo · búsqueda Angol",
       "commune": null
+    },
+    "9f707b8f121d9867c836": {
+      "first_seen": "2026-12-26T20:46:08.521719-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "source": "Chiletrabajos · Angol",
+      "commune": "Collipulli"
     }
   }
 }

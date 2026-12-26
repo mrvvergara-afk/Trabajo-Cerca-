@@ -294,6 +294,12 @@
       "file": "20261224/motor-d-20261224-85cdc631d830dc7db5.json",
       "count": 2,
       "batch_type": "recovery"
+    },
+    {
+      "batch_id": "motor-d-20261226-c694767eefa1eae785",
+      "file": "20261226/motor-d-20261226-c694767eefa1eae785.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
@@ -304,6 +310,7 @@
     "d_074cdef4c2f1125ff8f0",
     "d_09fc627c3f134314a6b1",
     "d_173964b29fca14e45f5d",
+    "d_192d135a4ed956d8b665",
     "d_1a99f7fd5b8b9d116634",
     "d_24aa2b93041da064e5d2",
     "d_266d755ef6aa88feb9a3",
@@ -419,6 +426,7 @@
     "job:[\"experto a en prevencion de riesgos rubro celulosa collipulli\", \"grafton\", [\"collipulli\"]]",
     "job:[\"geomensor angol\", \"consultores 2000\", [\"angol\"]]",
     "job:[\"gestor de casos jornada completa cdc mca angol region de la araucania\", \"fundacion ciudad del nino\", [\"angol\"]]",
+    "job:[\"guardia de seguridad collipulli\", \"fray jorge spa\", [\"collipulli\"]]",
     "job:[\"ingeniero a procesos y excelencia pleno planta pacifico\", \"cmpc\", [\"collipulli\"]]",
     "job:[\"ingeniero a procesos y excelencia sr\", \"cmpc\", [\"collipulli\"]]",
     "job:[\"inspector a ambiental\", \"cmpc\", [\"nacimiento\"]]",
@@ -539,6 +547,7 @@
     "source:chiletrabajos:3944317",
     "source:chiletrabajos:3950765",
     "source:chiletrabajos:3951036",
+    "source:chiletrabajos:3955119",
     "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
     "url:https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
@@ -564,6 +573,7 @@
     "url:https://chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-rubro-celulosa-collipulli-3933145",
     "url:https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
     "url:https://chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
+    "url:https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
     "url:https://chiletrabajos.cl/trabajo/inspector-comercial-victoria-ercilla-3934905",
     "url:https://chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
     "url:https://chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",

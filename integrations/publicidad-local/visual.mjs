@@ -102,8 +102,14 @@ try{
             await field('businessName').fill('Otra');await click('Recuperar borrador');
             if(await field('businessName').inputValue()!=='Ensayo aislado')throw Error('draft');
             await click('Borradores');await click('Siguiente');await check();
-            await field('hours').selectOption('days');await page.getByLabel('Lunes',{exact:true}).check();await click('Siguiente');
-            for(const [k,v] of Object.entries({manager:'Privado',email:'test@example.invalid',contact:'09 1234 5678'}))await field(k).fill(v);
+            await field('hours').selectOption('weekly');await page.getByLabel('Lunes',{exact:true}).check();
+await field('hour-0-0-0').fill('08:30');await field('hour-0-0-1').fill('21:30');
+for(let name of ['Martes','Miércoles','Jueves','Viernes'])await page.getByLabel(name,{exact:true}).check();
+await click('Siguiente');await page.getByText(/Falta apertura/).waitFor();
+await page.getByRole('button',{name:/Copiar horario/}).click();
+if(await field('hour-4-0-1').inputValue()!=='21:30')throw Error('hours');
+await click('Siguiente');
+for(const [k,v] of Object.entries({manager:'Privado',email:'test@example.invalid',contact:'09 1234 5678'}))await field(k).fill(v);
             const wa=field('whatsapp'),permission=field('authorized');
             await wa.fill('95');await click('Siguiente');if(!await wa.isVisible())throw Error('invalid');
             await wa.fill('09 8765 4321');await click('Siguiente');if(!await permission.isVisible())throw Error('consent');
@@ -111,16 +117,22 @@ try{
             if(!await permission.isChecked())throw Error('format cleared permission');
             await wa.fill('+56 9 8765 4322');if(await permission.isChecked())throw Error('wrong consent');
             if(width===320)await click('Continuar sin WhatsApp');
-            else {await wa.fill('0056 9 8765 4321');await permission.check()}
+            else {await wa.fill('0056 9 1111 1111');await permission.check()}
             await check();await page.screenshot({path:name+'-contactos.png'});
             await click('Siguiente');await check();
-            await page.getByText("Paso 4 de 5",{exact:false}).waitFor();await page.locator("input[type=file]").nth(1).setInputFiles(photo);await page.locator('.tcxAsset img').first().waitFor();
+            await page.getByText("Paso 4 de 5",{exact:false}).waitFor();await page.locator("input[type=file]").first().setInputFiles(logo);
+            await page.locator('.tcxAsset img').first().waitFor();
+            await page.locator("input[type=file]").nth(1).setInputFiles(photo);
+            await page.locator('.tcxAsset img').nth(1).waitFor();
             await click('Ver vista previa');await check();
-            if(await page.locator('.tcxAd a[href="https://wa.me/56987654321"]').count()!==(width===320?0:1))throw Error('wrong preview')
+const ok=await page.locator('.tcxAd').evaluate(el=>{const rect=s=>el.querySelector(s).getBoundingClientRect();return rect('.tcxLogo').top>=rect('.tcxBand').bottom-1&&rect('.tcxCopy p').bottom<=rect('.tcxFoot').top+1});
+if(!ok)throw Error('overlap');
+
+            if(await page.locator('.tcxAd a[href="https://wa.me/56911111111"]').count()!==(width===320?0:1))throw Error('wrong preview')
             for(let name of ['Acepto el aviso','Represento al negocio','He revisado'])await page.getByText(name).first().click();
             await click('Enviar solicitud');await page.waitForFunction(()=>window.lead);
             let body=await page.evaluate(()=>window.lead);
-            if(body.submission.whatsapp!==(width===320?'':'+56987654321'))throw Error('incorrect request');
+            if(body.submission.whatsapp!==(width===320?'':'+56911111111'))throw Error('incorrect request');
           }
         }
         await page.close();

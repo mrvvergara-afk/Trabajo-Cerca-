@@ -10,7 +10,7 @@ export function phone(value, whatsapp=false) {
   if(/^5609\d{8}$/.test(n))n='56'+n.slice(3);
   if(!raw.startsWith('+')&&n.length===9)n='56'+n;
   if(/^([0-9])\1+$/.test(n))return '';
-  if(n.startsWith('56'))return (whatsapp?/^569(?!([0-9])\1{7}$)\d{8}$/:/^56[2-9]\d{8}$/).test(n)?n:'';
+  if(n.startsWith('56'))return (whatsapp?/^569(?!0{8}$)\d{8}$/:/^56[2-9]\d{8}$/).test(n)?n:'';
   return raw.startsWith('+')&&/^[1-9]\d{7,14}$/.test(n)?n:'';
 }
 export function web(value){
@@ -45,6 +45,7 @@ export function schedule(raw){
     assert(Array.isArray(ranges)&&ranges.length<=3,days[i]);
     let last='';
     return ranges.map(pair=>{
+      assert(Array.isArray(pair)&&pair[0]&&pair[1],'Falta apertura o cierre del día '+days[i]+'. Completa el horario o desmarca ese día.');
       assert(Array.isArray(pair)&&pair.length===2&&pair.every(x=>typeof x==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x))&&pair[0]<pair[1]&&pair[0]>=last,'Revisa los intervalos del día '+days[i]);
       last=pair[1];return [...pair];
     });
@@ -68,6 +69,7 @@ export function lines(raw,compact=false){
   if(raw?.mode==='variable')return ['Horario variable'];
   if(raw?.mode==='appointment')return ['Atención con cita previa'];
   if(raw?.mode!=='weekly')return [];
+  try{schedule(raw)}catch{return []}
   const list=[];
   for(let i=0;i<7;){
     const times=raw.week[i].map(x=>x.join('–')).join(' / ');
@@ -149,7 +151,9 @@ export function presented(ad){
     }
   }
   // Explicit legacy CTA and existing public wa.me URL from the approved trial flow.
-  const consent=ad.publicWhatsAppApproved===true||((fruit||hardware)&&ad.ctaLabel==='Hablar por WhatsApp');
+  // Never reactivate a previously suppressed legacy CTA without an explicit review.
+  const repeatedLegacy=/^https:\/\/wa\.me\/569(\d)\1{7}$/.test(ad.url||'');
+  const consent=ad.publicWhatsAppApproved===true||(!repeatedLegacy&&(fruit||hardware)&&ad.ctaLabel==='Hablar por WhatsApp');
   const media=[{imageUrl:ad.imageUrl,imageFallbackUrl:ad.imageFallbackUrl,image:ad.image},...(ad.slides||[]).filter(s=>s.kind==='image')];
   const old=(ad.slides||[]).find(s=>s.kind==='hours'&&s.title&&s.body&&!/confirmar/i.test(s.title+' '+s.body));
   const legacy=/^https:\/\/wa\.me\/(569\d{8})$/.exec(ad.url||'');

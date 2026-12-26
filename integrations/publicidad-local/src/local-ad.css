@@ -110,3 +110,11 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
 .tcxPause{border-inline:2px solid white}
 
 .tcxBrand .tcxCurve{z-index:1}
+
+.tcxAd .tcxBody .tcxCopy{height:auto;max-height:none;justify-content:safe center;min-height:min-content}
+.tcxAd .tcxCopy>*{flex-shrink:0}
+.tcxAd .tcxCopy .tcxLogo{position:relative;inset:auto;flex:0 0 44px;width:min(100%,86px);height:44px;margin:0 0 7px}
+.tcxAd .tcxBody:has(.tcxCopy .tcxLogo){align-items:stretch;min-height:fit-content}
+.tcxModal .tcxTimeNote{display:block;color:#844600;margin:4px 0}
+.tcxModal .tcxCopyHours{background:#f0f8e9;font-size:14px;line-height:1.35}
+.tcxModal .tcxRow:has(input[type=time]){margin:6px 0}

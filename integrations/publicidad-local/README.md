@@ -1,6 +1,6 @@
 # Trabajo Cerca · Publicidad local
 
-**Actualización de publicidad 1798324630824. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
+**Actualización de publicidad 1798328107733. No repetir el despliegue.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
 
 ## Causas y puntos modificados por install.mjs
 
@@ -36,6 +36,12 @@ Para la inspección visual, usar Playwright con Chromium y WebKit disponibles en
 ```sh
 node visual.mjs /ruta/privada/copia-publicidad /ruta/foto.jpg /ruta/logo.png /ruta/capturas-nuevas
 ```
+
+## Segunda corrección 1798328107733
+
+Se elimina el rechazo por repetición de dígitos no nulos en móviles chilenos. Se mantiene el consentimiento explícito y se evita reactivar contactos heredados sin revisión. La validación de formato no acredita titularidad ni cuenta activa. Al ingresar días sin horas se ofrece copiar los intervalos completos del primer día a otros marcados sin datos. Los horarios parciales quedan protegidos y la vista previa no muestra guiones vacíos. El logotipo tiene altura reservada junto a las fotos.
+
+Pruebas aisladas de la nueva combinación de logo, foto, días con horas replicadas y WhatsApp con dígitos repetidos en Chromium y WebKit a 320, 390 y 768 px. Pasaron 50 comprobaciones de modelo y 14 de servicio. La versión de reversión es 1798324630824.
 
 ## Formulario y galerías 1798324630824
 

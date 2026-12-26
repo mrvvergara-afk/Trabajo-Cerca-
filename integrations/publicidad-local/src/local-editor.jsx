@@ -81,7 +81,7 @@ const tips={
  sector:'Si tu localidad no está en la lista, escribe tu barrio, sector o referencia rural.',
  address:'Escribe solo una dirección que quieras mostrar públicamente en el detalle.',
  communes:'Una comuna incluye sus localidades. Si eliges solo Mininco, el aviso no se extenderá al resto de Collipulli.',
- hours:'Puedes informar solo días, definir apertura y cierre por día o elegir atención con cita. Usa Añadir tramo si cierras al mediodía.',
+ hours:'Puedes informar solo días, definir apertura y cierre por día o elegir atención con cita. Para repetir un horario, completa un día y marca los demás. Pulsa Copiar horario. Usa Añadir tramo si cierras al mediodía.',
  manager:'Persona con quien coordinaremos la revisión. Este nombre se mantiene privado.',
  email:'Usa un correo que revises con frecuencia. No aparecerá en la publicidad.',
  contact:'Este teléfono es privado. Para celulares chilenos escribe 9 y ocho cifras.',
@@ -105,6 +105,12 @@ function Caption({name,children}){
 const stages=['Negocio','Ubicación y horario','Contactos','Fotos y difusión','Vista previa'];
 function Hours({value,change}){
   const week=value.week?.length?value.week:blank();
+  function validDay(ranges){
+    try{schedule({mode:'weekly',week:[ranges,...blank().slice(1)]});return true}catch{return false}
+  }
+  const empty=ranges=>ranges.length===1&&!ranges[0][0]&&!ranges[0][1];
+  const source=week.findIndex(validDay);
+  const targets=days.filter((_,i)=>empty(week[i]));
   const update=(i,ranges)=>change({mode:'weekly',week:week.map((a,j)=>i===j?ranges:a)});
   return <><div className="tcxCaption"><label>Modalidad<select name="hours" value={value.mode} onChange={e=>change({mode:e.target.value,week,selected:value.selected||[]})}>
     <option value="none">Sin informar</option><option value="days">Solo días, sin horas confirmadas</option><option value="weekly">Días y horas</option>
@@ -113,10 +119,15 @@ function Hours({value,change}){
   {value.mode==='days'&&<div className="tcxOptions">{days.map((day,i)=><label key={day} className="tcxCheck">
     <input type="checkbox" checked={value.selected.includes(i)} onChange={e=>change({...value,selected:e.target.checked?[...value.selected,i]:value.selected.filter(x=>x!==i)})}/>{day}
   </label>)}</div>}
+  {value.mode==='weekly'&&source>=0&&targets.length>0&&<button type="button" className="tcxCopyHours"
+    onClick={()=>change({mode:'weekly',week:week.map(day=>empty(day)?week[source].map(pair=>[...pair]):day)})}>
+    Copiar horario de {days[source].toLowerCase()} a los días marcados sin horas ({targets.length})
+  </button>}
   {value.mode==='weekly'&&days.map((day,i)=><div key={day}>
     <label className="tcxCheck"><input type="checkbox" checked={!!week[i].length} onChange={e=>update(i,e.target.checked?[['','']]:[])}/>{day}</label>
+    {week[i].length>0&&!validDay(week[i])&&<small className="tcxTimeNote">{empty(week[i])?'Indica apertura y cierre o copia el horario de otro día.':'Completa los tramos en orden, sin superponer horas.'}</small>}
     {week[i].map((pair,j)=><div className="tcxRow" key={j}>
-      {['Apertura','Cierre'].map((name,k)=><label key={name}>{name}<input type="time" value={pair[k]}
+      {['Apertura','Cierre'].map((name,k)=><label key={name}>{name}<input type="time" name={'hour-'+i+'-'+j+'-'+k} aria-label={name+' '+day+' tramo '+(j+1)} value={pair[k]}
         onChange={e=>update(i,week[i].map((a,b)=>b!==j?a:a.map((v,c)=>c===k?e.target.value:v)))}/></label>)}
       <button type="button" onClick={()=>update(i,week[i].filter((_,n)=>n!==j))}>Quitar tramo</button>
     </div>)}
@@ -196,7 +207,11 @@ export function LocalEditor({lead,campaign,initialCommune,attribution,onSaved,on
     if(step===1){
       if(!d.commune)return problem('commune','Selecciona la comuna del negocio.');
       if(!d.communes.length)return problem('communes','Elige al menos una zona para mostrar el anuncio.');
-      try{schedule(d.hours)}catch(e){return problem('hours',e.message)}
+      try{schedule(d.hours)}catch(e){
+        const day=days.findIndex(name=>e.message.includes(name));
+        const inputs=day<0?[]:[...form.current.querySelectorAll('[name^="hour-'+day+'-"]')];
+        return problem((inputs.find(i=>!i.value)||inputs[0])?.name||'hours',e.message);
+      }
     }
     if(step===2){
       if(!d.manager?.trim())return problem('manager','Indica el nombre del responsable.');

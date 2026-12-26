@@ -56,7 +56,9 @@ for(const number of ['09 8765 4321','0056 9 8765 4321','+56 9 8765‑4321','+56 
 }
 ok(!validate({whatsapp:'   ',authorized:false}).whatsapp,'WhatsApp vacío');
 fails({whatsapp:'12345678',authorized:true},'número móvil incompleto');
-fails({whatsapp:'+56911111111',authorized:true},'número repetitivo');
+ok(validate({whatsapp:'+56911111111',authorized:true}).whatsapp==='+56911111111','móvil de cifras repetidas autorizado');
+fails({whatsapp:'+56911111111',authorized:false},'no se presume autorización');
+ok(lines({mode:'weekly',week:[[['08:30','21:30']],[['','']],[],[],[],[],[]]}).length===0,'sin tramos vacíos en la ficha');
 if(typeof URL!=='undefined'){
   ok(web('https://example.org')==='https://example.org/','sitio seguro');
   for(const site of ['javascript:alert(1)','https://wa.me/123','https://api.whatsapp.com/send','https://foo:bar@example.org'])fails({site},'sitio inseguro');

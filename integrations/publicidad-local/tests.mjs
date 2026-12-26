@@ -43,6 +43,14 @@ fails({pages:['forms']},'espacio incorrecto');
 fails({priority:101},'prioridad');
 fails({hours:{mode:'weekly',week:[[['08:00','13:00'],['12:00','18:00']],[],[],[],[],[],[]]}},'solapamiento');
 fails({hours:{mode:'weekly',week:[[['25:00','26:00']],[],[],[],[],[],[]]}},'hora');
+const onlyDays=validate({hours:{mode:'days',selected:[5,4,3,2,1,0]}});
+const fromCampaign=presented(publish({...onlyDays,photos:[]},'test')).hours;
+ok(lines(fromCampaign,true)[0]==='Lun a Sáb','pie según boceto');
+ok(lines(fromCampaign)[0]==='Lunes a sábado','detalle sin inventar horas');
+ok(lines(schedule({mode:'days',selected:[0,2,3,6]}),true)[0]==='Lun, Mié a Jue, Dom','días discontinuos');
+fails({hours:{mode:'days',selected:[]}},'sin días elegidos');
+fails({hours:{mode:'days',selected:[1,1]}},'días duplicados');
+fails({hours:{mode:'days',selected:[7]}},'día inválido');
 if(typeof URL!=='undefined'){
   ok(web('https://example.org')==='https://example.org/','sitio seguro');
   for(const site of ['javascript:alert(1)','https://wa.me/123','https://api.whatsapp.com/send','https://foo:bar@example.org'])fails({site},'sitio inseguro');

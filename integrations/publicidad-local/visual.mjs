@@ -19,7 +19,7 @@ const server=await createServer({root:resolve(root),configFile:false,server:{hos
   configureServer(server){
     server.middlewares.use('/local-test.html',(_req,res)=>{
       res.setHeader('Content-Type','text/html;charset=utf-8');
-      res.end('<meta name="viewport" content="width=device-width,initial-scale=1"><div id="app"></div><script type="module" src="/local-test.js"></script>');
+      res.end('<style>body{margin:0}</style><meta name="viewport" content="width=device-width,initial-scale=1"><div id="app"></div><script type="module" src="/local-test.js"></script>');
     });
   },
   resolveId(id){if(id==='/local-test.js')return id},
@@ -30,15 +30,15 @@ const server=await createServer({root:resolve(root),configFile:false,server:{hos
     import {LocalEditor} from '/src/local-editor.jsx';
     import '/src/index.css';
     const [photo,logo]=window.testMedia;
-    const common={businessName:'Frutero Mininco',category:'Frutería',headline:'Mensaje de ensayo',detail:'Solo para ensayo local',
-      commune:'Collipulli',locality:'Mininco',photos:[{src:photo}],whatsapp:'+56987654321',authorized:true,
-      hours:{mode:'weekly',week:Array.from({length:7},(_,i)=>i===6?[]:[['09:00','19:00']])}};
+    const common={businessName:'Frutero Mininco',category:'Comercio local',headline:'Frutas y verduras frescas de la zona',detail:'Solo para ensayo local',
+      commune:'Collipulli',locality:'Mininco',photos:[{src:photo,fit:'cover',x:50,y:50}],whatsapp:'+56987654321',authorized:true,
+      hours:{mode:'days',selected:[0,1,2,3,4,5]}};
     const h=React.createElement;
     const root=createRoot(document.getElementById('app'));
     window.showForm=admin=>root.render(h(LocalEditor,{key:String(admin),initialCommune:'Mininco',onClose:()=>{},onSaved:()=>{},
       lead:admin?{status:'new',commune:'Mininco',businessName:'Ferretería Mininco'}:null}));
-    root.render(h('main',null,h(LocalCard,{data:common}),h(LocalCard,{data:{...common,businessName:'Ferretería Mininco',
-      category:'Ferretería',logo:{src:logo},photos:[{src:'/missing.png'},{src:photo}],whatsapp:'',authorized:false}})));
+    root.render(h('main',{style:{width:'93%',margin:'auto'}},h(LocalCard,{data:common}),h(LocalCard,{data:{...common,businessName:'Ferretería Mininco',
+      category:'Ferretería',headline:'Ensayo de texto de ferretería',logo:{src:logo},photos:[{src:'/missing.png'},{src:photo}],whatsapp:'',authorized:false}})));
   `}
 }]});
 await server.listen();
@@ -47,7 +47,7 @@ try{
   for(const engine of [chromium,webkit]){
     const browser=await engine.launch();
     try{
-      for(const width of [320,360,390,430,768]){
+      for(const width of [320,360,390,430,592,768]){
         const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
         await page.route('**/*',r=>r.request().url().startsWith(origin)&&!r.request().url().includes('/api/')?r.continue():r.abort());
         await page.addInitScript(media=>{window.testMedia=media},media);
@@ -59,6 +59,21 @@ try{
         await page.goto(origin+'local-test.html');
         await page.waitForFunction(()=>document.querySelectorAll('.tcxAd img').length===3&&[...document.querySelectorAll('.tcxAd img')].every(i=>i.naturalWidth>0));
         await check();
+        const card=page.locator('.tcxAd').first();
+        await card.getByText('Lun a Sáb',{exact:true}).waitFor();
+        await card.getByText('Frutas y verduras frescas de la zona',{exact:true}).waitFor();
+        if(width===592){
+          const dims=await card.evaluate(el=>{
+            const box=el.getBoundingClientRect();
+            const photo=el.querySelector('.tcxGallery').getBoundingClientRect();
+            const band=el.querySelector('.tcxBand span').getBoundingClientRect();
+            const foot=el.querySelector('.tcxFoot').getBoundingClientRect();
+            return [box.width,box.height,photo.width,photo.height,band.width,foot.height];
+          });
+          const target=[550,342,324,216,238,69];
+          if(dims.some((x,i)=>Math.abs(x-target[i])>target[i]*.10))throw Error('Geometría respecto del boceto '+dims);
+          await card.screenshot({path:name+'-referencia.png'});
+        }
         const wa=page.locator('.tcxAd a');
         if(await wa.count()!==1||await wa.getAttribute('href')!=='https://wa.me/56987654321')throw Error('WhatsApp');
         await page.screenshot({path:name+'-fichas.png',fullPage:true});

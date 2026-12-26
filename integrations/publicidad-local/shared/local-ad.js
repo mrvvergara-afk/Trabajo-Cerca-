@@ -32,6 +32,10 @@ function choices(a,allowed){
 }
 export function schedule(raw){
   const mode=raw?.mode||'none';
+  if(mode==='days'){
+    const selected=choices(raw.selected,[0,1,2,3,4,5,6]).sort((a,b)=>a-b);
+    return {mode,selected};
+  }
   assert(['none','appointment','variable','weekly'].includes(mode),'Modalidad de atención inválida');
   if(mode!=='weekly')return {mode,week:[]};
   assert(Array.isArray(raw.week)&&raw.week.length===7,'Revisa la semana');
@@ -46,7 +50,19 @@ export function schedule(raw){
   assert(week.some(a=>a.length),'Selecciona al menos un día');
   return {mode,week};
 }
-export function lines(raw){
+export function lines(raw,compact=false){
+  if(raw?.mode==='days'){
+    const names=compact?['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']:days;
+    const groups=[];
+    for(let i=0;i<7;i++){
+      if(!raw.selected.includes(i))continue;
+      let j=i;
+      while(j<6&&raw.selected.includes(j+1))j++;
+      groups.push(names[i]+(j===i?'':' a '+(compact?names[j]:names[j].toLowerCase())));
+      i=j;
+    }
+    return groups.length?[groups.join(', ')]:[];
+  }
   if(raw?.mode==='variable')return ['Horario variable'];
   if(raw?.mode==='appointment')return ['Atención con cita previa'];
   if(raw?.mode!=='weekly')return [];

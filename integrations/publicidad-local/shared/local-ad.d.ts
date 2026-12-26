@@ -7,4 +7,4 @@ export const slots:string[],pages:string[],days:string[];
 export function phone(value:unknown,whatsapp?:boolean):string;
 export function web(value:unknown):string;
 export function schedule(value:unknown):unknown;
-export function lines(value:unknown):string[];
+export function lines(value:unknown,compact?:boolean):string[];

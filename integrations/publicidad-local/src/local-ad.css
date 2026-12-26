@@ -4,17 +4,30 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
 .tcxTop,.tcxBand,.tcxBand span,.tcxButtons,.tcxInfo>div,.tcxModal .tcxRow{display:flex;align-items:center;gap:7px}
 .tcxTop,.tcxBand{justify-content:space-between}
 .tcxTop{background:white;position:sticky;top:0;padding:10px 0;z-index:4}
-.tcxAd{container-type:inline-size;background:white;color:#153b2c;border:1px solid #cfdfd6;border-radius:18px;box-shadow:0 3px 10px #113d2410;overflow:hidden;margin:10px auto;width:100%;text-align:left;line-height:1.35}
+.tcxAd{container-type:inline-size;background:#fff;color:#06291f;border:1px solid #ebede9;border-radius:22px;box-shadow:0 5px 16px #10271921;overflow:hidden;margin:10px auto;width:100%;text-align:left;line-height:1.3}
 .tcxAd svg,.tcxButtons svg{width:16px;height:16px;flex:none}
-.tcxBand{background:#116342;color:white;padding:9px 13px;font-size:13px;font-weight:700}
-.tcxBand b{background:#e1f7df;color:#164b32;font-size:12px;border-radius:20px;padding:4px 10px}
-.tcxBody{display:flex;gap:10px;padding:12px;align-items:stretch}
-.tcxCopy{flex:1;align-self:center}
-.tcxCopy small,.tcxDetail small{color:#23684c;font-weight:700;font-size:12px}
-.tcxAd .tcxCopy h3{font-size:clamp(17px,5cqi,24px);letter-spacing:-.025em;color:#103d2c;line-height:1.12;margin:5px 0}
-.tcxAd .tcxCopy p{font-size:clamp(13px,3.6cqi,16px);margin:0;color:#32493d}
-.tcxGallery,.tcxEmpty,.tcxLogo,.tcxLarge{background:#f6f4ed;border-radius:12px;overflow:hidden;position:relative;flex:0 0 46%}
-.tcxGallery,.tcxEmpty{min-height:clamp(135px,40cqi,214px)}
+.tcxBand{justify-content:flex-start;padding:1.4cqi 1.6cqi .6cqi;gap:2cqi;line-height:1.15}
+.tcxBand span{position:relative;background:linear-gradient(95deg,#0f741b,#096824);color:white;padding:1.9cqi 4cqi;border-radius:3.3cqi 0 5cqi 0;gap:2.5cqi;font-size:clamp(13px,3.55cqi,21px);font-weight:750;letter-spacing:-.025em}
+.tcxBand span:after{content:"";position:absolute;left:0;top:99%;width:3cqi;height:3cqi;background:radial-gradient(circle at 100% 100%,transparent 69%,#0f741b 71%)}
+.tcxBand span svg{width:1.4em;height:1.2em;transform:rotate(-12deg);fill:#ffffff88}
+.tcxBand b{display:flex;align-items:center;gap:4px;background:#ebf2dc;color:#135325;font-size:clamp(12px,3cqi,17px);border-radius:20px;padding:1.1cqi 2.4cqi}
+.tcxBand b svg{width:1.12em;height:1.12em;stroke-width:3}
+.tcxBody{display:flex;margin:0 1.6cqi;align-items:stretch}
+.tcxCopy{flex:1;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:3cqi 1cqi 3.7cqi 3.6cqi;border-bottom:1px dashed #b9cc84;border-bottom-left-radius:10px}
+.tcxCopy small,.tcxDetail small{color:#916900;font-weight:750;font-size:clamp(11px,2.9cqi,17px)}
+.tcxCopy small{display:flex;align-items:center;gap:1.3cqi;text-transform:uppercase;letter-spacing:-.03em}
+.tcxCopy small svg{width:1.45em;height:1.45em;color:#76840c}
+.tcxAd .tcxCopy h3{font-size:clamp(18px,7.45cqi,44px);letter-spacing:-.045em;color:#041f19;line-height:1.01;margin:1.4cqi 0 2.4cqi;font-weight:800}
+.tcxAd .tcxCopy p{font-size:clamp(13px,3.75cqi,22px);margin:0;color:#0b2b21;font-weight:550;letter-spacing:-.025em;line-height:1.24}
+.tcxGallery,.tcxEmpty,.tcxLogo,.tcxLarge{background:#f6f4ed;border-radius:9px;overflow:hidden;position:relative;flex:0 0 61%}
+.tcxGallery,.tcxEmpty{min-height:clamp(138px,39.3cqi,260px)}
+.tcxBody .tcxGallery{overflow:visible;background:white}
+.tcxBody .tcxGallery img{border-radius:8px}
+.tcxBody .tcxGallery .tcxCurve{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.tcxAd .tcxGallery[data-fit=contain] img{left:37%;width:63%;background:#f9f8f1}
+.tcxBody .tcxGallery[data-fit=contain]{background:#f9f8f1}
+.tcxBody .tcxGallery .tcxDots{left:auto;right:1%;transform:none;max-width:85%}
+.tcxBody .tcxEmpty{flex-basis:40%}
 .tcxEmpty{display:grid;place-content:center;justify-items:center;font-size:12px;color:#526057}
 .tcxLogo{width:80px;height:48px;background:#fafaf7;margin-bottom:6px}
 .tcxLarge{height:min(48dvh,400px);margin:12px 0}
@@ -45,4 +58,25 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
 .tcxModal button:disabled{cursor:default;opacity:.55}
 .tcxModal [role=alert]{color:#8f2316}
 .tcxDetail p{white-space:pre-line}
-@container (max-width:310px){.tcxBody{padding:9px;gap:7px}.tcxButtons{padding:8px}.tcxButtons :is(a,button){font-size:13px;padding:6px}.tcxGallery,.tcxEmpty{flex-basis:43%}}
+.tcxFoot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:2cqi 2cqi 2.2cqi 3.7cqi}
+.tcxFoot .tcxInfo{display:flex;gap:1.8cqi;flex:1 1 43%;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.tcxFoot .tcxInfo>div{margin:0;align-items:center;gap:.85cqi;color:#08271f;font-size:clamp(12px,2.45cqi,15px);font-weight:650;letter-spacing:-.025em}
+.tcxFoot .tcxInfo svg{color:#537e05;width:1.55em;height:1.55em;stroke-width:2.7}
+.tcxFoot .tcxButtons{padding:0;flex:1 1 46%;gap:1.2cqi;justify-content:flex-end}
+.tcxFoot .tcxButtons :is(a,button){border-color:#0c631f;border-radius:clamp(10px,2.8cqi,17px);font-size:clamp(13px,2.8cqi,17px);padding:1.8cqi 1cqi;letter-spacing:-.025em;white-space:nowrap;min-height:44px;color:#0b4921}
+.tcxFoot .tcxButtons a{background:#116b0d;color:white}
+.tcxFoot .tcxButtons a svg{width:1.3em;height:1.3em;padding:2px;border-radius:50%;border:1.5px solid}
+@container (max-width:480px){
+  .tcxFoot .tcxInfo{flex-basis:100%;justify-content:flex-start;gap:5px 14px}
+  .tcxFoot .tcxButtons{flex-basis:100%}
+  .tcxBody .tcxGallery{flex-basis:54%}
+  .tcxCopy{padding-left:2cqi;padding-right:3cqi}
+  .tcxAd .tcxCopy h3{font-size:clamp(17px,6.85cqi,33px)}
+  .tcxCopy small{font-size:clamp(10px,2.8cqi,14px)}
+  .tcxBody .tcxGallery .tcxDots{max-width:100%}
+}
+@container (max-width:330px){
+  .tcxBand span{padding:7px 9px;gap:5px}
+  .tcxFoot .tcxButtons :is(a,button){font-size:12px;padding:5px}
+  .tcxBody .tcxGallery .tcxDots button{width:20px}
+}

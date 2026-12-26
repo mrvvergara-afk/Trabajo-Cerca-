@@ -62,10 +62,13 @@ async function optimize(file){
 function Hours({value,change}){
   const week=value.week?.length?value.week:blank();
   const update=(i,ranges)=>change({mode:'weekly',week:week.map((a,j)=>i===j?ranges:a)});
-  return <><label>Modalidad<select value={value.mode} onChange={e=>change({mode:e.target.value,week})}>
-    <option value="none">Sin informar</option><option value="weekly">Por día</option>
+  return <><label>Modalidad<select value={value.mode} onChange={e=>change({mode:e.target.value,week,selected:value.selected||[]})}>
+    <option value="none">Sin informar</option><option value="days">Solo días, sin horas confirmadas</option><option value="weekly">Días y horas</option>
     <option value="appointment">Atención con cita previa</option><option value="variable">Horario variable</option>
   </select></label>
+  {value.mode==='days'&&<div className="tcxOptions">{days.map((day,i)=><label key={day} className="tcxCheck">
+    <input type="checkbox" checked={value.selected.includes(i)} onChange={e=>change({...value,selected:e.target.checked?[...value.selected,i]:value.selected.filter(x=>x!==i)})}/>{day}
+  </label>)}</div>}
   {value.mode==='weekly'&&days.map((day,i)=><div key={day}>
     <label className="tcxCheck"><input type="checkbox" checked={!!week[i].length} onChange={e=>update(i,e.target.checked?[['','']]:[])}/>{day}</label>
     {week[i].map((pair,j)=><div className="tcxRow" key={j}>

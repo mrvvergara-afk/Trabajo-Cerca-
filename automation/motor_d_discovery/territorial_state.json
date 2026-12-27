@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-27T09:39:13.226784-03:00",
+  "last_run": "2026-12-27T10:32:52.543062-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15264,6 +15264,12 @@
       "first_seen": "2026-12-27T02:57:46.117621-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/incorporacion-inmediata-concepcion-3107927.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "78e763c2c8b4199a8dcb": {
+      "first_seen": "2026-12-27T10:32:52.543062-03:00",
+      "url": "https://radioviaducto.cl/2026/12/27/jhonatan-un-hombre-que-llego-a-collpulli-en-busca-de-trabajo-y-hoy-sobrevive-a-la-intemperie/",
+      "source": "Radio Viaducto",
       "commune": null
     }
   }

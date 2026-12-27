@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-27T17:59:47+00:00",
+  "generated_at": "2026-12-27T21:27:46+00:00",
   "complete": true,
   "totalItemsReported": 232,
   "jobIdentityCount": 230,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 116,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 13,
-  "fingerprint": "43437533ef2fa551cb9bbd6bf588dfab0f5f9934c2a7e12336b4bfbb2e35245c",
+  "fingerprint": "0e746db8893deb209d7f659522e156d825e15e986bf1693c17fbd3b53163d24d",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -632,17 +632,6 @@
       "urlHashSha256": "4bdcac8ef560f0fe716d0f28d19941a1c942eaa09d354f466e643c6e04b1c446"
     },
     {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
       "id": "chatgpt_d_5241af5f68d396e67450",
       "title": "Vendedor Terreno - ANGOL - IXRegion",
       "company": "Distribuidora consumo masivo",
@@ -894,6 +883,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
+    },
+    {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
     },
     {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
@@ -1904,6 +1904,17 @@
       "urlHashSha256": "de417f1d5ff82b36f1199aa67580ba2ae71abc60cf6213a2fef7ea255cffe61c"
     },
     {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
+    },
+    {
       "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
       "title": "Operador Cargador Frontal",
       "company": "Empresa Ciudad Los Angeles",
@@ -2135,17 +2146,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
-    },
-    {
-      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
     },
     {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",

@@ -13,7 +13,7 @@ const read=p=>readFileSync(join('..',p),'utf8');
 const batch=assemble({changes:input.changes.filter(c=>c.path==='src/local-card.jsx'),tests:{}},read);
 put('src/local-card.jsx',batch['src/local-card.jsx']);
 for(const path of ['src/local-ad.css','shared/local-ad.js'])put(path,read(path));
-for(const path of ['src/pro-house-campaign.tsx','src/pro-house-campaign.css'])put(path,input.changes.find(c=>c.path===path).to);
+for(const path of ['src/pro-house-campaign.tsx','src/pro-house-campaign.css','src/respectful-carousel.ts'])put(path,input.changes.find(c=>c.path===path).to);
 const names=['advertisers','professionals','explore','inclusion','employers','local-business'];
 const goals=['advertiser','professional','explore','professional','employer','advertiser'];
 const rows=names.map((name,i)=>{
@@ -39,10 +39,7 @@ import {LocalCard} from './src/local-card';
 import {HOUSE_DEFAULTS} from './shared/house-ads';
 const all=HOUSE_DEFAULTS.map(campaign=>({type:'HOUSE_AD',campaign,creative:campaign.creatives[0]}));
 const sendHouseEvent=(data,event)=>window.last=[event,data.campaignId,data.creativeId];
-function useRespectfulCarousel(key,total){
- const [index,choose]=useState(0);
- return {index,choose,attach:()=>{},paused:true,toggle:()=>{},hoverHandlers:{}};
-}
+import {useRespectfulCarousel} from './src/respectful-carousel';
 function Inline({selection,place,slot,contextual,onGoal}){
  ${code(34)}
  const adNode=useRef(null);
@@ -82,7 +79,13 @@ for(const engine of [chromium,webkit]){
  const page=await browser.newPage({reducedMotion:'reduce'});
  const errors=[];page.on('pageerror',e=>console.error('Page error',e.message));
  page.on('pageerror',e=>errors.push(e.message));
- await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:4178/')?route.continue():route.abort());
+ const pinned='https://raw.githubusercontent.com/mrvvergara-afk/Trabajo-Cerca-/c445112b9cdb78adfce9d8065e32411c4f412c4b/integrations/appdeploy/house-ads/public/resources/';
+ const allowed=new Set(rows.map(r=>pinned+r.creatives[0].imageUrl.slice(1)));
+ await page.route('**/*',route=>{
+   const url=route.request().url();
+   if(url.startsWith('http://127.0.0.1:4178/')||allowed.has(url))return route.continue();
+   return route.abort();
+ });
  await page.goto('http://127.0.0.1:4178');
  for(const width of [320,360,390,430,768,1280]){
   await page.setViewportSize({width,height:960});
@@ -101,6 +104,33 @@ for(const engine of [chromium,webkit]){
   }
   console.log(engine.name(),width,'6/6');
  }
+ assert.equal(await page.locator('.tcxPause,.tcxPlay').count(),0);
+ await page.setViewportSize({width:390,height:870});
+ await page.mouse.move(0,0);
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.evaluate(()=>launch('automatic'));
+ await page.locator('.tcxPause').waitFor({timeout:5000});
+ await page.locator('article img[data-image-state="ready"]').waitFor();
+ await page.waitForTimeout(260);
+ const controls=await page.locator('article').screenshot({path:'capturas/'+engine.name()+'-auto.jpg',type:'jpeg',quality:87});
+ if(engine===chromium)console.log('PROOF_AUTO '+controls.toString('base64'));
+ assert.equal(await page.locator('.tcxPause').evaluate(el=>getComputedStyle(el).borderLeftColor===getComputedStyle(el).color),true);
+ await page.getByLabel('Pausar rotación').click();
+ await page.mouse.move(0,0);
+ await page.waitForTimeout(5200);
+ assert.equal(await page.locator('aside').getAttribute('data-campaign'),rows[0].id);
+ await page.getByLabel('Reanudar rotación').click();
+ await page.mouse.move(0,0);
+ await page.locator('aside[data-campaign="house-professionals"]').waitFor({timeout:8000});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ console.log(engine.name(),'pause and resume OK');
+ const originals=await page.evaluate(async urls=>Promise.all(urls.map(async url=>{
+   const img=new Image();img.referrerPolicy='no-referrer';img.src=url;
+   try{await Promise.race([img.decode(),new Promise((_,reject)=>setTimeout(reject,12000))]);return img.naturalWidth===640&&img.naturalHeight===427}
+   catch{return false}
+ })),[...allowed]);
+ console.log(engine.name(),'direct photos',originals);
+ assert.ok(originals.every(Boolean),'Fallo al decodificar fotografías del origen fijado');
  await page.evaluate(()=>launch('custom'));
  assert.equal(await page.locator('h3').innerText(),'Edición propia');
  assert.equal(await page.locator('article img').count(),0);

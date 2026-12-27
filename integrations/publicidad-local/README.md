@@ -2,6 +2,26 @@
 
 **Formulario simplificado sobre 1798328107733. Paquete de código para revisión.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
 
+## Carrusel sobre la versión 1798331944789
+
+La versión anterior precargaba todas las fotos y desmontaba la visible antes de decodificar la siguiente. El fundido empezaba sobre el fondo vacío. Al cambiar de anunciante también se perdía el elemento preparado.
+
+- src/local-card.jsx conserva la imagen visible mientras prepara la siguiente, descarta resultados tardíos y evita precargas de galerías fuera de pantalla. La vista ampliada es manual. La rotación de fotos se suspende al abrir el detalle. La precarga especulativa se omite con ahorro de datos o movimiento reducido.
+- src/local-ad.css superpone las dos imágenes durante 220 ms con los controles fuera de la animación.
+- src/public-ad-allocation.ts reutiliza la selección territorial del próximo turno para anticipar portada y marca. El límite compartido es de ocho imágenes preparadas por veinte segundos. Se mantienen los turnos de 12 segundos y los intervalos de foto de 7,5 segundos. No se registran impresiones al precargar.
+
+Ejecutar en una copia privada instalada con Playwright y tres imágenes WebP locales autorizadas. Para comparar la versión anterior añadir el argumento baseline al ejecutar sobre la copia de origen.
+
+```sh
+node carousel.mjs /ruta/copia /ruta/1.webp /ruta/2.webp /ruta/3.webp
+```
+
+Pruebas aisladas en Chromium y WebKit con 40 tarjetas de cinco fotos, una visible. Antes se iniciaron 200 solicitudes con movimiento reducido. Después se inició una con movimiento reducido y dos con rotación. El ensayo usa URLs distintas y respuestas locales, retrasa una imagen 950 ms, cambia la selección durante la espera, devuelve un 404 y prueba el detalle. No mide el tráfico de todos los usuarios del sitio.
+
+Con una copia del inventario público de Mininco y las imágenes públicas, se muestreó el elemento visible con requestAnimationFrame durante 50 segundos por navegador en un espacio de búsqueda. Cuatro cambios de anunciante por navegador sin cuadros muestreados sin portada después de la carga inicial. En conexiones que no alcancen a preparar la próxima campaña puede haber espera inicial. No se conserva la foto de una empresa bajo el nombre de otra.
+
+Compilación Vite y pruebas del paquete correctas. La comprobación TypeScript global de la copia local sigue generando los mismos diagnósticos que la versión de origen, incluida la falta de declaraciones del SDK local. Para revertir, restaurar el código de 1798331944789 sin operaciones sobre registros ni almacenamiento.
+
 ## Solicitud pública en tres pasos
 
 1. Tu negocio. Nombre, categoría, mensaje y ubicación. Descripción, productos, dirección, cobertura y horarios se despliegan a petición. La zona sigue la ubicación hasta que se elige una cobertura diferente.

@@ -2,7 +2,7 @@ import {readFileSync,writeFileSync,cpSync,existsSync,lstatSync,realpathSync,mkdi
 import {join,resolve,basename,sep,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const targets=["src/public-action-panels.tsx","src/house-admin.tsx","src/commercial-overview.tsx","src/territorial-sections.tsx","src/advertising-surfaces.tsx","backend/index.ts","backend/commercial-editor.ts","backend/house-marketing.ts"];
+const targets=["src/public-ad-allocation.ts","src/public-action-panels.tsx","src/house-admin.tsx","src/commercial-overview.tsx","src/territorial-sections.tsx","src/advertising-surfaces.tsx","backend/index.ts","backend/commercial-editor.ts","backend/house-marketing.ts"];
 const files=["shared/local-ad.js","shared/local-ad.d.ts","backend/local-ad.ts","src/local-card.jsx","src/local-card.d.ts","src/local-editor.jsx","src/local-editor.d.ts","src/local-ad.css"];
 
 function patch(p,s){
@@ -17,7 +17,10 @@ function patch(p,s){
     only(s.slice(start,end),replacement);
   };
   const use=(name,file)=>{s="import {"+name+"} from './"+file+"';\n"+s};
-  if(p==='src/public-action-panels.tsx'){
+  if(p==='src/public-ad-allocation.ts'){
+    only("  const selections = useMemo(\n    () =>\n      allocateAdvertising({\n        house: activeCatalog?.house ?? [],\n        commercial: activeCatalog?.commercial ?? [],\n        complete: activeCatalog?.complete === true,\n        place,\n        category,\n        page,\n        houseContext,\n        now,\n        turn: turn + rotation,\n        seen: seen.current,\n        completed,\n        slots: slotsKey.split('|') as Slot[],\n      }),\n    [\n      activeCatalog,\n      place,\n      category,\n      page,\n      houseContext,\n      now,\n      turn,\n      rotation,\n      completed,\n      slotsKey,\n    ]\n  );\n",
+         "  const selections = useMemo(\n    () => {\n      const input = {\n        house: activeCatalog?.house ?? [],\n        commercial: activeCatalog?.commercial ?? [],\n        complete: activeCatalog?.complete === true,\n        place,\n        category,\n        page,\n        houseContext,\n        now,\n        turn: turn + rotation,\n        seen: seen.current,\n        completed,\n        slots: slotsKey.split('|') as Slot[],\n      };\n      const selected = allocateAdvertising(input);\n      if (!enabled || !input.complete || input.commercial.length < 2 ||\n          window.matchMedia('(prefers-reduced-motion: reduce)').matches) return selected;\n      const upcoming = allocateAdvertising({...input,turn:input.turn+1,now:Date.now()+12000});\n      for (const slot of input.slots) {\n        const current = selected[slot], next = upcoming[slot];\n        if (current?.type !== 'COMMERCIAL' || next?.type !== 'COMMERCIAL' ||\n            current.campaign.id === next.campaign.id) continue;\n        const nextCover = next.campaign.imageUrl || next.campaign.logoUrl;\n        if (nextCover) current.campaign = Object.assign({},current.campaign,{nextCover,nextLogo:next.campaign.logoUrl});\n      }\n      return selected;\n    },\n    [\n      enabled,\n      activeCatalog,\n      place,\n      category,\n      page,\n      houseContext,\n      now,\n      turn,\n      rotation,\n      completed,\n      slotsKey,\n    ]\n  );\n");
+  }else if(p==='src/public-action-panels.tsx'){
     const i=s.indexOf('export function AdvertiserPanel('),j=s.indexOf('}) {',i);
     if(i<0||j<0)throw Error(p);
     cut(s.slice(i,j+4),'export function AlertsPanel(',s.slice(i,j+4)+

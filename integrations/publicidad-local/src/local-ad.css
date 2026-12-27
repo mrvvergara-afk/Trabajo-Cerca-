@@ -24,16 +24,23 @@ dialog.tcxModal::backdrop{background:#071f1ccc}
 .tcxBody .tcxGallery{overflow:visible;background:white}
 .tcxBody .tcxGallery img{border-radius:8px}
 .tcxBody :is(.tcxGallery,.tcxBrand) .tcxCurve{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.tcxAd .tcxGallery[data-fit=contain] img{left:37%;width:63%;background:#f9f8f1}
+.tcxAd .tcxGallery .tcxLayer[data-fit=contain] img{left:37%;width:63%;background:#f9f8f1}
 .tcxBody .tcxGallery[data-fit=contain]{background:#f9f8f1}
 .tcxBody .tcxGallery .tcxDots{left:auto;right:1%;transform:none;max-width:85%}
 .tcxBody .tcxEmpty{flex-basis:40%}
 .tcxEmpty{display:grid;place-content:center;justify-items:center;font-size:12px;color:#526057}
 .tcxLogo{width:80px;height:48px;background:#fafaf7;margin-bottom:6px}
 .tcxLarge{aspect-ratio:3/2;max-height:50dvh;margin:12px 0;background:#fafaf7}
-:is(.tcxAd,.tcxDetail) :is(.tcxGallery,.tcxLogo,.tcxLarge) img{position:absolute;inset:0;width:100%;height:100%;max-height:none;animation:tcxFade .32s ease-out}
-@keyframes tcxFade{from{opacity:.5}}
-@media(prefers-reduced-motion:reduce){:is(.tcxAd,.tcxDetail) :is(.tcxGallery,.tcxLogo,.tcxLarge) img{animation:none}}
+:is(.tcxAd,.tcxDetail) :is(.tcxGallery,.tcxLogo,.tcxLarge) img{position:absolute;inset:0;width:100%;height:100%;max-height:none}
+.tcxLayer{display:block;position:absolute;inset:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+.tcxLayer.pending{opacity:0}
+.tcxLayer.shown,.tcxLayer.prior{background:#fafaf7}
+.tcxGallery .tcxLayer.shown,.tcxGallery .tcxLayer.prior{background:#f9f8f1}
+@media(prefers-reduced-motion:no-preference){
+  .tcxLayer.prior+.tcxLayer.shown{animation:tcxReveal .22s ease-out}
+}
+@keyframes tcxReveal{from{opacity:0}to{opacity:1}}
+
 .tcxInfo>div{font-size:13px;color:#405c50;align-items:flex-start;margin:4px 12px}
 .tcxInfo svg{width:15px;height:15px;flex:none}
 .tcxButtons,.tcxModal .tcxRow{flex-wrap:wrap}

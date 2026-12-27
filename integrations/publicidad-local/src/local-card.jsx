@@ -1,4 +1,4 @@
-import React,{useEffect,useRef,useState} from 'react';
+import React,{useLayoutEffect,useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {MapPin,Clock3,Megaphone,Store,Phone} from 'lucide-react';
 import {lines,phone,web,presented,frame} from '../shared/local-ad.js';
@@ -24,33 +24,132 @@ function Curve(){return <svg className="tcxCurve" viewBox="0 0 324 216" preserve
       <path fill="#75ac0b" d="M0 216C40 159 0 43 115 2C17 45 53 161 0 216Z"/>
       <path fill="#84bb12" d="M17 165C-12 161 -12 143 -27 132Q14 125 15 154Q4 143 -10 139Q10 149 17 165Z"/>
     </svg>}
-function Gallery({items,alt,logo=false,large=false}){
-  const [failed,fail]=useState([]);
-  const [current,select]=useState('');
-  const [pause,stop]=useState(false);
-  const valid=items.map(m=>({...m,url:[m.src,m.fallback].find(url=>url&&!failed.includes(url)&&(/^(data:image\/(jpeg|webp|png);base64,|blob:)/.test(url)||safeAdImage(url)))})).filter(m=>m.url);
-  useEffect(()=>{
-    if(!large&&!logo&&valid.length>1){
-      for(const {url} of valid.slice(1)){const image=new Image();image.src=url}
-    }
-  },[items.map(m=>m.src).join('|'),large,logo]);
-  const index=Math.max(0,valid.findIndex(m=>m.url===current));
-  const item=valid[index],next=valid[(index+1)%valid.length]?.url;
-  useEffect(()=>{
-    if(pause||large||valid.length<2)return;
-    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-    const timer=setInterval(()=>{if(!reduced.matches&&!document.hidden)select(next)},7500);
-    return ()=>clearInterval(timer);
-  },[next,valid.length,pause,large]);
-  if(!item)return logo?null:<div className="tcxEmpty" aria-label="Sin fotografía"><Megaphone aria-hidden="true"/>Sin fotografía</div>;
+// A pending photo stays transparent until the actual DOM image has decoded.
+// Keep only decoded covers for the upcoming turn. A new campaign takes
+// ownership of the actual element, even with HTTP caching disabled.
+const covers=new Map();
+function prepareCover(url){
+  if(!url||covers.has(url))return;
+  const img=new Image();
+  img.fetchPriority='low';
+  img.src=url;
+  img.decode?.().then(()=>{
+    if(!img.naturalWidth||covers.has(url))return;
+    if(covers.size>=8)covers.delete(covers.keys().next().value);
+    covers.set(url,img);
+    setTimeout(()=>{if(covers.get(url)===img)covers.delete(url)},20000);
+  }).catch(()=>{});
+}
+function Photo({item,mode,alt,large,logo,ready,failed}){
+  const ref=useRef(null);
   const {fit,x,y}=frame(item);
-  return <div data-fit={fit} className={logo?'tcxLogo':large?'tcxLarge':'tcxGallery'} onPointerEnter={e=>{if(e.pointerType==='mouse')stop(true)}}>
-    <img key={item.url} src={item.url} alt={alt} style={{objectFit:logo||large?'contain':fit,objectPosition:logo||large?'center':x+'% '+y+'%'}}
-      onError={()=>fail(list=>list.concat(item.url))}/>
+  useLayoutEffect(()=>{
+    const node=ref.current;
+    const cached=covers.get(item.url);
+    const img=cached||new Image();
+    let active=true;
+    const reject=()=>{if(active)failed(item.url)};
+    const loaded=async()=>{
+      try{
+        if(!cached&&img.decode)await img.decode();
+        if(active&&img.naturalWidth){if(mode==='pending')ready(img)}
+        else reject();
+      }catch{reject()}
+    };
+    if(cached)covers.delete(item.url);
+    else {img.decoding='async';img.src=item.url}
+    node.replaceChildren(img);
+    if(img.complete)loaded();
+    else {img.onload=loaded;img.onerror=reject}
+    return ()=>{active=false;img.onload=img.onerror=null};
+  },[item.url]);
+  useLayoutEffect(()=>{
+    const img=ref.current.firstChild;
+    img.alt=mode==='shown'?alt:'';
+    img.setAttribute('aria-hidden',String(mode!=='shown'));
+    img.style.objectFit=logo||large?'contain':fit;
+    img.style.objectPosition=logo||large?'center':x+'% '+y+'%';
+  },[item.url,mode,alt,logo,large,fit,x,y]);
+  return <span ref={ref} className={'tcxLayer '+mode} data-fit={fit}/>;
+}
+function Gallery({items,alt,logo=false,large=false,suspended=false,nextCover,nextLogo}){
+  const host=useRef(null);
+  const [visible,observe]=useState(false);
+  const [motion,allow]=useState(false);
+  const [failed,fail]=useState([]);
+  const [shown,show]=useState(()=>covers.has(items[0]?.src)?items[0].src:'');
+  const [requested,request]=useState('');
+  const [decoded,ready]=useState(null);
+  const [prior,retain]=useState('');
+  const [pause,stop]=useState(false);
+  const [hover,point]=useState(false);
+  const valid=items.map(m=>({...m,url:[m.src,m.fallback].find(url=>url&&!failed.includes(url)&&(/^(data:image\/(jpeg|webp|png);base64,|blob:)/.test(url)||safeAdImage(url)))}))
+    .filter((m,i,all)=>m.url&&all.findIndex(x=>x.url===m.url)===i);
+  const hasItems=valid.length>0;
+  useEffect(()=>{
+    if(!hasItems)return;
+    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+    let intersects=!window.IntersectionObserver;
+    function update(){observe(intersects&&!document.hidden);allow(!reduced.matches)}
+    const observer=window.IntersectionObserver&&new IntersectionObserver(entries=>{
+      intersects=entries[entries.length-1].isIntersecting;update();
+    });
+    observer?.observe(host.current);
+    update();
+    document.addEventListener('visibilitychange',update);
+    reduced.addEventListener?.('change',update);
+    return ()=>{
+      observer?.disconnect();
+      document.removeEventListener('visibilitychange',update);
+      reduced.removeEventListener?.('change',update);
+    };
+  },[hasItems]);
+  useEffect(()=>{
+    if(!visible||!motion||suspended||navigator.connection?.saveData||(!nextCover&&!nextLogo))return;
+    const timer=setTimeout(()=>{
+      if(document.hidden)return;
+      for(const url of new Set([nextCover,nextLogo]))prepareCover(safeAdImage(url));
+    },3500);
+    return ()=>clearTimeout(timer);
+  },[visible,motion,suspended,nextCover,nextLogo]);
+  const current=valid.find(m=>m.url===shown);
+  const previous=valid.find(m=>m.url===prior);
+  const index=Math.max(0,valid.indexOf(current));
+  const auto=visible&&motion&&!pause&&!hover&&!large&&!logo&&!suspended&&valid.length>1;
+  const target=valid.find(m=>m.url===requested);
+  const pending=visible&&!suspended&&!previous&&(
+    target||(!current?valid[0]:auto&&!navigator.connection?.saveData&&valid[(index+1)%valid.length])
+  );
+  const next=pending?.url;
+  useEffect(()=>{
+    if(!auto||!current||target)return;
+    const timer=setTimeout(()=>request(valid[(index+1)%valid.length].url),7500);
+    return ()=>clearTimeout(timer);
+  },[auto,current?.url,valid[(index+1)%valid.length]?.url,target?.url]);
+  useEffect(()=>{
+    if(!next||next!==decoded?.getAttribute("src")||!decoded.isConnected||(current&&!target))return;
+    if(motion&&current)retain(current.url);
+    show(next);request('');ready(null);
+  },[next,decoded,current?.url,target?.url,motion]);
+  useEffect(()=>{
+    if(!prior)return;
+    const timer=setTimeout(()=>retain(''),260);
+    return ()=>clearTimeout(timer);
+  },[prior]);
+  function reject(url){
+    fail(list=>list.includes(url)?list:list.concat(url));
+    request(old=>old===url?'':old);
+  }
+  if(!hasItems)return logo?null:<div className="tcxEmpty" aria-label="Sin fotografía"><Megaphone aria-hidden="true"/>Sin fotografía</div>;
+  const layers=[previous,current,pending].filter(Boolean);
+  return <div ref={host} data-fit={frame(current||valid[0]).fit} className={logo?'tcxLogo':large?'tcxLarge':'tcxGallery'}
+    onPointerEnter={e=>{if(e.pointerType==='mouse')point(true)}} onPointerLeave={()=>point(false)}>
+    {layers.map(item=><Photo key={item.url} item={item} mode={item===current?'shown':item===previous?'prior':'pending'}
+      alt={alt} large={large} logo={logo} ready={ready} failed={reject}/>)}
     {!logo&&!large&&<Curve/>}
     {valid.length>1&&<div className="tcxDots">{valid.map((m,i)=><button key={i} type="button"
-      aria-label={'Fotografía '+(i+1)} aria-pressed={i===index} onClick={()=>{stop(true);select(m.url)}}/>)}
-      {!large&&<button type="button" aria-label={pause?'Reanudar':'Pausar'} onClick={()=>stop(!pause)}><span aria-hidden="true" className={pause?'tcxPlay':'tcxPause'}/></button>}</div>}
+      aria-label={'Fotografía '+(i+1)} aria-pressed={i===index} onClick={()=>{stop(true);request(m===current?'':m.url)}}/>)}
+      {!large&&<button type="button" aria-label={pause?'Reanudar':'Pausar'} onClick={()=>{stop(!pause);point(false)}}><span aria-hidden="true" className={pause?'tcxPlay':'tcxPause'}/></button>}</div>}
   </div>;
 }
 
@@ -63,7 +162,7 @@ export function LocalCard({ad,data,onAction,children}){
   if(!hours.length&&d.legacyHours)hours.push(d.legacyHours);
   const wa=d.authorized===true&&phone(d.whatsapp,true),tel=phone(d.tel),site=web(d.site);
   const contact=wa?<a href={'https://wa.me/'+wa} rel="noopener noreferrer" target="_blank" onClick={onAction}><Phone aria-hidden="true"/>WhatsApp</a>:null;
-  const photos=d.photos||[],logo=d.logo&&<Gallery logo items={[d.logo]} alt={'Logo de '+d.businessName}/>;
+  const photos=d.photos||[],logo=d.logo&&<Gallery nextLogo={!photos.length?ad?.nextLogo:undefined} nextCover={!photos.length?ad?.nextCover:undefined} logo items={[d.logo]} alt={'Logo de '+d.businessName}/>;
   const info=<div className="tcxInfo">
     {location&&<div><MapPin/>{location}</div>}
     {hours.map(h=><div key={h}><Clock3/>{h}</div>)}
@@ -75,7 +174,7 @@ export function LocalCard({ad,data,onAction,children}){
     <div className="tcxBody"><div className="tcxCopy">{photos.length>0&&logo}
       {d.category&&<small><Store aria-hidden="true"/>{d.category}</small>}
       <h3>{d.businessName}</h3><p>{d.headline}</p></div>
-      {photos.length?<Gallery items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand"><Curve/>{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
+      {photos.length?<Gallery nextLogo={ad?.nextLogo} nextCover={ad?.nextCover} suspended={open} items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand"><Curve/>{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
     <div className="tcxFoot">
       {(where||compactHours.length>0)&&<div className="tcxInfo">
         {where&&<div><MapPin aria-hidden="true"/>{where}</div>}

@@ -31,9 +31,9 @@ export function DecodedImage({fallbackSrc,...props}){
  return <img {...props} data-image-state={state} onLoad={async e=>{await e.currentTarget.decode();set('ready')}} onError={()=>set('error')}/>;
 }`);
 put('public/brand/trabajo-cerca-oficial.svg',readFileSync('emblema-publico.svg'));
-put('index.html','<!doctype html><html lang="es"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{background:#f7faf5;margin:0;font-family:Arial,sans-serif}button{font:inherit}</style><main></main><script type="module" src="/app.jsx"></script></html>');
+put('index.html','<!doctype html><html lang="es"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{background:#f7faf5;margin:0;font-family:Arial,sans-serif}button{font:inherit}</style><main></main><script type="module" src="/app.tsx"></script></html>');
 const code=start=>input.changes.find(c=>c.path==='src/advertising-surfaces.tsx'&&c.start===start).to;
-put('app.jsx',`import {render} from 'preact';import {useState,useRef} from 'react';
+put('app.tsx',`import {render} from 'preact';import {useState,useRef} from 'react';
 import {ProCampaignContent} from './src/pro-house-campaign';
 import {LocalCard} from './src/local-card';
 import {HOUSE_DEFAULTS} from './shared/house-ads';
@@ -80,7 +80,7 @@ for(const engine of [chromium,webkit]){
  const browser=await engine.launch();
  try{
  const page=await browser.newPage({reducedMotion:'reduce'});
- const errors=[];
+ const errors=[];page.on('pageerror',e=>console.error('Page error',e.message));
  page.on('pageerror',e=>errors.push(e.message));
  await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:4178/')?route.continue():route.abort());
  await page.goto('http://127.0.0.1:4178');

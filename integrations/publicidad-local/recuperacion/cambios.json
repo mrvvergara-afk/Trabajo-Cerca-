@@ -1,0 +1,59 @@
+{
+  "base": "1798375585575",
+  "changes": [
+    {
+      "path": "src/local-card.jsx",
+      "from": "export function LocalCard({ad,data,onAction,children}){",
+      "to": "export function LocalCard({ad,data,onAction,children,primaryLabel,primaryAction}){"
+    },
+    {
+      "path": "src/local-card.jsx",
+      "from": "<div className=\"tcxButtons\"><button type=\"button\" onClick={()=>{set(true);onAction?.()}}>Ver detalle</button>{contact}</div>",
+      "to": "<div className=\"tcxButtons\"><button type=\"button\" onClick={()=>{if(primaryAction)primaryAction();else{set(true);onAction?.()}}}>{primaryLabel||'Ver detalle'}</button>{contact}</div>"
+    },
+    {
+      "path": "src/local-card.d.ts",
+      "from": "onAction?:()=>void;children?:ReactNode}",
+      "to": "onAction?:()=>void;children?:ReactNode;primaryLabel?:string;primaryAction?:()=>void}"
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "from": "import type { Goal, Selection, Slot, HouseContext } from '../shared/house-ads';",
+      "to": "import {HOUSE_DEFAULTS, type Goal, type Selection, type Slot, type HouseContext} from '../shared/house-ads';"
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "from": "  return <aside ref={adNode} className={mixed?",
+      "to": "  if(house){\n    const image=creative?.imageDisabled?undefined:(creative?.imageUrl||HOUSE_DEFAULTS.find(c=>c.id===house.campaign.id)?.creatives[0]?.imageUrl);\n    return <aside ref={adNode} data-placement={slot} data-ad-type=\"HOUSE_AD\" data-campaign={house.campaign.id} aria-label=\"Autopromoción de Trabajo Cerca\">\n      <LocalCard data={{businessName:creative?.title||'Trabajo Cerca',category:'Trabajo Cerca',headline:creative?.mobileMessage||creative?.message||'',commune:place==='Todas'?'':place,photos:image?[{src:image,fit:'cover'}]:[],hours:{mode:'none'}}} primaryLabel={creative?.button||'Conocer más'} primaryAction={()=>{const a={campaignId:house.campaign.id,creativeId:house.creative.id};sendHouseEvent(a,'click');onGoal(house.campaign.goal,a)}}/>\n    </aside>;\n  }\n  return <aside ref={adNode} className={mixed?"
+    },
+    {
+      "path": "scripts/generate-pwa-icons.mjs",
+      "from": "['tc-brand-20261126-v6-192.png',192,normal],['tc-brand-20261126-v6-512.png',512,normal]",
+      "to": "['tc-brand-20261126-v6-192.png',192,mask],['tc-brand-20261126-v6-512.png',512,mask]"
+    },
+    {
+      "path": "scripts/generate-pwa-icons.mjs",
+      "from": "['icon-192.png',192,normal],['icon-512.png',512,normal]",
+      "to": "['icon-192.png',192,mask],['icon-512.png',512,mask]"
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "from": "tc-pwa-20261220-v3",
+      "to": "tc-pwa-20261227-v4",
+      "occurrences": 3
+    },
+    {
+      "path": "public/sw.js",
+      "from": "tc-pwa-20261220-v3",
+      "to": "tc-pwa-20261227-v4",
+      "occurrences": 4
+    },
+    {
+      "path": "index.html",
+      "from": "tc-pwa-20261220-v3",
+      "to": "tc-pwa-20261227-v4",
+      "occurrences": 2
+    }
+  ],
+  "manifest": "{\n  \"name\": \"Trabajo Cerca\",\n  \"short_name\": \"Trabajo Cerca\",\n  \"id\": \"/\",\n  \"start_url\": \"/\",\n  \"scope\": \"/\",\n  \"display\": \"standalone\",\n  \"display_override\": [\n    \"standalone\"\n  ],\n  \"orientation\": \"any\",\n  \"background_color\": \"#f8faf5\",\n  \"theme_color\": \"#06231c\",\n  \"description\": \"Oportunidades laborales, personas y servicios locales en Malleco y Biobío norte.\",\n  \"categories\": [\n    \"business\",\n    \"productivity\"\n  ],\n  \"prefer_related_applications\": false,\n  \"share_target\": {\n    \"action\": \"/share-target\",\n    \"method\": \"POST\",\n    \"enctype\": \"multipart/form-data\",\n    \"params\": {\n      \"title\": \"share_title\",\n      \"text\": \"share_text\",\n      \"url\": \"share_url\",\n      \"files\": [\n        {\n          \"name\": \"share_image\",\n          \"accept\": [\n            \"image/*\"\n          ]\n        }\n      ]\n    }\n  },\n  \"icons\": [\n    {\n      \"src\": \"/tc-brand-20261126-v6-192.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"/tc-brand-20261126-v6-512.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"/tc-brand-20261126-v6-maskable-512.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    }\n  ]\n}\n"
+}

@@ -1,10 +1,11 @@
 {
   "base": "1798375585575",
+  "sourceDigest": "7a2303bd3f3765c7dd874edd77a09390c4206607c6d15d6d584b70298ca6b7d5",
   "changes": [
     {
       "path": "src/local-card.jsx",
       "from": "export function LocalCard({ad,data,onAction,children}){",
-      "to": "export function LocalCard({ad,data,onAction,children,primaryLabel,primaryAction}){"
+      "to": "export function LocalCard({ad,data,onAction,children,primaryLabel,primaryAction,houseArt,houseControls}){"
     },
     {
       "path": "src/local-card.jsx",
@@ -14,17 +15,7 @@
     {
       "path": "src/local-card.d.ts",
       "from": "onAction?:()=>void;children?:ReactNode}",
-      "to": "onAction?:()=>void;children?:ReactNode;primaryLabel?:string;primaryAction?:()=>void}"
-    },
-    {
-      "path": "src/advertising-surfaces.tsx",
-      "from": "import type { Goal, Selection, Slot, HouseContext } from '../shared/house-ads';",
-      "to": "import {HOUSE_DEFAULTS, type Goal, type Selection, type Slot, type HouseContext} from '../shared/house-ads';"
-    },
-    {
-      "path": "src/advertising-surfaces.tsx",
-      "from": "  return <aside ref={adNode} className={mixed?",
-      "to": "  if(house){\n    const image=creative?.imageDisabled?undefined:(creative?.imageUrl||HOUSE_DEFAULTS.find(c=>c.id===house.campaign.id)?.creatives[0]?.imageUrl);\n    return <aside ref={adNode} data-placement={slot} data-ad-type=\"HOUSE_AD\" data-campaign={house.campaign.id} aria-label=\"Autopromoción de Trabajo Cerca\">\n      <LocalCard data={{businessName:creative?.title||'Trabajo Cerca',category:'Trabajo Cerca',headline:creative?.mobileMessage||creative?.message||'',commune:place==='Todas'?'':place,photos:image?[{src:image,fit:'cover'}]:[],hours:{mode:'none'}}} primaryLabel={creative?.button||'Conocer más'} primaryAction={()=>{const a={campaignId:house.campaign.id,creativeId:house.creative.id};sendHouseEvent(a,'click');onGoal(house.campaign.goal,a)}}/>\n    </aside>;\n  }\n  return <aside ref={adNode} className={mixed?"
+      "to": "onAction?:()=>void;children?:ReactNode;primaryLabel?:string;primaryAction?:()=>void;houseArt?:ReactNode;houseControls?:ReactNode}"
     },
     {
       "path": "scripts/generate-pwa-icons.mjs",
@@ -53,7 +44,325 @@
       "from": "tc-pwa-20261220-v3",
       "to": "tc-pwa-20261227-v4",
       "occurrences": 2
+    },
+    {
+      "path": "src/local-card.jsx",
+      "from": "{photos.length?<Gallery locks=",
+      "to": "{houseArt?<div className=\"tcxGallery\">{houseArt}<Curve/></div>:photos.length?<Gallery locks=",
+      "occurrences": 1
+    },
+    {
+      "path": "src/local-card.jsx",
+      "from": "    <div className=\"tcxFoot\">",
+      "to": "    {(!houseArt||primaryAction)&&<div className=\"tcxFoot\">{houseControls}",
+      "occurrences": 1
+    },
+    {
+      "path": "src/local-card.jsx",
+      "from": "{(where||compactHours.length>0)&&",
+      "to": "{!houseArt&&(where||compactHours.length>0)&&",
+      "occurrences": 1
+    },
+    {
+      "path": "src/local-card.jsx",
+      "from": "    </div>\n    {open&&<Modal title=\"Publicidad local\"",
+      "to": "    </div>}\n    {open&&<Modal title=\"Publicidad local\"",
+      "occurrences": 1
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "from": "type: 'HOUSE_AD'; campaign: HouseCampaign; creative: Creative } |",
+      "to": "type: 'HOUSE_AD'; campaign: HouseCampaign; creative: Creative; options?: {type:'HOUSE_AD';campaign:HouseCampaign;creative:Creative}[] } |",
+      "occurrences": 1
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "from": "  completed: Goal[]; slots: Slot[];",
+      "to": "  completed: Goal[]; slots: Slot[]; houseTurn?:number;",
+      "occurrences": 1
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "from": "  const used = new Set<string>();",
+      "to": "  const used = new Set<string>();\n  const eligible=new Map<Slot,HouseCampaign[]>();",
+      "occurrences": 1
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "from": "    const selected = preferred??pool[((input.turn % pool.length) + pool.length) % pool.length];",
+      "to": "    const turn=input.houseTurn??input.turn;\n    if(input.houseTurn!==undefined)eligible.set(slot,pool);\n    const selected = preferred??pool[((turn % pool.length) + pool.length) % pool.length];",
+      "occurrences": 1
+    },
+    {
+      "path": "shared/house-ads.ts",
+      "from": "  return result;\n}\n\nexport function validateHouseCampaign",
+      "to": "  // Offer only eligible slides. One campaign belongs to at most one placement.\n  // The outer 12-second commercial rotation must not reset the reader's slide.\n  if(input.houseTurn!==undefined && context==='home' && input.page!=='forms'){\n    const assigned=new Set(used);\n    for(const ad of Object.values(result))if(ad)assigned.add(ad.campaign.id);\n    for(const slot of input.slots.slice(0,4)){\n      const current=result[slot];\n      if(current?.type!=='HOUSE_AD'||!eligible.has(slot))continue;\n      const {campaign,creative}=current;\n      const choices=[{type:'HOUSE_AD' as const,campaign,creative}];\n      for(const other of eligible.get(slot)??[]){\n        if(choices.length===6)break;\n        if(assigned.has(other.id))continue;\n        choices.push({type:'HOUSE_AD',campaign:other,creative:other.creatives[Math.abs(input.houseTurn)%other.creatives.length]});\n        assigned.add(other.id);\n      }\n      if(choices.length>1)current.options=choices;\n    }\n  }\n  return result;\n}\n\nexport function validateHouseCampaign",
+      "occurrences": 1
+    },
+    {
+      "path": "src/public-ad-allocation.ts",
+      "from": "        turn: turn + rotation,",
+      "to": "        turn: turn + rotation,\n        houseTurn:page==='home' && (!houseContext||houseContext==='home') ? turn : undefined,",
+      "occurrences": 1
+    },
+    {
+      "path": "src/respectful-carousel.ts",
+      "from": "if(!visible||!motion||paused||hover)return;",
+      "to": "if(total<2||!visible||!motion||paused||hover)return;",
+      "occurrences": 1
+    },
+    {
+      "path": "src/respectful-carousel.ts",
+      "from": "return{index,choose,attach,onTouchStart,onTouchEnd,hoverHandlers};",
+      "to": "return{index,choose,attach,onTouchStart,onTouchEnd,hoverHandlers,paused,toggle:()=>setPaused(p=>!p)};",
+      "occurrences": 1
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "start": 148,
+      "end": 171,
+      "before": "  return <aside ref={node} className='tcFormEditorialAd' data-house-co",
+      "after": "}",
+      "to": "  if(!house)return null;\n  return <aside className=\"tcOwnSpot\" data-placement=\"form\" data-house-context={context}\n    data-ad-type=\"HOUSE_AD\" data-campaign={house.campaign.id} aria-label=\"Autopromoción de Trabajo Cerca\">\n    <ProCampaignContent house={house} place={place}/>\n  </aside>;\n}"
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "start": 107,
+      "end": 113,
+      "before": "  const creative=house?presentHouseCreative(house.campaign.id,house.cr",
+      "after": "  const url=safeSponsorUrl(commercial?.url);",
+      "to": ""
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "start": 54,
+      "end": 98,
+      "before": "  const creative=house?presentHouseCreative(house.campaign.id,house.cr",
+      "after": "}",
+      "to": "  if(selection?.type==='COMMERCIAL')return null;\n  const visible=house??fallbackHouse();\n  function click(){\n    const attribution={campaignId:visible.campaign.id,creativeId:visible.creative.id};\n    if(house)sendHouseEvent(attribution,'click');\n    onGoal(goal,attribution);\n  }\n  const controls=choices.length>1&&<div className=\"tcHouseControls\" role=\"group\" aria-label=\"Campañas de Trabajo Cerca\">\n    {choices.map((item,n)=><button type=\"button\" key={item.campaign.id+':'+item.creative.id}\n      aria-pressed={selectedIndex===n} aria-label={'Ver campaña '+(n+1)+' de '+choices.length}\n      onClick={()=>choose(n)}/>)}\n    <button type=\"button\" aria-label={paused?'Reanudar rotación':'Pausar rotación'} onClick={toggle}>\n      <span aria-hidden=\"true\" className={paused?'tcxPlay':'tcxPause'}/>\n    </button>\n  </div>;\n  return <aside ref={node=>{adNode.current=node;attach(node)}} className=\"tcOwnSpot\"\n    data-placement={slot} data-goal={goal} data-ad-type=\"HOUSE_AD\"\n    data-campaign={visible.campaign.id} aria-label=\"Autopromoción de Trabajo Cerca\"\n    onTouchStart={onTouchStart} onTouchEnd={onTouchEnd} {...hoverHandlers}>\n    <ProCampaignContent house={visible} place={place} activate={click} controls={controls}/>\n  </aside>;\n}\n\nfunction fallbackHouse(){\n  const campaign=HOUSE_DEFAULTS.find(c=>c.id==='house-explore')!;\n  return {type:'HOUSE_AD' as const,campaign,creative:campaign.creatives[0]};\n}"
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "start": 34,
+      "end": 39,
+      "before": "  const house=selection?.type==='HOUSE_AD'?selection:null;",
+      "after": "  const goal=house?.campaign.goal??'explore';",
+      "to": "  const base=selection?.type==='HOUSE_AD'?selection:null;\n  const choices=base && !contextual && base.options?.length ? base.options : base?[base]:[];\n  const identity=[slot,place,...choices.map(c=>c.campaign.id+':'+c.creative.id)].join('|');\n  const {index,choose,attach,onTouchStart,onTouchEnd,hoverHandlers,paused,toggle}=\n    useRespectfulCarousel(identity, choices.length);\n  const selectedIndex=index<choices.length?index:0;\n  const house=choices[selectedIndex];\n  const goal=house?.campaign.goal??'explore';"
+    },
+    {
+      "path": "src/advertising-surfaces.tsx",
+      "start": 5,
+      "end": 15,
+      "before": "import { ArrowRight, MapPin, Store, TreePine } from 'lucide-react';",
+      "after": "import {editorialGraphic} from '../shared/editorial-bank';",
+      "to": "import { HOUSE_DEFAULTS, type Goal, type Selection, type Slot, type HouseContext } from '../shared/house-ads';\nimport type { Flow } from './public-panel-support';\nimport { useAdvertising, sendHouseEvent, type HouseAttribution } from './public-ad-allocation';\nimport './advertising-surfaces.css';"
+    },
+    {
+      "path": "src/house-advertising.tsx",
+      "start": 1,
+      "end": 234,
+      "before": "import { useEffect, useMemo, useRef, useState } from 'react';",
+      "after": "}",
+      "to": "import type { Goal, Selection } from '../shared/house-ads';\nimport type { HouseAttribution } from './public-ad-allocation';\nimport { InlineHousePromotion } from './advertising-surfaces';\nimport './house-advertising.css';\nexport { useAdvertising, sendHouseEvent, completeHouseGoal, completedHouseGoals } from './public-ad-allocation';\nexport type { HouseAttribution } from './public-ad-allocation';\n\nexport function HouseBanner(props:{\n  selection: Selection; place:string; contextual?:boolean;\n  onGoal:(goal:Goal, attribution:HouseAttribution)=>void;\n  onImpression:(id:string)=>void;\n}){\n  if(props.selection?.type!=='HOUSE_AD')return null;\n  return <InlineHousePromotion {...props} slot=\"featured\"/>;\n}"
+    },
+    {
+      "path": "src/pro-house-campaign.tsx",
+      "start": 1,
+      "end": 22,
+      "before": "import type {Art} from './house-slide-content';",
+      "after": "}",
+      "to": "import { LocalCard } from './local-card';\nimport { HOUSE_DEFAULTS, type Selection } from '../shared/house-ads';\nimport { safeAdImage } from '../shared/ad-images';\nimport { presentHouseCreative } from './house-creative-presentation';\nimport { useInstitutionalRelease, InstitutionalPhoto } from './house-autonomy';\nimport { DecodedImage } from './decoded-image';\nimport type { ReactNode } from 'react';\nimport './pro-house-campaign.css';\n\ntype Own = Extract<Selection, {type:'HOUSE_AD'}>;\ntype Copy = [string, string, string];\nconst messages:Record<string,Copy> = {\n  'house-advertisers': ['Tu negocio merece ser visto.', 'Muestra tus productos a quienes compran en tu comuna.', 'Anunciar mi negocio'],\n  'house-professionals': ['¿Buscas trabajo?', 'Cuenta qué sabes hacer y cuándo puedes empezar.', 'Publicar mi perfil'],\n  'house-inclusion': ['Tu oficio en vitrina', 'Muestra fotos de tus trabajos en el directorio local.', 'Mostrar mis trabajos'],\n  'house-employers': ['¿Necesitas contratar?', 'Publica tu aviso y encuentra personas de tu zona.', 'Publicar una necesidad'],\n  'house-local-business': ['Que te encuentren cerca', 'Da a conocer tu alojamiento, servicio o local de comida.', 'Promocionar mi negocio'],\n  'house-explore': ['Explora tu zona', 'Consulta las ofertas de las 12 comunas.', 'Explorar empleos']\n};\n\n// Only replace untouched house copy. Never replace a withdrawn or uploaded image.\nexport function houseMessage(house:Own) {\n  const {campaign, creative:raw}=house;\n  const creative=presentHouseCreative(campaign.id,raw);\n  const original=HOUSE_DEFAULTS.find(c=>c.id===campaign.id);\n  const base=original?.creatives.find(c=>c.id===raw.id);\n  const standard=original?.goal===campaign.goal && base &&\n    (['title','mobileMessage','message','button'] as const).every(k=>base[k]===creative[k]);\n  const copy=standard ? messages[campaign.id] : undefined;\n  const image=creative.imageDisabled ? undefined : safeAdImage(creative.imageUrl) || safeAdImage(creative.imageFallbackUrl);\n  const alternate=creative.imageDisabled ? undefined : safeAdImage(creative.imageFallbackUrl);\n  const editorial=Boolean(standard && !creative.storagePath && !creative.imageDisabled && image===base?.imageUrl);\n  return {\n    title:copy?.[0]??creative.title, text:copy?.[1]??(creative.mobileMessage||creative.message),\n    label:copy?.[2]??creative.button, image, alternate, editorial,\n    focus:editorial ? (campaign.id==='house-employers'?'83% 45%':'76% 45%') : 'center'\n  };\n}\n\nexport function ProCampaignContent({house,place,activate,controls}:{\n  house:Own; place:string; activate?:()=>void; controls?:ReactNode;\n}) {\n  const model=houseMessage(house);\n  const {manifest,visualMode}=useInstitutionalRelease(model.editorial);\n  const art=house.campaign.id.replace(/^house-/,'');\n  const edition=model.editorial && visualMode==='legacy'\n    ? manifest?.slides.find(item=>item.slot===art) : undefined;\n  const photo=edition\n    ? <InstitutionalPhoto key={edition.imageUrl} mode=\"legacy\" url={edition.imageUrl} alt={edition.alt} fallbackArtwork={art}/>\n    : model.image && <DecodedImage key={model.image} src={model.image} fallbackSrc={model.alternate}\n        alt=\"\" width={640} height={427} loading=\"lazy\" referrerPolicy=\"no-referrer\"\n        style={{objectPosition:model.focus,objectFit:model.editorial?'cover':'contain'}}/>;\n  return <LocalCard data={{\n      businessName:edition?.title || model.title, category:'Trabajo Cerca',\n      headline:edition?.mobile || model.text, commune:place==='Todas'?'':place, hours:{mode:'none'}\n    }} primaryLabel={model.label} primaryAction={activate}\n    houseArt={<><span className=\"tcHouseMark\" aria-hidden=\"true\">Trabajo Cerca</span>{photo}</>}\n    houseControls={controls}/>;\n}"
+    },
+    {
+      "path": "src/pro-house-campaign.css",
+      "start": 1,
+      "end": 50,
+      "before": "/* Portada equilibrada: publicidad secundaria, estable y sin miniatura",
+      "after": "{.tcProCampaign *{animation:none!important;transition:none!important}}",
+      "to": "/* All overrides are scoped to the house placement. */\naside.tcOwnSpot{display:block;grid-column:1/-1;box-sizing:border-box;width:calc(100% - 24px);max-width:760px;min-width:0;margin:10px auto;padding:0}\n.tcStitchAdvertising aside.tcOwnSpot,aside.tcOwnSpot[data-placement=\"form\"]{width:100%}\n.tcOwnSpot .tcxAd{margin:0}\n.tcOwnSpot .tcxAd .tcxCopy h3{font-size:clamp(18px,6.4cqi,39px);line-height:1.04;text-wrap:balance}\n.tcOwnSpot .tcxAd .tcxCopy p{font-size:clamp(13px,3.65cqi,19px);text-wrap:pretty}\n.tcOwnSpot .tcxBody .tcxGallery{flex-basis:54%;min-height:clamp(138px,44cqi,268px);isolation:isolate}\n.tcOwnSpot .tcxAd .tcxCopy{padding:3cqi 2.9cqi 3cqi 2.3cqi}\n.tcOwnSpot .tcxGallery .tcHouseMark{display:grid;place-items:center;position:absolute;inset:0;padding:5% 4% 5% 28%;border-radius:10px;\n  background:linear-gradient(140deg,#e6f1bc,#eef6e3);color:#07452d;font-size:0}\n.tcOwnSpot .tcHouseMark:before{content:\"\";width:100%;height:100%;background:url('/brand/trabajo-cerca-oficial.svg') center/contain no-repeat}\n.tcOwnSpot .tcxAd .tcxBody .tcxGallery img{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;background:#f8faf5;z-index:1}\n.tcOwnSpot .tcxGallery img[data-image-state=\"error\"]{opacity:0}\n.tcOwnSpot .tcxBody .tcxGallery .tcxCurve{z-index:2}\n.tcOwnSpot .tcxAd .tcxFoot{padding:2cqi;justify-content:center;gap:1.5cqi}\n.tcOwnSpot .tcxAd .tcxFoot .tcxButtons{flex:1 1 150px}\n.tcOwnSpot .tcxAd .tcxFoot .tcxButtons button{background:linear-gradient(100deg,#107435,#075835);color:#fff;\n  min-height:44px;white-space:normal;padding:9px 12px;font-size:clamp(14px,3.4cqi,18px);gap:10px}\n.tcOwnSpot .tcxAd .tcxFoot .tcxButtons button:after{content:\"\";border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);width:.45em;height:.45em;flex:none}\n.tcOwnSpot .tcxAd .tcxFoot .tcxButtons button:hover{background:#06482b}\n.tcOwnSpot button:focus-visible{outline:3px solid #a88008;outline-offset:1px}\n.tcOwnSpot .tcHouseControls{display:flex;justify-content:center;flex-wrap:wrap;max-width:100%}\n.tcOwnSpot .tcxAd .tcHouseControls button{display:grid;place-items:center;padding:0;background:none;min-width:28px;min-height:32px;border:0;border-radius:8px;color:#075835;cursor:pointer}\n.tcOwnSpot .tcHouseControls button[aria-pressed]:before{content:\"\";width:7px;height:7px;border-radius:99px;box-shadow:inset 0 0 0 1px #638776}\n.tcOwnSpot .tcHouseControls button[aria-pressed=true]:before{width:17px;background:#107435;box-shadow:none}\n.tcOwnSpot[data-placement=\"form\"] .tcxBody{margin-bottom:2cqi}\n.tcOwnSpot[data-placement=\"form\"] .tcxBody .tcxGallery{flex-basis:43%;min-height:95px}\n.tcOwnSpot[data-placement=\"form\"] .tcxAd .tcxCopy h3{font-size:clamp(16px,5cqi,26px)}\n.tcOwnSpot[data-placement=\"form\"] .tcxAd .tcxCopy p{font-size:clamp(12px,3.45cqi,16px)}\n@container (max-width:380px){.tcOwnSpot .tcHouseControls{flex-basis:100%}}\n@media(prefers-reduced-motion:no-preference){\n .tcOwnSpot .tcxGallery img[data-image-state=\"ready\"]{animation:tcxReveal .23s ease-out}\n}"
+    },
+    {
+      "path": "index.html",
+      "from": "rel=\"icon\" type=\"image/svg+xml\" href=\"/brand/tc-brand-20261126-v6.svg\"",
+      "to": "rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/tc-brand-20261126-v6-192.png?v=tc-pwa-20261227-v4\"",
+      "occurrences": 1
+    },
+    {
+      "path": "index.html",
+      "from": "href=\"/icon-192.png?v=tc-pwa-20261227-v4\"",
+      "to": "href=\"/tc-brand-20261126-v6-192.png?v=tc-pwa-20261227-v4\"",
+      "occurrences": 1
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "from": ",\n    {\n      \"src\": \"/brand/tc-brand-20261126-v6.svg\",\n      \"sizes\": \"any\",\n      \"type\": \"image/svg+xml\",\n      \"purpose\": \"any\"\n    }",
+      "to": "",
+      "occurrences": 1
+    },
+    {
+      "path": "scripts/test-pwa-brand.mjs",
+      "from": "assert.ok(493*.75<1024*.4);",
+      "to": "assert.deepEqual(m.icons.map(i=>[i.purpose,i.sizes]),[['any','192x192'],['any','512x512'],['maskable','512x512']]);\nfor(const rel of ['icon','apple-touch-icon']){\n const link=html.split('<link rel=\"'+rel+'\"')[1]?.split('>')[0]||'';\n assert.ok(link.includes('href=\"'+m.icons[0].src+'\"'));\n}\nconst mask=read('public/brand/tc-brand-20261126-v6-maskable.svg');\nassert.ok(mask.includes('translate(128 128) scale(.75)'));\nassert.ok(mask.includes('cx=\"512\" cy=\"512\" r=\"493\"'));\nassert.ok(493*.75<1024*.4);\nconst png=path=>readFileSync(new URL('../public/'+path,import.meta.url));\nassert.deepEqual(png('icon-192.png'),png(m.icons[0].src.slice(1).split('?')[0]));\nassert.deepEqual(png('icon-512.png'),png('icon-maskable-512.png'));\nassert.deepEqual(png('icon-512.png'),png(m.icons[1].src.slice(1).split('?')[0]));\n",
+      "occurrences": 1
     }
   ],
-  "manifest": "{\n  \"name\": \"Trabajo Cerca\",\n  \"short_name\": \"Trabajo Cerca\",\n  \"id\": \"/\",\n  \"start_url\": \"/\",\n  \"scope\": \"/\",\n  \"display\": \"standalone\",\n  \"display_override\": [\n    \"standalone\"\n  ],\n  \"orientation\": \"any\",\n  \"background_color\": \"#f8faf5\",\n  \"theme_color\": \"#06231c\",\n  \"description\": \"Oportunidades laborales, personas y servicios locales en Malleco y Biobío norte.\",\n  \"categories\": [\n    \"business\",\n    \"productivity\"\n  ],\n  \"prefer_related_applications\": false,\n  \"share_target\": {\n    \"action\": \"/share-target\",\n    \"method\": \"POST\",\n    \"enctype\": \"multipart/form-data\",\n    \"params\": {\n      \"title\": \"share_title\",\n      \"text\": \"share_text\",\n      \"url\": \"share_url\",\n      \"files\": [\n        {\n          \"name\": \"share_image\",\n          \"accept\": [\n            \"image/*\"\n          ]\n        }\n      ]\n    }\n  },\n  \"icons\": [\n    {\n      \"src\": \"/tc-brand-20261126-v6-192.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"/tc-brand-20261126-v6-512.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"/tc-brand-20261126-v6-maskable-512.png?v=tc-pwa-20261227-v4\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    }\n  ]\n}\n"
+  "tests": {
+    "0": {
+      "original": "Official mobile: six ad panels with readable copy, circular brand and concise publishing choices",
+      "data": {
+        "name": "Seis campañas propias con acción, foto y territorio correspondientes",
+        "covers": [
+          "6 mensajes sobre inventario elegible",
+          "tarjeta local",
+          "acción y atribución de la creatividad visible",
+          "respaldo de marca"
+        ],
+        "description": "En un ensayo sin reservas y con las seis campañas elegibles en un solo espacio, comprobar cada creatividad. No habilitar ni modificar campañas reales.",
+        "steps": [
+          "Verificar las seis opciones con los controles y recorrerlas por teclado y por tacto.",
+          "Comprobar en 320, 360, 390, 430, 768 px y escritorio que nombre, mensaje, foto y botón son legibles y la comuna corresponde al filtro.",
+          "Abrir sin enviar los destinos de perfil, directorio, contratación, publicidad y empleos. Comprobar en aislamiento el identificador de la campaña y variante en cada acción.",
+          "Quitar una imagen, simular un error y personalizar un mensaje en el entorno aislado."
+        ],
+        "expected": "Cada acción abre el destino de la tarjeta. El anuncio mantiene el mensaje personalizado, presenta la identidad de Trabajo Cerca si falta la foto y respeta las reservas y la elegibilidad territorial."
+      }
+    },
+    "4": {
+      "original": "Galería accesible con avance automático y deslizamiento táctil",
+      "data": {
+        "description": "Avance cada 5 s solo con más de una opción, al menos media tarjeta visible y movimiento permitido. La interacción pausa y el usuario puede reanudar.",
+        "steps": [
+          "En una ubicación con tres campañas propias elegibles, probar las flechas táctiles mediante deslizamiento y pulsar cada indicador.",
+          "Pausar, reanudar y probar movimiento reducido. Volver a la primera creatividad.",
+          "Con permiso de analítica en aislamiento, observar los eventos de cada tarjeta tras un segundo de visibilidad."
+        ],
+        "expected": "Las tres opciones son accesibles. La rotación comercial no reinicia la propia mientras no cambie la elegibilidad. No se repiten impresiones al volver a la misma creatividad en el mismo espacio y lugar."
+      }
+    },
+    "24": {
+      "original": "Cada espacio sin campaña comercial muestra autopublicidad territorial",
+      "data": {
+        "covers": [
+          "reservas comerciales",
+          "sección y comuna",
+          "búsqueda, listado, destacado y formulario",
+          "GET /api/growth/institutional",
+          "identidad visual de Trabajo Cerca",
+          "galería sin desbordamiento"
+        ],
+        "steps": [
+          "Abrir la portada con una comuna sin anuncio comercial elegible en ese momento.",
+          "Observar la autopromoción propia después del buscador.",
+          "Buscar entre las ofertas el segundo espacio de autopromoción integrada.",
+          "Comprobar que el espacio territorial destacado muestra campaña propia cuando no tiene anunciante.",
+          "Cambiar a otra comuna y verificar que no se muestra publicidad comercial fuera de su segmento.",
+          "En vista móvil, verificar que el beneficio de fundadores se presenta como tarjeta ilustrada y no requiere desplegar un resumen, siempre que no haya campaña comercial destacada.",
+          "Comprobar en los cuatro espacios la cinta verde, etiqueta territorial, foto derecha y separación curva. En formularios comprobar que no aparezca un botón que pueda enviarlos.",
+          "Contrastar en 320, 360, 375, 390, 430, 768 y escritorio el texto y la foto sin deformar. Probar una sustitución administrativa, una retirada y una carga fallida.",
+          "En una sesión de prueba con dos campañas propias sin segmentación común comprobar que cada una se respeta en su comuna y solo se ven controles si hay más de una opción elegible."
+        ],
+        "expected": "Las reservas válidas conservan prioridad. Cada promoción propia respeta su espacio, contexto y texto. Las fotos mantienen proporción y encuadre y las imágenes editadas se muestran completas. La identificación de marca resuelve los fallos de carga."
+      }
+    },
+    "33": {
+      "original": "Arranque estable y autopublicidad móvil sin salto",
+      "data": {
+        "steps": [
+          "Abrir Trabajo Cerca en una sesión móvil nueva de 375 px",
+          "Comprobar que durante la carga aparece un único espacio reservado de tamaño acotado para la promoción",
+          "Tras cargar el inventario, comprobar texto a la izquierda, foto a la derecha y acción completa debajo en las tarjetas propias de portada.",
+          "Comprobar que el buscador y las primeras ofertas son utilizables mientras llegan otras páginas",
+          "Navegar a Directorio y regresar a Empleos sin desplazamiento horizontal",
+          "Simular reconstrucción del feed durante ingreso frío y comprobar que no aparece un falso mensaje de cero ofertas."
+        ]
+      }
+    },
+    "42": {
+      "original": "Instalación PWA con logo nítido e iconos correctos",
+      "data": {
+        "steps": [
+          "Abrir la página pública con el arranque ralentizado, comprobar el logo circular y el indicador de carga, y confirmar que desaparecen al abrir la aplicación.",
+          "Comprobar que el manifiesto ofrece tres PNG versionados, dos any y un maskable. Aplicar máscaras circulares y redondeadas. El favicon y el acceso de Apple coinciden con el PNG de 192 px.",
+          "Comprobar que cada PNG versionado responde correctamente y tiene las dimensiones declaradas.",
+          "Comprobar que el favicon y la imagen de inicio refieren al mismo símbolo y que no se usa el cuadrado oscuro anterior.",
+          "En una tablet Huawei, validar por separado un acceso nuevo y uno anterior tras aceptar la actualización. Registrar la insignia añadida por Edge."
+        ]
+      }
+    },
+    "55": {
+      "original": "Portada equilibrada: búsqueda, anuncio compacto y ofertas",
+      "data": {
+        "steps": [
+          "En móvil de 390x844 abrir portada, comprobar comuna y buscador antes del anuncio y ofertas visibles en primera pantalla cuando haya datos.",
+          "En el espacio tras el buscador, comprobar que el anuncio comercial o propio muestra la foto o la marca de respaldo y la acción de la campaña visible.",
+          "Abrir el CTA de oficios y negocios y comprobar que abre el directorio gratuito en modo publicación; CTA de publicidad comercial debe mantener destino original.",
+          "Verificar cargos largos de dos líneas, empresa, comuna, estado, fuente y fecha original sin solaparse ni recortar la acción.",
+          "Cambiar de comuna, filtros y abrir/cerrar detalles y directorio; verificar campañas vigentes, sin escribir registros comerciales.",
+          "Verificar estado de catálogo no disponible sin cifras inventadas y diseño en escritorio."
+        ]
+      }
+    }
+  },
+  "hashes": {
+    "src/local-card.jsx": {
+      "original": "70a126bb3610eb04a2e41bf8ebe9da0d0d89b887bdc4bb3491cb7b75bb4ceec7",
+      "result": "5943b306f8f273132c6914d3eaea362cfc7837a1acfa62a0d49cba584bc036d8"
+    },
+    "src/local-card.d.ts": {
+      "original": "139eff71a568fb3a41956cdfcaee24c06523bc658a0fe61aa1993ca70768fed7",
+      "result": "6914366edb2b46f535e04a1786982a72cf2572fb3c2d62829051694c445a221c"
+    },
+    "scripts/generate-pwa-icons.mjs": {
+      "original": "738770f3c6765855e91cbbbb9b6f41a39eb649378e18b32e4b0550cbceb253f9",
+      "result": "6130a5dd926380cc0eb434cecbba5883c1ccc81e3fb38a13daac473c005bb4f4"
+    },
+    "public/manifest.webmanifest": {
+      "original": "a9c5329ab7282ef40d522d02a7c9e34dcd47fe926e8c3a5d81d8893678e37792",
+      "result": "5532d21796364bff17d4297fdd3cf78b9af6ec9d6826c3c9fec0408bb4334e37"
+    },
+    "public/sw.js": {
+      "original": "45bcdc4c2f40b84082507dd9d9beaaa7d73d0e83900ce4f45321a4b7c67d5d91",
+      "result": "b2d7b08bfb420fe6c97dae8ecd5962a4186bc566b32e385202b0a362e0f3a48e"
+    },
+    "index.html": {
+      "original": "e9fb475fbacb5399db7b88af5ec42ef65ca16d291a2f5ee7d71358e47d12bfed",
+      "result": "706e91489036ddcc74288d8d69b084644ef09b48339fb505716de528d917848f"
+    },
+    "shared/house-ads.ts": {
+      "original": "b60c2e89991b04fc46a9ce0c148cafa55256c2d580903dad448021d9542a152f",
+      "result": "8029c46fa1c4460bd9168cbd671a3184de851181402e90d4c69f6c9467f49481"
+    },
+    "src/public-ad-allocation.ts": {
+      "original": "7ec0e7b3991080a93d37080a692fa2bb4e995e371d0a5071a05d211244057801",
+      "result": "bcacd5d67eb11e661b2bcc0330018b5e1a14272f0dc755122aadb0f7096dd99a"
+    },
+    "src/respectful-carousel.ts": {
+      "original": "801f48cc0395ab642f7744e8d331c3cdeafd0a0c4afe98938bafebcfa41dec72",
+      "result": "b814e28fb33721f06b150aa27cee0c80440c2ed62e714efff6cc3228dc7fc780"
+    },
+    "src/advertising-surfaces.tsx": {
+      "original": "e0bc569e1c2dd16b49523950738a4a21e5a87ffb97032a87e7ccc8982b2d5116",
+      "result": "fd99359ebfc169dd0e1108cc5aff4353b55c75702c7299b1aba8c87f386a4bf2"
+    },
+    "src/house-advertising.tsx": {
+      "original": "cb89be9a8a2c5d29286b82890e0495783c34d5dfeb75afaae0038be8a8a236a6",
+      "result": "3ea3a51d5962b9e353870a02dfaff43be25e00d715515d3485b10a78871594e2"
+    },
+    "src/pro-house-campaign.tsx": {
+      "original": "9db1fe311cb7a6f243c1c0befaf4d0a7bbb02bb6dce468ae7cb821462713ee56",
+      "result": "cdbe665b9cd6fd3dec07b343f479c506168ae2b31d9f8a92875d1e3b3ffa70ed"
+    },
+    "src/pro-house-campaign.css": {
+      "original": "e6ab5dcc3a40e70e512d1175d3f367c057bdc0a7e3e88e342149bc8018c715a9",
+      "result": "7a21c4cdfc9c4a25b886d38821c14621ec280d63ecca584f049dca21d765024a"
+    },
+    "scripts/test-pwa-brand.mjs": {
+      "original": "5c8087feb9852ef1e84515b8903143cf57e3153c118b6f79c87296515da3ad74",
+      "result": "359dda70d09523d866ebed02fc3ea973f85812962b436598dd507c3f5a7dc202"
+    },
+    "tests/tests.json": {
+      "original": "10c9ebdb038e6969a44b4c05ec05dc4b0f73b4d4faf5567546f80b8ef66453e5",
+      "result": "b401ab403e0a86130eb890b4907fc61060206487139a456ecdbe06f99ab83f09"
+    }
+  }
 }

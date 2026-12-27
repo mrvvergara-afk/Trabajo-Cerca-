@@ -1,0 +1,39 @@
+name: Validar tarjeta propia e icono
+on:
+  push:
+    branches: [fix/autopublicidad-icono-recuperacion]
+    paths: ['integrations/publicidad-local/recuperacion/**', '.github/workflows/autopublicidad-aislada.yml']
+permissions:
+  contents: read
+jobs:
+  tarjeta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: integrations/publicidad-local
+      - uses: actions/checkout@v4
+        with:
+          ref: c445112b9cdb78adfce9d8065e32411c4f412c4b
+          path: fotos
+          persist-credentials: false
+          sparse-checkout: integrations/appdeploy/house-ads/public/resources
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependencias aisladas
+        working-directory: integrations/publicidad-local/recuperacion
+        run: |
+          npm install --no-audit --no-fund --no-save --ignore-scripts --prefix "$PWD" vite@8.0.3 playwright@1.58.2 lucide-react@0.469.0 preact@10.29.8 react@19.0.0 react-dom@19.0.0 @resvg/resvg-js@2.6.2
+          ./node_modules/.bin/playwright install --with-deps chromium webkit
+      - name: Comprobar los componentes públicos sin AppDeploy
+        working-directory: integrations/publicidad-local/recuperacion
+        run: node visual.mjs "$GITHUB_WORKSPACE/fotos/integrations/appdeploy/house-ads/public/resources"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: control-visual
+          path: integrations/publicidad-local/recuperacion/capturas
+          retention-days: 7

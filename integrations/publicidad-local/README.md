@@ -2,7 +2,15 @@
 
 **Formulario simplificado sobre 1798328107733. Paquete de código para revisión.** Versión de origen consultada en AppDeploy 1798311831172, aplicación trabajo-cerca-laboratorio-3ojgro. Actualización de código sin editar campañas ni enviar solicitudes a producción. El repositorio de GitHub no se utiliza para publicar una copia íntegra de la aplicación privada.
 
-## Carrusel sobre la versión 1798331944789
+## Nombre y galería completa sobre 1798336921798
+
+El título se ajusta al ancho real del texto después de cargar la fuente y al cambiar de tamaño. Conserva 14 px como mínimo y el salto de emergencia para palabras extraordinariamente largas. Se comprobó que Supermercado ocupa una sola línea en la ficha de Supermercado Aqui! en Chromium y WebKit a 320, 360, 390, 430, 592 y 768 px.
+
+Los turnos fijos de 12 segundos no alcanzaban para tres fotografías separadas por 7,5 segundos. Ahora el coordinador mantiene 12 segundos como mínimo. Cada galería visible solicita el siguiente cambio a los 4,25 segundos y libera el turno tras presentar cada foto válida durante al menos 4 segundos. La descarga no cuenta como exposición. Las galerías fuera de pantalla no bloquean el cambio. Se mantienen la pausa, la revisión del detalle, el movimiento reducido y la validación de vigencia y territorio. La regla se aplica a la rotación automática en primer plano, sin intervenir navegación, cambios de comuna o retiros de campañas.
+
+En una prueba local del espacio de búsqueda con inventario público y medios de Mininco, en ambos navegadores se observaron por orden 3 fotos de Fruteria Primor, 4 de Hostería Gustito, 3 de Supermercado Aqui! y 3 de Ferretería El Clavito antes de regresar al inicio. La prueba carousel.mjs también verifica una secuencia de cinco imágenes en un catálogo aislado, incluido el cambio al siguiente anunciante. El instalador genera los dos cambios de aplicación en src/local-card.jsx y src/public-ad-allocation.ts. Conservar 1798336921798 para revertir el código sin tocar registros ni medios.
+
+## Carrusel anterior sobre la versión 1798331944789
 
 La versión anterior precargaba todas las fotos y desmontaba la visible antes de decodificar la siguiente. El fundido empezaba sobre el fondo vacío. Al cambiar de anunciante también se perdía el elemento preparado.
 

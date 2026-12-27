@@ -9,17 +9,33 @@ const require=createRequire(join(resolve(root),'package.json'));
 const {createServer}=await import(pathToFileURL(require.resolve('vite')));
 const {chromium,webkit}=require('playwright');
 const media=args.slice(0,3).map(p=>readFileSync(p));
-const server=await createServer({root:resolve(root),server:{host:'127.0.0.1',hmr:false},plugins:[{
+const server=await createServer({root:resolve(root),resolve:{alias:{'@appdeploy/client':'virtual:catalogue'}},server:{host:'127.0.0.1',hmr:false},plugins:[{
  name:'gallery-test',
+ resolveId(id){if(id==='virtual:catalogue')return id},
+ load(id){if(id==='virtual:catalogue')return 'export const api={get:async()=>({data:window.sample})}'},
+
  configureServer(s){s.middlewares.use('/gallery.html',async (_,res)=>{
  res.setHeader('Content-Type','text/html;charset=utf-8');
  res.end(await s.transformIndexHtml('/gallery.html',`<div id="root"></div><script type="module">
  import React from 'react';import {createRoot} from 'react-dom/client';
+ import {useAdvertising} from '/src/public-ad-allocation.ts';
  import {LocalCard} from '/src/local-card.jsx';import '/src/index.css';
  const root=createRoot(document.querySelector('#root'));
  const draw=n=>root.render(Array.from({length:n},(_,i)=>React.createElement('section',{key:i,style:{minHeight:'100vh'}},
  React.createElement(LocalCard,{data:{businessName:'Ensayo '+i,commune:'Ercilla',headline:'Ensayo',photos:[0,1,2,3,4].map(j=>({src:'https://test.appdeploy.ai/'+i+'-'+j,fit:j===1?'contain':'cover'}))}}))));
- draw(Number(location.search.slice(1)));
+ function Placement(){
+   const choice=useAdvertising('Ercilla','Todas','home',['search']).selections.search;
+   return choice?React.createElement(LocalCard,{key:choice.campaign.id,ad:choice.campaign}):null;
+ }
+ if(location.search==='?turn'){
+   window.sample={complete:true,house:[],commercial:['a','b'].map(id=>({
+     id,status:'active',priority:1,communes:['Ercilla'],pages:['home'],placements:['search'],
+     startAt:'2020-01-01T00:00:00Z',endAt:'2099-01-01T00:00:00Z',
+     businessName:'Supermercado '+id,headline:'Ensayo',imageUrl:'https://test.appdeploy.ai/'+id+'-0',
+     slides:[1,2,4,5].map(j=>({kind:'image',imageUrl:'https://test.appdeploy.ai/'+id+'-'+j}))
+   }))};
+   root.render(React.createElement(Placement));
+ }else draw(Number(location.search.slice(1)));
  </script>`))
  })}}]});
 await server.listen();
@@ -76,5 +92,29 @@ try{for(const engine of [chromium,webkit]){
  await page.waitForTimeout(250);
  assert.deepEqual(requests.sort(),['0-0','0-1']);
  console.log(engine.name(),'OK con movimiento',requests.length);
+ await page.goto(origin+'gallery.html?turn',{waitUntil:'domcontentloaded'});
+ await page.locator('.tcxGallery .shown img').waitFor();
+ const first=await page.locator('h3').innerText();
+ const lines=await page.locator('h3').evaluate(el=>{
+   const range=document.createRange();range.setStart(el.firstChild,0);range.setEnd(el.firstChild,12);
+   return range.getClientRects().length;
+ });
+ assert.equal(lines,1);
+ const sequence=await page.evaluate(first=>new Promise(resolve=>{
+   const start=performance.now(),result=[];
+   function inspect(){
+     if(document.querySelector('h3')?.innerText!==first||performance.now()-start>30000)return resolve(result);
+     const img=document.querySelector('.tcxGallery .shown img');
+     const id=img?.src.split('-').pop();
+     if(id!==result.at(-1))result.push(id);
+     requestAnimationFrame(inspect)
+   }
+   inspect()
+ }),first);
+ assert.notEqual(await page.locator('h3').innerText(),first);
+ assert.deepEqual(sequence.slice(0,5),['0','1','2','4','5']);
+ assert.deepEqual(errors,[]);
+ console.log(engine.name(),'OK turno completo',sequence);
+
  }finally{await browser.close()}
 }}finally{await server.close()}

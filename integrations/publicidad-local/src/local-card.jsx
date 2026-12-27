@@ -61,7 +61,8 @@ function Photo({item,mode,alt,large,logo,ready,failed}){
     node.replaceChildren(img);
     if(img.complete)loaded();
     else {img.onload=loaded;img.onerror=reject}
-    return ()=>{active=false;img.onload=img.onerror=null};
+    const deadline=setTimeout(()=>{if(!img.complete)reject()},15000);
+    return ()=>{clearTimeout(deadline);active=false;img.onload=img.onerror=null};
   },[item.url]);
   useLayoutEffect(()=>{
     const img=ref.current.firstChild;
@@ -72,7 +73,7 @@ function Photo({item,mode,alt,large,logo,ready,failed}){
   },[item.url,mode,alt,logo,large,fit,x,y]);
   return <span ref={ref} className={'tcxLayer '+mode} data-fit={fit}/>;
 }
-function Gallery({items,alt,logo=false,large=false,suspended=false,nextCover,nextLogo}){
+function Gallery({items,alt,logo=false,large=false,suspended=false,nextCover,nextLogo,locks,turn}){
   const host=useRef(null);
   const [visible,observe]=useState(false);
   const [motion,allow]=useState(false);
@@ -121,11 +122,29 @@ function Gallery({items,alt,logo=false,large=false,suspended=false,nextCover,nex
     target||(!current?valid[0]:auto&&!navigator.connection?.saveData&&valid[(index+1)%valid.length])
   );
   const next=pending?.url;
+  const viewed=useRef(new Set());
+  useLayoutEffect(()=>{viewed.current.clear()},[turn]);
+  useLayoutEffect(()=>{
+    if(!locks||!visible||!motion||!hasItems)return;
+    const key=Symbol();
+    const seen=viewed.current;
+    const complete=()=>valid.every(item=>seen.has(item.url));
+    if(!suspended&&!pause&&!hover&&complete())return;
+    locks.add(key);
+    let release;
+    if(current&&!suspended&&!pause&&!hover){
+      release=setTimeout(()=>{
+        seen.add(current.url);
+        if(complete())locks.delete(key);
+      },4000);
+    }
+    return ()=>{clearTimeout(release);locks.delete(key)};
+  },[locks,turn,visible,motion,hasItems,suspended,pause,hover,current?.url,valid.length]);
   useEffect(()=>{
     if(!auto||!current||target)return;
-    const timer=setTimeout(()=>request(valid[(index+1)%valid.length].url),7500);
+    const timer=setTimeout(()=>request(valid[(index+1)%valid.length].url),locks?4250:7500);
     return ()=>clearTimeout(timer);
-  },[auto,current?.url,valid[(index+1)%valid.length]?.url,target?.url]);
+  },[auto,locks,current?.url,valid[(index+1)%valid.length]?.url,target?.url]);
   useEffect(()=>{
     if(!next||next!==decoded?.getAttribute("src")||!decoded.isConnected||(current&&!target))return;
     if(motion&&current)retain(current.url);
@@ -153,6 +172,40 @@ function Gallery({items,alt,logo=false,large=false,suspended=false,nextCover,nex
   </div>;
 }
 
+function BusinessName({name}){
+  const title=useRef(null);
+  useLayoutEffect(()=>{
+    const el=title.current;
+    let active=true,width=-1;
+    function fit(force=false){
+      if(!active||!el.clientWidth||(!force&&width===el.clientWidth))return;
+      width=el.clientWidth;
+      el.style.removeProperty('font-size');
+      const size=parseFloat(getComputedStyle(el).fontSize);
+      const probe=document.createElement('span');
+      probe.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;max-width:none;width:max-content;font:inherit;letter-spacing:inherit';
+      el.appendChild(probe);
+      let longest=0;
+      for(const word of (name||'').split(/\s+/)){
+        probe.textContent=word;
+        longest=Math.max(longest,probe.getBoundingClientRect().width);
+      }
+      probe.remove();
+      if(longest>width-1)el.style.fontSize=Math.max(14,Math.floor(size*(width-2)/longest*10)/10)+'px';
+    }
+    fit();
+    let pending;
+    const observer=window.ResizeObserver&&new ResizeObserver(()=>{
+      cancelAnimationFrame(pending);
+      pending=requestAnimationFrame(()=>fit());
+    });
+    observer?.observe(el);
+    document.fonts?.ready.then(()=>fit(true));
+    return ()=>{active=false;cancelAnimationFrame(pending);observer?.disconnect()};
+  },[name]);
+  return <h3 ref={title}>{name}</h3>;
+}
+
 export function LocalCard({ad,data,onAction,children}){
   const d=data||presented(ad);
   const [open,set]=useState(false);
@@ -173,8 +226,8 @@ export function LocalCard({ad,data,onAction,children}){
     <div className="tcxBand"><span><Megaphone aria-hidden="true"/>Publicidad Local</span>{place&&<b>{place}<MapPin aria-hidden="true"/></b>}</div>
     <div className="tcxBody"><div className="tcxCopy">{photos.length>0&&logo}
       {d.category&&<small><Store aria-hidden="true"/>{d.category}</small>}
-      <h3>{d.businessName}</h3><p>{d.headline}</p></div>
-      {photos.length?<Gallery nextLogo={ad?.nextLogo} nextCover={ad?.nextCover} suspended={open} items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand"><Curve/>{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
+      <BusinessName name={d.businessName}/><p>{d.headline}</p></div>
+      {photos.length?<Gallery locks={ad?.galleryLocks} turn={ad?.rotation} nextLogo={ad?.nextLogo} nextCover={ad?.nextCover} suspended={open} items={photos} alt={d.businessName}/>:logo?<div className="tcxBrand"><Curve/>{logo}</div>:<div className="tcxEmpty"><Megaphone/>Sin fotografía</div>}</div>
     <div className="tcxFoot">
       {(where||compactHours.length>0)&&<div className="tcxInfo">
         {where&&<div><MapPin aria-hidden="true"/>{where}</div>}

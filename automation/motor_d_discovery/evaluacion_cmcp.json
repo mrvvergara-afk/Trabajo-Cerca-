@@ -1,4 +1,237 @@
 {
-  "approved": [],
-  "pending": []
+  "approved": [
+    {
+      "id_fuente": "cmpc_19736",
+      "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19681",
+      "cargo": "OPERADOR TERRENO EFLUENTES",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
+      "fecha_publicacion": "2026-12-24",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19838",
+      "cargo": "LIDER PROCESOS Y CALIDAD - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19764",
+      "cargo": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19756",
+      "cargo": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
+      "fecha_publicacion": "2026-12-16",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19458",
+      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
+      "fecha_publicacion": "2026-12-09",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
+      "id_fuente": "cmpc_19182",
+      "cargo": "ANALISTA LABORATORIO I",
+      "empresa": "CMPC",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
+      "fecha_publicacion": "2026-11-18",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    }
+  ],
+  "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
+      "title": "MAESTRO MANTENCION TURNO",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19844?c=cmpc",
+      "title": "MAESTRO MANTENCION TURNO",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
+      "title": "Supervisor Almacen de MP",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19845?c=cmpc",
+      "title": "SUPERVISOR DE PRODUCCIÓN",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19880?c=cmpc",
+      "title": "ELECTRICO",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19787?c=cmpc",
+      "title": "Staff Engineer Soluciones Digitales",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
+      "title": "Instrumentista de Turno - Puente Alto",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19746?c=cmpc",
+      "title": "MAESTRO ELÉCTRICO DE MANTENCION - Los Ángeles, Planta Niuform",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19739?c=cmpc",
+      "title": "Jefe/a de Proyectos - Planta Los Angeles",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19734?c=cmpc",
+      "title": "Técnico Administrativo",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19715?c=cmpc",
+      "title": "Encargado/a patio - Pudahuel",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19714?c=cmpc",
+      "title": "Apilador/a - Osorno",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
+      "title": "Especialista Mecánico Generación - Los Ángeles",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
+      "title": "Analista de Planificacion y Dibujo",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
+      "title": "Ingeniero/a de Proyectos - Holding Los Angeles",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
+      "title": "INGENIERO GESTION BASE DATOS",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
+      "title": "INGENIERO/A PROGRAMACION Y CONTROL - Puente Alto",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    }
+  ]
 }

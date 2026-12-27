@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-27T15:56:54.469936-03:00",
+  "last_run": "2026-12-27T18:26:32.216537-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15275,6 +15275,42 @@
     "2d33bf20963a9473b568": {
       "first_seen": "2026-12-27T13:07:48.348310-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/urgente-tres-horas-por-dia-desde-casa-3107994.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9f545d184996e1d773ae": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/jefe-a-de-tienda-retail-3108038.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "c01357a677ca0e6aacb2": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/oportunidad-para-cesantes-3108030.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "8f4cda4e579e1ca4b5cf": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operador-tienda-cajero-a-de-supermercado-en-pucon-ix-region-turnos-rotativos-am-y-pm-turnos-completos-3108029.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6d0738a92a1302dcac19": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operador-tienda-reponedor-a-para-supermercado-en-pucon-ix-region-horario-rotativos-am-y-pm-3108028.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "9ed8bd4504e76e4f9439": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/operador-tienda-reponedor-a-para-supermercado-en-villarrica-ix-region-horario-rotativos-am-y-pm-3108027.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a58f4fcfd5eca119c440": {
+      "first_seen": "2026-12-27T18:26:32.216537-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-de-control-de-accesos-para-supermercado-coronel-viii-region-3108026.html",
       "source": "Inventario D04",
       "commune": null
     }

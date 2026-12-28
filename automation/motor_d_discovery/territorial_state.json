@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-27T19:58:48.577131-03:00",
+  "last_run": "2026-12-27T23:55:49.985268-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15311,6 +15311,18 @@
     "a58f4fcfd5eca119c440": {
       "first_seen": "2026-12-27T18:26:32.216537-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/operario-de-control-de-accesos-para-supermercado-coronel-viii-region-3108026.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "ce43a914d60cb771f055": {
+      "first_seen": "2026-12-27T23:55:49.985268-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/paramedico-de-rescate-para-temuco-periodo-estival-3108088.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "99e25db78aa551539b11": {
+      "first_seen": "2026-12-27T23:55:49.985268-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/empresa-necesita-para-venta-y-distribucion-3108085.html",
       "source": "Inventario D04",
       "commune": null
     }

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-28T20:00:55+00:00",
+  "generated_at": "2026-12-28T21:03:34+00:00",
   "complete": true,
-  "totalItemsReported": 232,
-  "jobIdentityCount": 232,
+  "totalItemsReported": 233,
+  "jobIdentityCount": 233,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 118,
+  "visibleIn12CommunesCount": 119,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 13,
-  "fingerprint": "dbd501e5f38015dc082a89e254068bfd4af046db2bb509d6759feeac608dd5c7",
+  "fingerprint": "91158fb55fa3cca138461a20bb4fca167952cd77c6df423f9cffd53b0b2c9cfd",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -544,17 +544,6 @@
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
     },
     {
-      "id": "chatgpt_d_286a02fa884ea7ea2859",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "chatgpt_d_2f73bb35d368992016d4",
       "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
       "company": "CMPC",
@@ -641,17 +630,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -806,6 +784,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-rubro-celulosa-collipulli-3933145",
       "urlHashSha256": "b82587f333519896e835a1b4fbac447b7f727b2ce8ac259e20ff1aaf29bc5f67"
+    },
+    {
+      "id": "chatgpt_d_bc619b513128ae7f47a6",
+      "title": "Práctica Profesional Administración y Finanzas",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-administracion-y-finanzas-3955984",
+      "urlHashSha256": "bc619b513128ae7f47a67b3dc3545f52fc5f64c6369a5c0c1086eefa21acd7ba"
     },
     {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
@@ -1992,6 +1981,17 @@
       "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
     },
     {
+      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
       "title": "Vendedor en terreno",
       "company": "Pitch Marketing Ltda",
@@ -2232,6 +2232,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
+    },
+    {
+      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",

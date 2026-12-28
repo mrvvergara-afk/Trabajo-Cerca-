@@ -59,33 +59,42 @@
       "fecha_publicacion": "2026-12-16",
       "fecha_cierre": null,
       "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    },
-    {
-      "id_fuente": "cmpc_19458",
-      "cargo": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
-      "empresa": "CMPC",
-      "comunas": [
-        "Collipulli"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
-      "fecha_publicacion": "2026-12-09",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
-    },
-    {
-      "id_fuente": "cmpc_19182",
-      "cargo": "ANALISTA LABORATORIO I",
-      "empresa": "CMPC",
-      "comunas": [
-        "Collipulli"
-      ],
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19182?c=cmpc",
-      "fecha_publicacion": "2026-11-18",
-      "fecha_cierre": null,
-      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
     }
   ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19925?c=cmpc",
+      "title": "KAM SENIOR",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19825?c=cmpc",
+      "title": "Operador/a de Almacenamiento - Planta Til Til",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19801?c=cmpc",
+      "title": "Ingeniero Estudios y Procesos Senior",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19537?c=cmpc",
+      "title": "Estudiantes para realizar Memoria en CMPC",
+      "workplaces": [],
+      "reason": [
+        "detail_unavailable",
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
       "title": "MAESTRO MANTENCION TURNO",
@@ -211,23 +220,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19492?c=cmpc",
       "title": "Ingeniero/a de Proyectos - Holding Los Angeles",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19504?c=cmpc",
-      "title": "INGENIERO GESTION BASE DATOS",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19455?c=cmpc",
-      "title": "INGENIERO/A PROGRAMACION Y CONTROL - Puente Alto",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

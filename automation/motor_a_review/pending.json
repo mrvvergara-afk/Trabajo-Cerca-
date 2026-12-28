@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:47:52.857199+00:00",
-  "items_total": 18,
+  "updated_at": "2026-12-28T22:38:13.541196+00:00",
+  "items_total": 19,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
+      "last_checked_at": "2026-12-28T22:38:13.541196+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,7 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
+      "last_checked_at": "2026-12-28T22:38:13.541196+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -49,7 +49,39 @@
       "date_source_hint": "2026-12-16 09:51:35",
       "deadline_hint": "2027-03-01T09:51:35",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
+      "last_checked_at": "2026-12-28T22:38:13.541196+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_097506125c48f9951ead",
+      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Victoria - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:53:05",
+      "deadline_hint": "2027-03-01T09:53:05",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-28T22:38:13.541196+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_615e26bc91af67cd1ef4",
+      "url": "https://www.chiletrabajos.cl/trabajo/auxiliar-de-farmacia-3956110",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Auxiliar de farmacia - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-28 18:20:12",
+      "deadline_hint": "2027-03-13T18:20:12",
+      "first_discovered_at": "2026-12-28T22:38:13.541196+00:00",
+      "last_checked_at": "2026-12-28T22:38:13.541196+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -189,22 +221,6 @@
       "review_reason": "explicit_worksite_in_original_description"
     },
     {
-      "id": "a_097506125c48f9951ead",
-      "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-victoria-3950129",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Reponedor(a) de Supermercado Turno Noche Full Time $564.000 líquidos Victoria - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:53:05",
-      "deadline_hint": "2027-03-01T09:53:05",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-27T18:56:35.456254+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_402b80fa0d19da47c1a8",
       "url": "https://www.chiletrabajos.cl/trabajo/supervisor-obra-civil-3471836",
       "source": "Motor A Chiletrabajos",
@@ -314,12 +330,12 @@
     }
   ],
   "metrics": {
-    "added": 13,
+    "added": 17,
     "updated": 4,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 14,
+    "published_reconciled": 16,
     "territory_mismatch": 5
   }
 }

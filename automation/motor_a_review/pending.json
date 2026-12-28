@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T02:55:28.870674+00:00",
-  "items_total": 19,
+  "updated_at": "2026-12-28T11:47:52.857199+00:00",
+  "items_total": 18,
   "automatically_published": 0,
   "items": [
     {
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-11-02 20:55:46",
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
-      "last_checked_at": "2026-12-28T02:55:28.870674+00:00",
+      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -33,7 +33,7 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-28T02:55:28.870674+00:00",
+      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -49,7 +49,23 @@
       "date_source_hint": "2026-12-16 09:51:35",
       "deadline_hint": "2027-03-01T09:51:35",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-28T02:55:28.870674+00:00",
+      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_730c7c40ae5d5e72f905",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Victoria - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:53:02",
+      "deadline_hint": "2027-03-01T09:53:02",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2026-12-28T11:47:52.857199+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -157,22 +173,6 @@
       "review_reason": "jobposting_structured_location"
     },
     {
-      "id": "a_caf36330385812d4d534",
-      "url": "https://www.chiletrabajos.cl/trabajo/encargado-de-puentes-ciudad-de-nacimiento-3951946",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Nacimiento",
-      "title_hint": "Encargado de Puentes (Ciudad de Nacimiento) - Concepción | Chiletrabajos",
-      "date_source_hint": "2026-12-27 02:47:07",
-      "deadline_hint": "2027-03-12T02:47:07",
-      "first_discovered_at": "2026-12-18T21:13:49.502127+00:00",
-      "last_checked_at": "2026-12-27T22:58:26.660490+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
       "id": "a_59336d67ccc4d18a5021",
       "url": "https://www.chiletrabajos.cl/trabajo/ayudante-obra-civil-3937247",
       "source": "Motor A Chiletrabajos",
@@ -219,22 +219,6 @@
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "explicit_worksite_in_original_description"
-    },
-    {
-      "id": "a_730c7c40ae5d5e72f905",
-      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-victoria-3950128",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Victoria - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:53:02",
-      "deadline_hint": "2027-03-01T09:53:02",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2026-12-27T13:32:30.185180+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_607782f8a7f4f6383b57",
@@ -330,12 +314,12 @@
     }
   ],
   "metrics": {
-    "added": 16,
-    "updated": 6,
+    "added": 13,
+    "updated": 4,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 16,
+    "published_reconciled": 14,
     "territory_mismatch": 5
   }
 }

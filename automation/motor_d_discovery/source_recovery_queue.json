@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-27T23:55:49.985268-03:00",
+  "source_scan_date": "2026-12-28T08:48:16.233519-03:00",
   "registered_total": 212,
-  "total_pending": 95,
+  "total_pending": 91,
   "group_counts": {
-    "failed_public_source": 16,
+    "failed_public_source": 12,
     "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -15,7 +15,7 @@
   "no_blocked_or_unread_source_claimed_recovered": true,
   "per_commune": {
     "Angol": {
-      "pending": 29,
+      "pending": 28,
       "high_priority": 7
     },
     "Collipulli": {
@@ -27,7 +27,7 @@
       "high_priority": 5
     },
     "Lumaco": {
-      "pending": 18,
+      "pending": 17,
       "high_priority": 5
     },
     "Los Sauces": {
@@ -39,7 +39,7 @@
       "high_priority": 5
     },
     "Renaico": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 5
     },
     "Traiguén": {
@@ -55,7 +55,7 @@
       "high_priority": 7
     },
     "Negrete": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 5
     },
     "Nacimiento": {
@@ -355,20 +355,6 @@
       "recovered": false
     },
     {
-      "id": "41ee43e2357d46fe9d44",
-      "name": "Portal LinkedIn · Angol",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Angol%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Angol"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "4330eac222635c780d2a",
       "name": "CMPC empleo",
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
@@ -452,48 +438,6 @@
       "url": "https://safcoltda.cl/",
       "communes": [
         "Collipulli"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "a7900ab8f50a32be5239",
-      "name": "Portal LinkedIn · Negrete",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "ac864a211d99933b8ef1",
-      "name": "Portal LinkedIn · Lumaco",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "b66fcc53a9a46d116825",
-      "name": "Portal LinkedIn · Renaico",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Renaico%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Renaico"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

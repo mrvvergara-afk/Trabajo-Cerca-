@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-27T23:55:49.985268-03:00",
+  "last_run": "2026-12-28T08:48:16.233519-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15323,6 +15323,12 @@
     "99e25db78aa551539b11": {
       "first_seen": "2026-12-27T23:55:49.985268-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/empresa-necesita-para-venta-y-distribucion-3108085.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "763a20eaf96dee6b8419": {
+      "first_seen": "2026-12-28T08:48:16.233519-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/jefe-ventas-zonal-zona-sur-3108091.html",
       "source": "Inventario D04",
       "commune": null
     }

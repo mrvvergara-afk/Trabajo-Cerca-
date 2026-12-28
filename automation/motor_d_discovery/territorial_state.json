@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-28T08:48:16.233519-03:00",
+  "last_run": "2026-12-28T16:59:27.687412-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15330,6 +15330,48 @@
       "first_seen": "2026-12-28T08:48:16.233519-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/jefe-ventas-zonal-zona-sur-3108091.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "1df65df5800b04091a89": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/se-busca-tecnico-en-prevencion-de-riesgos-obra-serviu-en-angol-3955890",
+      "source": "Chiletrabajos · Angol",
+      "commune": "Angol"
+    },
+    "11f4fac86a74bbf756dd": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/mulchen-promotora-15-hrs-3109138.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "bc619b513128ae7f47a6": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-administracion-y-finanzas-3955984",
+      "source": "SERFONAC · ofertas del empleador",
+      "commune": "Nacimiento"
+    },
+    "54a02a6ad1c92454bd05": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/practica-profesional-administracion-y-finanzas-3955984",
+      "source": "Portal Chiletrabajos · palabra clave · Nacimiento",
+      "commune": "Nacimiento"
+    },
+    "20eb8b42543e96cbd889": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b3271bea2c68113005b0928",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "d8204815d8b8a2bbe636": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/supervisor-tecnico-de-obra-mulchen-3108790.html",
+      "source": "Mipleo · Mulchén",
+      "commune": null
+    },
+    "1419afca58332aab8ed7": {
+      "first_seen": "2026-12-28T16:59:27.687412-03:00",
+      "url": "https://www.kitempleo.cl/empleo/120202973/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

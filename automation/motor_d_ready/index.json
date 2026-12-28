@@ -300,6 +300,12 @@
       "file": "20261226/motor-d-20261226-c694767eefa1eae785.json",
       "count": 1,
       "batch_type": "daily"
+    },
+    {
+      "batch_id": "motor-d-20261228-970c6f6a27e4e4c9c1",
+      "file": "20261228/motor-d-20261228-970c6f6a27e4e4c9c1.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
@@ -368,6 +374,7 @@
     "d_b479eb4033d3626606d4",
     "d_b603fd0cac39366e5659",
     "d_b82587f333519896e835",
+    "d_bc619b513128ae7f47a6",
     "d_bef43ecfd4d8417f1770",
     "d_bf620420ab7734288092",
     "d_c3271f36e2e4551bc026",
@@ -452,6 +459,7 @@
     "job:[\"operador a electrocontrol turno planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"operador terreno efluentes\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"paramedico a traiguen\", \"xinerlink\", [\"angol\"]]",
+    "job:[\"practica profesional administracion y finanzas\", \"serfonac\", [\"nacimiento\"]]",
     "job:[\"practica profesional contador auditor nacimiento\", \"serfonac ltda\", [\"nacimiento\"]]",
     "job:[\"prevencionista de riesgos aif chanaral\", \"consultores 2000\", [\"puren\"]]",
     "job:[\"prevencionista de riesgos en faena antofagasta 100 terreno jornada 5x2\", \"empleo seguro\", [\"victoria\"]]",
@@ -548,6 +556,7 @@
     "source:chiletrabajos:3950765",
     "source:chiletrabajos:3951036",
     "source:chiletrabajos:3955119",
+    "source:chiletrabajos:3955984",
     "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
     "url:https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
@@ -633,6 +642,7 @@
     "url:https://instagram.com/omil_traiguen",
     "url:https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+    "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-administracion-y-finanzas-3955984",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-contador-auditor-nacimiento-3911316",
     "url:https://trabajando.cl/trabajo/6140552-jefe-de-ventas-pt-18hrs-collipulli",
     "url:https://trabajando.cl/trabajo/6140563-visual-merchandising-collipulli"

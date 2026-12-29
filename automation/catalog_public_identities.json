@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-29T03:42:04+00:00",
+  "generated_at": "2026-12-29T03:56:36+00:00",
   "complete": true,
   "totalItemsReported": 233,
   "jobIdentityCount": 233,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 119,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 13,
-  "fingerprint": "5a63aa20f64d7197c31b30eb2df42561a2f9bfbf502977ebce4b55aff8273978",
+  "fingerprint": "d95947fad927ba7ef74d604a7e530c9206edfeee6c12f44616e172f7979c50d3",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -652,17 +652,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
       "urlHashSha256": "57c752c04a80f7d8fb753c66ae8403f7c3e861611dc0a8a372220a703e8c4eb7"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -2133,6 +2122,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/practica-obrera-implementacion-temuco-3921067",
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
+    },
+    {
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",

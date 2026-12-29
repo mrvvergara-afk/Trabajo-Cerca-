@@ -2,8 +2,20 @@
   "schema_version": 1,
   "approval": "approved_for_publication",
   "producer": "motor_d_cmpc_browser",
-  "batch_id": "motor-d-cmpc-c2a57d4645766077",
+  "batch_id": "motor-d-cmpc-0ed6fa9cfe39954b",
   "offers": [
+    {
+      "id_fuente": "cmpc_19884",
+      "cargo": "MAESTRO MANTENCION",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19884?c=cmpc",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
     {
       "id_fuente": "cmpc_19736",
       "cargo": "Operador/a Electrocontrol Turno - Planta Santa Fe",

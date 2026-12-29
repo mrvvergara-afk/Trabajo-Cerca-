@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261229-1bd6f64a3c3a01456a",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_a0900558091df7378173",
+      "cargo": "MAESTRO MANTENCION",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19884?c=cmpc",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "fecha_cierre": null,
+      "justificacion": "Descubierta por lector oficial CMPC Cornerstone; ficha, comuna y fecha original cotejadas en navegación real. Procedencia: motor_d_cmpc_browser, no ChatGPT manual."
+    }
+  ]
+}

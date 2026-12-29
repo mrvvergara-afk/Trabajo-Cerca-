@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-28T20:23:38.762039+00:00",
+  "updated_at": "2026-12-29T00:15:24.000732+00:00",
   "items_total": 38,
   "pending_total": 38,
   "publication_enabled": false,
@@ -54,10 +54,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "6d70f22e7a50925fa2a45135b9df2373f1749d0846c21676cd5d4bbba2c02407",
+      "document_sha256": "ffbb66837e4f977cfadc39387defde5aa5ba0e8d70a694fe0c25efa576f75b28",
       "original_classification": null,
       "date_source": "2026-10-18",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -66,7 +66,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -86,10 +86,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "a775d21877d456107ffab5a99d8e48dd762c0125af3132986d50ea14040c4f20",
+      "document_sha256": "7b4956b11d080dea4b63c040eaed3d53c71eb7bc5c10faa8c21121255402f29a",
       "original_classification": null,
       "date_source": "2026-09-14",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -98,7 +98,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -149,10 +149,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "59b37328430561218d6ab9191e3146c2a908a7f6b56e1fb1e095b727c6b143e4",
+      "document_sha256": "d818c0e0a70f91f7a1fe1deb14e3d0a1064deca7c56db2769674472b2f661aaa",
       "original_classification": null,
       "date_source": "2026-08-20",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -161,7 +161,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -184,7 +184,7 @@
       "document_sha256": "a1a889d657913e233cb2ba50aa44e6bd55b42dc1e669078f0bee00693d19318f",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -193,7 +193,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-29"
     },
     {
       "review_id": "ocr_76cd72bb547dc17ab5549e27",
@@ -215,7 +215,7 @@
       "document_sha256": "d316f49c88e5488f2c14f38114e77514bb5800d4e886715933bf4eb56bba72f2",
       "original_classification": "sin_evidencia_suficiente",
       "date_source": null,
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -224,7 +224,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-29"
     },
     {
       "review_id": "ocr_97e8413102668b765208abc5",
@@ -339,10 +339,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d822f7477d97ae8251d8f80fc56204e008cfb83c0092629b7aa93eb9e8af43b7",
+      "document_sha256": "ae29d5ae306fcfb17969e17b78eb4e6f92ea88ee779fbb0849f9a77414c63d61",
       "original_classification": null,
       "date_source": "2026-10-01",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -351,7 +351,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -371,10 +371,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "e56c8573147f9d61b17dfd1379ee67e3a3c4250f3623d96b63330d302f503282",
+      "document_sha256": "2829f9df7e35c71404711e8c9ee85feff1600b32fc9bb7c07867106997ffc1f5",
       "original_classification": null,
       "date_source": "2026-10-23",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -383,7 +383,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -406,7 +406,7 @@
       "document_sha256": "0e89aac045e8bbfdcc21adc5efa287d98f03f41df0db9fbf0e315034d7f4ad1a",
       "original_classification": "candidato_fecha_pendiente",
       "date_source": null,
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": "2027-07-31",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -415,7 +415,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-29"
     },
     {
       "review_id": "ocr_ef6727c7fda5d3729f4bf6db",
@@ -467,10 +467,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "48c51f6a3d9fec60e60f874d904bdf4a08caefdee1eefb084790ff00006117dd",
+      "document_sha256": "b5a7491a6a655a452765bcee16c2eabc93729dc03729f221cb87d8277f1920e5",
       "original_classification": null,
       "date_source": "2026-08-24",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -479,7 +479,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -499,10 +499,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "a4928cf5af935477d4355e9fe2177696c42cd828dd4dfc3761f1f0695c308adb",
+      "document_sha256": "8f7a1158d74073e1e52dac844a35380d8be6d756268828e2d2a1a9fad47b22e0",
       "original_classification": null,
       "date_source": "2026-10-22",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": "2026-10-26",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -511,7 +511,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-12",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -552,7 +552,7 @@
       "review_reason": "documento_parcial_revision_obligatoria",
       "document_sha256": "5494c1a01f41f0af7d58fd6c34358a6c6419fbadc2735f3d0fbb188b2834590e",
       "date_source": "2026-11-12",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "publication_date_confirmed": false,
       "work_location_verified": false,
       "employer_verified": false,
@@ -561,7 +561,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -589,10 +589,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "f6b54281a41ebf0e360a7d630504026e36a17054895ef837ed2228dd1c7a083f",
+      "document_sha256": "edbb83589cc03d9bfd5f7dd262c67edab50b2044c2257e42e041bcb42b397d92",
       "original_classification": null,
       "date_source": "2026-11-04",
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -601,7 +601,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-28",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -653,10 +653,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "b966c0999a6e53b9530178bd7305e13e3fd195271bb9d23370d8c53ae8aa68df",
+      "document_sha256": "46116e9c3cbb203f28180c54284e5db1a9e15435719c2c9092e185bf3fbf229a",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-27",
+      "date_discovered": "2026-12-28",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -665,7 +665,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "review_signature": null
     },
     {
@@ -1148,6 +1148,5 @@
       "last_seen": "2026-12-17",
       "review_signature": null
     }
-  ],
-  "added_this_run": 0
+  ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-28T21:03:34+00:00",
+  "generated_at": "2026-12-29T03:42:04+00:00",
   "complete": true,
   "totalItemsReported": 233,
   "jobIdentityCount": 233,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 119,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 13,
-  "fingerprint": "91158fb55fa3cca138461a20bb4fca167952cd77c6df423f9cffd53b0b2c9cfd",
+  "fingerprint": "5a63aa20f64d7197c31b30eb2df42561a2f9bfbf502977ebce4b55aff8273978",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -434,17 +434,6 @@
       "urlHashSha256": "be5ac853c5cf807ef425cd7402c6030698dcef60f0f2fdccc4e877a37e442b3e"
     },
     {
-      "id": "chatgpt_cg_c1480c499212dd939011",
-      "title": "Jefe de Mantención, Nacimiento - Biobío (Serv. Plantas Forestales)",
-      "company": "Protea Ltda",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://trabajando.cl/trabajo/6142710-jefe-de-mantencion-nacimiento-biobio-serv-plantas-forestales",
-      "urlHashSha256": "c1480c499212dd939011956c84c22cf5adb11d3e0218212e7c092baddbd77e72"
-    },
-    {
       "id": "chatgpt_cg_cf56d288bde056a1d0fe",
       "title": "Jefe Asesoría Aeródromo Victoria",
       "company": "Ingenieros Consultores Asociados S.A.",
@@ -608,6 +597,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-en-faena-antofagasta-100-terreno-jornada-5x2-3933560",
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
+    },
+    {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
@@ -874,6 +874,17 @@
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
     },
     {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
+    },
+    {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
       "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
       "company": "CMPC",
@@ -1037,17 +1048,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
@@ -1431,6 +1431,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-temuco-con-experiencia-en-entidades-patrocinante-3920148",
       "urlHashSha256": "1e8b871c0822bf9058379f87489dfaae00e78f4bd1ee8158e918509c750be0c4"
+    },
+    {
+      "id": "free-615e26bc91af67cd1ef479545ff18160af5bcbd3",
+      "title": "Auxiliar de farmacia",
+      "company": ".",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-farmacia-3956110",
+      "urlHashSha256": "803874bedf91d53cab9db9dc994f4b9f8610eb157dd0619c3ee5948d83e0614d"
     },
     {
       "id": "free-62994c379d6e0fcd20e79f564fff4737b7590707",
@@ -2124,17 +2135,6 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
       "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
       "company": "Constructora",
@@ -2170,17 +2170,6 @@
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
     },
     {
-      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
-    },
-    {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
       "title": "Jefe de Línea - Temuco",
       "company": "Empresa Distribuidora e Importadora",
@@ -2214,6 +2203,17 @@
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
     },
     {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
+    },
+    {
       "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",
       "title": "Promotora 15 hrs - Collipulli",
       "company": "INTIME",
@@ -2232,17 +2232,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
-    },
-    {
-      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
@@ -2551,6 +2540,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

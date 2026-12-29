@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261229-fc0c8d697ccf5b800c",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_5a0ea32eb0b9d70a080a",
+      "cargo": "DOCENTE DE MATEMÁTICAS",
+      "empresa": "Liceo Agrícola de Negrete",
+      "comunas": [
+        "Negrete"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/docente-de-matematicas-3956879",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    },
+    {
+      "id_fuente": "d_86d7a8d2015e500fa32f",
+      "cargo": "DOCENTE DE EDUCACIÓN FÍSICA",
+      "empresa": "Liceo Agrícola de Negrete",
+      "comunas": [
+        "Negrete"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/docente-de-educacion-fisica-3956938",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

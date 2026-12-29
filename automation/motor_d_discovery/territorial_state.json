@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-29T10:40:14.394162-03:00",
+  "last_run": "2026-12-29T14:12:54.463855-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15479,6 +15479,66 @@
     "742e90e094a27d1d156b": {
       "first_seen": "2026-12-29T10:40:14.394162-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/cajeros-as-multifuncionales-temporada-verano-victoria-3109768.html",
+      "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "aaae206254b5f6bbb7b7": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/subgerente-de-local-20hrs-part-time-villarrica-3110230.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "91508990616bfd761424": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Chill%C3%A1n-Mantenedora-Senior-Taller-Chill%C3%A1n-BI/1461592000/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "2eb1a94bd6ddf0573573": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://jobs.arauco.com/Chile/job/Chill%C3%A1n-Mantenedora-Taller-Chill%C3%A1n-BI/1461601400/",
+      "source": "Arauco empleo",
+      "commune": null
+    },
+    "345ba9393ca8c695becc": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b33e5b77588e24cfc7c3220",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "e55591d47913e9c58210": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
+      "source": "Portal Chiletrabajos · palabra clave · Collipulli",
+      "commune": "Collipulli"
+    },
+    "c784d715976e4a49590e": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
+      "source": "Portal Chiletrabajos · palabra clave · Collipulli",
+      "commune": "Collipulli"
+    },
+    "eb92ea2333defcfbbb9a": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
+      "source": "Portal Chiletrabajos · palabra clave · Collipulli",
+      "commune": "Collipulli"
+    },
+    "cfc61f5feb3d620fdd51": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
+      "source": "Portal Chiletrabajos · palabra clave · Collipulli",
+      "commune": "Collipulli"
+    },
+    "5a87c7ccbd7a45f28a80": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/analista-de-calidad-para-victoria-araucania-3110209.html",
+      "source": "Mipleo · Victoria",
+      "commune": null
+    },
+    "df587931fc32c346f9bc": {
+      "first_seen": "2026-12-29T14:12:54.463855-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/reponedor-a-mercaderista-full-time-42-hrs-reemplazo-de-vacaciones-lunes-a-sabado-am-3109995.html",
       "source": "Mipleo · Victoria",
       "commune": null
     }

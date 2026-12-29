@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261229-4ffd90d1bde4fd9ec2",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_db5017addb8b1ed393b1",
+      "cargo": "Maestro de primera",
+      "empresa": "Empresa de servicios industriales",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    },
+    {
+      "id_fuente": "d_77efde1d7b3024889063",
+      "cargo": "Maestro de segunda",
+      "empresa": "Empresa de servicios industriales",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    },
+    {
+      "id_fuente": "d_46f3a263025f4e9fb808",
+      "cargo": "Asesor de prevención de riesgos laborales",
+      "empresa": "Empresa de servicios industriales",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    },
+    {
+      "id_fuente": "d_9af212eec96e8529eb1c",
+      "cargo": "Supervisor",
+      "empresa": "Empresa de servicios industriales",
+      "comunas": [
+        "Collipulli"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_descubrimiento": "2026-12-29",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-14",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

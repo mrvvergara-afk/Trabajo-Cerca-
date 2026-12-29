@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-29T20:22:58+00:00",
+  "generated_at": "2026-12-29T22:44:51+00:00",
   "complete": true,
-  "totalItemsReported": 238,
-  "jobIdentityCount": 238,
+  "totalItemsReported": 240,
+  "jobIdentityCount": 240,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 124,
+  "visibleIn12CommunesCount": 126,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 13,
-  "fingerprint": "b8ff3f5e47f6c33c364deb94952c73c83cbbe7bc320ee48aacd4fae0e36083a5",
+  "fingerprint": "e741fc899ccf3356fe87490f5fed583d325c15ac1af0d54abda209c805e6940f",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -643,6 +643,17 @@
       "urlHashSha256": "57c752c04a80f7d8fb753c66ae8403f7c3e861611dc0a8a372220a703e8c4eb7"
     },
     {
+      "id": "chatgpt_d_5a0ea32eb0b9d70a080a",
+      "title": "DOCENTE DE MATEMÁTICAS",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-3956879",
+      "urlHashSha256": "5a0ea32eb0b9d70a080af8fcd270c9f8153a57ac01223e95851da4269cbdaa3f"
+    },
+    {
       "id": "chatgpt_d_5c980138c7556d6f7de9",
       "title": "Psicólogo (a) 22 horas",
       "company": "Trayectos Angol",
@@ -696,6 +707,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
       "urlHashSha256": "1531a1381d58fe80ee29a4464ab0b74afb49d4b00be21a213b8ddada7e495b55"
+    },
+    {
+      "id": "chatgpt_d_86d7a8d2015e500fa32f",
+      "title": "DOCENTE DE EDUCACIÓN FÍSICA",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-3956938",
+      "urlHashSha256": "86d7a8d2015e500fa32fe30bdbfe5cd0a5b422b8638e9e8370dda9fe3115c954"
     },
     {
       "id": "chatgpt_d_897ecd5eaa571cd80e36",
@@ -2520,6 +2542,17 @@
       "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
     },
     {
+      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
+    },
+    {
       "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
       "title": "Asistente de Marketing",
       "company": "Enjoy",
@@ -2617,17 +2650,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
       "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
-    },
-    {
-      "id": "tcq_fd6f3d91033632ce9dbcc5",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

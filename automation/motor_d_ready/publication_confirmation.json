@@ -2,18 +2,18 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-29T17:36:07.721793+00:00",
+  "checked_at": "2026-12-29T22:53:13.566065+00:00",
   "feed_complete": true,
-  "feed_rows": 238,
-  "indexed_batches": 54,
+  "feed_rows": 240,
+  "indexed_batches": 56,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 92,
-  "source_confirmed": 68,
+  "distinct_nonquarantined_offers": 95,
+  "source_confirmed": 70,
   "semantic_only": 0,
-  "not_found": 14,
+  "not_found": 15,
   "source_review_required": 0,
   "expired_not_expected": 10,
-  "territory_mismatches_count": 3,
+  "territory_mismatches_count": 7,
   "territory_mismatches": [
     {
       "id_fuente": "d_bef43ecfd4d8417f1770",
@@ -52,15 +52,63 @@
         "Collipulli"
       ],
       "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_db5017addb8b1ed393b1",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
+      "catalog_id": "chatgpt_d_db5017addb8b1ed393b1",
+      "expected_work_communes": [
+        "Collipulli"
+      ],
+      "catalog_work_communes": [
+        "Mininco"
+      ],
+      "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_77efde1d7b3024889063",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
+      "catalog_id": "chatgpt_d_77efde1d7b3024889063",
+      "expected_work_communes": [
+        "Collipulli"
+      ],
+      "catalog_work_communes": [
+        "Mininco"
+      ],
+      "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_46f3a263025f4e9fb808",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
+      "catalog_id": "chatgpt_d_46f3a263025f4e9fb808",
+      "expected_work_communes": [
+        "Collipulli"
+      ],
+      "catalog_work_communes": [
+        "Mininco"
+      ],
+      "status": "catalog_territory_mismatch"
+    },
+    {
+      "id_fuente": "d_9af212eec96e8529eb1c",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
+      "catalog_id": "chatgpt_d_9af212eec96e8529eb1c",
+      "expected_work_communes": [
+        "Collipulli"
+      ],
+      "catalog_work_communes": [
+        "Mininco"
+      ],
+      "status": "catalog_territory_mismatch"
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261229-1bd6f64a3c3a01456a",
+    "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
     "historically_quarantined": false,
     "offer_count": 1,
-    "source_confirmed": 1,
+    "source_confirmed": 0,
     "semantic_only": 0,
-    "not_found": 0,
+    "not_found": 1,
     "expired_not_expected": 0
   },
   "batches": [
@@ -549,6 +597,24 @@
       "semantic_only": 0,
       "not_found": 0,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261229-fc0c8d697ccf5b800c",
+      "historically_quarantined": false,
+      "offer_count": 2,
+      "source_confirmed": 2,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 0,
+      "semantic_only": 0,
+      "not_found": 1,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
@@ -634,6 +700,12 @@
       "id_fuente": "d_8e915cbc2a6d186e18de",
       "url_original": "https://www.chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-trebol-3925525",
       "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_7a3acab8aecd759e0839",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
+      "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
       "status": "not_found_in_complete_feed"
     }
   ],

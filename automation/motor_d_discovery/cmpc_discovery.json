@@ -1,9 +1,19 @@
 {
   "fuente": "CMPC Cornerstone",
-  "checked_at": "2026-12-29T17:30:33.813986+00:00",
+  "checked_at": "2026-12-29T22:50:04.508884+00:00",
   "url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "state": "individual_links_found",
   "individual_urls": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19927?c=cmpc",
+      "cargo": "Jefe Planta Sucursal",
+      "evidencia_tarjeta": "Jefe Planta Sucursal\n\nChile\n\n29/12/2026"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
+      "cargo": "JEFE/A DE AREA ELECTROCONTROL",
+      "evidencia_tarjeta": "JEFE/A DE AREA ELECTROCONTROL\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n29/12/2026"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19884?c=cmpc",
       "cargo": "MAESTRO MANTENCION",
@@ -118,23 +128,33 @@
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
       "cargo": "Especialista Mecánico Generación - Los Ángeles",
       "evidencia_tarjeta": "Especialista Mecánico Generación - Los Ángeles\n\nLos Angeles, Bio Bio, Chile\n\n14/12/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
-      "cargo": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
-      "evidencia_tarjeta": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
-      "cargo": "Analista de Planificacion y Dibujo",
-      "evidencia_tarjeta": "Analista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026"
     }
   ],
   "errors": [],
   "final_url": "https://cmpc.csod.com/ux/ats/careersite/4/home?c=cmpc",
   "title": "Vacantes actuales - cmpc",
-  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (31)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nBio Bio (11)\nJalisco (4)\nMetropolitana (4)\nRegion Del Biobio (4)\nRegión De La Araucanía (4)\nRegion Metropolitana (3)\nBuenos Aires (2)\nRegión Metropolitana (2)\nNuevo León (1)\nPuebla (1)\nCiudad\nLos Angeles (7)\nSantiago (6)\nNacimiento (5)\nCollipulli (4)\nTlajomulco (4)\nCabrero (2)\nPuente Alto (2)\nTil Til (2)\nZarate (2)\nCoronel (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nOsorno (1)\nSan Andres Cholula, Puebla (1)\nFecha colocada\nDentro de 1 día (1)\nDentro de 3 días (5)\nDentro de 7 días (13)\nDentro de 15 días (19)\nDentro de 30 días (28)\nCualquier momento (48)\nUnidad de Negocio\nCMPC Celulosa (19)\nCMPC BioPackaging (10)\nSoftys (15)\nEmpresas CMPC (4)\nVacantes actuales\n Crear una alerta\n\nMAESTRO MANTENCION\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n29/12/2026\n\nKAM SENIOR\n\nSantiago, Metropolitana, Chile\n\n28/12/2026\n\nOperador/a de Almacenamiento - Planta Til Til\n\nTil Til, REGIÓN METROPOLITANA, Chile\n\n28/12/2026\n\nIngeniero Estudios y Procesos Senior\n\nSantiago, REGION METROPOLITANA, Chile\n\n28/12/2026\n\nEstudiantes para realizar Memoria en CMPC\n\nSant",
+  "body_excerpt": "Saltar al contenido\n↵\nINGRESAR\nSaltar a Navegación\n↵\nINGRESAR\nAbrir barra de herramientas de accesibilidad\n↵\nINGRESAR\nSaltar al pie de página\n↵\nINGRESAR\nOmitir e ir a Contenido principal\nEspañol (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n\nOportunidades Laborales\n\nBuscar\nFiltros\nReiniciar\nPaís\nChile (33)\nMéxico (9)\nPerú (4)\nArgentina (3)\nEstado/Provincia\nBio Bio (11)\nRegion Del Biobio (5)\nJalisco (4)\nMetropolitana (4)\nRegión De La Araucanía (4)\nRegion Metropolitana (3)\nBuenos Aires (2)\nRegión Metropolitana (2)\nNuevo León (1)\nPuebla (1)\nCiudad\nLos Angeles (7)\nNacimiento (6)\nSantiago (6)\nCollipulli (4)\nTlajomulco (4)\nCabrero (2)\nPuente Alto (2)\nTil Til (2)\nZarate (2)\nCoronel (1)\nMalvinas Argentinas (1)\nMonterrey 1 (1)\nOsorno (1)\nSan Andres Cholula, Puebla (1)\nFecha colocada\nDentro de 1 día (3)\nDentro de 3 días (7)\nDentro de 7 días (15)\nDentro de 15 días (21)\nDentro de 30 días (30)\nCualquier momento (50)\nUnidad de Negocio\nCMPC Celulosa (20)\nCMPC BioPackaging (11)\nSoftys (15)\nEmpresas CMPC (4)\nVacantes actuales\n Crear una alerta\n\nJefe Planta Sucursal\n\nChile\n\n29/12/2026\n\nJEFE/A DE AREA ELECTROCONTROL\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n29/12/2026\n\nMAESTRO MANTENCION\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n29/12/2026\n\nKAM SENIOR\n\nSantiago, Metropolitana, Chile\n\n28/12/2026\n\nOperador/a de Almacenamiento - Planta Til Til\n\nTil Til, REGIÓN METROPOLITANA, Chile\n\n28/12/2026\n\nIngeniero Estu",
   "individual_details": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19927?c=cmpc",
+      "cargo": "Jefe Planta Sucursal",
+      "evidencia_tarjeta": "Jefe Planta Sucursal\n\nChile\n\n29/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nJefe Planta Sucursal\nChile\n|\nreq19927\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nDirigir, coordinar y, el flujo logístico diario y la cadena de suministro de la sucursal asignada. Es el máximo responsable en terreno de garantizar una operación eficiente y rentable (administración de inventarios, costos, producción y calidad), liderando bajo una cultura de \"Cero Accidentes\" mediante la supervisión estricta del personal propio, contratistas y el movimiento de transporte pesado (camiones y grúas). \n\n\n\n\nFiscalizar en terreno las condiciones de seguridad en las zonas de patio, romana y bodegas. Liderar la investigación de incidentes mediante análisis de causa raíz y asegurar el cumplimiento de las normativas medioambientales del Sistema Integrado de Gestión (SIG)\nDirigir y coordinar el desempeño del personal propio y personal externo (contratistas y transportistas). Planificar capacitaciones técnicas, asegurar la polifuncionalidad del equipo y entregar feedback constante. \nControlar el acopio de materias primas (MP) y productos terminados (PT). Validar y ejecutar rigurosamente los inventarios mensuales programados y resolver/auditar los ingresos de información en el sistema ERP SAP.\nAsegurar que las instalaciones, romanas, enfardadoras, grúas horquillas y sistemas de protección contra incendios operen en condiciones técnicas óptimas, coordinando mantenciones preventivas y correctivas.\nPlanificar la capacitación del personal y mantener una comunicación formal e informal para dar feedback sobre las funciones diarias.\nResolver errores de ingreso en el sistema y comunicar las necesidades de mejora en los procesos al Subgerente de Operaciones.\n\n•Formación: Ingeniero, Técnico Profesional (en Ejecución, Logística, Industrial) o carrera afín.\n\nConocimiento específico:\n\n• Dominio de SAP (excluyente): Manejo fluido de transacciones de inventario, recepción y despachos. \n• Seguridad Industrial: Conocimiento sólido en identificación de peligros en terreno y normativa legal de SST vigente. \n• Logística y Maquinaria: Conocimientos en gestión de flotas, control de pesaje (romanas) y operación segura de Grúas Horquillas\n• Herramientas de Oficina: Manejo intermedio de Microsoft Office (Excel para control de KPI). \n\nExperiencia: mínimo 3 años de experiencia liderando operaciones en plantas industriales, centros de distribución o terminales logísticos de alta densidad de movimiento.\nConducir: Si, clase B, deseable clase D.\nComputación: nivel usuario.\n\nContrato: Indefinido\nUbicación: Coquimbo\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3623,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-29T22:50:14.655277+00:00"
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
+      "cargo": "JEFE/A DE AREA ELECTROCONTROL",
+      "evidencia_tarjeta": "JEFE/A DE AREA ELECTROCONTROL\n\nNacimiento, REGION DEL BIOBIO, Chile\n\n29/12/2026",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nJEFE/A DE AREA ELECTROCONTROL\nNacimiento, REGION DEL BIOBIO, Chile\n|\nreq19917\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nAportar al logro de las metas de Planta Santa Fe y contribuir a la sostenibilidad del negocio, maximizando la disponibilidad de los activos eléctricos e instrumentación del área bajo su responsabilidad, mediante la gestión de los recursos humanos y materiales a su disposición, para asegurar la correcta y eficiente ejecución de los procesos de mantenimiento preventivo y predictivo, dentro de un ambiente responsable de trabajo y acorde a las normativas de seguridad, medioambiente y calidad de la compañía, en cumplimiento de nuestras políticas de Seguridad y Salud Ocupacional, Medio Ambiente, Calidad, Energía, Cadena de Custodia Certfor y FSC, SGIIE, además de los compromisos asumidos con las Comunidades locales.\n\n\n\n\n1) Administrar y gestionar el presupuesto asociado a las áreas de gestión (Normal, Parada de Fabrica, Reparaciones Mayores)\n2) Administrar y gestionar recursos Humanos y técnicos\n3) Cumplir con los requerimientos de la Norma ISO 9001, ISO 14001, ISO 50001, OSHAS 18001 asociados a las actividades y áreas de gestión.\n4) Conocer y cumplir los procedimientos, normas e instructivos de CMPC.\n5) Velar por el cumplimiento de los planes preventivos, correctivos a través de las actividades según programas semanales, fueras de servicio y paradas de fábrica.\n6) Atender y resolver fallas imprevistas, resguardando la seguridad del equipo de trabajo y minimizando los impactos ambientales.\n7) Administrar los activos de sus áreas de gestión, velando por mantener repuestos y opciones de reemplazo por obsolescencia tecnológica.\n\n \n\nFormación: Ing. ejecución electrica;  Ing. ejecución automatización y control; Ing. Ejecución en electrónica. \n\nConocimiento específico: Instrumentación general, electricidad de potencia, interpretación de planos.\n\nMicrosoft Office: nivel intermedio.\n\n \n\nContrato: Indefinido\nUbicación: Planta Santa Fe\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_accessible": true,
+      "ficha_content_length": 3083,
+      "ficha_contenido_laboral": true,
+      "ficha_checked_at": "2026-12-29T22:50:17.412201+00:00"
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19884?c=cmpc",
       "cargo": "MAESTRO MANTENCION",
@@ -143,7 +163,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3304,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:30:44.038433+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:20.430256+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19925?c=cmpc",
@@ -153,7 +173,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5359,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:30:46.706143+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:23.299435+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19825?c=cmpc",
@@ -163,7 +183,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3043,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:30:49.572000+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:26.476597+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19801?c=cmpc",
@@ -173,7 +193,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 6298,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:30:52.295713+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:28.649884+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19537?c=cmpc",
@@ -183,7 +203,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 1582,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-29T17:31:04.571804+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:40.966153+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
@@ -193,7 +213,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 3346,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-29T17:31:17.202731+00:00"
+      "ficha_checked_at": "2026-12-29T22:50:53.168521+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19844?c=cmpc",
@@ -203,7 +223,7 @@
       "ficha_accessible": false,
       "ficha_content_length": 3352,
       "ficha_contenido_laboral": false,
-      "ficha_checked_at": "2026-12-29T17:31:29.379461+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:05.413954+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19736?c=cmpc",
@@ -213,7 +233,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3145,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:32.481059+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:08.115094+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19681?c=cmpc",
@@ -223,7 +243,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3990,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:34.801563+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:10.459699+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19842?c=cmpc",
@@ -233,17 +253,17 @@
       "ficha_accessible": true,
       "ficha_content_length": 3537,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:37.550247+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:12.676575+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19845?c=cmpc",
       "cargo": "SUPERVISOR DE PRODUCCIÓN",
       "evidencia_tarjeta": "SUPERVISOR DE PRODUCCIÓN\n\nPerú\n\n23/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\n|\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nSupervisar los procesos de producción en base a los parámetros establecidos de seguridad, calidad e inocuidad, tiempo y costos, con el fin de asegurar el cumplimiento del programa de producción\n\nSupervisar el cumplimiento, en cuanto a su orden, tiempos y cantidades a producir, del programa de producción vigente.\nCoordinar con el área de PCO el programa de producción\nVerificar que la calidad e inocuidad del producto cumpla con lo indicado en la ficha técnica, ADA y/o muestra.\nVerificar que los maquinistas realicen el llenado correcto de los partes de producción y su ingreso al sistema de operaciones.\nCoordinar y verificar con anticipación la preparación de los insumos.\nCapacitar y supervisar al personal a su cargo en temas referidos a la producción y ejercicio de sus funciones.\nVelar por el cumplimiento de los procedimientos de higiene, limpieza y seguridad.\nCumplir con las normas y documentación establecida del Sistema Integrado de Gestión, tanto en lo referente a temas de inocuidad, calidad, salud y seguridad ocupacional y medio ambiente.\n\nFormación:\n- Profesional graduado, Ingeniero / Bachiller en Ing. Mecánica, Ing. Química, Ing. Industrial, Ing. Eléctrica, Ing. Alimentaria o carreras afines.\n\nConocimiento específico:\n\nSólido conocimiento en Seguridad Industrial.\n\nDeseable conocimientos de inglés a nivel básico.\n\nDeseable Conocimiento de BPM y/o HACCP, NORMAS ISOS 9001, ISO 22000, ISO 14001 y OHSAs 18001.\nDeseable conocimientos de mecánica y electricidad.\n\nExperiencia:\n\nExperiencia mínima de 2 años como Supervisor de Producción o equivalente, de preferencia en empresas industriales.\nExperiencia en manejo de personas.\nDeseable que cuente con experiencia en proyectos de mejora continua: TPM, Lean Manufacturing (Control de Procesos).\n\nComputación:\nManejo de Microsoft Office a nivel usuario.\nManejo de herramientas SAP, PowerBi, Apps entre otras.\n\n- Contrato Plazo Indefinido\n\n- Ubicación Lima, Los Olivos.\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
+      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nSUPERVISOR DE PRODUCCIÓN\nPerú\n|\nreq19845\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nSupervisar los procesos de producción en base a los parámetros establecidos de seguridad, calidad e inocuidad, tiempo y costos, con el fin de asegurar el cumplimiento del programa de producción\n\nSupervisar el cumplimiento, en cuanto a su orden, tiempos y cantidades a producir, del programa de producción vigente.\nCoordinar con el área de PCO el programa de producción\nVerificar que la calidad e inocuidad del producto cumpla con lo indicado en la ficha técnica, ADA y/o muestra.\nVerificar que los maquinistas realicen el llenado correcto de los partes de producción y su ingreso al sistema de operaciones.\nCoordinar y verificar con anticipación la preparación de los insumos.\nCapacitar y supervisar al personal a su cargo en temas referidos a la producción y ejercicio de sus funciones.\nVelar por el cumplimiento de los procedimientos de higiene, limpieza y seguridad.\nCumplir con las normas y documentación establecida del Sistema Integrado de Gestión, tanto en lo referente a temas de inocuidad, calidad, salud y seguridad ocupacional y medio ambiente.\n\nFormación:\n- Profesional graduado, Ingeniero / Bachiller en Ing. Mecánica, Ing. Química, Ing. Industrial, Ing. Eléctrica, Ing. Alimentaria o carreras afines.\n\nConocimiento específico:\n\nSólido conocimiento en Seguridad Industrial.\n\nDeseable conocimientos de inglés a nivel básico.\n\nDeseable Conocimiento de BPM y/o HACCP, NORMAS ISOS 9001, ISO 22000, ISO 14001 y OHSAs 18001.\nDeseable conocimientos de mecánica y electricidad.\n\nExperiencia:\n\nExperiencia mínima de 2 años como Supervisor de Producción o equivalente, de preferencia en empresas industriales.\nExperiencia en manejo de personas.\nDeseable que cuente con experiencia en proyectos de mejora continua: TPM, Lean Manufacturing (Control de Procesos).\n\nComputación:\nManejo de Microsoft Office a nivel usuario.\nManejo de herramientas SAP, PowerBi, Apps entre otras.\n\n- Contrato Plazo Indefinido\n\n- Ubicación Lima, Los Olivos.\n\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
       "ficha_accessible": true,
-      "ficha_content_length": 3093,
+      "ficha_content_length": 3132,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:39.986595+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:16.092427+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19880?c=cmpc",
@@ -253,7 +273,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3186,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:42.812305+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:19.254687+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19838?c=cmpc",
@@ -263,7 +283,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3154,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:45.172103+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:21.802660+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19787?c=cmpc",
@@ -273,7 +293,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5122,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:47.307384+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:24.624906+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19776?c=cmpc",
@@ -283,7 +303,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2819,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:49.265017+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:28.389940+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19764?c=cmpc",
@@ -293,7 +313,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2705,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:51.716822+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:30.591948+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
@@ -303,7 +323,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 6920,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:53.897325+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:32.924727+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19746?c=cmpc",
@@ -313,7 +333,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 2674,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:56.583664+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:35.243372+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19739?c=cmpc",
@@ -323,7 +343,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 5772,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:31:58.428061+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:38.245156+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19734?c=cmpc",
@@ -333,7 +353,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3075,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:00.692673+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:41.314855+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19715?c=cmpc",
@@ -343,7 +363,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3593,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:02.593099+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:43.541503+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19714?c=cmpc",
@@ -353,7 +373,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3075,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:05.007463+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:46.127399+00:00"
     },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
@@ -363,27 +383,7 @@
       "ficha_accessible": true,
       "ficha_content_length": 3039,
       "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:07.434065+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
-      "cargo": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
-      "evidencia_tarjeta": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel\n\nCoronel, REGION DEL BIOBIO, Chile\n\n10/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nSupervisor/a de Mantencion Eléctrica - Remanufactura Coronel\nCoronel, REGION DEL BIOBIO, Chile\n|\nreq19699\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nLiderar, coordinar y supervisar la ejecución de las actividades de mantenimiento eléctrico e instrumentación de la planta de remanufactura Coronel, asegurando la continuidad operacional, la confiabilidad de los activos y el cumplimiento de los programas de mantenimiento definidos en SAP PM. Asimismo, promover una cultura de seguridad, disciplina operacional y mejora continua, desarrollando las competencias técnicas y conductuales de su equipo de trabajo para alcanzar los objetivos del área en forma segura, eficiente y sostenible.\n\nAsegurar el cumplimiento oportuno de los planes de mantenimiento preventivo, predictivo y correctivo gestionados en SAP PM, velando por la calidad de la ejecución y el cierre adecuado de evisos y notificacion de OM.\nGarantizar el cumplimiento de los estándares de seguridad, salud ocupacional y medio ambiente de CMPC, promoviendo el control de riesgos, el uso adecuado de herramientas de gestión preventiva y la aplicación efectiva de bloqueos de energía.\nLiderar y desarrollar al equipo eléctrico, fortaleciendo sus competencias técnicas, seguridad, compromiso y desempeño mediante retroalimentación permanente, capacitación y gestión del conocimiento.\nGestionar la planificación y asignación eficiente de recursos humanos, materiales y servicios de apoyo para asegurar el cumplimiento de los programas de mantenimiento.\nMonitorear indicadores de gestión asociados a seguridad, cumplimiento del plan, disponibilidad de equipos, confiabilidad y productividad del área.\nImpulsar iniciativas de mejora continua orientadas a aumentar la confiabilidad de los activos, optimizar costos de mantenimiento y reducir pérdidas operacionales.\nCoordinar la ejecución de trabajos con áreas operativas, empresas de servicio y otras especialidades de mantenimiento, asegurando una intervención segura y efectiva de los equipos.\nPromover un ambiente de trabajo basado en el respeto, la colaboración, el aprendizaje continuo y el alineamiento con los valores corporativos de CMPC.\n\n \n\nFormación:\n\n  Ingeniero o Técnico en automatización, Electrónica o electricidad.\n\nExperiencia: \n\nAl menos 2 años de experiencia en mantención de plantas industriales y liderazgo de equipos.\n\nConocimiento específico:\n\nConocimiento en máquinas del rubro de remanufactura.\nManejo de SAP PM\nDominio de office nivel intermedio\nManejo de Autocad.\n\nContrato: Plazo fijo con posibilidad de contrato indefinido, sujeto a desempeño.\nUbicación: Remanufactura Coronel.\n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 3722,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:09.628049+00:00"
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
-      "cargo": "Analista de Planificacion y Dibujo",
-      "evidencia_tarjeta": "Analista de Planificacion y Dibujo\n\nLos Angeles, Bio Bio, Chile\n\n09/12/2026",
-      "ficha_excerpt": "Español (América Latina) \nQuiénes Somos\nOportunidades Laborales\nIngrese al sistema\nCrear perfil\nInglés (EU)\nPortugués (Brasil)\nSpanish (Latin America)\nAnalista de Planificacion y Dibujo\nLos Angeles, Bio Bio, Chile\n|\nreq19697\nSolicitar ahora\nCompartir\n Guardar trabajo\n Regresar a la búsqueda\n\nSomos una compañia global, con presencia en 12 países y un fuerte compromiso con un futuro más sustentable para las próximas generaciones.\n\nNos guiamos por el respeto, la integridad, el coraje y la colaboración, fomentando siempre la inclusión y diversidad\n\nCreamos la fibra natural para un futuro mejor.\n\nEnfocarse en la creación, gestión y mejora de procesos para la planificación y el dibujo, en contextos de ingeniería, diseño o gestión de proyectos. Sus funciones incluyen la elaboración de planos, la supervisión de procesos, la verificación de especificaciones y el apoyo en la toma de decisiones.  \n\nApoyar al área de planificación de producción con la actualización de planos y mantención de planoteca de p0erfiles para ambas remas. \nEjecutar eficientemente los trabajos necesarios para los programas de mantención que requieran de su participación, realizando levantamiento y pequeños proyectos que ayuden a mantener o mejorar la disponibilidad técnica de la planta. \nInspeccionar los repuestos enviados a fabricar que lleguen a planta e informar de forma inmediata en caso de que no cumplan las especificaciones. \nSupervisar las tareas programadas preventivas, cuando el equipo de mantenimiento lo requiera. \nEvaluar y recopilar las necesidades de herramientas y/o equipos que tiene el personal del área para realizar sus labores. \nMantener actualizado el registro de radios existentes en planta, como también evaluar las reparaciones y nuevas asignaciones de equipos. \nParticipar de las reuniones de programación, reporte diario, EAD, seguridad, medio ambiente y otros. \n\nFormación: \n\nTécnico Nivel Superior en área mecánica o Ingeniería Ejecución con especialidad mecánica,  o afín (excluyente).\n\nExperiencia:\n\nAl menos 1 año de experiencia en el rubro industrial (excluyente). \nAl menos 1 año de experiencia en el área de diseño de proyectos (excluyente). \n\nConocimiento específico:\n\nConocimientos en Materiales ferrosos, mediciones, mecánica industrial (excluyente). \nConocimientos sólidos en software AUTOCAD e Inventor (excluyente). \nInterpretación de planos técnicos (excluyente).\nDominio de Office, AUTOCAD, SAP PM (excluyente).\nConocimiento de normativas técnicas de dibujo (deseable). \n\n \n\nContrato: Indefinido\nUbicación: Planta Los Ángeles \n \n\nEn CMPC promovemos una cultura de inclusión y diversidad, centrada en las personas, que promueve el respeto y la igualdad de oportunidades.\n\nNuestras vacantes aceptan personas sin distinción de identidad y/o expresión de género, con todas las características físicas y/o discapacidad, de cualquier generación y nacionalidad, sin importar raza o etnia y orientación afectiva.\n\n¡Te invitamos a trabajar con nosotros, alcanzar tu máximo potencial y crear fibra natural para un futuro mejor!\n\nAnterior\nSiguiente\nSolicitar ahora\nCompartir\n Guardar trabajo\nLa Ruta del\nCandidato en CMPC\nConsejos para\ntu CV\nReconocimientos\nSíguenos",
-      "ficha_accessible": true,
-      "ficha_content_length": 3184,
-      "ficha_contenido_laboral": true,
-      "ficha_checked_at": "2026-12-29T17:32:11.508368+00:00"
+      "ficha_checked_at": "2026-12-29T22:51:48.309213+00:00"
     }
   ]
 }

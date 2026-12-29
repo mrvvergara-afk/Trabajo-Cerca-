@@ -1,6 +1,18 @@
 {
   "approved": [
     {
+      "id_fuente": "cmpc_19917",
+      "cargo": "JEFE/A DE AREA ELECTROCONTROL",
+      "empresa": "CMPC",
+      "comunas": [
+        "Nacimiento"
+      ],
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_cierre": null,
+      "justificacion": "Ficha individual oficial CMPC accesible; comuna y fecha de publicación contrastadas con tarjeta oficial."
+    },
+    {
       "id_fuente": "cmpc_19884",
       "cargo": "MAESTRO MANTENCION",
       "empresa": "CMPC",
@@ -74,6 +86,14 @@
     }
   ],
   "pending": [
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19927?c=cmpc",
+      "title": "Jefe Planta Sucursal",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19925?c=cmpc",
       "title": "KAM SENIOR",
@@ -208,22 +228,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
       "title": "Especialista Mecánico Generación - Los Ángeles",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
-      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19697?c=cmpc",
-      "title": "Analista de Planificacion y Dibujo",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

@@ -87,6 +87,14 @@
   ],
   "pending": [
     {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19922?c=cmpc",
+      "title": "Coordinador Comercial Comercio Exterior",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19927?c=cmpc",
       "title": "Jefe Planta Sucursal",
       "workplaces": [],
@@ -220,14 +228,6 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
       "title": "Especialista Mecánico Generación - Los Ángeles",
-      "workplaces": [],
-      "reason": [
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
-      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

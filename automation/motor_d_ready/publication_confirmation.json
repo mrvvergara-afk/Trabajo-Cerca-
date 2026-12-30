@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-30T10:58:15.428275+00:00",
+  "checked_at": "2026-12-30T18:35:14.974427+00:00",
   "feed_complete": true,
-  "feed_rows": 240,
-  "indexed_batches": 56,
+  "feed_rows": 237,
+  "indexed_batches": 57,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 95,
-  "source_confirmed": 71,
+  "distinct_nonquarantined_offers": 96,
+  "source_confirmed": 70,
   "semantic_only": 0,
-  "not_found": 14,
+  "not_found": 15,
   "source_review_required": 0,
-  "expired_not_expected": 10,
+  "expired_not_expected": 11,
   "territory_mismatches_count": 7,
   "territory_mismatches": [
     {
@@ -103,7 +103,7 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
+    "batch_id": "motor-d-20261230-04d2caddd2a99417aa",
     "historically_quarantined": false,
     "offer_count": 1,
     "source_confirmed": 1,
@@ -197,9 +197,9 @@
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "historically_quarantined": false,
       "offer_count": 15,
-      "source_confirmed": 14,
+      "source_confirmed": 13,
       "semantic_only": 0,
-      "not_found": 1,
+      "not_found": 2,
       "expired_not_expected": 0
     },
     {
@@ -233,10 +233,10 @@
       "batch_id": "motor-d-20261111-90ff8aa200ba8f953c",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
       "not_found": 0,
-      "expired_not_expected": 0
+      "expired_not_expected": 1
     },
     {
       "batch_id": "motor-d-20261112-e320b72de7d2b23bc7",
@@ -615,6 +615,15 @@
       "semantic_only": 0,
       "not_found": 0,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261230-04d2caddd2a99417aa",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
@@ -645,6 +654,12 @@
     {
       "id_fuente": "d_5813016bef2debcf1ea2",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
+      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_4bdcac8ef560f0fe716d",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/cajero-a-asistente-integral-temporada-navidad-angol-3915270",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "status": "not_found_in_complete_feed"
     },

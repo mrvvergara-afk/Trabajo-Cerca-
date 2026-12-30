@@ -336,6 +336,12 @@
       "file": "20261230/motor-d-20261230-04d2caddd2a99417aa.json",
       "count": 1,
       "batch_type": "daily"
+    },
+    {
+      "batch_id": "motor-d-20261230-8db8b3e1d5668ece39",
+      "file": "20261230/motor-d-20261230-8db8b3e1d5668ece39.json",
+      "count": 1,
+      "batch_type": "daily"
     }
   ],
   "seen_offer_ids": [
@@ -408,6 +414,7 @@
     "d_ac99dfccf73d73c896ac",
     "d_ad791baa0556cf59d931",
     "d_af9a119e45d5f84851a7",
+    "d_b05def2cffc72b3b8ff2",
     "d_b08568ac25dff836b4ea",
     "d_b479eb4033d3626606d4",
     "d_b603fd0cac39366e5659",
@@ -502,6 +509,7 @@
     "job:[\"mecanico a o ayudante de mecanico\", \"empresa local difusion omil traiguen\", [\"traiguen\"]]",
     "job:[\"mecanico a soldador a de maquinaria nacimiento\", \"serfonac\", [\"nacimiento\"]]",
     "job:[\"mecanico a turno nacimiento planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
+    "job:[\"medico a veterinario a para docente de especialidad negrete\", \"liceo agricola de negrete\", [\"negrete\"]]",
     "job:[\"operador a electrocontrol turno planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"operador terreno efluentes\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"paramedico a traiguen\", \"xinerlink\", [\"angol\"]]",
@@ -612,6 +620,7 @@
     "source:chiletrabajos:3956879",
     "source:chiletrabajos:3956938",
     "source:chiletrabajos:3957214",
+    "source:chiletrabajos:3957504",
     "url:https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
     "url:https://chiletrabajos.cl/trabajo/analista-de-procesos-y-medioambiente-3950765",
     "url:https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
@@ -650,6 +659,7 @@
     "url:https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
     "url:https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
     "url:https://chiletrabajos.cl/trabajo/mecanico-a-soldador-a-de-maquinaria-nacimiento-3923358",
+    "url:https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
     "url:https://chiletrabajos.cl/trabajo/paramedico-a-traiguen-3892108",
     "url:https://chiletrabajos.cl/trabajo/part-time-para-traiguen-en-la-araucania-3924463",
     "url:https://chiletrabajos.cl/trabajo/prevencionista-3935615",

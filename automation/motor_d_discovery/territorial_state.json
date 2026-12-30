@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-30T14:45:52.279656-03:00",
+  "last_run": "2026-12-30T19:46:24.049429-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15655,6 +15655,30 @@
       "url": "https://www.chiletrabajos.cl/trabajo/docente-de-educacion-fisica-negrete-3956938",
       "source": "Portal Chiletrabajos · palabra clave · Negrete",
       "commune": "Negrete"
+    },
+    "4453affbe63b68d670fe": {
+      "first_seen": "2026-12-30T19:46:24.049429-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/docente-de-matematicas-negrete-3956879",
+      "source": "Portal Chiletrabajos · palabra clave · Negrete",
+      "commune": "Negrete"
+    },
+    "0e1108ed489e0fa29045": {
+      "first_seen": "2026-12-30T19:46:24.049429-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
+      "source": "Portal Chiletrabajos · palabra clave · Negrete",
+      "commune": "Negrete"
+    },
+    "238be9d00c657a69dda7": {
+      "first_seen": "2026-12-30T19:46:24.049429-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/tutor-a-liceo-y-hogar-estudiantil-3957214",
+      "source": "Portal Chiletrabajos · palabra clave · Negrete",
+      "commune": "Negrete"
+    },
+    "b9f00bfb1f1f960cfc0e": {
+      "first_seen": "2026-12-30T19:46:24.049429-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6b3557616bf0f5b40abad961",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
     }
   }
 }

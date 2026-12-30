@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261230-8db8b3e1d5668ece39",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_b05def2cffc72b3b8ff2",
+      "cargo": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
+      "empresa": "Liceo Agrícola de Negrete",
+      "comunas": [
+        "Negrete"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_descubrimiento": "2026-12-30",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-15",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

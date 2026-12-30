@@ -1,25 +1,10 @@
 {
   "schema_version": 1,
   "scan_date": "2026-12-30",
-  "state": "needs_receipt_review",
+  "state": "clear",
   "pending_catalog_review": [],
-  "historical_missing_from_catalog": 1,
+  "historical_missing_from_catalog": 0,
   "released_from_quarantine": 0,
   "released_items": [],
-  "items": [
-    {
-      "id_fuente": "d_173964b29fca14e45f5d",
-      "cargo": "TECNICO EN TELECOMUNICACIONES ANGOL (MOVISTAR)",
-      "empresa": "CONFIDENCIAL",
-      "comunas": [
-        "Angol"
-      ],
-      "url_original": "https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
-      "prior_batch_ids": [
-        "motor-d-20261108-bccafbb13b7baa5270",
-        "motor-d-20261109-be94a5b61fc692639f"
-      ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery"
-    }
-  ]
+  "items": []
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-29T23:00:01.068579-03:00",
+  "last_run": "2026-12-30T06:29:55.287025-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15588,6 +15588,24 @@
       "first_seen": "2026-12-29T23:00:01.068579-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/lider-de-experiencia-mcdonald-x27-s-los-ngeles-jornada-part-time-3110793.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "a4afe96db04b0d9942ee": {
+      "first_seen": "2026-12-30T06:29:55.287025-03:00",
+      "url": "https://www.kitempleo.cl/search/analista/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "77b6294e63fc347fc908": {
+      "first_seen": "2026-12-30T06:29:55.287025-03:00",
+      "url": "https://www.kitempleo.cl/search/operario+concepci%C3%B3n/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "38abbb25db5b8c805636": {
+      "first_seen": "2026-12-30T06:29:55.287025-03:00",
+      "url": "https://www.kitempleo.cl/empleo/120992028/mercaderista-de-ruta-part-time-angol",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2026-12-30T21:30:08.346120+00:00",
+  "updated_at": "2026-12-30T22:57:48.887953+00:00",
   "items_total": 40,
   "pending_total": 40,
   "publication_enabled": false,
@@ -536,7 +536,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-13",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "text_excerpt": null
     },
     {
@@ -1149,37 +1149,6 @@
       "review_signature": null
     },
     {
-      "review_id": "ocr_f8fc291475dd5bb70c9e9bec",
-      "canonical_url": "https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
-      "url": "https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
-      "source": "TC-011",
-      "origin": "semilla_2026_10_25",
-      "reported_territories": [
-        "Angol"
-      ],
-      "possible_communes": [
-        "Angol"
-      ],
-      "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
-      "extractor": "html_text",
-      "http": 200,
-      "text_excerpt": null,
-      "document_sha256": "f190a2d9ab8b61f4510b52ba0be34209b7fad3a075c75c3ffd74c6b4891c4225",
-      "original_classification": null,
-      "date_source": null,
-      "date_discovered": "2026-12-30",
-      "deadline": null,
-      "publication_date_confirmed": false,
-      "work_location_verified": false,
-      "employer_verified": false,
-      "application_route_verified": false,
-      "publication_eligible": false,
-      "review_status": "pending",
-      "first_discovered": "2026-12-30",
-      "last_seen": "2026-12-30"
-    },
-    {
       "review_id": "ocr_a3a2f2298d5984b06475d84c",
       "canonical_url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-para-aif-angol-3915742",
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-para-aif-angol-3915742",
@@ -1209,6 +1178,38 @@
       "review_status": "pending",
       "first_discovered": "2026-12-30",
       "last_seen": "2026-12-30"
+    },
+    {
+      "review_id": "ocr_f8fc291475dd5bb70c9e9bec",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
+      "url": "https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
+      "source": "TC-011",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "f190a2d9ab8b61f4510b52ba0be34209b7fad3a075c75c3ffd74c6b4891c4225",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2026-12-30",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2026-12-30",
+      "last_seen": "2026-12-30"
     }
-  ]
+  ],
+  "added_this_run": 0
 }

@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-30T17:14:55+00:00",
+  "generated_at": "2026-12-30T22:47:59+00:00",
   "complete": true,
-  "totalItemsReported": 237,
-  "jobIdentityCount": 237,
+  "totalItemsReported": 229,
+  "jobIdentityCount": 229,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 124,
+  "visibleIn12CommunesCount": 116,
   "outside12CommuneScopeCount": 113,
   "pagesChecked": 14,
-  "fingerprint": "6303ef92354026eba4fe4733f71af84e287e233c89b0ce13162d2c56614eb857",
+  "fingerprint": "f9a00e5305bb0d80554e9359c3248466ea891660e40909a0202c68b784e96039",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -45,28 +45,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/supervisor-tecnico-de-obra-mulchen-aguas-andinas-s.a-1118449360.html",
       "urlHashSha256": "172d9081d5d7dddffa8151ea1347740dc520690ff8a5ebea4b52dd92446b9daf"
-    },
-    {
-      "id": "115bd0ce-cd60-4551-94c7-d02cd28fcd42",
-      "title": "Geomensor - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/geomensor-angol-3915735",
-      "urlHashSha256": "f8fc291475dd5bb70c9e9bec22c400dce562a7262e3f64e0af2e5d09be8ba596"
-    },
-    {
-      "id": "1318f06f-b125-429c-bf9f-1cbbc6413dbb",
-      "title": "Laboratorista Vial Clase B para AIF - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",
-      "urlHashSha256": "f8c638c4c0a09a8a987984799d0cb13765b79df21d7664f45ed294e39657501f"
     },
     {
       "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
@@ -111,17 +89,6 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/supervisor-de-flota-3654306",
       "urlHashSha256": "5ee370606175bfc7a5923cd7df8abacb7f21d8e3e47944a916afc055549e94c9"
-    },
-    {
-      "id": "4ba4e5d1-8556-4b33-8304-329a35184274",
-      "title": "Encargado Calidad para AIF - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-calidad-para-aif-angol-3915738",
-      "urlHashSha256": "7f24f1a31c25f4813b5c39e008a2408ef8ea816a52347eca8b950685fa8dc1fd"
     },
     {
       "id": "4ca43ed8-bd98-4418-8713-784faa064a5b",
@@ -201,17 +168,6 @@
       "urlHashSha256": "804147d121803488cbfaef0d6d7ab934c2439fa9a3dfd88f0f66aafe105ed528"
     },
     {
-      "id": "9e30fb6a-c41e-4b8a-814c-440f0da08ca1",
-      "title": "Encargado Ambiental y Participación Ciudadana para AIF - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
-      "urlHashSha256": "f7ac616ee38e5e08c8c11cce055740d99339032dc07e1cf5d6081c05c15df72c"
-    },
-    {
       "id": "adee2128-1fb0-45ae-ab28-8bb8cf87313e",
       "title": "Cajero(a) con experiencia Unimarc Angol",
       "company": "Supermercados Unimarc",
@@ -221,17 +177,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/cajeroa-con-experiencia-unimarc-angol-supermercados-unimarc-1118469523.html",
       "urlHashSha256": "11e223286f447243100b53ce2566d26bd1d0466db855c7b1e12015308493f553"
-    },
-    {
-      "id": "af6e1169-8ad8-4e56-9d46-bf5f52316a8c",
-      "title": "Jefe de Asesoría - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
-      "urlHashSha256": "fa8500cb8828effe2ca61b66bcac93f82a893992a602ec3b0e388e656c2636b3"
     },
     {
       "id": "b92528e5-61b5-4498-88ca-808c2443a044",
@@ -256,17 +201,6 @@
       "urlHashSha256": "d697d8486c507bd727674143809e974b955d17509cd916cfee80cd3e3c1c026b"
     },
     {
-      "id": "bdaed372-0383-4771-9c3e-d4a80207d823",
-      "title": "TECNICO EN TELECOMUNICACIONES ANGOL (MOVISTAR)",
-      "company": "CONFIDENCIAL",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
-      "urlHashSha256": "173964b29fca14e45f5d3cf351e17b0662708eb90c4ceb1527bf83566e5660b7"
-    },
-    {
       "id": "c803a9c9-c0a1-4ac8-ae1e-1daa0a006095",
       "title": "Cajero(a) con experiencia Unimarc Collipulli",
       "company": "Supermercados Unimarc",
@@ -276,28 +210,6 @@
       "visibleIn12Communes": true,
       "url": "https://laborum.cl/empleos/cajeroa-con-experiencia-unimarc-collipulli-supermercados-unimarc-1118190131.html",
       "urlHashSha256": "dee519bc83f567657536106051ab7be5e065d066265dbce7af3f0031d4b62aa6"
-    },
-    {
-      "id": "cb47b13c-00cf-4d12-9043-c6906da31736",
-      "title": "Técnico en Administración para AIF - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
-      "urlHashSha256": "5ca6fdce4da0aaa7911b0c2aa63c00976f1f116fa7cd7948befc21ee3687213d"
-    },
-    {
-      "id": "cb724831-6a31-4fbf-9d8c-c067596f9237",
-      "title": "Prevencionista de Riesgos para AIF - Angol",
-      "company": "Consultores 2000",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-para-aif-angol-3915742",
-      "urlHashSha256": "a3a2f2298d5984b06475d84cdaa2f1cd9c91bfeaa24f67dfe95ece554c876041"
     },
     {
       "id": "chatgpt_3923364",
@@ -443,17 +355,6 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
       "id": "chatgpt_d_192d135a4ed956d8b665",
       "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
       "company": "Fray Jorge SPA",
@@ -575,6 +476,17 @@
       "urlHashSha256": "46f3a263025f4e9fb808f324d6fe03c108cb55eb9d1497df28bd50c5ac4784ca"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4c599ad95a20501aa8c8",
       "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
       "company": "Verisure",
@@ -617,17 +529,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-3956879",
       "urlHashSha256": "5a0ea32eb0b9d70a080af8fcd270c9f8153a57ac01223e95851da4269cbdaa3f"
-    },
-    {
-      "id": "chatgpt_d_5c980138c7556d6f7de9",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
@@ -916,6 +817,17 @@
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
     },
     {
+      "id": "chatgpt_d_d76981ad1c4a915aa16b",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
+    },
+    {
       "id": "chatgpt_d_db5017addb8b1ed393b1",
       "title": "Maestro de primera",
       "company": "Empresa de servicios industriales",
@@ -1081,17 +993,6 @@
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
     },
     {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
       "title": "ENCUESTADOR EN TERRENO TEMUCO",
       "company": "Metaservicios Spa",
@@ -1112,6 +1013,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-ruta-3954010",
       "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
+    },
+    {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
@@ -2155,15 +2067,15 @@
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
     },
     {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
+      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
+      "title": "Psicólogo (a) 22 horas",
+      "company": "Trayectos Angol",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
@@ -2199,17 +2111,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
-    },
-    {
-      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
     },
     {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
@@ -2593,6 +2494,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

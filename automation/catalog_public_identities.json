@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-30T22:47:59+00:00",
+  "generated_at": "2026-12-30T22:53:49+00:00",
   "complete": true,
-  "totalItemsReported": 229,
-  "jobIdentityCount": 229,
+  "totalItemsReported": 231,
+  "jobIdentityCount": 231,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 116,
+  "visibleIn12CommunesCount": 118,
   "outside12CommuneScopeCount": 113,
   "pagesChecked": 14,
-  "fingerprint": "f9a00e5305bb0d80554e9359c3248466ea891660e40909a0202c68b784e96039",
+  "fingerprint": "5a732f717839b369df223ae876ac993d883f5ea7949f988d4a2ad44d1785d0c7",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -199,6 +199,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-desarrollo-organizacional-y-gestion-de-personas-temuco-3901433",
       "urlHashSha256": "d697d8486c507bd727674143809e974b955d17509cd916cfee80cd3e3c1c026b"
+    },
+    {
+      "id": "bdaed372-0383-4771-9c3e-d4a80207d823",
+      "title": "TECNICO EN TELECOMUNICACIONES ANGOL (MOVISTAR)",
+      "company": "CONFIDENCIAL",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
+      "urlHashSha256": "173964b29fca14e45f5d3cf351e17b0662708eb90c4ceb1527bf83566e5660b7"
     },
     {
       "id": "c803a9c9-c0a1-4ac8-ae1e-1daa0a006095",
@@ -672,6 +683,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19252?c=cmpc",
       "urlHashSha256": "96350f5be3079cea841a5491143fb26c6356e1fcfb409d9437f39302d2139ef2"
+    },
+    {
+      "id": "chatgpt_d_b05def2cffc72b3b8ff2",
+      "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
+      "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
     },
     {
       "id": "chatgpt_d_b08568ac25dff836b4ea",

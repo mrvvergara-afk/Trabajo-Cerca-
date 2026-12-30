@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-29T22:53:13.566065+00:00",
+  "checked_at": "2026-12-30T03:06:15.203206+00:00",
   "feed_complete": true,
-  "feed_rows": 240,
+  "feed_rows": 239,
   "indexed_batches": 56,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 95,
-  "source_confirmed": 70,
+  "source_confirmed": 71,
   "semantic_only": 0,
-  "not_found": 15,
+  "not_found": 14,
   "source_review_required": 0,
   "expired_not_expected": 10,
   "territory_mismatches_count": 7,
@@ -106,9 +106,9 @@
     "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
     "historically_quarantined": false,
     "offer_count": 1,
-    "source_confirmed": 0,
+    "source_confirmed": 1,
     "semantic_only": 0,
-    "not_found": 1,
+    "not_found": 0,
     "expired_not_expected": 0
   },
   "batches": [
@@ -611,9 +611,9 @@
       "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 0,
+      "source_confirmed": 1,
       "semantic_only": 0,
-      "not_found": 1,
+      "not_found": 0,
       "expired_not_expected": 0
     }
   ],
@@ -700,12 +700,6 @@
       "id_fuente": "d_8e915cbc2a6d186e18de",
       "url_original": "https://www.chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-trebol-3925525",
       "batch_id": "motor-d-20261207-4bbb5a72ab4c9bc9fb",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_7a3acab8aecd759e0839",
-      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
-      "batch_id": "motor-d-20261229-fffc3ce71acb3c21aa",
       "status": "not_found_in_complete_feed"
     }
   ],

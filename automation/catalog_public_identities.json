@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-30T16:59:28+00:00",
+  "generated_at": "2026-12-30T17:14:55+00:00",
   "complete": true,
-  "totalItemsReported": 236,
-  "jobIdentityCount": 236,
+  "totalItemsReported": 237,
+  "jobIdentityCount": 237,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 123,
+  "visibleIn12CommunesCount": 124,
   "outside12CommuneScopeCount": 113,
   "pagesChecked": 14,
-  "fingerprint": "a643118367e405d2bfa53617ea01dc04c6a6f3c175f51c71f0e03e78224b6982",
+  "fingerprint": "6303ef92354026eba4fe4733f71af84e287e233c89b0ce13162d2c56614eb857",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -529,6 +529,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19384?c=cmpc",
       "urlHashSha256": "06bb671d60951a3bada23b1edea00cd02ac58e96bf0bc2406e197b57ab1a83a7"
+    },
+    {
+      "id": "chatgpt_d_421c0c3fba1024ec29bf",
+      "title": "TUTOR/A LICEO - HOGAR ESTUDIANTIL",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tutor-a-liceo-hogar-estudiantil-3957214",
+      "urlHashSha256": "421c0c3fba1024ec29bf3f9ab47438046e24613130cec5b584e10bc8d56915c5"
     },
     {
       "id": "chatgpt_d_442c8958dcd8af4d12b7",

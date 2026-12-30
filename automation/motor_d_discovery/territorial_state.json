@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-29T19:42:50.903791-03:00",
+  "last_run": "2026-12-29T23:00:01.068579-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15576,6 +15576,18 @@
       "first_seen": "2026-12-29T18:18:50.952294-03:00",
       "url": "https://portal.chiletrabajos.cl/empresa/brayben/trabajo/electrico-de-turno-3956076",
       "source": "Brayben · mapa de ofertas del empleador",
+      "commune": null
+    },
+    "bb31f6450dbcb70e66be": {
+      "first_seen": "2026-12-29T23:00:01.068579-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/conductor-rescate-y-o-traslado-de-pacientes-coronel-remplazo-periodo-estival-3110795.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "6d02bc2da6cf98df1502": {
+      "first_seen": "2026-12-29T23:00:01.068579-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/lider-de-experiencia-mcdonald-x27-s-los-ngeles-jornada-part-time-3110793.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

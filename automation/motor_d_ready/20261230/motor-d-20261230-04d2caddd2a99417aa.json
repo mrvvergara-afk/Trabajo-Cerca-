@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261230-04d2caddd2a99417aa",
+  "batch_type": "daily",
+  "offers": [
+    {
+      "id_fuente": "d_421c0c3fba1024ec29bf",
+      "cargo": "TUTOR/A LICEO - HOGAR ESTUDIANTIL",
+      "empresa": "Liceo Agrícola de Negrete",
+      "comunas": [
+        "Negrete"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/tutor-a-liceo-hogar-estudiantil-3957214",
+      "fecha_publicacion": "2026-12-30",
+      "fecha_descubrimiento": "2026-12-30",
+      "tipo_lote": "radar_diario",
+      "fecha_cierre": "2027-03-15",
+      "justificacion": "Motor D: ficha individual, fecha original, empresa, lugar de trabajo y postulación explícitos. Publicación de hoy o ayer."
+    }
+  ]
+}

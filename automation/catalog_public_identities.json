@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-29T22:44:51+00:00",
+  "generated_at": "2026-12-30T01:30:25+00:00",
   "complete": true,
-  "totalItemsReported": 240,
-  "jobIdentityCount": 240,
+  "totalItemsReported": 239,
+  "jobIdentityCount": 239,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 126,
+  "visibleIn12CommunesCount": 125,
   "outside12CommuneScopeCount": 114,
-  "pagesChecked": 13,
-  "fingerprint": "e741fc899ccf3356fe87490f5fed583d325c15ac1af0d54abda209c805e6940f",
+  "pagesChecked": 14,
+  "fingerprint": "fd36e13a3c62f2a79ff7fef532867aaa31d336a78dfe03d7e8e7ef0c3538cb00",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -322,19 +322,6 @@
       "urlHashSha256": "a3a2f2298d5984b06475d84cdaa2f1cd9c91bfeaa24f67dfe95ece554c876041"
     },
     {
-      "id": "chatgpt_3915323",
-      "title": "Vendedor terreno tecnología",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Angol",
-        "Traiguén",
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/3915323",
-      "urlHashSha256": "7b9c2dcc998f4b32ad65628ea79062e1d0abef83865fccab6b9d73da2c0365c5"
-    },
-    {
       "id": "chatgpt_3923758",
       "title": "Conductor transporte carga y personal",
       "company": "Serfonac",
@@ -412,17 +399,6 @@
       "urlHashSha256": "b1991b80dde5d8efe1c9032afc95f2a99b585803321d6760fa0f595d2440e172"
     },
     {
-      "id": "chatgpt_cg_be5ac853c5cf807ef425",
-      "title": "PROFESIONAL DE CALIDAD",
-      "company": "SICOMAQ SPA",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://bne.gob.cl/ofertas/1608134",
-      "urlHashSha256": "be5ac853c5cf807ef425cd7402c6030698dcef60f0f2fdccc4e877a37e442b3e"
-    },
-    {
       "id": "chatgpt_cg_cf56d288bde056a1d0fe",
       "title": "Jefe Asesoría Aeródromo Victoria",
       "company": "Ingenieros Consultores Asociados S.A.",
@@ -476,6 +452,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
       "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
+      "id": "chatgpt_d_192d135a4ed956d8b665",
+      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
+      "company": "Fray Jorge SPA",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
     },
     {
       "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
@@ -588,17 +575,6 @@
       "urlHashSha256": "46f3a263025f4e9fb808f324d6fe03c108cb55eb9d1497df28bd50c5ac4784ca"
     },
     {
-      "id": "chatgpt_d_47288eca64242952a501",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "chatgpt_d_4bdcac8ef560f0fe716d",
       "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
       "company": "Fashion's Park",
@@ -696,6 +672,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
       "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
+    },
+    {
+      "id": "chatgpt_d_7a3acab8aecd759e0839",
+      "title": "JEFE/A DE AREA ELECTROCONTROL",
+      "company": "CMPC",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
+      "urlHashSha256": "0b61187c9f12dfdedc1df64afbf6bfe1a3bafc270b0f7603c04524fb77937d96"
     },
     {
       "id": "chatgpt_d_857bf97619a16252100e",
@@ -1116,6 +1103,17 @@
       "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
     },
     {
+      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
       "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
       "title": "ENCUESTADOR EN TERRENO TEMUCO",
       "company": "Metaservicios Spa",
@@ -1323,6 +1321,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/mercaderista-part-time-traiguen-3926111",
       "urlHashSha256": "516926d4f7502adfe04a9499494d50df0b7bd97e0afd2d6d56f32df5b64209b9"
+    },
+    {
+      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
@@ -1893,17 +1902,6 @@
       "urlHashSha256": "154d757623da9d926984afe8da7556373e06de27b8b00a812fbad962e3ea1af9"
     },
     {
-      "id": "free-9f707b8f121d9867c8363999d78447a7cd925591",
-      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
-      "company": "Fray Jorge SPA",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
-      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
-    },
-    {
       "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",
       "title": "Práctica Profesional Ingeniero Mecánico Automotriz Los Angeles",
       "company": "Coseche",
@@ -2210,6 +2208,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/practica-obrera-implementacion-temuco-3921067",
       "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
+    },
+    {
+      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
@@ -2628,28 +2637,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
-    },
-    {
-      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     }
   ]
 }

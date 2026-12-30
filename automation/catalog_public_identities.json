@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-30T01:30:25+00:00",
+  "generated_at": "2026-12-30T09:12:17+00:00",
   "complete": true,
-  "totalItemsReported": 239,
-  "jobIdentityCount": 239,
+  "totalItemsReported": 240,
+  "jobIdentityCount": 240,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 125,
+  "visibleIn12CommunesCount": 126,
   "outside12CommuneScopeCount": 114,
   "pagesChecked": 14,
-  "fingerprint": "fd36e13a3c62f2a79ff7fef532867aaa31d336a78dfe03d7e8e7ef0c3538cb00",
+  "fingerprint": "e5ea6f13cb0f0af25480422a1df75462a3b30459e23d157a1d5374166c1d3f52",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -839,17 +839,6 @@
       "urlHashSha256": "bc619b513128ae7f47a67b3dc3545f52fc5f64c6369a5c0c1086eefa21acd7ba"
     },
     {
-      "id": "chatgpt_d_c3271f36e2e4551bc026",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
-    },
-    {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
       "title": "JEFE/A AREA ELECTROCONTROL - Pacifico",
       "company": "CMPC",
@@ -925,17 +914,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
-    },
-    {
-      "id": "chatgpt_d_d76981ad1c4a915aa16b",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
     },
     {
       "id": "chatgpt_d_db5017addb8b1ed393b1",
@@ -1090,6 +1068,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/asistente-clinico-laparoscopia-temuco-3888355",
       "urlHashSha256": "5a665ab9dbeaf954f0c8eb7d4e04af2a1d7ee967085fce6b0d0e78fafbc2ca60"
+    },
+    {
+      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "free-118da0dc534468acd1eef89dea1c5ac9927f8b2c",
@@ -2256,6 +2245,17 @@
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
     },
     {
+      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
+    },
+    {
       "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
       "title": "Jefe de Línea - Temuco",
       "company": "Empresa Distribuidora e Importadora",
@@ -2287,6 +2287,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
       "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
+    },
+    {
+      "id": "free-d77249e58e18de31ad532259b446a77a2b7daf37",
+      "title": "Supervisor Técnico de Obra - Mulchén",
+      "company": "Aguas Andinas",
+      "workCommunes": [
+        "Mulchén"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-tecnico-de-obra-mulchen-3955664",
+      "urlHashSha256": "6e47d29286c01464e7a27c40581e53e5048a3121afd1ec49c4099c7e135430aa"
     },
     {
       "id": "free-d7d4a271f434c8a4037d96b834051cf1a163f268",

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-31T18:56:41.839481-03:00",
+  "source_scan_date": "2026-12-31T19:39:17.059895-03:00",
   "registered_total": 212,
-  "total_pending": 101,
+  "total_pending": 100,
   "group_counts": {
-    "failed_public_source": 23,
-    "partial_index": 7,
+    "failed_public_source": 20,
+    "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
     "social_reference": 28,
@@ -16,10 +16,10 @@
   "per_commune": {
     "Angol": {
       "pending": 29,
-      "high_priority": 6
+      "high_priority": 7
     },
     "Collipulli": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 6
     },
     "Ercilla": {
@@ -31,11 +31,11 @@
       "high_priority": 5
     },
     "Los Sauces": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 5
     },
     "Purén": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Renaico": {
@@ -43,7 +43,7 @@
       "high_priority": 5
     },
     "Traiguén": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 5
     },
     "Victoria": {
@@ -55,12 +55,12 @@
       "high_priority": 7
     },
     "Negrete": {
-      "pending": 16,
+      "pending": 17,
       "high_priority": 5
     },
     "Nacimiento": {
       "pending": 21,
-      "high_priority": 7
+      "high_priority": 8
     }
   },
   "tasks": [
@@ -274,6 +274,34 @@
       "recovered": false
     },
     {
+      "id": "bc8fe622e0d1b1cf6db9",
+      "name": "EmpleoVivo · referencias BNE Nacimiento",
+      "url": "https://empleovivo.cl/empleos-en-nacimiento/",
+      "communes": [
+        "Nacimiento"
+      ],
+      "status": "index_pagination_required",
+      "recovery_group": "partial_index",
+      "priority_tier": 2,
+      "previously_verified_job_count": 0,
+      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
+      "recovered": false
+    },
+    {
+      "id": "cb4de7be31ae1fb60f29",
+      "name": "EmpleoVivo · referencias BNE Angol",
+      "url": "https://empleovivo.cl/empleos-en-angol/",
+      "communes": [
+        "Angol"
+      ],
+      "status": "index_pagination_required",
+      "recovery_group": "partial_index",
+      "priority_tier": 2,
+      "previously_verified_job_count": 0,
+      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
+      "recovered": false
+    },
+    {
       "id": "f3bb5b22fe989fbfab9a",
       "name": "Mipleo · Victoria",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/empleos-en-araucania-victoria/",
@@ -288,11 +316,11 @@
       "recovered": false
     },
     {
-      "id": "0f4e53d2dc697db34210",
-      "name": "Portal LinkedIn · Traiguén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Traigu%C3%A9n%2C%20Chile&f_TPR=r3888000",
+      "id": "178f8b8a9c2565ee9c9a",
+      "name": "Portal LinkedIn · Purén",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
       "communes": [
-        "Traiguén"
+        "Purén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -422,34 +450,6 @@
       "recovered": false
     },
     {
-      "id": "5bc54af1a733786aeb73",
-      "name": "Portal LinkedIn · Los Sauces",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Los%20Sauces%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Los Sauces"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "790f1e381e46e12ce81f",
-      "name": "Portal LinkedIn · Collipulli",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Collipulli%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Collipulli"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "8116faf5be99996dde3b",
       "name": "Auditoría Empleos Públicos - convocatoria individual",
       "url": "https://empleospublicos.cl/pub/convocatorias/avisotrabajoficha.aspx?i=143787",
@@ -503,6 +503,20 @@
       "recovered": false
     },
     {
+      "id": "a7900ab8f50a32be5239",
+      "name": "Portal LinkedIn · Negrete",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
+      "communes": [
+        "Negrete"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
       "id": "ac864a211d99933b8ef1",
       "name": "Portal LinkedIn · Lumaco",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
@@ -536,20 +550,6 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
       "communes": [
         "Mulchén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "bc8fe622e0d1b1cf6db9",
-      "name": "EmpleoVivo · referencias BNE Nacimiento",
-      "url": "https://empleovivo.cl/empleos-en-nacimiento/",
-      "communes": [
-        "Nacimiento"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -603,20 +603,6 @@
       "url": "https://munilumaco.cl/index.php/sala-de-prensa/694-lumaco-trabajo-apoyo-laboral",
       "communes": [
         "Lumaco"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "cb4de7be31ae1fb60f29",
-      "name": "EmpleoVivo · referencias BNE Angol",
-      "url": "https://empleovivo.cl/empleos-en-angol/",
-      "communes": [
-        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

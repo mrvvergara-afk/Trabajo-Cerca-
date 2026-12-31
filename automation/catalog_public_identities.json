@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-31T12:07:07+00:00",
+  "generated_at": "2026-12-31T17:10:00+00:00",
   "complete": true,
-  "totalItemsReported": 230,
-  "jobIdentityCount": 230,
+  "totalItemsReported": 102,
+  "jobIdentityCount": 102,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 117,
-  "outside12CommuneScopeCount": 113,
-  "pagesChecked": 14,
-  "fingerprint": "ed999ac9f258ff9427eec1e36c83766d759b592be9bcd276b55bcb7d42b3ec21",
+  "visibleIn12CommunesCount": 85,
+  "outside12CommuneScopeCount": 17,
+  "pagesChecked": 10,
+  "fingerprint": "b10537ad9268c0dbecbf54aeb04f176a28d66486b0d4df51732c0e3112947aa8",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -23,6 +23,17 @@
       "visibleIn12Communes": true,
       "url": "https://cl.linkedin.com/jobs/view/administrativo-a-de-tesorer%C3%ADa-jornada-pt-tienda-angol-at-falabella-4461259756",
       "urlHashSha256": "f0269d03e0fb173b8a9a24a7f803a8bfec7902605edf680ea3e695d0b45b2b57"
+    },
+    {
+      "id": "04bf2ff2-0c5e-4789-bc9e-a3b7df9896c1",
+      "title": "Bodeguero/a Plan Navidad Full Time Preunic - Los Ángeles - septiembre 2026 | Laborum Chile",
+      "company": "laborum.cl",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://laborum.cl/empleos/bodeguero-a-plan-navidad-full-time-preunic-los-angeles-empresas-sb-1118461891.html",
+      "urlHashSha256": "31a94fef92a129ae8285d3e12b46137ae43fc4b19b2568c422f01c9d088fd293"
     },
     {
       "id": "0c6a6740-0ea0-4913-8950-6f84bc2df8c2",
@@ -47,17 +58,6 @@
       "urlHashSha256": "172d9081d5d7dddffa8151ea1347740dc520690ff8a5ebea4b52dd92446b9daf"
     },
     {
-      "id": "1c23fbb3-3317-4e97-86bd-8db6827af3c4",
-      "title": "Promotor(a) Full Time Martes a Sábado Angol Falabella -TOP",
-      "company": "TOP",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/promotora-full-time-martes-a-sabado-angol-falabella-top-top-1118456156.html",
-      "urlHashSha256": "c8af3a136933055c503dce27e86dbe05bf4f053e02cec0fd57363a7640d4c865"
-    },
-    {
       "id": "33ddef7b-e071-480a-86fb-79db4f966de7",
       "title": "Ingreso Inmediato Apoyo Auxiliar bodega armado Abc Angol",
       "company": "cl.computrabajo.com",
@@ -69,15 +69,26 @@
       "urlHashSha256": "00ca245a41d266df28cdf5dff72e51b7ebe1c521786e570783a475a8cd8a1eb0"
     },
     {
-      "id": "39117ed8-a900-4003-9006-a08379ba55f6",
-      "title": "Eléctrico Industrial",
-      "company": "Empresa Productiva",
+      "id": "34e60217-031d-470a-b331-1a0ed3e4e025",
+      "title": "Prevencionista de Riesgos / Cugat Los Ángeles - septiembre 2026 | Laborum Chile",
+      "company": "laborum.cl",
       "workCommunes": [
         "Los Ángeles"
       ],
       "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/electrico-industrial-3875909",
-      "urlHashSha256": "43708c288c52f8c0e20647a496ffb0ee0f491eb5d13ecadc2b2cd8ff95269a79"
+      "url": "https://laborum.cl/empleos/prevencionista-de-riesgos-cugat-los-angeles-1118451317.html",
+      "urlHashSha256": "843378a600ad4dc028025c1a528eb7b9057b59f3c61d7de928b3a3680a3d6d34"
+    },
+    {
+      "id": "37ee5ecc-a78a-4d7c-8dbb-15ea1663f0ae",
+      "title": "VENDEDOR (A) TEMUCO",
+      "company": "VENTAS DE ACCESORIO DE TELEFONIA MOVIL",
+      "workCommunes": [
+        "Temuco"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-temuco-3872530",
+      "urlHashSha256": "6ad7b485676d89ba770c580c45530d5ce7d07e302e6aecd1991d87feca01d699"
     },
     {
       "id": "41397f15-f43a-4baa-84f4-d1603e9425f8",
@@ -102,15 +113,15 @@
       "urlHashSha256": "7eb75d07be5ac90de3b00e566a7dd520ca7900b44232748bceb245df0e42d159"
     },
     {
-      "id": "688c0421-4ed4-46e5-9592-694a2669fad7",
-      "title": "Cajero/a Asistente Integral – Temporada Navidad – Angol",
-      "company": "Comercial Fashion´s park s.a.",
+      "id": "5ad3b812-cd8a-4f0c-b670-0fef930e38f8",
+      "title": "LICP-010926 - ITO Contract Manager -&#8230;",
+      "company": "ChileTrabajos · Temuco",
       "workCommunes": [
-        "Angol"
+        "Temuco"
       ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/cajero-a-asistente-integral--temporada-navidad--angol-comercial-fashions-park-s.a.-1118483484.html",
-      "urlHashSha256": "2182e8b206e16f7a76d31148c0a364942c176dc0e2d56ceb29d8e9b605941a5f"
+      "visibleIn12Communes": false,
+      "url": "https://chiletrabajos.cl/trabajo/licp-010926-ito-contract-manager-temuco-3901949",
+      "urlHashSha256": "cf1e240c446e7283d9e1ea6861cf6af6591e8c71c39f469461e154ce2b721357"
     },
     {
       "id": "696b1b8c-ecaf-40e2-92aa-f6621ab9a282",
@@ -124,18 +135,7 @@
       "urlHashSha256": "b41bcbc30c4c6e0b8004894ec02a4093fa7c33bf0b505da3d9e5f64a27b63341"
     },
     {
-      "id": "6d27e85f-3aa2-44fc-9ac5-89c3fd0b5bb8",
-      "title": "Auditor(a) - Relator(a) de Calidad e Inocuidad Alimentaria (Terreno) - Angol",
-      "company": "SMU 1",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/auditora-relatora-de-calidad-e-inocuidad-alimentaria-terreno-angol-smu-1-1118452584.html",
-      "urlHashSha256": "5840f1e82bcad048c3e0913c2836a4edb75d393d08e9dca6a8c408ddf161147e"
-    },
-    {
-      "id": "7b562eed-a606-49ea-ba30-c5336796f079",
+      "id": "69c15a17-cc07-4768-b6f6-2618de28df10",
       "title": "VENDEDOR OPTICA KARUN TEMUCO",
       "company": "KARUN",
       "workCommunes": [
@@ -146,59 +146,26 @@
       "urlHashSha256": "9edf33b25c83addd0f40f6417db62d9c326b947f03be58455eea8923e6d8eb2f"
     },
     {
-      "id": "84a864c5-7202-4802-85dd-fa5dbcb38a4c",
-      "title": "Promotora 20 horas - Traiguén",
-      "company": "Confidencial",
+      "id": "79aa48c9-e49d-4b12-aa42-d0f95a539818",
+      "title": "Técnico en Telecomunicaciones FTTH Los Ángeles",
+      "company": "Reconocida empresa en telecomunicaciones",
       "workCommunes": [
-        "Traiguén"
+        "Los Ángeles"
       ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/promotora-20-horas-traiguen-1118460788.html",
-      "urlHashSha256": "44a9f9592ec6319c6fae359e3fd87677671a143eaad300130e68012db211032e"
+      "visibleIn12Communes": false,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-ftth-los-angeles-3906937",
+      "urlHashSha256": "b2d46d8d414cfd19eae0ab4a12206d3fad95fb5836ce58d41f57044323a745ac"
     },
     {
-      "id": "8d3d1102-ba4a-4d77-adcf-59e158cb5013",
-      "title": "OPERARIOS AGRÍCOLAS – COSECHA DE ARÁNDANOS",
-      "company": "Empresa del rubro agrícola de la comuna de Mulchén",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos",
-      "urlHashSha256": "804147d121803488cbfaef0d6d7ab934c2439fa9a3dfd88f0f66aafe105ed528"
-    },
-    {
-      "id": "adee2128-1fb0-45ae-ab28-8bb8cf87313e",
-      "title": "Cajero(a) con experiencia Unimarc Angol",
-      "company": "Supermercados Unimarc",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/cajeroa-con-experiencia-unimarc-angol-supermercados-unimarc-1118469523.html",
-      "urlHashSha256": "11e223286f447243100b53ce2566d26bd1d0466db855c7b1e12015308493f553"
-    },
-    {
-      "id": "b92528e5-61b5-4498-88ca-808c2443a044",
-      "title": "Asesor/a de Ventas y Servicio en Sucursal - Angol",
-      "company": "Atento Chile S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/asesor-a-de-ventas-y-servicio-en-sucursal-angol-atento-chile-s.a-1118466023.html",
-      "urlHashSha256": "c817b27661fee23db336d7d9a44fb2347de42b260a80de53b5518a534f469c97"
-    },
-    {
-      "id": "bb4acc7e-41ba-400a-bbc8-a58c3c8e4954",
-      "title": "Encargado(a) Desarrollo Organizacional y Gestión de Personas - Temuco",
-      "company": "Sur Talent",
+      "id": "8bef08b3-baf4-45b2-b175-4858a7d253f0",
+      "title": "TELETRABAJO FULL TIME",
+      "company": "MOSAICO CHILE SPA",
       "workCommunes": [
         "Temuco"
       ],
       "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-desarrollo-organizacional-y-gestion-de-personas-temuco-3901433",
-      "urlHashSha256": "d697d8486c507bd727674143809e974b955d17509cd916cfee80cd3e3c1c026b"
+      "url": "https://chiletrabajos.cl/trabajo/teletrabajo-full-time-3754448",
+      "urlHashSha256": "3bd8e454be7ae94fea863ad161d94a3282f046b715a2e7b399e831d72003c546"
     },
     {
       "id": "bdaed372-0383-4771-9c3e-d4a80207d823",
@@ -212,28 +179,6 @@
       "urlHashSha256": "173964b29fca14e45f5d3cf351e17b0662708eb90c4ceb1527bf83566e5660b7"
     },
     {
-      "id": "c803a9c9-c0a1-4ac8-ae1e-1daa0a006095",
-      "title": "Cajero(a) con experiencia Unimarc Collipulli",
-      "company": "Supermercados Unimarc",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://laborum.cl/empleos/cajeroa-con-experiencia-unimarc-collipulli-supermercados-unimarc-1118190131.html",
-      "urlHashSha256": "dee519bc83f567657536106051ab7be5e065d066265dbce7af3f0031d4b62aa6"
-    },
-    {
-      "id": "chatgpt_3923364",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
-    },
-    {
       "id": "chatgpt_3923758",
       "title": "Conductor transporte carga y personal",
       "company": "Serfonac",
@@ -243,17 +188,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/conductor-de-transporte-de-carga-y-personal-nacimiento-3923758",
       "urlHashSha256": "fcefed72ec34486ee42598905b22a28aec0b3118b2c2e80f3f97ea20f7333db9"
-    },
-    {
-      "id": "chatgpt_cg_31f02250de5f4c72a053",
-      "title": "Cajeros(as) Multifuncionales Full Time / Victoria",
-      "company": "Tiendas Upa!",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/cajeros-as-multifuncionales-full-time-victoria-3068072.html",
-      "urlHashSha256": "31f02250de5f4c72a053f7c376fe5a990dd9ae77136072fb34f1ae7f257d953c"
     },
     {
       "id": "chatgpt_cg_4e0234a5bfdd3b610f25",
@@ -278,61 +212,6 @@
       "urlHashSha256": "60408f9a973f64dedcf9c00452d936065d0ff4af97bba5fd2370592550e76492"
     },
     {
-      "id": "chatgpt_cg_8dfb2507759d6af5a6ba",
-      "title": "Psicólogo/a Organizacional - Comuna Ercilla",
-      "company": "Empresa Confidencial",
-      "workCommunes": [
-        "Ercilla"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-organizacional-comuna-ercilla-3924928",
-      "urlHashSha256": "8dfb2507759d6af5a6ba0da1b099ce3c64a6844b2dca3185a21142c383d2e9d3"
-    },
-    {
-      "id": "chatgpt_cg_94705dc3f15d6a32e63f",
-      "title": "Asistente Administrativa de Caja/Victoria",
-      "company": "Talentfinder",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/asistente-administrativa-de-caja-victoria-3070013.html",
-      "urlHashSha256": "94705dc3f15d6a32e63f01f408f9ef257c1d19db0971042a224fbadd250c7c9a"
-    },
-    {
-      "id": "chatgpt_cg_b1991b80dde5d8efe1c9",
-      "title": "Vendedor Terreno - Victoria",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-victoria-3932097",
-      "urlHashSha256": "b1991b80dde5d8efe1c9032afc95f2a99b585803321d6760fa0f595d2440e172"
-    },
-    {
-      "id": "chatgpt_cg_cf56d288bde056a1d0fe",
-      "title": "Jefe Asesoría Aeródromo Victoria",
-      "company": "Ingenieros Consultores Asociados S.A.",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/jefe-asesoria-aerodromo-victoria-3065931.html",
-      "urlHashSha256": "cf56d288bde056a1d0fede3553005a5e7d4f5acfbbb875455ac2e1233731167b"
-    },
-    {
-      "id": "chatgpt_cg_d8bc12a30ccf38753378",
-      "title": "Supervisor/a de Tienda / Victoria",
-      "company": "Tiendas de Conveniencia Upa! & Upita y Estaciones de Servicio Shell",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/supervisor-a-de-tienda-victoria-3068102.html",
-      "urlHashSha256": "d8bc12a30ccf38753378c2e632d65c8bd776bbca8e1863023ff523d41f86626b"
-    },
-    {
       "id": "chatgpt_cg_e2596ec2e4f75d508172",
       "title": "Auxiliar de Producción - Victoria (Temporada)",
       "company": "Empresas Agrotop",
@@ -355,15 +234,26 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
-      "id": "chatgpt_d_000ee049f91cba301df5",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
-      "company": "DOMINION SPA",
+      "id": "chatgpt_d_06be2b623b31c335001a",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
-      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
+      "id": "chatgpt_d_192d135a4ed956d8b665",
+      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
+      "company": "Fray Jorge SPA",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
     },
     {
       "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
@@ -377,15 +267,15 @@
       "urlHashSha256": "4e2465ef20381cd05634032ffc97fdf1d07bafec2c79de0c4fd990fce7d28de6"
     },
     {
-      "id": "chatgpt_d_2795b5d75320388ba141",
-      "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
-      "company": "FUNDACION CIUDAD DEL NIÑO",
+      "id": "chatgpt_d_286a02fa884ea7ea2859",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
-      "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
     },
     {
       "id": "chatgpt_d_2f73bb35d368992016d4",
@@ -397,39 +287,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
       "urlHashSha256": "fbbc211dad26cedb89d93943d6146b660147e59e626f58d56512acc7dc175afe"
-    },
-    {
-      "id": "chatgpt_d_31acc134be48b1637d66",
-      "title": "Electricista de área - Planta Santa Fe",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19239?c=cmpc",
-      "urlHashSha256": "7b49a7fcbeb65d1fdd1b4c864d1fe0d5654d6fd314ffe614b3da4643f29e5b71"
-    },
-    {
-      "id": "chatgpt_d_3b694de3e09ff760e50b",
-      "title": "Mecánico/a Turno - Nacimiento, planta Santa Fe",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19251?c=cmpc",
-      "urlHashSha256": "33102f5b405e7fdd43583c5ee856f55b332bbf2612918a0e7cc6eb72ac6a78f0"
-    },
-    {
-      "id": "chatgpt_d_40aa70282f34e44e2afb",
-      "title": "Inspector/a Ambiental",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19384?c=cmpc",
-      "urlHashSha256": "06bb671d60951a3bada23b1edea00cd02ac58e96bf0bc2406e197b57ab1a83a7"
     },
     {
       "id": "chatgpt_d_421c0c3fba1024ec29bf",
@@ -498,15 +355,15 @@
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
-      "id": "chatgpt_d_561f393870110fb67e2a",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
+      "id": "chatgpt_d_5241af5f68d396e67450",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_57c752c04a80f7d8fb75",
@@ -542,17 +399,6 @@
       "urlHashSha256": "5cc1e31b3ff3d83ea28bd48c5ba1cab6ebda828931d2dbec5f2728f0b68957e1"
     },
     {
-      "id": "chatgpt_d_72a6ff236aed32072a0c",
-      "title": "Líder de Procesos y Calidad - Nacimiento",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19129?c=cmpc",
-      "urlHashSha256": "4acf5dc1e5d01dccfedcd6f6b6b64ec2aa4231ebe00b4e006600e3217092f995"
-    },
-    {
       "id": "chatgpt_d_77efde1d7b3024889063",
       "title": "Maestro de segunda",
       "company": "Empresa de servicios industriales",
@@ -573,6 +419,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
       "urlHashSha256": "0b61187c9f12dfdedc1df64afbf6bfe1a3bafc270b0f7603c04524fb77937d96"
+    },
+    {
+      "id": "chatgpt_d_804147d121803488cbfa",
+      "title": "Oferta Laboral: Operarios Agrícolas – Cosecha de Arándanos",
+      "company": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "workCommunes": [
+        "Mulchén"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos",
+      "urlHashSha256": "804147d121803488cbfaef0d6d7ab934c2439fa9a3dfd88f0f66aafe105ed528"
     },
     {
       "id": "chatgpt_d_857bf97619a16252100e",
@@ -663,17 +520,6 @@
       "urlHashSha256": "ad791baa0556cf59d9313337c89a27a4bff4791d6f467a7dfae5080066b23bcb"
     },
     {
-      "id": "chatgpt_d_af9a119e45d5f84851a7",
-      "title": "Mecánico/a de Área - Nacimiento, Planta Santa Fe",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19252?c=cmpc",
-      "urlHashSha256": "96350f5be3079cea841a5491143fb26c6356e1fcfb409d9437f39302d2139ef2"
-    },
-    {
       "id": "chatgpt_d_b05def2cffc72b3b8ff2",
       "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
       "company": "Liceo Agrícola de Negrete",
@@ -694,17 +540,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania-3939921",
       "urlHashSha256": "b08568ac25dff836b4ea6b2d12ffcd42c8de74316dc7c0c1ee3bf7321dbc39e9"
-    },
-    {
-      "id": "chatgpt_d_b479eb4033d3626606d4",
-      "title": "ANALISTA LABORATORIO I-TURNO",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19192?c=cmpc",
-      "urlHashSha256": "e528e4b2242e8c0cd02f6089a152b76c13ecd40991c206424f204433c480c77a"
     },
     {
       "id": "chatgpt_d_b603fd0cac39366e5659",
@@ -784,39 +619,6 @@
       "urlHashSha256": "cace0a119d050a60beba3bc78e24c6892330200ca261df8308627ccd68e8bbbd"
     },
     {
-      "id": "chatgpt_d_cc0fbbdbedccef4fe20d",
-      "title": "Instrumentista de área - Santa Fe",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19222?c=cmpc",
-      "urlHashSha256": "11b791a16011a396820a7bacd137de0d4f824629ad6b3d4a64ec84569785c017"
-    },
-    {
-      "id": "chatgpt_d_d45494ef6c6c2102a759",
-      "title": "Ayudante de Cancha/Teclero (Vacaciones) Mulchén",
-      "company": "SERFOCOL S.A.",
-      "workCommunes": [
-        "Mulchén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
-      "urlHashSha256": "48b2b32c4cc89fbe5d53cb955901cc4c43747a268b7c1a786ce2cad079c75d40"
-    },
-    {
-      "id": "chatgpt_d_d5b4f7c3b41de14eac84",
-      "title": "INSTRUMENTISTA AREA",
-      "company": "CMPC",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19249?c=cmpc",
-      "urlHashSha256": "0228c36affcb1a1dc883bfabfd613dc91b1c7fda131e25398c651bf025e4f9fa"
-    },
-    {
       "id": "chatgpt_d_d636c934b959b92e682b",
       "title": "Ingeniero/a Procesos y Excelencia Pleno - Planta Pacífico",
       "company": "CMPC",
@@ -883,17 +685,6 @@
       "urlHashSha256": "3bea920297c6f2acc273afd3b41021baafb5ee6622cc2a217094baccae18ece5"
     },
     {
-      "id": "d73ebbc0-c815-455d-b6ed-015e620cedf6",
-      "title": "Ingeniero/a Procesos y Excelencia Sr",
-      "company": "CMPC",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
-      "urlHashSha256": "28d0b11cf6dfcabbe985949a450fcdade0b9433d5c19f91c604221f79ecd7cf9"
-    },
-    {
       "id": "db41cd36-6437-432d-bd52-2fbf873591cc",
       "title": "Encargado/a de Sala Nacimiento, Formato SuperBodega aCuenta - junio 2026 | Laborum Chile",
       "company": "laborum.cl",
@@ -905,114 +696,15 @@
       "urlHashSha256": "2acdf06d4afac6c3801ce572e71e3e65d1a3458f132fead789d3c6fd5789adaf"
     },
     {
-      "id": "fdc5843e-4995-4b6e-b119-f80c20e9a0cb",
-      "title": "TELETRABAJO FULL TIME",
-      "company": "MOSAICO CHILE SPA",
+      "id": "f8113a8a-4209-44e5-b459-b072baf78f3e",
+      "title": "Vendedor en terreno",
+      "company": "Pitch Marketing Ltda",
       "workCommunes": [
         "Temuco"
       ],
       "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/teletrabajo-full-time-3754448",
-      "urlHashSha256": "3bd8e454be7ae94fea863ad161d94a3282f046b715a2e7b399e831d72003c546"
-    },
-    {
-      "id": "free-01131e7f1a9a418dbbd6517068c1b53d87b5fcac",
-      "title": "Auditor(a) - Relator(a) de Calidad e Inocuidad Alimentaria - Los Ángeles",
-      "company": "SMU",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/auditor-a-relator-a-de-calidad-e-inocuidad-alimentaria-los-angeles-3916548",
-      "urlHashSha256": "b5da9b6a28cd9489ce7e7482d13e267212ceeba7323598ee12497c44c4550633"
-    },
-    {
-      "id": "free-02a9addd5afe7fe8f551da19491da66e9bfff2e4",
-      "title": "Jefa de Tienda - Temuco",
-      "company": "INTIME",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefa-de-tienda-temuco-3924704",
-      "urlHashSha256": "4e07ba860d4066938bffc027d7cebe3c0e8bb194c16947d7dd8ea124368acafe"
-    },
-    {
-      "id": "free-03192adde390e52fa8e258940ddca644355a9e30",
-      "title": "Supervisor(A) de Ventas (Los Ángeles)",
-      "company": "Coca-Cola Embonor",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-a-de-ventas-los-angeles-3923489",
-      "urlHashSha256": "a605df6421276c0744a59f17bb21875e604361e5fe1d7f09049276e58b4300b5"
-    },
-    {
-      "id": "free-04989dfe39410fce4f53d87b2738221797eae6a4",
-      "title": "Lavador de Vehículos - Temuco",
-      "company": "People Match",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/lavador-de-vehiculos-temuco-3917274",
-      "urlHashSha256": "05a2b2b8604acbe1cef14c55b7ebafea9f652706dd79fdc8567946577ff9ff44"
-    },
-    {
-      "id": "free-059323c7fd8df82b08b138be6e58bee1e9a21fc6",
-      "title": "Encargado/a de Administración y Finanzas",
-      "company": "Tecno Parischewsky",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-a-de-administracion-y-finanzas-3918602",
-      "urlHashSha256": "7f57dcca2f41567462cca39ec57298f246d2d687d877762b479dd1aea498ecff"
-    },
-    {
-      "id": "free-0a17aa02c66cc989622aa6654ebb9bf0fbcbd0a0",
-      "title": "Medico/a especialista en dermatología Temuco",
-      "company": "Clinesthetic",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/medico-a-especialista-en-dermatologia-temuco-3923983",
-      "urlHashSha256": "3c37077fb42bf8dc64472eb89014a4f9e29b72083b6aa5590f7e2d3318ab8105"
-    },
-    {
-      "id": "free-0b1af70ce880f37381131b01a3f267e2781e9f40",
-      "title": "Asistente Clínico Laparoscopía Temuco",
-      "company": "First Consulting",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-clinico-laparoscopia-temuco-3888355",
-      "urlHashSha256": "5a665ab9dbeaf954f0c8eb7d4e04af2a1d7ee967085fce6b0d0e78fafbc2ca60"
-    },
-    {
-      "id": "free-118da0dc534468acd1eef89dea1c5ac9927f8b2c",
-      "title": "Jefe(a) de Sucursal - Los Ángeles",
-      "company": "Sur Talent",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-a-de-sucursal-los-angeles-3899799",
-      "urlHashSha256": "8dded086ae3908da6de9f31b0e0bf3a71287e6d499ca4b17d8e4eed5a65e1db9"
-    },
-    {
-      "id": "free-14e1df80032c1d933c364ea8439ec7f9c24b73eb",
-      "title": "ENCUESTADOR EN TERRENO TEMUCO",
-      "company": "Metaservicios Spa",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-temuco-3907224",
-      "urlHashSha256": "1506d87b354b79cccc444a6c98ba0f7bf550decfce1c3ba3ebc61c584c591d25"
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-en-terreno-3885872",
+      "urlHashSha256": "8ea0009317492f58f132a4f0b5c944154b14a75b31d8c68e332d63bc963f38f0"
     },
     {
       "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
@@ -1026,28 +718,6 @@
       "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
     },
     {
-      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
-      "id": "free-18d099565ad2837cd726fc0fc65bb9cf366cc2eb",
-      "title": "Lavador-Movilizador de Vehículos - Temuco",
-      "company": "People Match",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/lavador-movilizador-de-vehiculos-temuco-3917265",
-      "urlHashSha256": "25c9c52900be7a84f50fe731ba4834cdc1e95ff6d581f146e6bf844da6817a49"
-    },
-    {
       "id": "free-19cb6e21e37a2f021f20af2949ea3c7361e940c1",
       "title": "Ayudante de Reparto (Por temporada) Angol",
       "company": "People Go",
@@ -1057,17 +727,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/ayudante-de-reparto-por-temporada-angol-3954185",
       "urlHashSha256": "e0898ad626ffe967735acbcdbe432f528690752be1beec891b525af8be5c7f8a"
-    },
-    {
-      "id": "free-1ab943fff1f7fb94adad6b13f0dd343d8dfb34e8",
-      "title": "Subjefe de Tienda Victoria´s Secret, Temuco",
-      "company": "Grupo Axo",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/subjefe-de-tienda-victoria-s-secret-temuco-3925223",
-      "urlHashSha256": "90dbf0c31a042819b0e03e29a22e7db59674f8661189f6f7492a5be339d93322"
     },
     {
       "id": "free-1df65df5800b04091a89377ef97a269810d5d85d",
@@ -1081,61 +740,6 @@
       "urlHashSha256": "3f5fbd16e4711800b7903be397cc0282a05729adac540ff3895b69514fdbd6cd"
     },
     {
-      "id": "free-1e1f852485e203d193c60d7433a8f09cf0a2b409",
-      "title": "Vendedor Canal Tradicional - Temuco",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-canal-tradicional-temuco-3799267",
-      "urlHashSha256": "aad38aca5ef645435ed6aa2553945811e4c6a3275e0477657ea84154bd7610a3"
-    },
-    {
-      "id": "free-1e61dadfa7f9f54a381828f2f5f88b1c50a4f11a",
-      "title": "Analista de Calidad de Temporada Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/analista-de-calidad-de-temporada-los-angeles-3921732",
-      "urlHashSha256": "bebead5ff8374d4fe81f15cbefefffdbbf9f9363a516717c30b433d666820924"
-    },
-    {
-      "id": "free-21673562698a3a0c4f3e7947d22e6e4cf7b0b7a0",
-      "title": "Buscamos Encargado/a de TI, Proyectos y Odoo",
-      "company": "Tecno Parischewsky",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/buscamos-encargado-a-de-ti-proyectos-y-odoo-3918631",
-      "urlHashSha256": "644984ed663d6aeb5ed124ce62a12c660ebd26f4bb7900b89b3520cb324a7fd8"
-    },
-    {
-      "id": "free-21866ae127364f5d6c49169023015de009456f5c",
-      "title": "DOCENTE ED. PARVULARIA",
-      "company": "IMPORTANTE EMPRESA DE CAPACITACIÓN",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/docente-ed-parvularia-3920635",
-      "urlHashSha256": "15d9d1884ac8200294f2e0bb59a4362c8deedc0c30527312abb1966594cc744b"
-    },
-    {
-      "id": "free-24733501af72fd876888075647fc8e48f5dc0531",
-      "title": "Ortodoncista",
-      "company": "Clínica dental en victoria",
-      "workCommunes": [
-        "Victoria"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/ortodoncista-3929011",
-      "urlHashSha256": "f36ac8f4fffee910321498d1ca6287d24c69f64502da73b3be8a8af70be9df81"
-    },
-    {
       "id": "free-2853b50483103a35fb7c08bc8c9be59ce464c09c",
       "title": "Se busca relator de curso producción de miel y otros productos de la colmena",
       "company": "Prestación de servicios de capacitación limitada",
@@ -1147,48 +751,15 @@
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
     },
     {
-      "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
-      "title": "Relator para curso de Administración Gastronómica",
-      "company": "Prestación de Servicios de Capacitación Limitada",
+      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
       "workCommunes": [
-        "Lumaco"
+        "Nacimiento"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
-      "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
-    },
-    {
-      "id": "free-327ec5a62ab6a602a4a86044a63a08e9b92b15ae",
-      "title": "SUPERVISOR DE MONTAJE GALPON",
-      "company": "CONSTRUCTORA GONZALEZ GARCIA",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-de-montaje-galpon-3923511",
-      "urlHashSha256": "d1de7155b3cb0474272e71c5eb079d3ffbbc2c35f51e090d41413f381b1b5944"
-    },
-    {
-      "id": "free-32c91f4f9ce2845d5ea5b85ad42f118af44b4951",
-      "title": "Técnico en Telecomunicaciones ftth Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-ftth-los-angeles-3913083",
-      "urlHashSha256": "f384ffb68282ed11c78c72544773283af6d53d3182d9a0dbab751213a85f15f0"
-    },
-    {
-      "id": "free-34a2da233ade0d3208a47e923a0058778c5ff96f",
-      "title": "Practica Laboral, Técnico trabajo social",
-      "company": "Innova Vida SpA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-laboral-tecnico-trabajo-social-3923059",
-      "urlHashSha256": "6a41abe0be836ab76297f5128a053238e54234c310ccc9010aa87c7693e65909"
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-36a763f216f19cc82fcefc7ff52108c9ff816863",
@@ -1202,189 +773,15 @@
       "urlHashSha256": "ccfbc64b23f3c259473d5de48c7491b80b8f694f5ba016e687000bcbad481b93"
     },
     {
-      "id": "free-3be2713757012d47b932d34a3ce787fae4a896ee",
-      "title": "MERCADERISTA PART TIME /TRAIGUEN",
-      "company": "CULTIVASP",
-      "workCommunes": [
-        "Traiguén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mercaderista-part-time-traiguen-3926111",
-      "urlHashSha256": "516926d4f7502adfe04a9499494d50df0b7bd97e0afd2d6d56f32df5b64209b9"
-    },
-    {
-      "id": "free-3ff47957892f9c91c43887029ef188fad6b55713",
-      "title": "Vendedor@s con experiencia Terreno Telecomunicaciones, Pos Pago, Intangibles",
-      "company": "Empresa Venta Terreno",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-s-con-experiencia-terreno-telecomunicaciones-pos-pago-intangibles-3921308",
-      "urlHashSha256": "b4277e6af50ea116a4453b6b976d422124509af45b82d4a7b804f5f2f613dafd"
-    },
-    {
-      "id": "free-40350e4551cc1bcb23ac7da326ae56f76b9c2330",
-      "title": "ITO Civil/Bodega y/o Logística",
-      "company": "CGESTA",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ito-civil-bodega-y-o-logistica-3927903",
-      "urlHashSha256": "ccd4e9398872c0d9ba33b060ef4a9134affcc5a732ffc3b91dd034cb2c0a012d"
-    },
-    {
-      "id": "free-4181a021061ccc502963290b3ddb8d8309458a44",
-      "title": "VENDEDOR TECNOLOGO KARUN TEMUCO",
-      "company": "KARUN CHILE SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-tecnologo-karun-temuco-3905989",
-      "urlHashSha256": "605e2ca7cc106a2e2915e412298fe356ae10369c0f8ff6b1c4aff92c913b9a4c"
-    },
-    {
-      "id": "free-45a71858426103fe00552fa28c2817a4205e9f22",
-      "title": "Medico General ( Los Angeles)",
-      "company": "Centro Medico del Trabajador",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/medico-general-los-angeles-3927668",
-      "urlHashSha256": "e9e14cfd52979b6c68cb3b7ae1c0d0ccf0db9c6c8b6fb7ad6cfb98f9006d3867"
-    },
-    {
-      "id": "free-46b8f7a545301ebe0ea6cd9b4ff836a158c809b8",
-      "title": "Coordinador Central de Despacho Temuco",
-      "company": "PeopleGo",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/coordinador-central-de-despacho-temuco-3921048",
-      "urlHashSha256": "0634225be8cfe239461b76ae31d15e79d8cb618c8a2924bb1f52c217ce86c945"
-    },
-    {
-      "id": "free-47a8b408c17364f6f59053104cf8deb95a0b7797",
-      "title": "Técnico Telecomunicaciones - Los Ángeles",
+      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
+      "title": "Técnico Telecomunicaciones - Angol",
       "company": "DOMINION SPA",
       "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-los-angeles-3926874",
-      "urlHashSha256": "7bb3aed2ccaae00712e36badc2b003c5419d663d23360542f3bb3cbfcd71c40f"
-    },
-    {
-      "id": "free-47b7869f8e20d7028983ee3191737534e0dfc783",
-      "title": "Operador de Planta Los Angeles",
-      "company": "confidencial",
-      "workCommunes": [],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-de-planta-coihue-3921386",
-      "urlHashSha256": "601ea03d62c7f176a4b8ffaff9cbb4850c1a8d3b9af85bd9ad3ca8a428246c2d"
-    },
-    {
-      "id": "free-47f931148c792fd20fce38b831179faeb3968296",
-      "title": "Técnico Telecomunicaciones - Temuco",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-temuco-3926881",
-      "urlHashSha256": "ea719ef21fda561617b320ea969342ea54415f3f38faeeb172a45083ab863141"
-    },
-    {
-      "id": "free-48296936cbc5c9b9f8d5d2c21cbd0c78028857ce",
-      "title": "Operador de Producción",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-de-produccion-3914756",
-      "urlHashSha256": "e31caf6da07a16c32a52e57d04db1f8626b1916257c190de75e2d8e1fd9d6971"
-    },
-    {
-      "id": "free-4ce3e39af3dfe15996b0a91c160c8d2dc9f61516",
-      "title": "Cajero/a Bancario/a TEMUCO",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-temuco-3738008",
-      "urlHashSha256": "8ecdb2f07ce6c0942679c24fd76af7919ac1081a3b135ea1446a38d016dbc312"
-    },
-    {
-      "id": "free-4e760612815c1dc9ee587e7b8e55cbc90506f446",
-      "title": "SUBJEFE DE TIENDA PORTAL TEMUCO",
-      "company": "EMPRESA DE RETAIL - MARCA INTERNACIONAL / VESTUARIO",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/subjefe-de-tienda-portal-temuco-3927277",
-      "urlHashSha256": "89c643406ae0e633b31c609e15a4210ceebd8e3130b570a7b997cbbd64869153"
-    },
-    {
-      "id": "free-4fe545c67ca5d15c3882aae5113ce376e7e174f7",
-      "title": "VENDEDORA PART TIME - Easton Temuco",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedora-part-time-easton-temuco-3929739",
-      "urlHashSha256": "84b799edebdb0290d6402c3f620b09c7ad8e7eb16194a3d73d3c654ed18e7b3f"
-    },
-    {
-      "id": "free-589441136ce7e47f314798250dbee5583189fbff",
-      "title": "¡Seguimos Creciendo! Buscamos Talento Comercial en Los Angeles y Chillán",
-      "company": "Consolidada Empresa Regional",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/seguimos-creciendo-buscamos-talento-comercial-en-los-angeles-y-chillan-3862955",
-      "urlHashSha256": "255fc66c9c52e8a8e99b5aee4ac685c42cefd2831cf34b52351a3e30f3273e02"
-    },
-    {
-      "id": "free-5c501a82c77722bc79c13b4475dcf1655406c664",
-      "title": "Atención Sala de Ventas",
-      "company": "Molinera Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/atencion-sala-de-ventas-3928681",
-      "urlHashSha256": "cd26d3013a08df3616e080b4da346b1ca112f3ca11b62171c448ed00c90143af"
-    },
-    {
-      "id": "free-611504760a1598b66f2eba5c65d66c9e1c6606ef",
-      "title": "Auxiliar de Farmacia - TRAIGUEN",
-      "company": "-",
-      "workCommunes": [
-        "Traiguén"
+        "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-farmacia-traiguen-3821463",
-      "urlHashSha256": "54c44ca0f403d90d0691dead5bcd90cf48db80861375665d8878549eab6ae028"
-    },
-    {
-      "id": "free-6129a1780959a30639118cec8010d9f8a60ec48c",
-      "title": "Trabajador(a) Social Temuco con experiencia en entidades Patrocinante",
-      "company": "ENTIDAD PATROCINANTE",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-temuco-con-experiencia-en-entidades-patrocinante-3920148",
-      "urlHashSha256": "1e8b871c0822bf9058379f87489dfaae00e78f4bd1ee8158e918509c750be0c4"
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
     },
     {
       "id": "free-615e26bc91af67cd1ef479545ff18160af5bcbd3",
@@ -1396,105 +793,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-farmacia-3956110",
       "urlHashSha256": "803874bedf91d53cab9db9dc994f4b9f8610eb157dd0619c3ee5948d83e0614d"
-    },
-    {
-      "id": "free-62994c379d6e0fcd20e79f564fff4737b7590707",
-      "title": "VENDEDOR (A) TEMUCO",
-      "company": "VENTAS DE ACCESORIO DE TELEFONIA MOVIL",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-temuco-3872530",
-      "urlHashSha256": "6ad7b485676d89ba770c580c45530d5ce7d07e302e6aecd1991d87feca01d699"
-    },
-    {
-      "id": "free-647191f53b5acac398995bfa658242dbadda98fa",
-      "title": "Promotor/a Full Time Martes a Sábado Portal Temuco Paris - TOP",
-      "company": "TOP",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/promotor-a-full-time-martes-a-sabado-portal-temuco-paris-top-3928351",
-      "urlHashSha256": "8cbf41a5c9078ece22ec2c21824aff2b62d11ace55ad25eacd33a66439add6df"
-    },
-    {
-      "id": "free-6dbc0516755d0b8d9088692610f1efcdae019f8e",
-      "title": "Bodeguero con licencia clase D y B",
-      "company": "Bomcort",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/bodeguero-con-licencia-clase-d-y-b-3922540",
-      "urlHashSha256": "e6d6f3a13efc1651c21e9101a425832dffc4aa8ecb63812a3994030298c0798b"
-    },
-    {
-      "id": "free-6e5a9ad6b01ddd211466efd28e26d148fa0689aa",
-      "title": "Psicólogo/a Organizacional - Los Angeles",
-      "company": "Empresa Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-organizacional-los-angeles-3924939",
-      "urlHashSha256": "633b49949b7e645328e9a8fe419ea29fc8cff4be89c04b1f7d6d4333d3561060"
-    },
-    {
-      "id": "free-70014f645faf914a73095c66e37a5bbdb02106d9",
-      "title": "Implantologa",
-      "company": "Dental",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/implantologa-3925998",
-      "urlHashSha256": "19e85151dda3980efa2831ce7cbe92019f14bb89d9c78f4bbd4ce5f6913a6afb"
-    },
-    {
-      "id": "free-705c032bc9933921ef443b674f70caeca424a5e7",
-      "title": "Jornal Temuco",
-      "company": "Ingeniería y construcción eléctrica Sinec",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jornal-temuco-3928983",
-      "urlHashSha256": "ad19a19188dd0ae2d95e0a43fe82abd6557d12d2fdaaa7bae76d293402977e4d"
-    },
-    {
-      "id": "free-7169ed5398f396c8542b2ebf47ea20c63cf0e3d8",
-      "title": "ENFERMERO/A , SUBDIRECTOR /A DE GESTION DEL CUIDADO 40 HORAS SEMANALES",
-      "company": "Hogar Elisa Luna de Mora",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/enfermero-a-subdirector-a-de-gestion-del-cuidado-40-horas-semanales-3604246",
-      "urlHashSha256": "cdb26915d709cc430b902c5837c635f605bcdf1d236fa80ba96fb29d3c096ddb"
-    },
-    {
-      "id": "free-718a9f3ccd07efb180ea001c30428d1c690a4778",
-      "title": "Práctica Profesional / Técnica – Prevención de Riesgos Freire",
-      "company": "Empresas Agrotop",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-tecnica-prevencion-de-riesgos-freire-3929300",
-      "urlHashSha256": "da022823b4f344cd139195c0e6ce9342a995f563a67b564b00e524c0a13fcc81"
-    },
-    {
-      "id": "free-7506849abaadfefe8c9a098f11197c011608202a",
-      "title": "ADMINISTRATIVO DE COMPRAS",
-      "company": "76301682-k",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/administrativo-de-compras-3927193",
-      "urlHashSha256": "d7e9fcd0a620e831e35cd0f3c2dbb8ce8d2080ec6d8e64e0ff6edc6a5d197a6e"
     },
     {
       "id": "free-75bb7fe8f45dc49f52d06be180effc4f2fe07b2b",
@@ -1541,17 +839,6 @@
       "urlHashSha256": "c35447ee4e93ab932100be9c56897e6b054ef631cfc0e7d4d765ec0f3080b956"
     },
     {
-      "id": "free-7d9002fc82ee5430a18e72cc311a116fae5bf04d",
-      "title": "Eléctrico de Temporada Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/electrico-de-temporada-los-angeles-3921721",
-      "urlHashSha256": "3d57216587de3ae0ad32f71402297e5f61427a1b9de8f04d42719d1171793578"
-    },
-    {
       "id": "free-7fb295de921072a5f060bb8ca603ccd1b473deb4",
       "title": "Auditor(a) - Relator(a) de Calidad e Inocuidad Alimentaria - Angol",
       "company": "SMU",
@@ -1572,26 +859,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6163538-encargado-de-topografia-aif-cg-nahuelbuta",
       "urlHashSha256": "e6103f4f99410bab37e855f678dac29b5201b125da8f3b8b38d585c05b0c124f"
-    },
-    {
-      "id": "free-84c3c18aea14211804157a07a1c64ed936a16c66",
-      "title": "Jefe de Calidad - Talca",
-      "company": "Galilea.SA",
-      "workCommunes": [],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-de-calidad-talca-3925895",
-      "urlHashSha256": "b37984e2b8bf9710a3e6c67844e163ad009a6169aa2e8fca5a8c4fe5ec1274ee"
-    },
-    {
-      "id": "free-84f61c17a812f5a39554dab866c96a3855b2f902",
-      "title": "Encargado(a) de Medio Ambiente y relaciones con el Territorio",
-      "company": "Importante empresa agroindustrial - región del Bio bio",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encargado-a-de-medio-ambiente-y-relaciones-con-el-territorio-3921809",
-      "urlHashSha256": "a68e4f016c3799ea9fe4089796d489add7f199241d344d68c5dca6f7300dac81"
     },
     {
       "id": "free-862c0bdc6550f1a9ad83642726358740c0d96279",
@@ -1616,50 +883,6 @@
       "urlHashSha256": "a76ca9173924df7a2d17cc92511ff62a63034b1060d8182aae86487afd13389c"
     },
     {
-      "id": "free-89b1c8e6654b1eb3404249ba5ac24a709966c03d",
-      "title": "Personal toma de Inventario/Victoria-Traiqguén",
-      "company": "Cultivasp",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/personal-toma-de-inventario-victoria-traiqguen-3925455",
-      "urlHashSha256": "383130ce370384b94123deeffea4fe27c161b7f85a53a95a9a102cbbf7c181a3"
-    },
-    {
-      "id": "free-8a7aa42575726f7a65b46ee6febcfa07b3c4a05a",
-      "title": "Práctica Profesional – Evaluación Agronómica",
-      "company": "Empresas Agrotop",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-evaluacion-agronomica-3929286",
-      "urlHashSha256": "e8e39cde62a6d26cb97b9ef681345768ad0fac1559a2245c7999b133e50e945b"
-    },
-    {
-      "id": "free-8b6be0aec896fff15bff91c4751362a2c4b48aa6",
-      "title": "Se busca Encargado de Cocina/Planchero",
-      "company": "Slideburger",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-encargado-de-cocina-planchero-3929481",
-      "urlHashSha256": "c4923c1083d87b2f7468e44a59a84835dd09e94d70d5f2384c6a2d5bc2d2b466"
-    },
-    {
-      "id": "free-8bef165fe64b4f7599cde2ccc6d240ec7d975f2d",
-      "title": "Ejecutivo/a Comercial B2B – Sur Service",
-      "company": "Comercial sur service",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-a-comercial-b2b-sur-service-3928974",
-      "urlHashSha256": "9382b470caba721d619e47165dcde36926fcb1ee760f6793cb84d5f7353483e4"
-    },
-    {
       "id": "free-928fd365b5b178502b82fed3ba7969cbd0e4dcfa",
       "title": "Jefe de Topografia-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -1680,50 +903,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/alarife-angol-3944317",
       "urlHashSha256": "0110cdfd08bf5fca896fd6bbdb104e65804230de4d04d1bcd8f0701e1b753173"
-    },
-    {
-      "id": "free-955188c09abcc9f1dd4e5fd2eba0ed3d8c9a5b82",
-      "title": "19.862 ITO en OOCC - Proyecto Planta de alimentos - Los Ángeles",
-      "company": "DRS Ingeniería",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/19862-ito-en-oocc-proyecto-planta-de-alimentos-los-angeles-3924788",
-      "urlHashSha256": "005b607ace799f3f522beec0668b18139bacb26b0ee7c18e0cf35078a69457d9"
-    },
-    {
-      "id": "free-9658352e191f007f5960d79adc4aa40310fcbc01",
-      "title": "Alumno en práctica área comercial - Los Ángeles",
-      "company": "Autofin",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/alumno-en-practica-area-comercial-los-angeles-3924242",
-      "urlHashSha256": "e0746be90d8e1d85edc946f68159db0341ecb80f3fe9cdfe8072f80f5682c966"
-    },
-    {
-      "id": "free-96d50cdd61c7289569730fcf764194d78f1d04b7",
-      "title": "Analista de Recursos Humanos",
-      "company": "Constructora",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/analista-de-recursos-humanos-3924424",
-      "urlHashSha256": "8d1b1eed509b409f7b76bd4dd9bd25d7d30dcdb428214e83e3b4468e4333d078"
-    },
-    {
-      "id": "free-9af7ee1007ba3da28e4085e68d72075edac038bf",
-      "title": "Operario con credencial de aplicador de plaguicidas SAG",
-      "company": "Lagniel",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operario-con-credencial-de-aplicador-de-plaguicidas-sag-3923693",
-      "urlHashSha256": "cd7b9803a1fb05e4a316a778cf0afea07645d42846228e8262da50f7191ae6b9"
     },
     {
       "id": "free-9cfa84f680e3d38caf5ad149138160ba217c0ee9",
@@ -1748,50 +927,6 @@
       "urlHashSha256": "154d757623da9d926984afe8da7556373e06de27b8b00a812fbad962e3ea1af9"
     },
     {
-      "id": "free-9f707b8f121d9867c8363999d78447a7cd925591",
-      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
-      "company": "Fray Jorge SPA",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
-      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
-    },
-    {
-      "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",
-      "title": "Práctica Profesional Ingeniero Mecánico Automotriz Los Angeles",
-      "company": "Coseche",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-ingeniero-mecanico-automotriz-los-angeles-3929325",
-      "urlHashSha256": "a459340eb4b7da3ad65b2e1bae5f081fe906b31e5baf4a989611f3e78f4019f4"
-    },
-    {
-      "id": "free-a1705e0053be745e86ae82f6605349832b7f9ea1",
-      "title": "SE BUSCA ENCARGADO DE MANTENCIÓN – TEMUCO",
-      "company": "ASA TEMUCO",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-encargado-de-mantencion-temuco-3930298",
-      "urlHashSha256": "13316d252d43acb97969d6744b528f10beebceb48bdb761d45c250047bf79efe"
-    },
-    {
-      "id": "free-a3cb938e782fc442b87fe82a538c49a89dbd9a58",
-      "title": "Personal para toma de Inventario/Los Ángeles",
-      "company": "Cultivasp",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/personal-para-toma-de-inventario-los-angeles-3925494",
-      "urlHashSha256": "4c024c5848ada1f4eeb2f9abf7e2c6f79b65574acd0520d6c0fb9db2bd9bdb13"
-    },
-    {
       "id": "free-a480b84240684de1adac4fca1b7efabc33a1446a",
       "title": "Jefe de Laboratorio-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -1803,83 +938,6 @@
       "urlHashSha256": "4c0d4e1c866f8c6705ff196d6ee352211e84cd007550f626cd880fc04d025a8c"
     },
     {
-      "id": "free-a6b00aa0bb9578fa3f5beaaf06508df9f7dd5d25",
-      "title": "ENCUESTADOR EN TERRENO LOS ANGELES",
-      "company": "Metaservicios Spa",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/encuestador-en-terreno-los-angeles-3907221",
-      "urlHashSha256": "94e397c219176396f8fb7a02d1bba162a83e6a2fb60b78d11d00e19600f6649f"
-    },
-    {
-      "id": "free-a7fe394f1290134a4687aa56800b3f225aecdf0e",
-      "title": "DOCENTES",
-      "company": "CONSULTORA RRHH",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/docentes-3926184",
-      "urlHashSha256": "21adee6b1b056c5a51fc59aa2dd81673a4386cf47fc82951c4d8e207d35055d6"
-    },
-    {
-      "id": "free-a87db2c97234221d559ec38a1d280d4aa813c4dc",
-      "title": "Técnico Mecánico Auxiliar – Automotora Autofácil (Los Ángeles)",
-      "company": "AUTOMOTORA AUTOFACIL",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-mecanico-auxiliar-automotora-autofacil-los-angeles-3603299",
-      "urlHashSha256": "ac81214f4993cf1d80e01c68f6b1f9a775fca537e9572f26018ac38db2c7666d"
-    },
-    {
-      "id": "free-a91ecc7c9dbb20ea0768b192bffbfcdf10a59c20",
-      "title": "ITO Prevención Los Ángeles",
-      "company": "CGESTA",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ito-prevencion-de-riesgos-biobio-3888356",
-      "urlHashSha256": "31ca3e776637e6053e7c08e856531c8630d20afd1e2f87f8c629938663306a27"
-    },
-    {
-      "id": "free-a94adf9cda581c1b7d4c877d63cff00661435e2e",
-      "title": "Administrativo(a) Contable de Temporada Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/administrativo-a-contable-de-temporada-los-angeles-3921696",
-      "urlHashSha256": "2ef9a8203a2955f82fefe41abd482d5ce22cc4f13a906885909e2c130a98da91"
-    },
-    {
-      "id": "free-ad019f6231cc3397526557f362a5a27c70a6a700",
-      "title": "AUXILIAR DE COCINA",
-      "company": "ROLLING FEST",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/auxiliar-de-cocina-3920361",
-      "urlHashSha256": "de417f1d5ff82b36f1199aa67580ba2ae71abc60cf6213a2fef7ea255cffe61c"
-    },
-    {
-      "id": "free-b2695ceb7c312095726e8636d0323bae10638b80",
-      "title": "Operador Cargador Frontal",
-      "company": "Empresa Ciudad Los Angeles",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operador-cargador-frontal-3807033",
-      "urlHashSha256": "8d1a1f93ef6e9468ca77a0673fafe64760e43111a2d104558e18f29e0dbdf255"
-    },
-    {
       "id": "free-b3197daf77e599a19cdd1f5baf5545633ea0be62",
       "title": "Ayudante de Reparto (Por temporada) Angol",
       "company": "PeopleGo",
@@ -1889,217 +947,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6164845-ayudante-de-reparto-por-temporada-angol",
       "urlHashSha256": "57d4921ff3b87bb5dcc0dc8ec2f2a9677761e2522d1c49b22e41c4f0fa0896d2"
-    },
-    {
-      "id": "free-b458dca78c4a41a1f6896fc3d4b7acb94a24f12c",
-      "title": "Práctica Profesional Ingeniero Mecánico Automotriz Temuco",
-      "company": "Coseche",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-profesional-ingeniero-mecanico-automotriz-temuco-3929314",
-      "urlHashSha256": "dc12651580a23daa5c6b8233f6d26543701832c8b27b0a1ad791c7711b90b729"
-    },
-    {
-      "id": "free-b469b5a1cd7dae9a20570685e4ce99db27885c6e",
-      "title": "PSICOLOGO - PRM CUNCO y TEMUCO /ARAUCANIA",
-      "company": "Fundación Talitakum",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-prm-cunco-y-temuco-araucania-3921896",
-      "urlHashSha256": "211451e936ad17fda1119f88be62652103bd5643ad6646fdb6c6f0700e00c4e1"
-    },
-    {
-      "id": "free-b54fd61fee7ab0650eb3977cb34d96dc54f3df22",
-      "title": "Técnico Faena - Kaufmann Los Ángeles",
-      "company": "GRUPO KAUFMANN",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-faena-kaufmann-los-angeles-3929892",
-      "urlHashSha256": "af61a694ca376cb612c04f9220a9f632ede458ebb66f7fd058baae5efdb2ee23"
-    },
-    {
-      "id": "free-b6aaf0f7b521bf94f24b4cdcd1398ebbd870c773",
-      "title": "Gestor de Ventas LA",
-      "company": "Distribuidora de Alimentos",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/gestor-de-ventas-la-3917111",
-      "urlHashSha256": "5c468418b0b0770ab1e23d42969129ef858cf97b3375d325b2fc539d97f29580"
-    },
-    {
-      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
-      "id": "free-b8dda59a2a2ebf718b149c9d0abcc5075ce00b26",
-      "title": "Vendedor en terreno",
-      "company": "Pitch Marketing Ltda",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-en-terreno-3885872",
-      "urlHashSha256": "8ea0009317492f58f132a4f0b5c944154b14a75b31d8c68e332d63bc963f38f0"
-    },
-    {
-      "id": "free-ba4e217b6597472e3434e8c5b5991233ce8fe78a",
-      "title": "RELATOR PREVENCIONISTA DE RIESGOS TEMUCO",
-      "company": "Otecnya",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/relator-prevencionista-de-riesgos-temuco-3215730",
-      "urlHashSha256": "835a696362f4715cdc96a07c6babd480551861b0c3a79715c79af47a456a112f"
-    },
-    {
-      "id": "free-bb108224d8bacdc89fa74514d3801f4217baa590",
-      "title": "19.876 ITO Sanitario - Proyecto Planta de Alimento - Los Angeles",
-      "company": "DRS Ingeniería",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/19876-ito-sanitario-proyecto-planta-de-alimento-los-angeles-3924543",
-      "urlHashSha256": "2d7264cc6b4f74943b2afa4b45c18b8da50b099e324b24357fa83af6f03246a7"
-    },
-    {
-      "id": "free-bcdddd10bb1a715b0ba340f105788537233a4f20",
-      "title": "Operario de Tienda 20 hrs - Temuco",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/operario-de-tienda-20-hrs-temuco-3920908",
-      "urlHashSha256": "051df30f30eaf65708f1c18b0d3b6fe4834103b565bd536ed98b7840e29c1246"
-    },
-    {
-      "id": "free-bd3a0cfbd15d71d740a9acbdbb36dbfcc17544e2",
-      "title": "Técnico/a de Operaciones Ambientales – Los Ángeles",
-      "company": "Confidencial",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-a-de-operaciones-ambientales-los-angeles-3929404",
-      "urlHashSha256": "3502a3609efda149d571e600683775fd06fed8e20b48307a34f339948553df4c"
-    },
-    {
-      "id": "free-bfefe2c24d6c6d3e2a7b892143258bd36345719c",
-      "title": "Director/a CC LAE Angol",
-      "company": "Fundación Tierra de Esperanza",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/director-a-cc-lae-angol-3930443",
-      "urlHashSha256": "f915fab77a162d120d847d6ae48894dd8f489aa55c51f6e95bc36b0a326e8d4a"
-    },
-    {
-      "id": "free-c1e54bfaa89e6283c3390d2f7f3a7dc6d8bd0eac",
-      "title": "Asistente dental",
-      "company": "Dental",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-dental-3927431",
-      "urlHashSha256": "f867f724f776be7232d4b41b91659682e191580f90bcc90c94b99c6e17c18735"
-    },
-    {
-      "id": "free-c2476341a0e17d8761359eeacb3e7eb0db4fb57b",
-      "title": "Médico cirujano - Los Angeles",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/medico-cirujano-los-angeles-3679862",
-      "urlHashSha256": "3f6f4c4f6639ee729c4c3b55f61feb837d4cfcbbb40314d68121f0d14f58b02f"
-    },
-    {
-      "id": "free-c306716518ec16020b6ad869e4cab862bf3dae68",
-      "title": "Práctica de Contabilidad - Temuco",
-      "company": "Colchones Rosen SAIC",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-de-contabilidad-temuco-3921986",
-      "urlHashSha256": "fe0fb69189a9ada170465682720113a7ebf75f29069c2a2ce585254033471634"
-    },
-    {
-      "id": "free-c330fa3c2abba46a0a29a01943490ed08640cdba",
-      "title": "Cajero Bancario",
-      "company": "Empresa de Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-bancario-3921990",
-      "urlHashSha256": "974001793a5d2304cc71fda6de1e9b75cf5bdd8e6a6b5de3254c23b9c54bfcfd"
-    },
-    {
-      "id": "free-c6cf2427c078f3c343257b30d0172c666b8e762e",
-      "title": "Ejecutivo de Ventas de Seguros de Salud – Los Ángeles",
-      "company": "Talents",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-de-ventas-de-seguros-de-salud-los-angeles-3930344",
-      "urlHashSha256": "0521cdf3ff89cb15c31a424a911c22eb932cec7c8a1bccbc7238bdba879d6cff"
-    },
-    {
-      "id": "free-c747817c8fae0a752267bb2567e3c95dca01f17b",
-      "title": "Práctica Obrera Implementación Temuco",
-      "company": "Fundación Trabün",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/practica-obrera-implementacion-temuco-3921067",
-      "urlHashSha256": "21d861609776b8cf9e583d608bf4241d8d95b38d6404115f2bfaed02bee359f0"
-    },
-    {
-      "id": "free-c89dfcec21f65228c222ce3b80ccf6dcf672ab43",
-      "title": "Psicólogo (a) 22 horas",
-      "company": "Trayectos Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
-      "urlHashSha256": "5c980138c7556d6f7de937563a80ccf1a5b6585f74c36b9b12a8f401b888a826"
-    },
-    {
-      "id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
-      "title": "PREVENCIONISTA DE RIESGOS – MALLECO",
-      "company": "Constructora",
-      "workCommunes": [
-        "Los Sauces",
-        "Purén",
-        "Traiguén"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
-      "urlHashSha256": "bef43ecfd4d8417f1770e7caa761d4c2f34a69613fde842f953a77ae69568c86"
     },
     {
       "id": "free-caf36330385812d4d53463be736383ba7921f521",
@@ -2122,50 +969,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
-    },
-    {
-      "id": "free-d3e9f4f260f329201d665dabef882aefacf36244",
-      "title": "Jefe de Línea - Temuco",
-      "company": "Empresa Distribuidora e Importadora",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-de-linea-temuco-3921374",
-      "urlHashSha256": "c07f04b8296633890e25a83b7f589640bd13ac834db0eed6a5173b903fc22cf8"
-    },
-    {
-      "id": "free-d49177a1af8c397662e94c04e9d4df03e5e8a533",
-      "title": "Promotor/Vendedor Part Time TEMUCO",
-      "company": "FESTINA GROUP CHILE",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/promotor-vendedor-part-time-temuco-3922749",
-      "urlHashSha256": "ec98c3c15f0a64ec2f1bc25da582ad608a4eb8172e7d495db66fdadd1b7e94ad"
-    },
-    {
-      "id": "free-d52bbb32e6d0aa3542933bd141cb0354107d9ee5",
-      "title": "Trabajador/a social FAE Cautín media jornada",
-      "company": "Trabajador/a social FAE Llequen Cautín 20 Hrs",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/trabajador-a-social-fae-cautin-media-jornada-3922996",
-      "urlHashSha256": "98194596ff0c6c3d3cf2308dbe851d15b3f1d3ea8b705dfcb099ec446f44f6a4"
-    },
-    {
-      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
-      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-d77249e58e18de31ad532259b446a77a2b7daf37",
@@ -2199,50 +1002,6 @@
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
     },
     {
-      "id": "free-da609d9f856b917178935189d0e53890f6987b5e",
-      "title": "PREVENCIONISTA DE RIESGOS",
-      "company": "Constructora González García Ltda",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-3917824",
-      "urlHashSha256": "07b4b1affdc21b9f69da3f86a22f08438bb4d7aff412764ef1259562a765e9e9"
-    },
-    {
-      "id": "free-da8c1c6d10c0166c46c809ba0b0672c227e4bbc7",
-      "title": "Eléctrico Industrial Senior",
-      "company": "Planta Productiva Los Angeles",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/electrico-industrial-senior-3928150",
-      "urlHashSha256": "de92c2e02ea4ce529df5386e6332f215dba9320cd1df0197d64782efae96002b"
-    },
-    {
-      "id": "free-dcd744418adbd50496d5e625bc7e09376eaf9a8c",
-      "title": "Subgerente de Operaciones Comerciales",
-      "company": "Caminos",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-operaciones-comerciales-3930041",
-      "urlHashSha256": "4db835c8c8ef413adea609e65c9b522b995020f8284f987cbb761768d74e4bae"
-    },
-    {
-      "id": "free-dd3c364509429623973c94f26787ecc5385803b9",
-      "title": "Implantologa",
-      "company": "Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/implantologa-3922425",
-      "urlHashSha256": "e07e6552b60aa3ed43177c0f90cd8cb9019a954e06a5674e340805038264ead3"
-    },
-    {
       "id": "free-dfa1f8d173984ff01036feb5981907a7062d1c20",
       "title": "Analista de Vibraciones - Mininco, Planta Plywood",
       "company": "CMPC",
@@ -2252,28 +1011,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
       "urlHashSha256": "1a99f7fd5b8b9d116634648df81bdf192467d4fddb125a1675d9464a9387939d"
-    },
-    {
-      "id": "free-e3f4608b1c7d8460922044654f0453ea49850204",
-      "title": "VENDEDOR (A) PART TIME MALL PORTAL TEMUCO",
-      "company": "MERJET",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-part-time-mall-portal-temuco-3930097",
-      "urlHashSha256": "fb15c240afe4faee80bd0c4ec95471de6acb6582e2dd7fbca5be82bbe7983fde"
-    },
-    {
-      "id": "free-e596543f197b4559296d8fff9d2a54b983016e8b",
-      "title": "PREVENCIONISTA",
-      "company": "ingenieria ycostruccion muñoz y salazar  limitada",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/prevencionista-3922072",
-      "urlHashSha256": "2ef8da3c78f023d52adaf3bd7590ab58a43e8d8bc1fa21ff9f28f8102b8465d8"
     },
     {
       "id": "free-e69fdfaf90d85108fd9bf25909530d7611bec172",
@@ -2287,61 +1024,6 @@
       "urlHashSha256": "ad82aee28acb29cd53534468ffcb6eba8d88571df12387213a1e93fd905b7091"
     },
     {
-      "id": "free-e9524f289efe9728b438b3f9f2dddfeb9a24f53b",
-      "title": "Inspector de medidores /ayudante eléctrico y chofer Los Ángeles",
-      "company": "MLA SERVICIOS",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/inspector-de-medidores-ayudante-electrico-y-chofer-los-angeles-3883920",
-      "urlHashSha256": "1d4b977d46465812f3302085f42d4aff183e05be17f1fd671f22129629e4c243"
-    },
-    {
-      "id": "free-eb30ff1fb450579bd40bab05a61c13cc8f6fc893",
-      "title": "Vendedor tienda de suplementos TEMUCO",
-      "company": "ST CONSULTORA",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-tienda-de-suplementos-temuco-3915555",
-      "urlHashSha256": "cd968231588bfba3f86747db066f4a1f434a5d25eb915ca5eb841c73ebf3c0f6"
-    },
-    {
-      "id": "free-ecf768ee4897849c9187c9039e9094c5800ef24b",
-      "title": "Técnico/a de Soporte TI en Terreno La Araucanía (Temuco)",
-      "company": "CF INGENIEROS",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-a-de-soporte-ti-en-terreno-la-araucania-temuco-3928385",
-      "urlHashSha256": "3841bf561ecda14f196190a90b42d603449761db31a92a512a3fa92fb28ac9e1"
-    },
-    {
-      "id": "free-ee820b422f2aa3014b9afff18e5dfd601b53aee2",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Los Ángeles",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-los-angeles-3926877",
-      "urlHashSha256": "0477d24692782930a9621e087428419602c8197edecb6f7892c801b7651f545b"
-    },
-    {
-      "id": "free-efc2f04aa26f5d5a7ea0e52c54b1ce5dff21146e",
-      "title": "JEFE DE TIENDA PORTAL TEMUCO",
-      "company": "EMPRESA DE RETAIL - MARCA INTERNACIONAL / VESTUARIO",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-de-tienda-portal-temuco-3927264",
-      "urlHashSha256": "36827e812c7525574cc27bccd88b90e01ce78dbcb33917e2b4842cab8851b0f7"
-    },
-    {
       "id": "free-f2ead01e5f82f02ca6c806cb36f958babeef2ebb",
       "title": "Secretaria -Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -2353,92 +1035,15 @@
       "urlHashSha256": "478edcf4680a2c9aacd73e9fd33636b615314416f052f4b00b299cac57a29bf2"
     },
     {
-      "id": "free-f4a9367901c1c67c257b9abc39b5791be0c9e45f",
-      "title": "Jefe de Turno",
-      "company": "Planta Productiva",
+      "id": "free-f852b8ae8a782bcf9f2225998ee470f367c5b26e",
+      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
+      "company": "DOMINION SPA",
       "workCommunes": [
-        "Los Ángeles"
+        "Angol"
       ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/jefe-de-turno-3916332",
-      "urlHashSha256": "9fbab0f5376da68e8929c8428159346d22a798d19b0448a23da9d485a2bc9cd5"
-    },
-    {
-      "id": "free-f5c8572c925bdfde37c54473ee50373f9ac1e89b",
-      "title": "Ejecutivo de Ventas Insumos Agrícolas (Temuco)",
-      "company": "Importante empresa del rubro agroindustrial",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-de-ventas-insumos-agricolas-temuco-3815495",
-      "urlHashSha256": "89dc64fe1983b0c4963d668e4855eb8a156261312faf1b944ad70df3fde1cb57"
-    },
-    {
-      "id": "free-f5e06add0262e66cf1864797c3910f4ba02171d2",
-      "title": "Técnico en Telecomunicaciones FTTH Los Ángeles",
-      "company": "Reconocida empresa en telecomunicaciones",
-      "workCommunes": [
-        "Los Ángeles"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-ftth-los-angeles-3906937",
-      "urlHashSha256": "b2d46d8d414cfd19eae0ab4a12206d3fad95fb5836ce58d41f57044323a745ac"
-    },
-    {
-      "id": "free-f60df320b9afe10b44d76ccb89e206e88de52711",
-      "title": "¡INICIA CONDUCTORES ESTÁ BUSCANDO INSTRUCTORES CLASE B PARA TEMPORADA ALTA DE VE",
-      "company": "INICIA CONDUCTORES",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/inicia-conductores-esta-buscando-instructores-clase-b-para-temporada-alta-de-ve-3930638",
-      "urlHashSha256": "a6964546437919b88631bf707c98a0222b2140d4608aa36626ea572d0e643a8a"
-    },
-    {
-      "id": "free-f6ec9810299e737d35f10f89ed0d5af694ac9cd9",
-      "title": "Ejecutivo de Ventas - Construcción - Temuco",
-      "company": "SCHGroup: Hunting &amp; Solutions",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/ejecutivo-de-ventas-construccion-temuco-3918606",
-      "urlHashSha256": "d0bd9f5064d650594134f26c29e792770d8e9c907137d1c4ab87f4871bd598ae"
-    },
-    {
-      "id": "free-f74b088114038c661334d06f1cec48e66df64224",
-      "title": "Asistente de Bodega",
-      "company": "Molinera Temuco",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-de-bodega-3928688",
-      "urlHashSha256": "c608665d95efdc7f352375205edc905c82915eb3db64660f4e8699ded50bf32e"
-    },
-    {
-      "id": "free-fd4be2d984eeb293eae095a9c3819eb8b9a3df02",
-      "title": "Teams Operacionales Tarragona - TEMUCO (Temporada Diciembre)",
-      "company": "Tarragona",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/teams-operacionales-tarragona-temuco-temporada-diciembre-3929431",
-      "urlHashSha256": "7e45132d6145e0227fa87dfa70e645d18c6e481ae7199f7283250f278bd94a65"
-    },
-    {
-      "id": "free-fdbde00be5d732241bbfb312a513a0b218c13509",
-      "title": "Asistente de Marketing",
-      "company": "Enjoy",
-      "workCommunes": [
-        "Temuco"
-      ],
-      "visibleIn12Communes": false,
-      "url": "https://chiletrabajos.cl/trabajo/asistente-de-marketing-3923593",
-      "urlHashSha256": "a15262614b60cef684f3630f71738450f2ab33b9c63114c6e76ccd7c780322b9"
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
+      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
       "id": "omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
@@ -2505,17 +1110,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     },
     {
       "id": "tcq_8e10d10d8dedf4b7e3b9c1",

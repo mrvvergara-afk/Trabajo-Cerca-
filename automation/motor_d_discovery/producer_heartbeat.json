@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "producer": "motor_d_territorial",
-  "scan_completed_at": "2026-12-31T14:09:13.280027-03:00",
+  "scan_completed_at": "2026-12-31T18:56:41.839481-03:00",
   "communes_expected": [
     "Angol",
     "Collipulli",
@@ -18,17 +18,17 @@
   ],
   "missing_communes": [],
   "sources_total": 184,
-  "sources_accessible": 116,
-  "sources_blocked": 57,
-  "job_candidates_total": 297,
+  "sources_accessible": 115,
+  "sources_blocked": 58,
+  "job_candidates_total": 296,
   "express_ready_candidates": 5,
-  "source_report_sha256": "cf742f2d92fd0a77c2a08e036d8e0ab904e73bc3d6f853f3618e247c843ed1ad",
+  "source_report_sha256": "44d19ab99f7751731b38fd95d9e88da90f42675451d5e4f1c8d96f039cb5cf40",
   "published_in_trabajo_cerca": 0,
   "publication_confirmed": false,
   "source_inventory_registered": 212,
-  "source_inventory_pending": 102,
+  "source_inventory_pending": 101,
   "full_usable_coverage": false,
-  "motor_a_handoff_fetched": 22,
-  "motor_a_handoff_http_200": 22,
+  "motor_a_handoff_fetched": 28,
+  "motor_a_handoff_http_200": 28,
   "motor_a_handoff_failed": false
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-31T14:09:13.280027-03:00",
+  "last_run": "2026-12-31T18:56:41.839481-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15750,6 +15750,36 @@
       "first_seen": "2026-12-31T14:09:13.280027-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/jefe-de-ventas-angol-3112145.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "8974c370f2b7e99b7182": {
+      "first_seen": "2026-12-31T18:56:41.839481-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/se-busca-relator-para-curso-administracion-de-establecimientos-gastronomicos-en-lumaco-3958029",
+      "source": "Chiletrabajos · Angol",
+      "commune": null
+    },
+    "e2bc92f312ea607cd34c": {
+      "first_seen": "2026-12-31T18:56:41.839481-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/cajero-externo-a-penco-3112300.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "42ad8e0747dd85f0f6c4": {
+      "first_seen": "2026-12-31T18:56:41.839481-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/cajero-externo-a-yungay-3112299.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "cd68c29a3b16b0047e31": {
+      "first_seen": "2026-12-31T18:56:41.839481-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/tecnico-electricos-1200000-mas-bono-electromovilidad-3112292.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "8cf869cc57f6f85be278": {
+      "first_seen": "2026-12-31T18:56:41.839481-03:00",
+      "url": "https://www.chiletrabajos.cl/trabajo/se-busca-relator-para-curso-gestionando-y-formalizando-mi-emprendimiento-3958019",
+      "source": "Motor A · ficha original a verificar",
       "commune": null
     }
   }

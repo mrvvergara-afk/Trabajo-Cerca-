@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-31T14:09:13.280027-03:00",
+  "source_scan_date": "2026-12-31T18:56:41.839481-03:00",
   "registered_total": 212,
-  "total_pending": 102,
+  "total_pending": 101,
   "group_counts": {
-    "failed_public_source": 22,
-    "partial_index": 9,
+    "failed_public_source": 23,
+    "partial_index": 7,
     "regional_query": 2,
     "restricted_job_portal": 38,
     "social_reference": 28,
@@ -16,7 +16,7 @@
   "per_commune": {
     "Angol": {
       "pending": 29,
-      "high_priority": 7
+      "high_priority": 6
     },
     "Collipulli": {
       "pending": 17,
@@ -55,12 +55,12 @@
       "high_priority": 7
     },
     "Negrete": {
-      "pending": 17,
+      "pending": 16,
       "high_priority": 5
     },
     "Nacimiento": {
       "pending": 21,
-      "high_priority": 8
+      "high_priority": 7
     }
   },
   "tasks": [
@@ -265,34 +265,6 @@
       "url": "https://empleos.duoc.cl/search",
       "communes": [
         "Nacimiento"
-      ],
-      "status": "index_pagination_required",
-      "recovery_group": "partial_index",
-      "priority_tier": 2,
-      "previously_verified_job_count": 0,
-      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
-      "recovered": false
-    },
-    {
-      "id": "bc8fe622e0d1b1cf6db9",
-      "name": "EmpleoVivo · referencias BNE Nacimiento",
-      "url": "https://empleovivo.cl/empleos-en-nacimiento/",
-      "communes": [
-        "Nacimiento"
-      ],
-      "status": "index_pagination_required",
-      "recovery_group": "partial_index",
-      "priority_tier": 2,
-      "previously_verified_job_count": 0,
-      "next_action": "Implement complete index pagination or a structured official feed. Never report the first 35 entries as a full source catalog.",
-      "recovered": false
-    },
-    {
-      "id": "cb4de7be31ae1fb60f29",
-      "name": "EmpleoVivo · referencias BNE Angol",
-      "url": "https://empleovivo.cl/empleos-en-angol/",
-      "communes": [
-        "Angol"
       ],
       "status": "index_pagination_required",
       "recovery_group": "partial_index",
@@ -531,20 +503,6 @@
       "recovered": false
     },
     {
-      "id": "a7900ab8f50a32be5239",
-      "name": "Portal LinkedIn · Negrete",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "ac864a211d99933b8ef1",
       "name": "Portal LinkedIn · Lumaco",
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Lumaco%2C%20Chile&f_TPR=r3888000",
@@ -578,6 +536,20 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Mulch%C3%A9n%2C%20Chile&f_TPR=r3888000",
       "communes": [
         "Mulchén"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "bc8fe622e0d1b1cf6db9",
+      "name": "EmpleoVivo · referencias BNE Nacimiento",
+      "url": "https://empleovivo.cl/empleos-en-nacimiento/",
+      "communes": [
+        "Nacimiento"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -631,6 +603,20 @@
       "url": "https://munilumaco.cl/index.php/sala-de-prensa/694-lumaco-trabajo-apoyo-laboral",
       "communes": [
         "Lumaco"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "cb4de7be31ae1fb60f29",
+      "name": "EmpleoVivo · referencias BNE Angol",
+      "url": "https://empleovivo.cl/empleos-en-angol/",
+      "communes": [
+        "Angol"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",

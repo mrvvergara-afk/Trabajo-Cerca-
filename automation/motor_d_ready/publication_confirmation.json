@@ -2,33 +2,19 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-31T06:56:07.136698+00:00",
+  "checked_at": "2026-12-31T15:00:46.062540+00:00",
   "feed_complete": true,
-  "feed_rows": 230,
+  "feed_rows": 97,
   "indexed_batches": 58,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 97,
-  "source_confirmed": 64,
+  "source_confirmed": 50,
   "semantic_only": 0,
-  "not_found": 14,
+  "not_found": 28,
   "source_review_required": 0,
   "expired_not_expected": 19,
-  "territory_mismatches_count": 7,
+  "territory_mismatches_count": 6,
   "territory_mismatches": [
-    {
-      "id_fuente": "d_bef43ecfd4d8417f1770",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
-      "catalog_id": "free-c9a7209710e4ccc2807b3b51e8909ad00bcbb490",
-      "expected_work_communes": [
-        "Purén"
-      ],
-      "catalog_work_communes": [
-        "Purén",
-        "Los Sauces",
-        "Traiguén"
-      ],
-      "status": "catalog_territory_mismatch"
-    },
     {
       "id_fuente": "d_1a99f7fd5b8b9d116634",
       "url_original": "https://www.chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
@@ -125,9 +111,9 @@
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
       "historically_quarantined": false,
       "offer_count": 6,
-      "source_confirmed": 4,
+      "source_confirmed": 3,
       "semantic_only": 0,
-      "not_found": 2,
+      "not_found": 3,
       "expired_not_expected": 0
     },
     {
@@ -197,9 +183,9 @@
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "historically_quarantined": false,
       "offer_count": 15,
-      "source_confirmed": 7,
+      "source_confirmed": 4,
       "semantic_only": 0,
-      "not_found": 1,
+      "not_found": 4,
       "expired_not_expected": 7
     },
     {
@@ -215,18 +201,18 @@
       "batch_id": "motor-d-20261111-53b485c2b77b7f7fae",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
       "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
       "historically_quarantined": false,
       "offer_count": 7,
-      "source_confirmed": 7,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 7,
       "expired_not_expected": 0
     },
     {
@@ -278,9 +264,9 @@
       "batch_id": "motor-d-20261116-27006c2880f137e1ed",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -305,9 +291,9 @@
       "batch_id": "motor-d-20261117-53436b1aa9c4ef8977",
       "historically_quarantined": false,
       "offer_count": 1,
-      "source_confirmed": 1,
+      "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 0,
+      "not_found": 1,
       "expired_not_expected": 0
     },
     {
@@ -643,6 +629,12 @@
       "status": "not_found_in_complete_feed"
     },
     {
+      "id_fuente": "d_5c980138c7556d6f7de9",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/psicologo-a-22-horas-3926911",
+      "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
+      "status": "not_found_in_complete_feed"
+    },
+    {
       "id_fuente": "d_ddad4ab0c134985d4f9c",
       "url_original": "https://www.chiletrabajos.cl/trabajo/bodeguero-a-plan-navidad-preunic-angol-3925963",
       "batch_id": "motor-d-20261105-9d1b76ac928698cbdf",
@@ -661,15 +653,93 @@
       "status": "not_found_in_complete_feed"
     },
     {
+      "id_fuente": "d_bef43ecfd4d8417f1770",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-malleco-3924497",
+      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
+      "status": "not_found_in_complete_feed"
+    },
+    {
       "id_fuente": "d_5813016bef2debcf1ea2",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "status": "not_found_in_complete_feed"
     },
     {
+      "id_fuente": "d_2795b5d75320388ba141",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
+      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_688f28c809dc3463f046",
+      "url_original": "https://www.chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_d45494ef6c6c2102a759",
+      "url_original": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
+      "batch_id": "motor-d-20261111-53b485c2b77b7f7fae",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_af9a119e45d5f84851a7",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19252?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_3b694de3e09ff760e50b",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19251?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_cc0fbbdbedccef4fe20d",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19222?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_d5b4f7c3b41de14eac84",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19249?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_31acc134be48b1637d66",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19239?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_b479eb4033d3626606d4",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19192?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_8377eba647f422386562",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/18859?c=cmpc",
+      "batch_id": "motor-d-20261111-9d4afde5d2aa8e880a",
+      "status": "not_found_in_complete_feed"
+    },
+    {
       "id_fuente": "d_719dc82e84eb93a138d9",
       "url_original": "https://www.chiletrabajos.cl/trabajo/asesor-a-de-socias-rural-en-angol-malleco-trabajador-a-tecnico-social-3931920",
       "batch_id": "motor-d-20261113-f1f5321e2fa710cca9",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_40aa70282f34e44e2afb",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19384?c=cmpc",
+      "batch_id": "motor-d-20261116-27006c2880f137e1ed",
+      "status": "not_found_in_complete_feed"
+    },
+    {
+      "id_fuente": "d_72a6ff236aed32072a0c",
+      "url_original": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19129?c=cmpc",
+      "batch_id": "motor-d-20261117-53436b1aa9c4ef8977",
       "status": "not_found_in_complete_feed"
     },
     {

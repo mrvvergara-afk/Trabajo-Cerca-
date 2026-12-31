@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_scan_date": "2026-12-31T03:42:48.064980-03:00",
+  "source_scan_date": "2026-12-31T08:55:42.014404-03:00",
   "registered_total": 212,
-  "total_pending": 104,
+  "total_pending": 102,
   "group_counts": {
-    "failed_public_source": 24,
+    "failed_public_source": 22,
     "partial_index": 9,
     "regional_query": 2,
     "restricted_job_portal": 38,
@@ -35,7 +35,7 @@
       "high_priority": 5
     },
     "Purén": {
-      "pending": 19,
+      "pending": 16,
       "high_priority": 5
     },
     "Renaico": {
@@ -59,7 +59,7 @@
       "high_priority": 5
     },
     "Nacimiento": {
-      "pending": 20,
+      "pending": 21,
       "high_priority": 8
     }
   },
@@ -330,20 +330,6 @@
       "recovered": false
     },
     {
-      "id": "178f8b8a9c2565ee9c9a",
-      "name": "Portal LinkedIn · Purén",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Pur%C3%A9n%2C%20Chile&f_TPR=r3888000",
-      "communes": [
-        "Purén"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
       "id": "26e7f4c16c97f94e0cb9",
       "name": "Auditoría Empleos Públicos - Enfermera Diálisis Hospital Angol",
       "url": "https://www.empleospublicos.cl/pub/convocatorias/avisopizarronficha.aspx?i=125294",
@@ -373,6 +359,20 @@
         "Victoria",
         "Mulchén",
         "Negrete",
+        "Nacimiento"
+      ],
+      "status": "blocked_or_failed",
+      "recovery_group": "failed_public_source",
+      "priority_tier": 3,
+      "previously_verified_job_count": 0,
+      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
+      "recovered": false
+    },
+    {
+      "id": "2d62de66c62bb79d6e4c",
+      "name": "Portal LinkedIn · Nacimiento",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Nacimiento%2C%20Chile&f_TPR=r3888000",
+      "communes": [
         "Nacimiento"
       ],
       "status": "blocked_or_failed",
@@ -441,20 +441,6 @@
         "Victoria",
         "Mulchén",
         "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "4b89b1f6f2118cfc8d72",
-      "name": "Inventario M10",
-      "url": "https://munipuren.cl/llamados-a-concurso-2026/",
-      "communes": [
-        "Purén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -550,20 +536,6 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Negrete%2C%20Chile&f_TPR=r3888000",
       "communes": [
         "Negrete"
-      ],
-      "status": "blocked_or_failed",
-      "recovery_group": "failed_public_source",
-      "priority_tier": 3,
-      "previously_verified_job_count": 0,
-      "next_action": "Check public official equivalent, RSS or authorized API; record HTTP failure and retry via normal public access.",
-      "recovered": false
-    },
-    {
-      "id": "a87550200bb6f3ad394d",
-      "name": "Municipio Purén",
-      "url": "https://munipuren.cl/",
-      "communes": [
-        "Purén"
       ],
       "status": "blocked_or_failed",
       "recovery_group": "failed_public_source",
@@ -682,9 +654,9 @@
       "recovered": false
     },
     {
-      "id": "d0dff4fb4776a3a53f1e",
-      "name": "Portal LinkedIn · Victoria",
-      "url": "https://www.linkedin.com/jobs/search/?keywords=&location=Victoria%2C%20Chile&f_TPR=r3888000",
+      "id": "f6edb3d86d25e4950688",
+      "name": "Municipalidad de Victoria · bases y decretos de concursos",
+      "url": "https://victoriachile.cl/home-nature-v1/documentos-bases/",
       "communes": [
         "Victoria"
       ],

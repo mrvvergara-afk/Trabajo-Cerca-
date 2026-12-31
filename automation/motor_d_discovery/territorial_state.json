@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-30T20:44:27.229493-03:00",
+  "last_run": "2026-12-31T03:42:48.064980-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15684,6 +15684,36 @@
       "first_seen": "2026-12-30T20:44:27.229493-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cocina-para-talcahuano-reemplazo-1-mes-3111639.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "8c9a22b0bf88278103b0": {
+      "first_seen": "2026-12-31T03:42:48.064980-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/cajero-a-con-experiencia-en-bancoes-angol-bancoestado-express-3111662.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "37f3a6be0d0d099e44ef": {
+      "first_seen": "2026-12-31T03:42:48.064980-03:00",
+      "url": "https://traiguencity.cl/omil-traiguen-busca-tecnico-de-nivel-medio-o-superior-en-construccion-solo-se-recibiran-los-primeros-4-curriculums/",
+      "source": "Inventario P01",
+      "commune": null
+    },
+    "6971905c25d8b8f3b56b": {
+      "first_seen": "2026-12-31T03:42:48.064980-03:00",
+      "url": "https://www.kitempleo.cl/search/reponedor/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "38897d600ae112d2394b": {
+      "first_seen": "2026-12-31T03:42:48.064980-03:00",
+      "url": "https://www.kitempleo.cl/search/ingeniero+santiago/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "8d9200131a5a7d6ad803": {
+      "first_seen": "2026-12-31T03:42:48.064980-03:00",
+      "url": "https://www.kitempleo.cl/empleo/121060571/mercaderista-de-ruta-part-time-angol",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

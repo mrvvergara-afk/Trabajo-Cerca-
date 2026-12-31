@@ -306,6 +306,7 @@ async function relayAnalytics(event: string, distinctId: string, properties: Rec
 const SEED_VERSION = '2026-10-06-v17-live-benchmark';
 const SOURCE_VERSION = '2026-10-06-radar-v17-web-discovery';
 const PILOT = ['Angol','Collipulli','Ercilla','Renaico','Mininco','Nacimiento','Negrete','Mulchén','Los Sauces','Purén','Traiguén','Lumaco','Victoria'];
+const COMPLEMENTARY_CITIES = ['Temuco','Los Ángeles'];
 const TRAVEL_HUBS = ['Los Ángeles','Temuco','Lautaro'] as const;
 const MARKET_PLACES = [...PILOT, ...TRAVEL_HUBS];
 const SOURCE_HUBS = ['Los Ángeles','Temuco','Lautaro','Concepción','Chillán'] as const;
@@ -889,7 +890,8 @@ function projectFeedListing(value:Record<string, unknown> & { id:string }) {
   // Keep verified notices visible until an explicit source deadline or confirmed closure.
   if (publicJobExclusion(value)) return null;
   // Trabajo Cerca covers exactly 12 communes; never expose neighboring hubs from automatic review.
-  const projectionPlaces = PILOT;
+  // Main selector remains limited to PILOT; complementary coverage is published below it.
+  const projectionPlaces = [...PILOT, ...COMPLEMENTARY_CITIES];
   const locationScope=[...(item.workCommunes||[]),...(value.territorialRecruitmentVerified===true?item.recruitmentCommunes||[]:[])];
   if (!locationScope.some(commune=>projectionPlaces.some(target=>normalizeText(target).toLocaleLowerCase('es-CL')===normalizeText(commune).toLocaleLowerCase('es-CL')))) return null;
   const evidence=[item.title,item.company,item.note,item.url,item.sourceDomain].filter(Boolean).join(' ');
@@ -1054,10 +1056,13 @@ function parseDiscoveryDate(value:string) {
   return original ? Date.parse(original) : undefined;
 }
 
-function staleDiscoveryDate(value:string, _maxAgeDays=DISCOVERY_MAX_AGE_DAYS) {
+function staleDiscoveryDate(value:string, maxAgeDays=DISCOVERY_MAX_AGE_DAYS) {
   const parsed = parseDiscoveryDate(value);
-  // Only future dates are invalid. Age alone never closes a still-open offer.
-  return parsed !== undefined && parsed > Date.now();
+  if (parsed === undefined) return false;
+  const now = Date.now();
+  // Public catalog policy: dated offers older than 45 days leave the catalog.
+  // An employer deadline does not override this freshness window.
+  return parsed > now || parsed < now - maxAgeDays * 86400000;
 }
 
 function sourceDateLabel(value:string) {

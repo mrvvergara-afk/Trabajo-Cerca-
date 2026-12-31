@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-31T15:00:46.062540+00:00",
+  "checked_at": "2026-12-31T21:27:34.664062+00:00",
   "feed_complete": true,
-  "feed_rows": 97,
-  "indexed_batches": 58,
+  "feed_rows": 103,
+  "indexed_batches": 59,
   "quarantined_batches": 2,
-  "distinct_nonquarantined_offers": 97,
-  "source_confirmed": 50,
+  "distinct_nonquarantined_offers": 98,
+  "source_confirmed": 52,
   "semantic_only": 0,
-  "not_found": 28,
+  "not_found": 27,
   "source_review_required": 0,
   "expired_not_expected": 19,
   "territory_mismatches_count": 6,
@@ -42,7 +42,7 @@
     {
       "id_fuente": "d_db5017addb8b1ed393b1",
       "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
-      "catalog_id": "chatgpt_d_db5017addb8b1ed393b1",
+      "catalog_id": "free-e55591d47913e9c58210a8835290f4de300e4526",
       "expected_work_communes": [
         "Collipulli"
       ],
@@ -66,7 +66,7 @@
     {
       "id_fuente": "d_46f3a263025f4e9fb808",
       "url_original": "https://www.chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
-      "catalog_id": "chatgpt_d_46f3a263025f4e9fb808",
+      "catalog_id": "free-eb92ea2333defcfbbb9a6a869dc25aac178b99a9",
       "expected_work_communes": [
         "Collipulli"
       ],
@@ -89,7 +89,7 @@
     }
   ],
   "latest_batch": {
-    "batch_id": "motor-d-20261230-8db8b3e1d5668ece39",
+    "batch_id": "motor-d-20261231-12f0be54db44f367f3",
     "historically_quarantined": false,
     "offer_count": 1,
     "source_confirmed": 1,
@@ -183,9 +183,9 @@
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "historically_quarantined": false,
       "offer_count": 15,
-      "source_confirmed": 4,
+      "source_confirmed": 5,
       "semantic_only": 0,
-      "not_found": 4,
+      "not_found": 3,
       "expired_not_expected": 7
     },
     {
@@ -619,6 +619,15 @@
       "semantic_only": 0,
       "not_found": 0,
       "expired_not_expected": 0
+    },
+    {
+      "batch_id": "motor-d-20261231-12f0be54db44f367f3",
+      "historically_quarantined": false,
+      "offer_count": 1,
+      "source_confirmed": 1,
+      "semantic_only": 0,
+      "not_found": 0,
+      "expired_not_expected": 0
     }
   ],
   "unresolved_active_batches": [
@@ -667,12 +676,6 @@
     {
       "id_fuente": "d_2795b5d75320388ba141",
       "url_original": "https://www.chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_688f28c809dc3463f046",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "status": "not_found_in_complete_feed"
     },
@@ -792,6 +795,6 @@
     }
   ],
   "previously_flagged_resolved": 0,
-  "previously_flagged_still_pending": 0,
+  "previously_flagged_still_pending": 1,
   "prior_pending_resolution": []
 }

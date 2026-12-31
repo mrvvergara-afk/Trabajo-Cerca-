@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-31T20:08:06+00:00",
+  "generated_at": "2026-12-31T22:40:02+00:00",
   "complete": true,
-  "totalItemsReported": 102,
-  "jobIdentityCount": 102,
+  "totalItemsReported": 104,
+  "jobIdentityCount": 104,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 85,
+  "visibleIn12CommunesCount": 87,
   "outside12CommuneScopeCount": 17,
   "pagesChecked": 10,
-  "fingerprint": "417fbe43f987ff0b8995087a337ee315dc2853a06dcc6d94712bf9e7145e7414",
+  "fingerprint": "94aafb31727fa89da47e83004374c291b16b0a34d8e4a917b58be44a07b617ed",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -729,6 +729,17 @@
       "urlHashSha256": "db7f3ba88d080e8c3789efd6cf7c8635f08a53866d21823a71bb1a81a19f610e"
     },
     {
+      "id": "free-2c74be00d4589b2875d58e0b01d55d8f3596f8b5",
+      "title": "Relator para curso de Administración Gastronómica",
+      "company": "Prestación de Servicios de Capacitación Limitada",
+      "workCommunes": [
+        "Lumaco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
+      "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
+    },
+    {
       "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
       "title": "Mecánico/a Automotriz – Nacimiento",
       "company": "Serfonac",
@@ -1132,6 +1143,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     }
   ]
 }

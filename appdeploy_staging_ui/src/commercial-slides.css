@@ -7,11 +7,11 @@
 .tcCommercialSlideCaption strong{font-size:14px;line-height:1.15}
 .tcCommercialSlideCaption span{font-size:11px;line-height:1.28;display:-webkit-box;-webkit-line-clamp:3;
  -webkit-box-orient:vertical;overflow:hidden}
-.tcCommercialSlideButtons{position:absolute;z-index:3;bottom:5px;left:50%;transform:translateX(-50%);
- display:flex;gap:4px;padding:3px;border-radius:9px;background:#113f2fd9}
-.tcCommercialSlideButtons button{width:25px;min-width:25px;height:25px;min-height:25px;padding:0;
+.tcCommercialSlideButtons{position:absolute;z-index:3;bottom:7px;left:50%;transform:translateX(-50%);
+ display:flex;gap:4px;padding:2px 4px;border-radius:9px;background:#113f2d99;pointer-events:auto}
+.tcCommercialSlideButtons button{width:11px;min-width:11px;height:11px;min-height:11px;padding:0;
  border:0;border-radius:7px;background:#ffffff44;color:#fff;font-size:11px}
-.tcCommercialSlideButtons button[aria-pressed=true]{background:#d9f19e;color:#12402c}
+.tcCommercialSlideButtons button[aria-pressed=true]{background:#d9f19e;color:#12402c;box-shadow:0 0 0 1px #fff8}
 .tcCommercialSlideButtons button:focus-visible{outline:2px solid white}
 .tcEditorSlides,.tcEditorSlide{display:grid;gap:9px;padding:12px;border:1px solid #cbdfd0;border-radius:10px;background:#f5faf4}
 .tcEditorSlide{background:white}.tcEditorSlide label{display:grid;gap:4px}
@@ -22,14 +22,14 @@
 .tcEditorAddSlide{min-height:42px}.tcEditorPreviewCount{display:block;font-size:11px;margin:5px 0}
 /* Logos and product images must always be fully visible. Never crop lettering. */
 .tcCommercialSlides>img{object-fit:contain;object-position:center;background:#eef5ef;padding:7px;box-sizing:border-box}
-.tcCommercialSlideCaption{max-width:100%;right:0;overflow-wrap:anywhere}
+.tcCommercialSlideCaption{max-width:100%;right:0;overflow-wrap:anywhere;padding-bottom:28px}
 .tcCommercialSlideInfo{position:absolute;inset:0;padding:18px 16px 43px;
  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;
  background:linear-gradient(132deg,#f3f8e8,#d8ead9);color:#18442e;overflow-wrap:anywhere}
 .tcCommercialSlideInfo small{font-size:10px;font-weight:800;letter-spacing:.06em;color:#426b52}
 .tcCommercialSlideInfo strong{font-size:clamp(14px,3vw,20px);line-height:1.2}
 .tcCommercialSlideInfo span{font-size:12px;line-height:1.45;white-space:pre-wrap}
-.tcCommercialSlideButtons button{width:12px;min-width:12px;height:12px;min-height:12px;
+.tcCommercialSlideButtons button{width:9px;min-width:9px;height:9px;min-height:9px;
  border-radius:50%;padding:0;border:1px solid #d5ecd7;background:#d9e5dca8}
 .tcCommercialSlideButtons button[aria-pressed=true]{background:#d9f19e;border-color:#d9f19e}
 .tcCommercialIdentity{display:flex;align-items:center;gap:10px;min-width:0}

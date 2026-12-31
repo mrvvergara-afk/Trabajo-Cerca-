@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2026-12-31T00:11:57.357022+00:00",
+  "checked_at": "2026-12-31T06:56:07.136698+00:00",
   "feed_complete": true,
-  "feed_rows": 231,
+  "feed_rows": 230,
   "indexed_batches": 58,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 97,
   "source_confirmed": 64,
   "semantic_only": 0,
-  "not_found": 22,
+  "not_found": 14,
   "source_review_required": 0,
-  "expired_not_expected": 11,
+  "expired_not_expected": 19,
   "territory_mismatches_count": 7,
   "territory_mismatches": [
     {
@@ -199,8 +199,8 @@
       "offer_count": 15,
       "source_confirmed": 7,
       "semantic_only": 0,
-      "not_found": 8,
-      "expired_not_expected": 0
+      "not_found": 1,
+      "expired_not_expected": 7
     },
     {
       "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
@@ -208,8 +208,8 @@
       "offer_count": 4,
       "source_confirmed": 0,
       "semantic_only": 0,
-      "not_found": 1,
-      "expired_not_expected": 3
+      "not_found": 0,
+      "expired_not_expected": 4
     },
     {
       "batch_id": "motor-d-20261111-53b485c2b77b7f7fae",
@@ -664,54 +664,6 @@
       "id_fuente": "d_5813016bef2debcf1ea2",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_f8fc291475dd5bb70c9e",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/geomensor-angol-3915735",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_7f24f1a31c25f4813b5c",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/encargado-calidad-para-aif-angol-3915738",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_f8c638c4c0a09a8a9879",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/laboratorista-vial-clase-b-para-aif-angol-3915741",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_a3a2f2298d5984b06475",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/prevencionista-de-riesgos-para-aif-angol-3915742",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_f7ac616ee38e5e08c8c1",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_4bdcac8ef560f0fe716d",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/cajero-a-asistente-integral-temporada-navidad-angol-3915270",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_5ca6fdce4da0aaa7911b",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_fa8500cb8828effe2ca6",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/jefe-de-asesoria-angol-3915725",
-      "batch_id": "motor-d-20261109-565f8bf99a9e3d40bd",
       "status": "not_found_in_complete_feed"
     },
     {

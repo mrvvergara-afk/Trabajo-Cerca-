@@ -127,15 +127,6 @@
       ]
     },
     {
-      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19537?c=cmpc",
-      "title": "Estudiantes para realizar Memoria en CMPC",
-      "workplaces": [],
-      "reason": [
-        "detail_unavailable",
-        "workplace_not_single_confirmed"
-      ]
-    },
-    {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19857?c=cmpc",
       "title": "MAESTRO MANTENCION TURNO",
       "workplaces": [],
@@ -228,6 +219,14 @@
     {
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19694?c=cmpc",
       "title": "Especialista Mecánico Generación - Los Ángeles",
+      "workplaces": [],
+      "reason": [
+        "workplace_not_single_confirmed"
+      ]
+    },
+    {
+      "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19699?c=cmpc",
+      "title": "Supervisor/a de Mantencion Eléctrica - Remanufactura Coronel",
       "workplaces": [],
       "reason": [
         "workplace_not_single_confirmed"

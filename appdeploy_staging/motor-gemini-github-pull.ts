@@ -12,7 +12,7 @@ const STATUS_TABLE = 'gemini_github_pull_status';
 type Candidate = Record<string, unknown>;
 function string(value:unknown) { return typeof value === 'string' ? value.trim() : ''; }
 function candidateKey(url:string) { return createHash('sha256').update(url).digest('hex').slice(0,22); }
-const TERRITORIES = new Set(['Purén','Traiguén','Los Sauces','Angol','Victoria','Renaico','Collipulli','Ercilla','Lumaco','Mulchén','Negrete','Nacimiento']);
+const TERRITORIES = new Set(['Purén','Traiguén','Los Sauces','Angol','Victoria','Renaico','Collipulli','Ercilla','Lumaco','Mulchén','Negrete','Nacimiento','Temuco','Los Ángeles']);
 export function adaptGeminiCandidate(raw:Candidate) {
   const url = string(raw.url_directa || raw.url);
   let host = '';
@@ -70,7 +70,12 @@ export async function pullGeminiReviewQueue() {
     const obj=json&&typeof json==='object'&&!Array.isArray(json)?json as Record<string,unknown>:{};
     const confirmed=Array.isArray(obj.catalogo_principal_confirmadas)?obj.catalogo_principal_confirmadas:[];
     const pending=Array.isArray(obj.catalogo_principal_pendientes)?obj.catalogo_principal_pendientes:[];
-    const allRecords=confirmed.length||pending.length?[...confirmed,...pending]:(Array.isArray(obj.items)?obj.items:[]);
+    const complementaryConfirmed=Array.isArray(obj.territorio_complementario_confirmadas)?obj.territorio_complementario_confirmadas:[];
+    const complementaryPending=Array.isArray(obj.territorio_complementario_pendientes)?obj.territorio_complementario_pendientes:[];
+    // Complementary cities feed the lower coverage section; they are not added to the main selector.
+    const allRecords=confirmed.length||pending.length||complementaryConfirmed.length||complementaryPending.length
+      ?[...confirmed,...pending,...complementaryConfirmed,...complementaryPending]
+      :(Array.isArray(obj.items)?obj.items:[]);
     const sourceTotal=['catalogo_principal_confirmadas','catalogo_principal_pendientes','territorio_complementario_confirmadas','territorio_complementario_pendientes'].reduce((n,key)=>n+(Array.isArray(obj[key])?obj[key].length:0),0);
     const [previous]=await db.get<Record<string,unknown>>(STATUS_TABLE,['current'],{consistent:true});
     if(allRecords.length>500)return save({state:'too_many_records',sourceTotal});

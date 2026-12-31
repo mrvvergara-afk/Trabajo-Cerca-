@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-31T17:10:00+00:00",
+  "generated_at": "2026-12-31T20:08:06+00:00",
   "complete": true,
   "totalItemsReported": 102,
   "jobIdentityCount": 102,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 85,
   "outside12CommuneScopeCount": 17,
   "pagesChecked": 10,
-  "fingerprint": "b10537ad9268c0dbecbf54aeb04f176a28d66486b0d4df51732c0e3112947aa8",
+  "fingerprint": "417fbe43f987ff0b8995087a337ee315dc2853a06dcc6d94712bf9e7145e7414",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -290,7 +290,7 @@
     },
     {
       "id": "chatgpt_d_421c0c3fba1024ec29bf",
-      "title": "TUTOR/A LICEO - HOGAR ESTUDIANTIL",
+      "title": "TUTOR/A LICEO Y HOGAR ESTUDIANTIL",
       "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
         "Negrete"
@@ -320,17 +320,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-en-faena-antofagasta-100-terreno-jornada-5x2-3933560",
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
-    },
-    {
-      "id": "chatgpt_d_46f3a263025f4e9fb808",
-      "title": "Asesor de prevención de riesgos laborales",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
-      "urlHashSha256": "46f3a263025f4e9fb808f324d6fe03c108cb55eb9d1497df28bd50c5ac4784ca"
     },
     {
       "id": "chatgpt_d_47288eca64242952a501",
@@ -641,17 +630,6 @@
       "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
     },
     {
-      "id": "chatgpt_d_db5017addb8b1ed393b1",
-      "title": "Maestro de primera",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
-      "urlHashSha256": "db5017addb8b1ed393b18c3207419cd13464e16a778c9e13533ff6eb5c8e9c95"
-    },
-    {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
       "title": "COORDINADOR/A MATERIAS PRIMAS - Nacimiento",
       "company": "CMPC",
@@ -771,6 +749,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/maestro-de-primera-3935047",
       "urlHashSha256": "ccfbc64b23f3c259473d5de48c7491b80b8f694f5ba016e687000bcbad481b93"
+    },
+    {
+      "id": "free-3fba47530376cc60f714e881756b58f00a7636cd",
+      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
+      "company": "Empresa de alimentos",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
+      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
       "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
@@ -1013,6 +1002,17 @@
       "urlHashSha256": "1a99f7fd5b8b9d116634648df81bdf192467d4fddb125a1675d9464a9387939d"
     },
     {
+      "id": "free-e55591d47913e9c58210a8835290f4de300e4526",
+      "title": "Maestro de primera",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
+      "urlHashSha256": "db5017addb8b1ed393b18c3207419cd13464e16a778c9e13533ff6eb5c8e9c95"
+    },
+    {
       "id": "free-e69fdfaf90d85108fd9bf25909530d7611bec172",
       "title": "Laboratorista Vial-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -1022,6 +1022,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160433-laboratorista-vial-victoria",
       "urlHashSha256": "ad82aee28acb29cd53534468ffcb6eba8d88571df12387213a1e93fd905b7091"
+    },
+    {
+      "id": "free-eb92ea2333defcfbbb9a6a869dc25aac178b99a9",
+      "title": "Asesor de prevención de riesgos laborales",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/asesor-de-prevencion-de-riesgos-laborales-3956658",
+      "urlHashSha256": "46f3a263025f4e9fb808f324d6fe03c108cb55eb9d1497df28bd50c5ac4784ca"
     },
     {
       "id": "free-f2ead01e5f82f02ca6c806cb36f958babeef2ebb",
@@ -1044,6 +1055,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+    },
+    {
+      "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",
+      "title": "Subgerente de tienda Papa Johns - Angol",
+      "company": "Papa Johns Angol",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
+      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     },
     {
       "id": "omil-role-024267e80be677b9a50a5aa30880f1845f7f0e2b",
@@ -1110,28 +1132,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_8e10d10d8dedf4b7e3b9c1",
-      "title": "SE BUSCA OPERARIO DE PRODUCCIÓN (ANGOL)",
-      "company": "Empresa de alimentos",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/se-busca-operario-de-produccion-angol-3919569",
-      "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
-    },
-    {
-      "id": "tcq_fd6f3d91033632ce9dbcc5",
-      "title": "Subgerente de tienda Papa Johns - Angol",
-      "company": "Papa Johns Angol",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/subgerente-de-tienda-papa-johns-angol-3923618",
-      "urlHashSha256": "8cd3f39aa6e6f4dfd760b49be4842a8af5f07e04f89f453ccc6bd21a689c1b9c"
     }
   ]
 }

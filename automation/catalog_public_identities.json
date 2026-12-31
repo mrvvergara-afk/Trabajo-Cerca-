@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-30T22:53:49+00:00",
+  "generated_at": "2026-12-31T03:34:17+00:00",
   "complete": true,
-  "totalItemsReported": 231,
-  "jobIdentityCount": 231,
+  "totalItemsReported": 230,
+  "jobIdentityCount": 230,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 118,
+  "visibleIn12CommunesCount": 117,
   "outside12CommuneScopeCount": 113,
   "pagesChecked": 14,
-  "fingerprint": "5a732f717839b369df223ae876ac993d883f5ea7949f988d4a2ad44d1785d0c7",
+  "fingerprint": "ed999ac9f258ff9427eec1e36c83766d759b592be9bcd276b55bcb7d42b3ec21",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -366,17 +366,6 @@
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
-      "id": "chatgpt_d_192d135a4ed956d8b665",
-      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
-      "company": "Fray Jorge SPA",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
-      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
-    },
-    {
       "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
       "title": "Operador/a Electrocontrol Turno - Planta Santa Fe",
       "company": "CMPC",
@@ -532,7 +521,7 @@
     },
     {
       "id": "chatgpt_d_5a0ea32eb0b9d70a080a",
-      "title": "DOCENTE DE MATEMÁTICAS",
+      "title": "DOCENTE DE MATEMÁTICAS - NEGRETE",
       "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
         "Negrete"
@@ -598,7 +587,7 @@
     },
     {
       "id": "chatgpt_d_86d7a8d2015e500fa32f",
-      "title": "DOCENTE DE EDUCACIÓN FÍSICA",
+      "title": "DOCENTE DE EDUCACIÓN FÍSICA - NEGRETE",
       "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
         "Negrete"
@@ -1420,17 +1409,6 @@
       "urlHashSha256": "6ad7b485676d89ba770c580c45530d5ce7d07e302e6aecd1991d87feca01d699"
     },
     {
-      "id": "free-62d19a0bf91f3ec74f336a247a41a2e6c214c5f3",
-      "title": "DOCENTE DE MATEMATICAS, REEMPLAZO",
-      "company": "LICEO AGRÍCOLA DE NEGRETE",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-reemplazo-3755017",
-      "urlHashSha256": "8058b3072cf8cc198cc8d5018e748d1b76c2090d5bc34fba1fea393c0f23ec0b"
-    },
-    {
       "id": "free-647191f53b5acac398995bfa658242dbadda98fa",
       "title": "Promotor/a Full Time Martes a Sábado Portal Temuco Paris - TOP",
       "company": "TOP",
@@ -1768,6 +1746,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6162770-auditor-a-relator-a-de-calidad-e-inocuidad-alimentaria-terreno-angol",
       "urlHashSha256": "154d757623da9d926984afe8da7556373e06de27b8b00a812fbad962e3ea1af9"
+    },
+    {
+      "id": "free-9f707b8f121d9867c8363999d78447a7cd925591",
+      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
+      "company": "Fray Jorge SPA",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
     },
     {
       "id": "free-a13a87dc83802f0a66ad06e96c16e381025c55ed",

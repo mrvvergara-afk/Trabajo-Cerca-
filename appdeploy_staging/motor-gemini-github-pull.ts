@@ -103,8 +103,9 @@ export async function pullGeminiReviewQueue() {
     const addReason=(reason:string)=>{const key=reason.slice(0,90);reasons[key]=(reasons[key]||0)+1;};
     const retainedForReview=valid.filter(x=>!x.autoSubmit).length;
     let submissionAttempts=0;
-    const verifyStart=confirmed.length?Math.max(0,Number(previous?.nextVerifyCursor)||0)%confirmed.length:0;
-    const verifyRecords=confirmed.slice(verifyStart,verifyStart+4);
+    const verifyPool=[...confirmed,...complementaryConfirmed];
+    const verifyStart=verifyPool.length?Math.max(0,Number(previous?.nextVerifyCursor)||0)%verifyPool.length:0;
+    const verifyRecords=verifyPool.slice(verifyStart,verifyStart+4);
     const retryReasons:string[]=[];
     for (const raw of verifyRecords) {
       const item=raw&&typeof raw==='object'&&!Array.isArray(raw)?adaptGeminiCandidate(raw as Candidate):null;
@@ -135,7 +136,7 @@ export async function pullGeminiReviewQueue() {
         addReason(cause instanceof Error?cause.name+':'+cause.message:'unknown_exception');
       }
     }
-    const nextVerifyCursor=nextGeminiVerifyCursor(verifyStart,verifyRecords.length,confirmed.length,retryReasons);
+    const nextVerifyCursor=nextGeminiVerifyCursor(verifyStart,verifyRecords.length,verifyPool.length,retryReasons);
     // A partial duplicate scan must be resumed on the next scheduled run;
     // otherwise a 43-item rotation revisits it after the 24h checkpoint expires.
     const importRemainingInSweep=Math.max(0,sourceCount-start-records.length);

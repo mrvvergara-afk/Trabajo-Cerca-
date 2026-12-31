@@ -342,6 +342,12 @@
       "file": "20261230/motor-d-20261230-8db8b3e1d5668ece39.json",
       "count": 1,
       "batch_type": "daily"
+    },
+    {
+      "batch_id": "motor-d-20261231-12f0be54db44f367f3",
+      "file": "20261231/motor-d-20261231-12f0be54db44f367f3.json",
+      "count": 1,
+      "batch_type": "recovery"
     }
   ],
   "seen_offer_ids": [
@@ -393,6 +399,7 @@
     "d_77efde1d7b3024889063",
     "d_7a3acab8aecd759e0839",
     "d_7f24f1a31c25f4813b5c",
+    "d_804147d121803488cbfa",
     "d_8058b3072cf8cc198cc8",
     "d_8377eba647f422386562",
     "d_857bf97619a16252100e",
@@ -510,6 +517,7 @@
     "job:[\"mecanico a soldador a de maquinaria nacimiento\", \"serfonac\", [\"nacimiento\"]]",
     "job:[\"mecanico a turno nacimiento planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"medico a veterinario a para docente de especialidad negrete\", \"liceo agricola de negrete\", [\"negrete\"]]",
+    "job:[\"oferta laboral operarios agricolas cosecha de arandanos\", \"empresa agricola no identificada omil mulchen\", [\"mulchen\"]]",
     "job:[\"operador a electrocontrol turno planta santa fe\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"operador terreno efluentes\", \"cmpc\", [\"nacimiento\"]]",
     "job:[\"paramedico a traiguen\", \"xinerlink\", [\"angol\"]]",
@@ -715,6 +723,7 @@
     "url:https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19917?c=cmpc",
     "url:https://instagram.com/omil_traiguen",
     "url:https://mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/ayudante-de-cancha-teclero-vacaciones-mulchen-3074287.html",
+    "url:https://munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-administracion-y-finanzas-3955984",
     "url:https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-contador-auditor-nacimiento-3911316",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-31T08:55:42.014404-03:00",
+  "last_run": "2026-12-31T12:25:00.140287-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15726,6 +15726,24 @@
       "first_seen": "2026-12-31T08:55:42.014404-03:00",
       "url": "https://lasnoticiasdemalleco.cl/politica/jorge-saffirio-espinoza-asume-como-director-regional-del-serviu-de-la-araucania/",
       "source": "Las Noticias de Malleco",
+      "commune": null
+    },
+    "b1ec983bef1f94489f62": {
+      "first_seen": "2026-12-31T12:25:00.140287-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/encargado-de-laboratorio-digital-concepcion-3112025.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "dc483ad4b2323874ffab": {
+      "first_seen": "2026-12-31T12:25:00.140287-03:00",
+      "url": "https://www.angolnoticiasnew.cl/regional/seremi-del-trabajo-destaca-medidas-de-apoyo-laboral-para-reducir-la-desocupacion-en-la-araucania/",
+      "source": "Inventario P03",
+      "commune": null
+    },
+    "4af0693bb32e5f2f66b4": {
+      "first_seen": "2026-12-31T12:25:00.140287-03:00",
+      "url": "https://www.bne.gob.cl/ofertas/1612115",
+      "source": "EmpleoVivo · referencias BNE Angol",
       "commune": null
     }
   }

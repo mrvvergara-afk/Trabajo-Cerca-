@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "approval": "approved_for_publication",
+  "producer": "motor_d_territorial",
+  "batch_id": "motor-d-20261231-12f0be54db44f367f3",
+  "batch_type": "recovery",
+  "offers": [
+    {
+      "id_fuente": "d_804147d121803488cbfa",
+      "cargo": "Oferta Laboral: Operarios Agrícolas – Cosecha de Arándanos",
+      "empresa": "Empresa agrícola no identificada (OMIL Mulchén)",
+      "comunas": [
+        "Mulchén"
+      ],
+      "url_original": "https://www.munimulchen.cl/oferta-laboral-02-operarios-agrarios-cosecha-de-arandanos/",
+      "fecha_publicacion": null,
+      "fecha_descubrimiento": "2026-12-31",
+      "fecha_publicacion_metodo": "original_no_informada_municipal_abierta",
+      "internal_visibility_days": 14,
+      "municipal_open_index_url": "https://www.munimulchen.cl/pagina-central-ofertas-laborales/",
+      "application_method": "in_person_omil",
+      "tipo_lote": "recuperacion_vigente",
+      "fecha_cierre": null,
+      "justificacion": "Motor D: ficha municipal individual, índice oficial abierto, comuna de ejecución y postulación presencial acreditados; empleador no revelado por OMIL. Fecha original no informada; vigencia interna 14 días sujeta a nueva verificación."
+    }
+  ]
+}

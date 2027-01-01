@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2026-12-31T22:40:02+00:00",
+  "generated_at": "2027-01-01T01:34:50+00:00",
   "complete": true,
   "totalItemsReported": 104,
   "jobIdentityCount": 104,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 87,
   "outside12CommuneScopeCount": 17,
   "pagesChecked": 10,
-  "fingerprint": "94aafb31727fa89da47e83004374c291b16b0a34d8e4a917b58be44a07b617ed",
+  "fingerprint": "751f73a4dba0f83fd8033cdb6c6fae584b3e179094246a23fd936f733f035b3c",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -443,17 +443,6 @@
       "urlHashSha256": "86d7a8d2015e500fa32fe30bdbfe5cd0a5b422b8638e9e8370dda9fe3115c954"
     },
     {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
-    },
-    {
       "id": "chatgpt_d_910ceee091936904696e",
       "title": "Analista de Vibraciones - Mininco, Planta Plywood",
       "company": "CMPC",
@@ -564,17 +553,6 @@
       "urlHashSha256": "bc619b513128ae7f47a67b3dc3545f52fc5f64c6369a5c0c1086eefa21acd7ba"
     },
     {
-      "id": "chatgpt_d_c3271f36e2e4551bc026",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
-    },
-    {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
       "title": "JEFE/A AREA ELECTROCONTROL - Pacifico",
       "company": "CMPC",
@@ -617,17 +595,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
-    },
-    {
-      "id": "chatgpt_d_d76981ad1c4a915aa16b",
-      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
-      "urlHashSha256": "d76981ad1c4a915aa16b779c8ec30b07beb9ad6da3741bbdb4dbd25355c0b579"
     },
     {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
@@ -683,6 +650,17 @@
       "visibleIn12Communes": false,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-en-terreno-3885872",
       "urlHashSha256": "8ea0009317492f58f132a4f0b5c944154b14a75b31d8c68e332d63bc963f38f0"
+    },
+    {
+      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
@@ -815,6 +793,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160436-ayudante-alarife-victoria",
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
+    },
+    {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
@@ -969,6 +958,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
+    },
+    {
+      "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
+      "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
+      "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
     },
     {
       "id": "free-d77249e58e18de31ad532259b446a77a2b7daf37",

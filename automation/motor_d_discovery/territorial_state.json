@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-31T19:39:17.059895-03:00",
+  "last_run": "2026-12-31T23:51:04.970651-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15780,6 +15780,18 @@
       "first_seen": "2026-12-31T18:56:41.839481-03:00",
       "url": "https://www.chiletrabajos.cl/trabajo/se-busca-relator-para-curso-gestionando-y-formalizando-mi-emprendimiento-3958019",
       "source": "Motor A · ficha original a verificar",
+      "commune": null
+    },
+    "f704fc458c1023c6bdd6": {
+      "first_seen": "2026-12-31T23:51:04.970651-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/paramedico-7x7-dia-base-de-rescate-tijeral-3112313.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "a9c4c47c7dd60bf6dea5": {
+      "first_seen": "2026-12-31T23:51:04.970651-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/conductor-ambulancia-7x7-dia-base-de-rescate-tijeral-3112312.html",
+      "source": "Inventario D04",
       "commune": null
     }
   }

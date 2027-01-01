@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2027-01-01T17:35:46.792920+00:00",
+  "updated_at": "2027-01-01T17:43:55.112040+00:00",
   "items_total": 44,
   "pending_total": 44,
   "publication_enabled": false,
@@ -561,7 +561,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-11-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "possible_communes": [
         "Renaico",
         "Nacimiento"
@@ -690,7 +690,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -715,7 +715,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -740,7 +740,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -765,7 +765,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -790,7 +790,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -815,7 +815,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -840,7 +840,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -865,7 +865,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -951,7 +951,7 @@
       "review_status": "pending",
       "review_signature": null,
       "first_discovered": "2026-12-10",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "text_excerpt": null
     },
     {
@@ -1272,37 +1272,6 @@
       "last_seen": "2027-01-01"
     },
     {
-      "review_id": "ocr_f7ac616ee38e5e08c8c11cce",
-      "canonical_url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
-      "url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
-      "source": "TC-007",
-      "origin": "semilla_2026_10_25",
-      "reported_territories": [
-        "Angol"
-      ],
-      "possible_communes": [
-        "Angol"
-      ],
-      "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
-      "extractor": "html_text",
-      "http": 200,
-      "text_excerpt": null,
-      "document_sha256": "8fbb3958f3069f2e7d6f01d4066fd55c45da77969e9e360c072ebfe04f4551e9",
-      "original_classification": null,
-      "date_source": null,
-      "date_discovered": "2027-01-01",
-      "deadline": null,
-      "publication_date_confirmed": false,
-      "work_location_verified": false,
-      "employer_verified": false,
-      "application_route_verified": false,
-      "publication_eligible": false,
-      "review_status": "pending",
-      "first_discovered": "2027-01-01",
-      "last_seen": "2027-01-01"
-    },
-    {
       "review_id": "ocr_5ca6fdce4da0aaa7911b0c2a",
       "canonical_url": "https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
       "url": "https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
@@ -1332,6 +1301,38 @@
       "review_status": "pending",
       "first_discovered": "2027-01-01",
       "last_seen": "2027-01-01"
+    },
+    {
+      "review_id": "ocr_f7ac616ee38e5e08c8c11cce",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
+      "url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
+      "source": "TC-007",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "8fbb3958f3069f2e7d6f01d4066fd55c45da77969e9e360c072ebfe04f4551e9",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2027-01-01",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2027-01-01",
+      "last_seen": "2027-01-01"
     }
-  ]
+  ],
+  "added_this_run": 0
 }

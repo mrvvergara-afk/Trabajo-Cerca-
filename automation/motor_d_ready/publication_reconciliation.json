@@ -1,16 +1,26 @@
 {
   "schema_version": 1,
   "scan_date": "2027-01-01",
-  "checked_at": "2027-01-01T09:56:52.248332+00:00",
-  "feed_complete": true,
-  "feed_rows": 107,
   "state": "needs_receipt_review",
   "pending_catalog_review": [],
-  "territory_mismatches_count": 6,
-  "historical_missing_from_catalog": 1,
+  "historical_missing_from_catalog": 2,
   "released_from_quarantine": 0,
   "released_items": [],
   "items": [
+    {
+      "id_fuente": "d_2795b5d75320388ba141",
+      "cargo": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
+      "empresa": "FUNDACION CIUDAD DEL NIÑO",
+      "comunas": [
+        "Angol"
+      ],
+      "url_original": "https://www.chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
+      "prior_batch_ids": [
+        "motor-d-20261108-bccafbb13b7baa5270",
+        "motor-d-20261109-be94a5b61fc692639f"
+      ],
+      "next_action": "review_appdeploy_receipt_before_safe_recovery"
+    },
     {
       "id_fuente": "d_bef43ecfd4d8417f1770",
       "cargo": "PREVENCIONISTA DE RIESGOS – MALLECO",
@@ -23,11 +33,7 @@
         "motor-d-20261108-50a5c80afe2d3bf4fd",
         "motor-d-20261109-be94a5b61fc692639f"
       ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery",
-      "catalog_status": "not_found_in_complete_feed"
+      "next_action": "review_appdeploy_receipt_before_safe_recovery"
     }
-  ],
-  "resolved_published_items": [],
-  "confirmation_file": "publication_confirmation.json",
-  "semantic_only_requires_receipt": []
+  ]
 }

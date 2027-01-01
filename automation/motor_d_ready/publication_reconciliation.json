@@ -1,8 +1,12 @@
 {
   "schema_version": 1,
   "scan_date": "2027-01-01",
+  "checked_at": "2027-01-01T17:55:07.102421+00:00",
+  "feed_complete": true,
+  "feed_rows": 111,
   "state": "needs_receipt_review",
   "pending_catalog_review": [],
+  "territory_mismatches_count": 6,
   "historical_missing_from_catalog": 1,
   "released_from_quarantine": 0,
   "released_items": [],
@@ -19,7 +23,11 @@
         "motor-d-20261108-50a5c80afe2d3bf4fd",
         "motor-d-20261109-be94a5b61fc692639f"
       ],
-      "next_action": "review_appdeploy_receipt_before_safe_recovery"
+      "next_action": "review_appdeploy_receipt_before_safe_recovery",
+      "catalog_status": "not_found_in_complete_feed"
     }
-  ]
+  ],
+  "resolved_published_items": [],
+  "confirmation_file": "publication_confirmation.json",
+  "semantic_only_requires_receipt": []
 }

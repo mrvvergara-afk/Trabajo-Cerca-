@@ -2,15 +2,15 @@
   "schema_version": 1,
   "source": "complete_appdeploy_public_feed",
   "scope": "url_or_stable_job_id_checked; no_private_receipt_claim",
-  "checked_at": "2027-01-01T09:56:52.248332+00:00",
+  "checked_at": "2027-01-01T17:55:07.102421+00:00",
   "feed_complete": true,
-  "feed_rows": 107,
+  "feed_rows": 111,
   "indexed_batches": 59,
   "quarantined_batches": 2,
   "distinct_nonquarantined_offers": 98,
-  "source_confirmed": 52,
+  "source_confirmed": 53,
   "semantic_only": 0,
-  "not_found": 27,
+  "not_found": 26,
   "source_review_required": 0,
   "expired_not_expected": 19,
   "territory_mismatches_count": 6,
@@ -54,7 +54,7 @@
     {
       "id_fuente": "d_77efde1d7b3024889063",
       "url_original": "https://www.chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
-      "catalog_id": "chatgpt_d_77efde1d7b3024889063",
+      "catalog_id": "free-c784d715976e4a49590eabde60bd3165dad41f0c",
       "expected_work_communes": [
         "Collipulli"
       ],
@@ -78,7 +78,7 @@
     {
       "id_fuente": "d_9af212eec96e8529eb1c",
       "url_original": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
-      "catalog_id": "chatgpt_d_9af212eec96e8529eb1c",
+      "catalog_id": "free-cfc61f5feb3d620fdd515bf7339f67603f6154ea",
       "expected_work_communes": [
         "Collipulli"
       ],
@@ -183,9 +183,9 @@
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "historically_quarantined": false,
       "offer_count": 15,
-      "source_confirmed": 5,
+      "source_confirmed": 6,
       "semantic_only": 0,
-      "not_found": 3,
+      "not_found": 2,
       "expired_not_expected": 7
     },
     {
@@ -670,12 +670,6 @@
     {
       "id_fuente": "d_5813016bef2debcf1ea2",
       "url_original": "https://www.chiletrabajos.cl/trabajo/se-buscan-enfierradores-obra-hospital-de-nacimiento-3887984",
-      "batch_id": "motor-d-20261109-be94a5b61fc692639f",
-      "status": "not_found_in_complete_feed"
-    },
-    {
-      "id_fuente": "d_2795b5d75320388ba141",
-      "url_original": "https://www.chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
       "batch_id": "motor-d-20261109-be94a5b61fc692639f",
       "status": "not_found_in_complete_feed"
     },

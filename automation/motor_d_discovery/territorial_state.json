@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-31T23:51:04.970651-03:00",
+  "last_run": "2027-01-01T06:17:23.196714-03:00",
   "seen": {
     "507b22d2078fc8c77c6e": {
       "first_seen": "2026-11-05T09:36:33.060720-03:00",
@@ -15792,6 +15792,42 @@
       "first_seen": "2026-12-31T23:51:04.970651-03:00",
       "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-araucania/conductor-ambulancia-7x7-dia-base-de-rescate-tijeral-3112312.html",
       "source": "Inventario D04",
+      "commune": null
+    },
+    "e2b2c041050938dd9862": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://www.mipleo.cl/ofertas-de-trabajo/oferta-de-trabajo-en-biobio/vendedor-de-productos-nutricionales-3112320.html",
+      "source": "Inventario D04",
+      "commune": null
+    },
+    "42dfdb6914544478c8ee": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://fashionspark.hiringroom.com/jobs/get_vacancy/6ab53a5acfa5f57f2865a43a",
+      "source": "Fashion's Park · portal oficial de contratación",
+      "commune": null
+    },
+    "9e703a62e444146b0744": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://www.kitempleo.cl/search/operario/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "16a7e3761764a9607cdf": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://www.kitempleo.cl/search/enfermera+antofagasta/",
+      "source": "Inventario D05",
+      "commune": null
+    },
+    "a331bcd4f8a145fb9694": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://www.kitempleo.cl/empleo/121116075/mercaderista-de-ruta-part-time-angol",
+      "source": "Kit Empleo · búsqueda Angol",
+      "commune": null
+    },
+    "f40385731273a869567d": {
+      "first_seen": "2027-01-01T06:17:23.196714-03:00",
+      "url": "https://www.kitempleo.cl/empleo/121218166/trabajador-social-reemplazo-jornada-completa-programa-prm-angol-la-araucania",
+      "source": "Kit Empleo · búsqueda Angol",
       "commune": null
     }
   }

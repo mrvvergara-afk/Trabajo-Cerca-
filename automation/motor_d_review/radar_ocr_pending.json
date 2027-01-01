@@ -1,8 +1,8 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2027-01-01T02:43:39.316578+00:00",
-  "items_total": 42,
-  "pending_total": 42,
+  "updated_at": "2027-01-01T17:35:46.792920+00:00",
+  "items_total": 44,
+  "pending_total": 44,
   "publication_enabled": false,
   "items": [
     {
@@ -243,10 +243,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "4e326daffa0b3d34c181d749a76d92dcec49536a5a04df16626799e2980f74df",
+      "document_sha256": "4c202615001c6ac4ec58be53aaf2cc46279476c4e908bfdb97b9a93a3a0fd174",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -255,7 +255,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -275,10 +275,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "28e1597274878736d31dc941ce92c6f3d891861f45ec33e4420381a6c24760a8",
+      "document_sha256": "782ac987f4688867b9b547d1db15968bedf3a933d1afc1350eb7143eb5c611d4",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -287,7 +287,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -435,10 +435,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "c73152e35bf5c6debfc69463446b64defb918721ebe654ad3b5048eefb496c80",
+      "document_sha256": "581179ccc1766c2da6e6269a4830628976ad26a0ea83fcc37f0ad4d1549f797b",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -447,7 +447,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-10",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -914,10 +914,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "87c7fb57f8ff19830531a91b325fd5172c5afb374a7a207d86970852038add8c",
+      "document_sha256": "a154251f069dfb9e33799e04e0d9de10e46e8e9d9f880089285c813af4b44693",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-29",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -926,7 +926,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -1003,10 +1003,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "15081046a55fabf1d59151d2741a3f49aa3ef8b0ce6f8e9ebe46d29173aa8dbf",
+      "document_sha256": "d3110029dbb2dad70e6930c3df81bfdfe1fd017d8ba75e02f1ce8a0c336dea47",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -1015,7 +1015,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-14",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -1028,18 +1028,17 @@
         "Angol"
       ],
       "possible_communes": [
-        "Angol",
-        "Collipulli"
+        "Angol"
       ],
       "reader_status": "candidato_fecha_pendiente",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "c3b37c6c52e652e45d7093e5fa96e487a6e153a60a6f1f69fc9c118f06193273",
+      "document_sha256": "9f6d123bdb0fb0f54899f1b1ca9680751fe368c001564a27dd479bb42c7d03dd",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-16",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -1048,7 +1047,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
       "review_signature": null
     },
     {
@@ -1270,6 +1269,68 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-31",
+      "last_seen": "2027-01-01"
+    },
+    {
+      "review_id": "ocr_f7ac616ee38e5e08c8c11cce",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
+      "url": "https://chiletrabajos.cl/trabajo/encargado-ambiental-y-participacion-ciudadana-para-aif-angol-3915746",
+      "source": "TC-007",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "8fbb3958f3069f2e7d6f01d4066fd55c45da77969e9e360c072ebfe04f4551e9",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2027-01-01",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    {
+      "review_id": "ocr_5ca6fdce4da0aaa7911b0c2a",
+      "canonical_url": "https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-en-administracion-para-aif-angol-3915752",
+      "source": "TC-010",
+      "origin": "semilla_2026_10_25",
+      "reported_territories": [
+        "Angol"
+      ],
+      "possible_communes": [
+        "Angol"
+      ],
+      "reader_status": "candidato_fecha_pendiente",
+      "review_reason": "candidato_fecha_pendiente",
+      "extractor": "html_text",
+      "http": 200,
+      "text_excerpt": null,
+      "document_sha256": "afde424cbf0769bde1e328e3b980182207860b7e607f65422f1315eb7356be43",
+      "original_classification": null,
+      "date_source": null,
+      "date_discovered": "2027-01-01",
+      "deadline": null,
+      "publication_date_confirmed": false,
+      "work_location_verified": false,
+      "employer_verified": false,
+      "application_route_verified": false,
+      "publication_eligible": false,
+      "review_status": "pending",
+      "first_discovered": "2027-01-01",
       "last_seen": "2027-01-01"
     }
   ]

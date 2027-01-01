@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-01T17:22:06+00:00",
+  "generated_at": "2027-01-01T18:04:50+00:00",
   "complete": true,
-  "totalItemsReported": 110,
-  "jobIdentityCount": 110,
+  "totalItemsReported": 111,
+  "jobIdentityCount": 111,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 91,
+  "visibleIn12CommunesCount": 92,
   "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "a9ad4d901ec04b8f93859ab90b2bf55d3da0227f09749dace717549ad8316281",
+  "fingerprint": "e25f0ea3b46401b745c49e96a21dfc0a3d6bbb60edbb7fe471352b56fa50d459",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -344,6 +344,17 @@
       "urlHashSha256": "fbbc211dad26cedb89d93943d6146b660147e59e626f58d56512acc7dc175afe"
     },
     {
+      "id": "chatgpt_d_421c0c3fba1024ec29bf",
+      "title": "TUTOR/A LICEO Y HOGAR ESTUDIANTIL",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tutor-a-liceo-hogar-estudiantil-3957214",
+      "urlHashSha256": "421c0c3fba1024ec29bf3f9ab47438046e24613130cec5b584e10bc8d56915c5"
+    },
+    {
       "id": "chatgpt_d_442c8958dcd8af4d12b7",
       "title": "Supervisor Servicios Generales PSF",
       "company": "CMPC",
@@ -364,17 +375,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-de-riesgos-en-faena-antofagasta-100-terreno-jornada-5x2-3933560",
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
-    },
-    {
-      "id": "chatgpt_d_47288eca64242952a501",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "chatgpt_d_4c599ad95a20501aa8c8",
@@ -685,6 +685,17 @@
       "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
     },
     {
+      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+    },
+    {
       "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
       "title": "vendedor Ruta",
       "company": "distribuidora",
@@ -716,17 +727,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/se-busca-tecnico-en-prevencion-de-riesgos-obra-serviu-en-angol-3955890",
       "urlHashSha256": "3f5fbd16e4711800b7903be397cc0282a05729adac540ff3895b69514fdbd6cd"
-    },
-    {
-      "id": "free-238be9d00c657a69dda7e2b86e8e6dbd063628c7",
-      "title": "TUTOR/A LICEO Y HOGAR ESTUDIANTIL",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tutor-a-liceo-y-hogar-estudiantil-3957214",
-      "urlHashSha256": "d48312da9b7c1934631cfbb33a471021e5e5baeef66cd7aea10a5e4da324014e"
     },
     {
       "id": "free-2853b50483103a35fb7c08bc8c9be59ce464c09c",
@@ -916,6 +916,17 @@
       "urlHashSha256": "a76ca9173924df7a2d17cc92511ff62a63034b1060d8182aae86487afd13389c"
     },
     {
+      "id": "free-8974c370f2b7e99b7182bb562efc45440c2e1fd9",
+      "title": "Se busca Relator para curso Administración de Establecimientos Gastronómicos en Lumaco",
+      "company": "Prestación de Servicios de Capacitación Limitada",
+      "workCommunes": [
+        "Lumaco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/se-busca-relator-para-curso-administracion-de-establecimientos-gastronomicos-en-lumaco-3958029",
+      "urlHashSha256": "408b32e3973e7f6366f2eb86a1eab4ab15a4fac78fd59f2a78e322b488fa60e2"
+    },
+    {
       "id": "free-928fd365b5b178502b82fed3ba7969cbd0e4dcfa",
       "title": "Jefe de Topografia-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -1002,6 +1013,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
       "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
+    },
+    {
+      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
     },
     {
       "id": "free-caf36330385812d4d53463be736383ba7921f521",
@@ -1209,17 +1231,6 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
-    },
-    {
-      "id": "tcq_149bb65066307aa45733b5",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     }
   ]
 }

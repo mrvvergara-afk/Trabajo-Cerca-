@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-01T09:37:06+00:00",
+  "generated_at": "2027-01-01T17:22:06+00:00",
   "complete": true,
-  "totalItemsReported": 107,
-  "jobIdentityCount": 107,
+  "totalItemsReported": 110,
+  "jobIdentityCount": 110,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 90,
-  "outside12CommuneScopeCount": 17,
+  "visibleIn12CommunesCount": 91,
+  "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "0defa40d2926208cd1c40eef94570272cc935b3dd6e4321e666443bd756da62d",
+  "fingerprint": "a9ad4d901ec04b8f93859ab90b2bf55d3da0227f09749dace717549ad8316281",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -168,6 +168,28 @@
       "urlHashSha256": "3bd8e454be7ae94fea863ad161d94a3282f046b715a2e7b399e831d72003c546"
     },
     {
+      "id": "ac1fa861-0635-42cb-a299-4cf6619804de",
+      "title": "Ejecutivo de Servicios - Los Angeles - septiembre 2026 | Laborum Chile",
+      "company": "laborum.cl",
+      "workCommunes": [
+        "Los Ángeles"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://laborum.cl/empleos/ejecutivo-de-servicios-los-angeles-banco-de-chile-1118442484.html",
+      "urlHashSha256": "3824c8eeca65830625a5b1b3316874c6e578b57c66e4fd5b00876a896a47a5e6"
+    },
+    {
+      "id": "ac98ee8a-7a82-4e4e-8375-0cd496c20942",
+      "title": "Promotora 20 horas - Temuco - septiembre 2026 | Laborum Chile",
+      "company": "laborum.cl",
+      "workCommunes": [
+        "Temuco"
+      ],
+      "visibleIn12Communes": false,
+      "url": "https://laborum.cl/empleos/promotora-20-horas-temuco-intime-1118452139.html",
+      "urlHashSha256": "18ee53161fbd8321ac111bf648430a6cfae6774e2aa0d94244f8b8cdbd7087c2"
+    },
+    {
       "id": "bdaed372-0383-4771-9c3e-d4a80207d823",
       "title": "TECNICO EN TELECOMUNICACIONES ANGOL (MOVISTAR)",
       "company": "CONFIDENCIAL",
@@ -177,6 +199,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-angol-movistar-3915481",
       "urlHashSha256": "173964b29fca14e45f5d3cf351e17b0662708eb90c4ceb1527bf83566e5660b7"
+    },
+    {
+      "id": "chatgpt_3923364",
+      "title": "Mecánico/a Automotriz – Nacimiento",
+      "company": "Serfonac",
+      "workCommunes": [
+        "Nacimiento"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
+      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "chatgpt_3923758",
@@ -234,6 +267,39 @@
       "urlHashSha256": "eedd8d86097d3012ce0b619f080a8a8aec504a6f7cc22fc52c9d9d48fa192d09"
     },
     {
+      "id": "chatgpt_d_000ee049f91cba301df5",
+      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
+      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
+    },
+    {
+      "id": "chatgpt_d_06be2b623b31c335001a",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
+      "id": "chatgpt_d_192d135a4ed956d8b665",
+      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
+      "company": "Fray Jorge SPA",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
+    },
+    {
       "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
       "title": "Operador/a Electrocontrol Turno - Planta Santa Fe",
       "company": "CMPC",
@@ -245,6 +311,28 @@
       "urlHashSha256": "4e2465ef20381cd05634032ffc97fdf1d07bafec2c79de0c4fd990fce7d28de6"
     },
     {
+      "id": "chatgpt_d_2795b5d75320388ba141",
+      "title": "GESTOR DE CASOS, jornada completa, CDC MCA Angol, región de La Araucanía",
+      "company": "FUNDACION CIUDAD DEL NIÑO",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/gestor-de-casos-jornada-completa-cdc-mca-angol-region-de-la-araucania-3921759",
+      "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
+    },
+    {
+      "id": "chatgpt_d_286a02fa884ea7ea2859",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "chatgpt_d_2f73bb35d368992016d4",
       "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
       "company": "CMPC",
@@ -254,17 +342,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19756?c=cmpc",
       "urlHashSha256": "fbbc211dad26cedb89d93943d6146b660147e59e626f58d56512acc7dc175afe"
-    },
-    {
-      "id": "chatgpt_d_421c0c3fba1024ec29bf",
-      "title": "TUTOR/A LICEO Y HOGAR ESTUDIANTIL",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tutor-a-liceo-hogar-estudiantil-3957214",
-      "urlHashSha256": "421c0c3fba1024ec29bf3f9ab47438046e24613130cec5b584e10bc8d56915c5"
     },
     {
       "id": "chatgpt_d_442c8958dcd8af4d12b7",
@@ -311,6 +388,28 @@
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
+      "id": "chatgpt_d_5241af5f68d396e67450",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
+    },
+    {
+      "id": "chatgpt_d_561f393870110fb67e2a",
+      "title": "Técnico Telecomunicaciones - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
       "id": "chatgpt_d_57c752c04a80f7d8fb75",
       "title": "Analista de Procesos y Medioambiente",
       "company": "Empresa de Servicios",
@@ -322,17 +421,6 @@
       "urlHashSha256": "57c752c04a80f7d8fb753c66ae8403f7c3e861611dc0a8a372220a703e8c4eb7"
     },
     {
-      "id": "chatgpt_d_5a0ea32eb0b9d70a080a",
-      "title": "DOCENTE DE MATEMÁTICAS - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-3956879",
-      "urlHashSha256": "5a0ea32eb0b9d70a080af8fcd270c9f8153a57ac01223e95851da4269cbdaa3f"
-    },
-    {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
       "title": "PREVENCIONISTA",
       "company": "MAESTRANZA",
@@ -342,17 +430,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-3935615",
       "urlHashSha256": "5cc1e31b3ff3d83ea28bd48c5ba1cab6ebda828931d2dbec5f2728f0b68957e1"
-    },
-    {
-      "id": "chatgpt_d_77efde1d7b3024889063",
-      "title": "Maestro de segunda",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
-      "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
     },
     {
       "id": "chatgpt_d_7a3acab8aecd759e0839",
@@ -388,15 +465,15 @@
       "urlHashSha256": "1531a1381d58fe80ee29a4464ab0b74afb49d4b00be21a213b8ddada7e495b55"
     },
     {
-      "id": "chatgpt_d_86d7a8d2015e500fa32f",
-      "title": "DOCENTE DE EDUCACIÓN FÍSICA - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
+      "id": "chatgpt_d_897ecd5eaa571cd80e36",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
       "workCommunes": [
-        "Negrete"
+        "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-3956938",
-      "urlHashSha256": "86d7a8d2015e500fa32fe30bdbfe5cd0a5b422b8638e9e8370dda9fe3115c954"
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -408,17 +485,6 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "urlHashSha256": "067853b43b95b63f22f40a1ca0a97d1f5e62eea9649b71f2267657c3b2931869"
-    },
-    {
-      "id": "chatgpt_d_9af212eec96e8529eb1c",
-      "title": "Supervisor",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-3956673",
-      "urlHashSha256": "9af212eec96e8529eb1c5f2fa2d6fb972395d71d1756074451910f1145475025"
     },
     {
       "id": "chatgpt_d_a0900558091df7378173",
@@ -452,17 +518,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/part-time-para-traiguen-en-la-araucania-3924463",
       "urlHashSha256": "ad791baa0556cf59d9313337c89a27a4bff4791d6f467a7dfae5080066b23bcb"
-    },
-    {
-      "id": "chatgpt_d_b05def2cffc72b3b8ff2",
-      "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
-      "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
     },
     {
       "id": "chatgpt_d_b08568ac25dff836b4ea",
@@ -507,6 +562,17 @@
       "visibleIn12Communes": true,
       "url": "https://portal.chiletrabajos.cl/empresa/serfonac/trabajo/practica-profesional-administracion-y-finanzas-3955984",
       "urlHashSha256": "bc619b513128ae7f47a67b3dc3545f52fc5f64c6369a5c0c1086eefa21acd7ba"
+    },
+    {
+      "id": "chatgpt_d_c3271f36e2e4551bc026",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
@@ -608,15 +674,15 @@
       "urlHashSha256": "8ea0009317492f58f132a4f0b5c944154b14a75b31d8c68e332d63bc963f38f0"
     },
     {
-      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
+      "id": "free-0e1108ed489e0fa290453a8347c2ab698cac19c3",
+      "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
-        "Angol"
+        "Negrete"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
+      "url": "https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
+      "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
     },
     {
       "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
@@ -628,17 +694,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-ruta-3954010",
       "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
-    },
-    {
-      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
     },
     {
       "id": "free-19cb6e21e37a2f021f20af2949ea3c7361e940c1",
@@ -663,6 +718,17 @@
       "urlHashSha256": "3f5fbd16e4711800b7903be397cc0282a05729adac540ff3895b69514fdbd6cd"
     },
     {
+      "id": "free-238be9d00c657a69dda7e2b86e8e6dbd063628c7",
+      "title": "TUTOR/A LICEO Y HOGAR ESTUDIANTIL",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tutor-a-liceo-y-hogar-estudiantil-3957214",
+      "urlHashSha256": "d48312da9b7c1934631cfbb33a471021e5e5baeef66cd7aea10a5e4da324014e"
+    },
+    {
       "id": "free-2853b50483103a35fb7c08bc8c9be59ce464c09c",
       "title": "Se busca relator de curso producción de miel y otros productos de la colmena",
       "company": "Prestación de servicios de capacitación limitada",
@@ -683,17 +749,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/relator-para-curso-de-administracion-gastronomica-3919940",
       "urlHashSha256": "e3fbf4c96f04831fafdb012ce6fe1c494a868eb8296c1409340520ade9c00512"
-    },
-    {
-      "id": "free-2e1d1d9cfacf82451b64f76b3d1ce15ccde89eb8",
-      "title": "Mecánico/a Automotriz – Nacimiento",
-      "company": "Serfonac",
-      "workCommunes": [
-        "Nacimiento"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/mecanico-a-automotriz-nacimiento-3923364",
-      "urlHashSha256": "728743fa1bc6044fab11bee888fd1f8764785ba2965ddb7311f9d5d5e3060729"
     },
     {
       "id": "free-36a763f216f19cc82fcefc7ff52108c9ff816863",
@@ -729,15 +784,15 @@
       "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
-      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
+      "id": "free-4453affbe63b68d670fee378db251de0bfbf142b",
+      "title": "DOCENTE DE MATEMÁTICAS - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
-        "Angol"
+        "Negrete"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-negrete-3956879",
+      "urlHashSha256": "798044a51b0abf4d9e123c2f6b7b0360e2361b2a02dbee53494d02374f75046c"
     },
     {
       "id": "free-611504760a1598b66f2eba5c65d66c9e1c6606ef",
@@ -784,15 +839,15 @@
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
     },
     {
-      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
+      "id": "free-76f26d0f28921738824836b24c5cb1ef5293fbc3",
+      "title": "DOCENTE DE EDUCACIÓN FÍSICA - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
       "workCommunes": [
-        "Angol"
+        "Negrete"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-negrete-3956938",
+      "urlHashSha256": "d13339b3c5e34c1ec3f31cfaf0af4801c3cb7fba1a185782462490081395cb3b"
     },
     {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
@@ -905,17 +960,6 @@
       "urlHashSha256": "154d757623da9d926984afe8da7556373e06de27b8b00a812fbad962e3ea1af9"
     },
     {
-      "id": "free-9f707b8f121d9867c8363999d78447a7cd925591",
-      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
-      "company": "Fray Jorge SPA",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
-      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
-    },
-    {
       "id": "free-a480b84240684de1adac4fca1b7efabc33a1446a",
       "title": "Jefe de Laboratorio-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -938,17 +982,6 @@
       "urlHashSha256": "57d4921ff3b87bb5dcc0dc8ec2f2a9677761e2522d1c49b22e41c4f0fa0896d2"
     },
     {
-      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "free-bfefe2c24d6c6d3e2a7b892143258bd36345719c",
       "title": "Director/a CC LAE Angol",
       "company": "Fundación Tierra de Esperanza",
@@ -958,6 +991,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/director-a-cc-lae-angol-3930443",
       "urlHashSha256": "f915fab77a162d120d847d6ae48894dd8f489aa55c51f6e95bc36b0a326e8d4a"
+    },
+    {
+      "id": "free-c784d715976e4a49590eabde60bd3165dad41f0c",
+      "title": "Maestro de segunda",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
+      "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
     },
     {
       "id": "free-caf36330385812d4d53463be736383ba7921f521",
@@ -982,6 +1026,17 @@
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
     },
     {
+      "id": "free-cfc61f5feb3d620fdd515bf7339f67603f6154ea",
+      "title": "Supervisor",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-3956673",
+      "urlHashSha256": "9af212eec96e8529eb1c5f2fa2d6fb972395d71d1756074451910f1145475025"
+    },
+    {
       "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
       "title": "Mantenedor Mecánico de Maquinaria Forestal y Pesada – Nacimiento",
       "company": "Serfonac",
@@ -991,17 +1046,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/mantenedor-mecanico-de-maquinaria-forestal-y-pesada-nacimiento-3951036",
       "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
-    },
-    {
-      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
-      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
     },
     {
       "id": "free-d77249e58e18de31ad532259b446a77a2b7daf37",
@@ -1088,17 +1132,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160434-secretaria-victoria",
       "urlHashSha256": "478edcf4680a2c9aacd73e9fd33636b615314416f052f4b00b299cac57a29bf2"
-    },
-    {
-      "id": "free-f852b8ae8a782bcf9f2225998ee470f367c5b26e",
-      "title": "Técnico Telecomunicaciones Sin Experiencia - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
-      "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
     },
     {
       "id": "free-fd6f3d91033632ce9dbcc52634dcf4933c21a219",

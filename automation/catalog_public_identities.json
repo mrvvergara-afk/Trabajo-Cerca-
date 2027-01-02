@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-02T01:58:59+00:00",
+  "generated_at": "2027-01-02T06:58:17+00:00",
   "complete": true,
   "totalItemsReported": 110,
   "jobIdentityCount": 110,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 91,
   "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "87cacfb80d3cd8b3137fa17dfa91f3d8eab9760e261527aee3b80afa8aec8d2c",
+  "fingerprint": "f4443af1446e96be607400507db41c13e162302078d5120b08d62c72dcbf3971",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -265,28 +265,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-sin-experiencia-angol-3926918",
       "urlHashSha256": "000ee049f91cba301df59c0711311eb3f531a20aa4a340e7e770da6770b04ba9"
-    },
-    {
-      "id": "chatgpt_d_06be2b623b31c335001a",
-      "title": "Cajero/a Bancario/a ANGOL",
-      "company": "SERVICIOS HELPBANK S.A",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
-      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
-    },
-    {
-      "id": "chatgpt_d_192d135a4ed956d8b665",
-      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
-      "company": "Fray Jorge SPA",
-      "workCommunes": [
-        "Collipulli"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
-      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
     },
     {
       "id": "chatgpt_d_26c0fbcbcc9596a3dae2",
@@ -718,6 +696,17 @@
       "urlHashSha256": "9673a3b7d8195714e716bae3ff505c83e87fe4224a255937eea56fb1e7bce858"
     },
     {
+      "id": "free-1843a3809a023ee683216d2cc05ddf709bb33344",
+      "title": "Cajero/a Bancario/a ANGOL",
+      "company": "SERVICIOS HELPBANK S.A",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cajero-a-bancario-a-angol-3732391",
+      "urlHashSha256": "06be2b623b31c335001a29edf6c88d326a9aeccb3f04bb824244b1599ecd3367"
+    },
+    {
       "id": "free-19cb6e21e37a2f021f20af2949ea3c7361e940c1",
       "title": "Ayudante de Reparto (Por temporada) Angol",
       "company": "People Go",
@@ -971,6 +960,17 @@
       "urlHashSha256": "154d757623da9d926984afe8da7556373e06de27b8b00a812fbad962e3ea1af9"
     },
     {
+      "id": "free-9f707b8f121d9867c8363999d78447a7cd925591",
+      "title": "GUARDIA DE SEGURIDAD - COLLIPULLI",
+      "company": "Fray Jorge SPA",
+      "workCommunes": [
+        "Collipulli"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/guardia-de-seguridad-collipulli-3955119",
+      "urlHashSha256": "192d135a4ed956d8b665a90102bba6acd443c906bdfeb70e2110d8c4ee9071c5"
+    },
+    {
       "id": "free-a480b84240684de1adac4fca1b7efabc33a1446a",
       "title": "Jefe de Laboratorio-Victoria",
       "company": "CyD Ingeniería Ltda.",
@@ -1048,6 +1048,17 @@
       "urlHashSha256": "bc58052ae4a7df2bb10f4b99652bfb621e8364fe9945807c7d4498b1601ae8bf"
     },
     {
+      "id": "free-d58097d43cd07475b512da620b43dc432872a82a",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-ixregion-3932099",
+      "urlHashSha256": "9b10ee7ad25308f13be4169fc9bd18d435f7f3c6d51fb59ba9a13e10c71b5219"
+    },
+    {
       "id": "free-d77249e58e18de31ad532259b446a77a2b7daf37",
       "title": "Supervisor Técnico de Obra - Mulchén",
       "company": "Aguas Andinas",
@@ -1077,17 +1088,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
-    },
-    {
-      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-dfa1f8d173984ff01036feb5981907a7062d1c20",

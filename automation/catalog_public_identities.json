@@ -2,16 +2,16 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-01T18:04:50+00:00",
+  "generated_at": "2027-01-02T00:00:22+00:00",
   "complete": true,
-  "totalItemsReported": 111,
-  "jobIdentityCount": 111,
+  "totalItemsReported": 110,
+  "jobIdentityCount": 110,
   "nonJobItemsExcluded": 0,
   "identityScope": "job_offer_only; totalItemsReported includes other public kinds",
-  "visibleIn12CommunesCount": 92,
+  "visibleIn12CommunesCount": 91,
   "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "e25f0ea3b46401b745c49e96a21dfc0a3d6bbb60edbb7fe471352b56fa50d459",
+  "fingerprint": "0ef05181cd3eff06f8af4555480592b33dabb9654ccea5c145e0036396b48650",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -234,17 +234,6 @@
       "urlHashSha256": "4e0234a5bfdd3b610f25b03025b740c8f16cf68b329627ab86f5ebec5d65987f"
     },
     {
-      "id": "chatgpt_cg_60408f9a973f64dedcf9",
-      "title": "DOCENTE PSICOLOGO",
-      "company": "CORPORACION HD SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-psicologo-3915967",
-      "urlHashSha256": "60408f9a973f64dedcf9c00452d936065d0ff4af97bba5fd2370592550e76492"
-    },
-    {
       "id": "chatgpt_cg_e2596ec2e4f75d508172",
       "title": "Auxiliar de Producción - Victoria (Temporada)",
       "company": "Empresas Agrotop",
@@ -377,6 +366,17 @@
       "urlHashSha256": "465c77761224e30a83cbac85c5919ded8a47b7fa0ac265c1d6029496f60cf585"
     },
     {
+      "id": "chatgpt_d_47288eca64242952a501",
+      "title": "Rigger - Angol",
+      "company": "Empresa de grúas",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
+      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
+    },
+    {
       "id": "chatgpt_d_4c599ad95a20501aa8c8",
       "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
       "company": "Verisure",
@@ -421,6 +421,17 @@
       "urlHashSha256": "57c752c04a80f7d8fb753c66ae8403f7c3e861611dc0a8a372220a703e8c4eb7"
     },
     {
+      "id": "chatgpt_d_5a0ea32eb0b9d70a080a",
+      "title": "DOCENTE DE MATEMÁTICAS - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-3956879",
+      "urlHashSha256": "5a0ea32eb0b9d70a080af8fcd270c9f8153a57ac01223e95851da4269cbdaa3f"
+    },
+    {
       "id": "chatgpt_d_5cc1e31b3ff3d83ea28b",
       "title": "PREVENCIONISTA",
       "company": "MAESTRANZA",
@@ -430,6 +441,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/prevencionista-3935615",
       "urlHashSha256": "5cc1e31b3ff3d83ea28bd48c5ba1cab6ebda828931d2dbec5f2728f0b68957e1"
+    },
+    {
+      "id": "chatgpt_d_77efde1d7b3024889063",
+      "title": "Maestro de segunda",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
+      "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
     },
     {
       "id": "chatgpt_d_7a3acab8aecd759e0839",
@@ -465,6 +487,17 @@
       "urlHashSha256": "1531a1381d58fe80ee29a4464ab0b74afb49d4b00be21a213b8ddada7e495b55"
     },
     {
+      "id": "chatgpt_d_86d7a8d2015e500fa32f",
+      "title": "DOCENTE DE EDUCACIÓN FÍSICA - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-3956938",
+      "urlHashSha256": "86d7a8d2015e500fa32fe30bdbfe5cd0a5b422b8638e9e8370dda9fe3115c954"
+    },
+    {
       "id": "chatgpt_d_897ecd5eaa571cd80e36",
       "title": "Cuidador/a residencia de niños y niñas, Angol",
       "company": "Aldeas Infantiles SOS",
@@ -485,6 +518,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19427?c=cmpc",
       "urlHashSha256": "067853b43b95b63f22f40a1ca0a97d1f5e62eea9649b71f2267657c3b2931869"
+    },
+    {
+      "id": "chatgpt_d_9af212eec96e8529eb1c",
+      "title": "Supervisor",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/supervisor-3956673",
+      "urlHashSha256": "9af212eec96e8529eb1c5f2fa2d6fb972395d71d1756074451910f1145475025"
     },
     {
       "id": "chatgpt_d_a0900558091df7378173",
@@ -518,6 +562,17 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/part-time-para-traiguen-en-la-araucania-3924463",
       "urlHashSha256": "ad791baa0556cf59d9313337c89a27a4bff4791d6f467a7dfae5080066b23bcb"
+    },
+    {
+      "id": "chatgpt_d_b05def2cffc72b3b8ff2",
+      "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
+      "company": "Liceo Agrícola de Negrete",
+      "workCommunes": [
+        "Negrete"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
+      "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
     },
     {
       "id": "chatgpt_d_b08568ac25dff836b4ea",
@@ -564,17 +619,6 @@
       "urlHashSha256": "bc619b513128ae7f47a67b3dc3545f52fc5f64c6369a5c0c1086eefa21acd7ba"
     },
     {
-      "id": "chatgpt_d_c3271f36e2e4551bc026",
-      "title": "Conductor/a Clínico Urgencias Angol",
-      "company": "Xinerlink",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
-      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
-    },
-    {
       "id": "chatgpt_d_c566b2e49f402a38c6c4",
       "title": "JEFE/A AREA ELECTROCONTROL - Pacifico",
       "company": "CMPC",
@@ -617,6 +661,17 @@
       "visibleIn12Communes": true,
       "url": "https://cmpc.csod.com/ux/ats/careersite/4/home/requisition/19458?c=cmpc",
       "urlHashSha256": "5d7e247a2b6f499958873ebcbc4a2bf8650be3fd319191766769f63b862b91c7"
+    },
+    {
+      "id": "chatgpt_d_db5017addb8b1ed393b1",
+      "title": "Maestro de primera",
+      "company": "Empresa de servicios industriales",
+      "workCommunes": [
+        "Mininco"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
+      "urlHashSha256": "db5017addb8b1ed393b18c3207419cd13464e16a778c9e13533ff6eb5c8e9c95"
     },
     {
       "id": "chatgpt_d_e4d91d5391e4926a52c4",
@@ -674,26 +729,15 @@
       "urlHashSha256": "8ea0009317492f58f132a4f0b5c944154b14a75b31d8c68e332d63bc963f38f0"
     },
     {
-      "id": "free-0e1108ed489e0fa290453a8347c2ab698cac19c3",
-      "title": "MÉDICO/A VETERINARIO/A PARA DOCENTE DE ESPECIALIDAD - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/medico-a-veterinario-a-para-docente-de-especialidad-negrete-3957504",
-      "urlHashSha256": "b05def2cffc72b3b8ff219101831380a03b00b4a9ab657d035b6d2f7192bbd22"
-    },
-    {
-      "id": "free-149bb65066307aa45733b5f251ca3055f042eeeb",
-      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
-      "company": "Manpowergroup",
+      "id": "free-0db736d40ce9ba138aa4074e80b49bd27121f94d",
+      "title": "Conductor/a Clínico Urgencias Angol",
+      "company": "Xinerlink",
       "workCommunes": [
         "Angol"
       ],
       "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
-      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
+      "url": "https://chiletrabajos.cl/trabajo/conductor-a-clinico-urgencias-angol-3934484",
+      "urlHashSha256": "c3271f36e2e4551bc026f152edd4d3c239a5ac07ab33bff1daff945bd0283d88"
     },
     {
       "id": "free-18420a007b3ac269019862f60e7ac558947d8ec4",
@@ -784,17 +828,6 @@
       "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
-      "id": "free-4453affbe63b68d670fee378db251de0bfbf142b",
-      "title": "DOCENTE DE MATEMÁTICAS - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-de-matematicas-negrete-3956879",
-      "urlHashSha256": "798044a51b0abf4d9e123c2f6b7b0360e2361b2a02dbee53494d02374f75046c"
-    },
-    {
       "id": "free-611504760a1598b66f2eba5c65d66c9e1c6606ef",
       "title": "Auxiliar de Farmacia - TRAIGUEN",
       "company": "-",
@@ -837,17 +870,6 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160436-ayudante-alarife-victoria",
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
-    },
-    {
-      "id": "free-76f26d0f28921738824836b24c5cb1ef5293fbc3",
-      "title": "DOCENTE DE EDUCACIÓN FÍSICA - NEGRETE",
-      "company": "Liceo Agrícola de Negrete",
-      "workCommunes": [
-        "Negrete"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-negrete-3956938",
-      "urlHashSha256": "d13339b3c5e34c1ec3f31cfaf0af4801c3cb7fba1a185782462490081395cb3b"
     },
     {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
@@ -1004,28 +1026,6 @@
       "urlHashSha256": "f915fab77a162d120d847d6ae48894dd8f489aa55c51f6e95bc36b0a326e8d4a"
     },
     {
-      "id": "free-c784d715976e4a49590eabde60bd3165dad41f0c",
-      "title": "Maestro de segunda",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/maestro-de-segunda-3956627",
-      "urlHashSha256": "77efde1d7b3024889063a073f2f0d3889b265c3f44beae882a3a873e51a83af8"
-    },
-    {
-      "id": "free-c98032a7a9b174cf8b72b87439ba9df6c23a8527",
-      "title": "Rigger - Angol",
-      "company": "Empresa de grúas",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
-      "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
       "id": "free-caf36330385812d4d53463be736383ba7921f521",
       "title": "Encargado de Puentes (Ciudad de Nacimiento)",
       "company": "Creaxxion Ingenieros Consultores S.A.",
@@ -1046,17 +1046,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/promotor-a-de-retail-angol-turnos-rotativos-3951339",
       "urlHashSha256": "5b155fc2a1afe2a1b9ad6e0d142f2ba16b4304fd63bd0a85331ee28bce6b6f53"
-    },
-    {
-      "id": "free-cfc61f5feb3d620fdd515bf7339f67603f6154ea",
-      "title": "Supervisor",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/supervisor-3956673",
-      "urlHashSha256": "9af212eec96e8529eb1c5f2fa2d6fb972395d71d1756074451910f1145475025"
     },
     {
       "id": "free-d3bfff38a2b41c7bd84f77ab6e7175a1c4368923",
@@ -1110,17 +1099,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/analista-de-vibraciones-mininco-planta-plywood-3934867",
       "urlHashSha256": "1a99f7fd5b8b9d116634648df81bdf192467d4fddb125a1675d9464a9387939d"
-    },
-    {
-      "id": "free-e55591d47913e9c58210a8835290f4de300e4526",
-      "title": "Maestro de primera",
-      "company": "Empresa de servicios industriales",
-      "workCommunes": [
-        "Mininco"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/maestro-de-primera-3956599",
-      "urlHashSha256": "db5017addb8b1ed393b18c3207419cd13464e16a778c9e13533ff6eb5c8e9c95"
     },
     {
       "id": "free-e69fdfaf90d85108fd9bf25909530d7611bec172",
@@ -1231,6 +1209,17 @@
       "visibleIn12Communes": false,
       "url": "https://munimulchen.cl/oferta-laboral-personal-para-temporada-de-embalaje-de-arandanos",
       "urlHashSha256": "510e13acd9d31304f2925eea2afb5f0255e4d0529393ffa43121bd58c40c2bf1"
+    },
+    {
+      "id": "tcq_149bb65066307aa45733b5",
+      "title": "VVendedor en Terreno - Angol Victoria Traiguén",
+      "company": "Manpowergroup",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vvendedor-en-terreno-angol-victoria-traiguen-3916595",
+      "urlHashSha256": "688f28c809dc3463f046fab29977d6012c4887f1455555d8c72f105714262867"
     }
   ]
 }

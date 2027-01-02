@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:59:26.679844+00:00",
+  "updated_at": "2027-01-02T01:16:17.086494+00:00",
   "items_total": 23,
   "automatically_published": 0,
   "items": [
@@ -13,7 +13,7 @@
       "date_source_hint": "2026-12-16 09:52:10",
       "deadline_hint": "2027-03-01T09:52:10",
       "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2027-01-01T19:59:26.679844+00:00",
+      "last_checked_at": "2027-01-02T01:16:17.086494+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -29,12 +29,64 @@
       "date_source_hint": null,
       "deadline_hint": null,
       "first_discovered_at": "2026-12-31T21:56:24.980599+00:00",
-      "last_checked_at": "2027-01-01T19:59:26.679844+00:00",
+      "last_checked_at": "2027-01-02T01:16:17.086494+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
       "work_commune_finally_verified": false,
       "review_reason": "explicit_worksite_in_original_description"
+    },
+    {
+      "id": "a_26f868e36ef66de066a2",
+      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Collipulli - Angol | Chiletrabajos",
+      "date_source_hint": "2026-12-16 09:51:32",
+      "deadline_hint": "2027-03-01T09:51:32",
+      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
+      "last_checked_at": "2027-01-02T01:16:17.086494+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
+    },
+    {
+      "id": "a_cfc61f5feb3d620fdd51",
+      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Collipulli",
+      "title_hint": "Supervisor - Los Ángeles | Chiletrabajos",
+      "date_source_hint": "2026-12-29 13:02:40",
+      "deadline_hint": "2027-03-14T13:02:40",
+      "first_discovered_at": "2026-12-29T21:18:32.033909+00:00",
+      "last_checked_at": "2027-01-02T01:16:17.086494+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "explicit_worksite_in_original_description",
+      "catalog_territory_mismatch": true,
+      "catalog_work_communes": [
+        "Mininco"
+      ]
+    },
+    {
+      "id": "a_6d438f92b60768acf3ef",
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
+      "source": "Motor A Chiletrabajos",
+      "work_commune": "Angol",
+      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
+      "date_source_hint": "2026-11-26 10:59:36",
+      "deadline_hint": "2027-02-09T10:59:36",
+      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
+      "last_checked_at": "2027-01-02T01:16:17.086494+00:00",
+      "status": "recheck_original",
+      "publication_eligible": false,
+      "date_source_verified": false,
+      "work_commune_finally_verified": false,
+      "review_reason": "jobposting_structured_location"
     },
     {
       "id": "a_b0f7a04470328c83f5eb",
@@ -165,22 +217,6 @@
       "review_reason": "jobposting_structured_location"
     },
     {
-      "id": "a_26f868e36ef66de066a2",
-      "url": "https://www.chiletrabajos.cl/trabajo/operario-a-de-bodega-full-time-supermercado-564000-liquidos-collipulli-3950120",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "Operario(a) de Bodega Full Time Supermercado $564.000 líquidos Collipulli - Angol | Chiletrabajos",
-      "date_source_hint": "2026-12-16 09:51:32",
-      "deadline_hint": "2027-03-01T09:51:32",
-      "first_discovered_at": "2026-12-16T18:05:06.212012+00:00",
-      "last_checked_at": "2027-01-01T11:20:21.883431+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
       "id": "a_b1765c567fca8e01bf6b",
       "url": "https://www.chiletrabajos.cl/trabajo/reponedor-a-de-supermercado-turno-noche-full-time-564000-liquidos-collipulli-3950118",
       "source": "Motor A Chiletrabajos",
@@ -197,26 +233,6 @@
       "review_reason": "jobposting_structured_location"
     },
     {
-      "id": "a_cfc61f5feb3d620fdd51",
-      "url": "https://www.chiletrabajos.cl/trabajo/supervisor-3956673",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Collipulli",
-      "title_hint": "Supervisor - Los Ángeles | Chiletrabajos",
-      "date_source_hint": "2026-12-29 13:02:40",
-      "deadline_hint": "2027-03-14T13:02:40",
-      "first_discovered_at": "2026-12-29T21:18:32.033909+00:00",
-      "last_checked_at": "2027-01-01T02:50:46.910139+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "explicit_worksite_in_original_description",
-      "catalog_territory_mismatch": true,
-      "catalog_work_communes": [
-        "Mininco"
-      ]
-    },
-    {
       "id": "a_23c1ab09020cb5f08955",
       "url": "https://www.chiletrabajos.cl/trabajo/psicologo-a-organizacional-comuna-ercilla-3924928",
       "source": "Motor A Chiletrabajos",
@@ -226,22 +242,6 @@
       "deadline_hint": "2027-01-16T20:55:46",
       "first_discovered_at": "2026-11-12T13:39:48.295766+00:00",
       "last_checked_at": "2027-01-01T02:50:46.910139+00:00",
-      "status": "recheck_original",
-      "publication_eligible": false,
-      "date_source_verified": false,
-      "work_commune_finally_verified": false,
-      "review_reason": "jobposting_structured_location"
-    },
-    {
-      "id": "a_6d438f92b60768acf3ef",
-      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-inspector-end-nivel-ii-ultrasonido-ut-3939294",
-      "source": "Motor A Chiletrabajos",
-      "work_commune": "Angol",
-      "title_hint": "OFERTA LABORAL  Inspector END Nivel II – Ultrasonido (UT) - Angol | Chiletrabajos",
-      "date_source_hint": "2026-11-26 10:59:36",
-      "deadline_hint": "2027-02-09T10:59:36",
-      "first_discovered_at": "2026-11-26T19:43:04.988360+00:00",
-      "last_checked_at": "2026-12-31T15:24:43.622389+00:00",
       "status": "recheck_original",
       "publication_eligible": false,
       "date_source_verified": false,
@@ -407,11 +407,11 @@
   ],
   "metrics": {
     "added": 19,
-    "updated": 10,
+    "updated": 5,
     "closed": 0,
     "invalid": 0,
     "expired": 0,
-    "published_reconciled": 21,
+    "published_reconciled": 19,
     "territory_mismatch": 7
   }
 }

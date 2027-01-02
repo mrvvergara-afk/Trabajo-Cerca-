@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-02T06:58:17+00:00",
+  "generated_at": "2027-01-02T14:23:21+00:00",
   "complete": true,
   "totalItemsReported": 110,
   "jobIdentityCount": 110,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 91,
   "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "f4443af1446e96be607400507db41c13e162302078d5120b08d62c72dcbf3971",
+  "fingerprint": "a78290bd3db99598e3cea1709dec408642a4c8c7eedba6b77672e41c3d0f847f",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -342,28 +342,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/rigger-angol-3940244",
       "urlHashSha256": "47288eca64242952a50131edd2dd90ca7b781757e2e1b332238dceac4ba983bf"
-    },
-    {
-      "id": "chatgpt_d_4c599ad95a20501aa8c8",
-      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
-      "company": "Verisure",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
-      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_561f393870110fb67e2a",
-      "title": "Técnico Telecomunicaciones - Angol",
-      "company": "DOMINION SPA",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
-      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
     },
     {
       "id": "chatgpt_d_57c752c04a80f7d8fb75",
@@ -784,6 +762,17 @@
       "urlHashSha256": "8e10d10d8dedf4b7e3b9c10d75b9dafbdb427bf7dd09806ce63d9ee3424fc088"
     },
     {
+      "id": "free-4ccf94719ecaafadedf67d2080eeba966168a840",
+      "title": "Técnico Telecomunicaciones - Angol",
+      "company": "DOMINION SPA",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-angol-3926909",
+      "urlHashSha256": "561f393870110fb67e2a81d40bb42b6a97ce47881c7d66aec87d7a3464a4848b"
+    },
+    {
       "id": "free-611504760a1598b66f2eba5c65d66c9e1c6606ef",
       "title": "Auxiliar de Farmacia - TRAIGUEN",
       "company": "-",
@@ -980,6 +969,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160430-jefe-de-laboratorio-victoria",
       "urlHashSha256": "4c0d4e1c866f8c6705ff196d6ee352211e84cd007550f626cd880fc04d025a8c"
+    },
+    {
+      "id": "free-b1d57e80b4cabfbad4fcbd7d34bd1efa650988cf",
+      "title": "Vendedor/a en terreno para Angol ¡Sin experiencia + Comisiones sin Tope!",
+      "company": "Verisure",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
+      "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
     },
     {
       "id": "free-b3197daf77e599a19cdd1f5baf5545633ea0be62",

@@ -1,6 +1,6 @@
 {
   "schema": "trabajo-cerca.motor-d-review.v1",
-  "updated_at": "2027-01-01T22:54:32.554755+00:00",
+  "updated_at": "2027-01-02T02:41:47.072214+00:00",
   "items_total": 46,
   "pending_total": 46,
   "publication_enabled": false,
@@ -22,10 +22,10 @@
       "extractor": "article_body_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "ac7f0682d2a0ab9396baa3d1305876e328a9871bfe1b28e67e71ab8f8a8feae2",
+      "document_sha256": "21a9898d7b9981033b102a12b7ed2925b1d23e6e94eb0a66fe71f0f92c7a7165",
       "original_classification": null,
       "date_source": "2026-10-17",
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": "2026-11-27",
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -34,7 +34,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-11-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "review_signature": null
     },
     {
@@ -614,17 +614,18 @@
         "Angol"
       ],
       "possible_communes": [
-        "Angol"
+        "Angol",
+        "Negrete"
       ],
       "reader_status": "candidato_fecha_pendiente",
       "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "e3d02cda46eefc61d693869b0dfd52183422cbd528862136b885b6b936338f09",
+      "document_sha256": "bd518873c5e4087981d0512abfcbf6bddc1e0a6edc9352e357f0a41828e6a841",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -633,7 +634,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-03",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "review_signature": null
     },
     {
@@ -1099,10 +1100,10 @@
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "ff9310b73ad89a4c05f61f51aa01d7d8fd98a037063a6572fa4ee0d313bd2ccd",
+      "document_sha256": "e2bb967fb9d4db697288243990ed7a5e4207479c988b6b667f222fcc95ff051e",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -1111,7 +1112,7 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-16",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "review_signature": null
     },
     {
@@ -1255,14 +1256,14 @@
         "Mulchén"
       ],
       "reader_status": "candidato_fecha_pendiente",
-      "review_reason": "candidato_fecha_pendiente",
+      "review_reason": "evidencia_modificada_revalidacion_obligatoria",
       "extractor": "html_text",
       "http": 200,
       "text_excerpt": null,
-      "document_sha256": "d7aadb4024122b1f410f540deb7622911fcefd6b62976fb2cf9eca52e80386af",
+      "document_sha256": "37a2ec19a4d649699a1edd99726ae3578c75d92d56dc1665bb7521d763ff4a7a",
       "original_classification": null,
       "date_source": null,
-      "date_discovered": "2026-12-31",
+      "date_discovered": "2027-01-01",
       "deadline": null,
       "publication_date_confirmed": false,
       "work_location_verified": false,
@@ -1271,7 +1272,8 @@
       "publication_eligible": false,
       "review_status": "pending",
       "first_discovered": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02",
+      "review_signature": null
     },
     {
       "review_id": "ocr_33223ceae39c105261144ff1",
@@ -1397,6 +1399,5 @@
       "first_discovered": "2027-01-01",
       "last_seen": "2027-01-01"
     }
-  ],
-  "added_this_run": 0
+  ]
 }

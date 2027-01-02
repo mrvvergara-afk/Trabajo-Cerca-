@@ -2,7 +2,7 @@
   "schema_version": 1,
   "producer": "trabajo_cerca_public_feed",
   "source": "https://api-v2.appdeploy.ai/app/trabajo-cerca-laboratorio-3ojgro/api/listings/identities",
-  "generated_at": "2027-01-02T00:00:22+00:00",
+  "generated_at": "2027-01-02T01:58:59+00:00",
   "complete": true,
   "totalItemsReported": 110,
   "jobIdentityCount": 110,
@@ -11,7 +11,7 @@
   "visibleIn12CommunesCount": 91,
   "outside12CommuneScopeCount": 19,
   "pagesChecked": 10,
-  "fingerprint": "0ef05181cd3eff06f8af4555480592b33dabb9654ccea5c145e0036396b48650",
+  "fingerprint": "87cacfb80d3cd8b3137fa17dfa91f3d8eab9760e261527aee3b80afa8aec8d2c",
   "items": [
     {
       "id": "02236bf2-6346-43a2-a30b-734f328e7f95",
@@ -311,17 +311,6 @@
       "urlHashSha256": "2795b5d75320388ba141c19a0fa3e292a01cee48cb27c27dce878c9711ad5e81"
     },
     {
-      "id": "chatgpt_d_286a02fa884ea7ea2859",
-      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
-      "company": "Jobconsulting",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
-      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
-    },
-    {
       "id": "chatgpt_d_2f73bb35d368992016d4",
       "title": "Jefe/a de Unidad Turno Planta - Planta Pacífico",
       "company": "CMPC",
@@ -386,17 +375,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/vendedor-a-en-terreno-para-angol-sin-experiencia-comisiones-sin-tope-3936181",
       "urlHashSha256": "4c599ad95a20501aa8c89d860922d731f156fd40f760fb296feb84b3308f249a"
-    },
-    {
-      "id": "chatgpt_d_5241af5f68d396e67450",
-      "title": "Vendedor Terreno - ANGOL - IXRegion",
-      "company": "Distribuidora consumo masivo",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
-      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "chatgpt_d_561f393870110fb67e2a",
@@ -496,17 +474,6 @@
       "visibleIn12Communes": true,
       "url": "https://chiletrabajos.cl/trabajo/docente-de-educacion-fisica-3956938",
       "urlHashSha256": "86d7a8d2015e500fa32fe30bdbfe5cd0a5b422b8638e9e8370dda9fe3115c954"
-    },
-    {
-      "id": "chatgpt_d_897ecd5eaa571cd80e36",
-      "title": "Cuidador/a residencia de niños y niñas, Angol",
-      "company": "Aldeas Infantiles SOS",
-      "workCommunes": [
-        "Angol"
-      ],
-      "visibleIn12Communes": true,
-      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
-      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
     },
     {
       "id": "chatgpt_d_910ceee091936904696e",
@@ -872,6 +839,17 @@
       "urlHashSha256": "3abe5950a37cceb5b3f5299f00d2dcbefdeb40991a30649e53cd574e08a165fe"
     },
     {
+      "id": "free-766b0123f4316acc520275244e28a3622ad0d46e",
+      "title": "Cuidador/a residencia de niños y niñas, Angol",
+      "company": "Aldeas Infantiles SOS",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/cuidador-a-residencia-de-ninos-y-ninas-angol-3677434",
+      "urlHashSha256": "897ecd5eaa571cd80e36932cf1ccb2d03ad0bf1c32d30cf485ed42eeccaf71b1"
+    },
+    {
       "id": "free-7b71157d6af3ec2ae8ca374e842f85aeb65f29ba",
       "title": "Representante de Ventas",
       "company": "Empresa Confidencial",
@@ -1015,6 +993,17 @@
       "urlHashSha256": "57d4921ff3b87bb5dcc0dc8ec2f2a9677761e2522d1c49b22e41c4f0fa0896d2"
     },
     {
+      "id": "free-b7ea6a01cc881c69760a9e3d1c5e9ecfc572ff1c",
+      "title": "CONDUCTOR PROFESIONAL CON VEHÍCULO SEDAN/DIESEL - ANGOL",
+      "company": "Jobconsulting",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/conductor-profesional-con-vehiculo-sedan-diesel-angol-3389480",
+      "urlHashSha256": "286a02fa884ea7ea2859e783b25aa95cc20996ea2f21e4c59b97acf55bfd6c5a"
+    },
+    {
       "id": "free-bfefe2c24d6c6d3e2a7b892143258bd36345719c",
       "title": "Director/a CC LAE Angol",
       "company": "Fundación Tierra de Esperanza",
@@ -1088,6 +1077,17 @@
       "visibleIn12Communes": true,
       "url": "https://trabajando.cl/trabajo/6160432-encargado-de-gestion-de-calidad-victoria",
       "urlHashSha256": "36567a7f68f530911188a8cf22d917d3c73788470e1e66aa02590b37f4e2d2f7"
+    },
+    {
+      "id": "free-d850aaa7c83bdfcd8f83adfe0da30c0892260589",
+      "title": "Vendedor Terreno - ANGOL - IXRegion",
+      "company": "Distribuidora consumo masivo",
+      "workCommunes": [
+        "Angol"
+      ],
+      "visibleIn12Communes": true,
+      "url": "https://chiletrabajos.cl/trabajo/vendedor-terreno-angol-3932099",
+      "urlHashSha256": "5241af5f68d396e67450d3b76f8e4b154ffa4549d154e94e252298bee170f10a"
     },
     {
       "id": "free-dfa1f8d173984ff01036feb5981907a7062d1c20",
